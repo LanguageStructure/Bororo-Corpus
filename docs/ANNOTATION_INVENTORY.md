@@ -145,9 +145,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number[psor]` | `Plur` | UD | possuidor plural | 17 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 37 |
 | `Person` | `1` | UD | primeira pessoa | 9589 |
-| `Person` | `2` | UD | segunda pessoa | 2316 |
+| `Person` | `2` | UD | segunda pessoa | 2315 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 23519 |
+| `Person` | `3` | UD | terceira pessoa | 23520 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 40 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 32 |
@@ -164,7 +164,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Speech` | `IndTrans` | CorBo | (a definir) | 7 |
 | `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 38 |
 | `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1347 |
-| `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 336 |
+| `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 337 |
 | `Voice` | `CPass` | CorBo | (sem descrição) | 7 |
 | `Voice` | `Cau` | UD | causativo | 2149 |
 | `Voice` | `CauInc` | CorBo | causativo-incoativo, sufixo -go (ex.: epemegago, itaidugo) | 14 |
