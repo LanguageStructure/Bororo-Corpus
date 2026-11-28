@@ -76,7 +76,8 @@ def main():
                 cov[key]["pending"] += 1
             continue
         words = [t for t in toks if re.fullmatch(r"\d+", t[0])]
-        auto = any(re.match(r"#\s*auto_annotation\s*=", c) for c in comments) or any(is_auto(t[9]) for t in toks)
+        sent_auto = any(re.match(r"#\s*auto_annotation\s*=", c) for c in comments)
+        auto = sent_auto or any(is_auto(t[9]) for t in toks)
         full = all(t[6] != "_" and t[7] != "_" for t in words) and bool(words)
         for key in (g, "__total__"):
             c = cov[key]
@@ -85,7 +86,11 @@ def main():
             c["tokens_lemma"] += sum(t[2] != "_" for t in words)
             c["tokens_upos"] += sum(t[3] != "_" for t in words)
             c["tokens_feats"] += sum(t[5] != "_" for t in words)
-            c["tokens_auto"] += sum(is_auto(t[9]) for t in words)
+            # Conta os tokens com Auto=/AutoLowConf=/PosMorphAnnot=AI. Se a sentença tem # auto_annotation e
+            # nenhum token marcado (ex.: o Marcos, silver até a revisão fina), a marca é só da sentença:
+            # todos os tokens dela contam como automáticos.
+            n_auto = sum(is_auto(t[9]) for t in words)
+            c["tokens_auto"] += len(words) if (sent_auto and n_auto == 0) else n_auto
             c["sentences_full_syntax"] += full
         text = "\n".join(l for _, l in block)
         if full and not errs and sid:
@@ -107,7 +112,7 @@ def main():
     (SPLITS / "README.md").write_text(
         "# Camadas derivadas do CoNLL-U\n\n" + header.lstrip("# ") + "\n"
         "- `CorBo.gold.conllu`: sentenças com anotação inteiramente manual, sintaxe completa e sem erros estruturais.\n"
-        "- `CorBo.silver.conllu`: sentenças estruturalmente válidas que contêm anotação automática (`Auto=`).\n"
+        "- `CorBo.silver.conllu`: sentenças estruturalmente válidas que contêm anotação automática (`Auto=` num token ou `# auto_annotation` na sentença).\n"
         "- `review_sentences.tsv`: sentenças tokenizadas que precisam de revisão (erros ou sintaxe incompleta).\n\n"
         "Unidades sem tokens (pendentes de tokenização) não entram em nenhuma camada.\n", encoding="utf-8")
     with open(SPLITS / "review_sentences.tsv", "w", encoding="utf-8", newline="") as fh:

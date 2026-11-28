@@ -707,7 +707,6 @@ line	sent_id	severity	category	detail
 95017	652-15	error	upos_not_ud	'reo'
 7193	criação-013	warning	feat_undocumented	Mood=Qot
 10863	16-5	warning	feat_undocumented	Mood=Qot
-11751	34-3	warning	feat_undocumented	Person=21
 14123	79-3	warning	feat_undocumented	Mod=Imp
 38535	336-4	warning	feat_undocumented	Mod=Imp
 48701	425-3	warning	feat_undocumented	PronType=Adv
@@ -718,6 +717,13 @@ line	sent_id	severity	category	detail
 138956	873-9	warning	feat_undocumented	Mood=In
 139338	876-4	warning	feat_undocumented	Mod=Ind
 165411	dic_0743	warning	feat_undocumented	Person=S
+171816	NT-OCH-Mc-1.2	warning	feat_undocumented	Voice=CauPas
+171854	NT-OCH-Mc-1.3	warning	feat_undocumented	Voice=CauPas
+172279	NT-OCH-Mc-1.17	warning	feat_undocumented	PronType=Plur
+172766	NT-OCH-Mc-1.34	warning	feat_undocumented	Mood=CauInc
+173044	NT-OCH-Mc-1.44	warning	feat_undocumented	Aspect=CauInc
+173052	NT-OCH-Mc-1.44	warning	feat_undocumented	Aspect=CauInc
+190999	NT-OCH-Mc-15.34	warning	feat_undocumented	Foreign=Yes
 322	boe_ero_01_14-2	warning	head_deprel_mismatch	HEAD=2 DEPREL=_
 329	boe_ero_01_14-2	warning	head_deprel_mismatch	HEAD=2 DEPREL=_
 976	boe_ero_01_34	warning	head_deprel_mismatch	HEAD=_ DEPREL=punct
@@ -1033,7 +1039,7 @@ line	sent_id	severity	category	detail
 24668	183-10	warning	head_deprel_mismatch	HEAD=_ DEPREL=nsubj
 24672	183-10	warning	head_deprel_mismatch	HEAD=_ DEPREL=punct
 24705	184-2	warning	head_deprel_mismatch	HEAD=_ DEPREL=nsubj
-24706	184-2	warning	head_deprel_mismatch	HEAD=_ DEPREL=nsubj
+24706	184-2	warning	head_deprel_mismatch	HEAD=_ DEPREL=iobj:agent
 24707	184-2	warning	head_deprel_mismatch	HEAD=_ DEPREL=advmod
 24710	184-2	warning	head_deprel_mismatch	HEAD=_ DEPREL=advmod
 24711	184-2	warning	head_deprel_mismatch	HEAD=_ DEPREL=punct
@@ -2020,7 +2026,7 @@ line	sent_id	severity	category	detail
 59593	484-12	warning	head_deprel_mismatch	HEAD=_ DEPREL=punct
 59594	484-12	warning	head_deprel_mismatch	HEAD=_ DEPREL=advmod
 59595	484-12	warning	head_deprel_mismatch	HEAD=_ DEPREL=punct
-59906	486-8	warning	head_deprel_mismatch	HEAD=_ DEPREL=nsubj
+59906	486-8	warning	head_deprel_mismatch	HEAD=_ DEPREL=iobj:agent
 59907	486-8	warning	head_deprel_mismatch	HEAD=_ DEPREL=advmod
 59908	486-8	warning	head_deprel_mismatch	HEAD=_ DEPREL=advmod
 59917	486-8	warning	head_deprel_mismatch	HEAD=_ DEPREL=punct

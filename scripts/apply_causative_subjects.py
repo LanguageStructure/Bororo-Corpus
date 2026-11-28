@@ -15,8 +15,9 @@ com dois ou mais nsubj, entre os quais pelo menos um PRON com Voice=Cau:
     causador mais alto e fica nsubj; os demais passam a causados.
   * causados: o mais próximo do verbo recebe iobj:agent (obl:agent se o
     núcleo já tiver iobj); os anteriores na cadeia recebem obl:agent.
-  * causados cujo FORM é <lema>do recebem Morph=<lema>=do em MISC, se
-    ainda não houver Morph.
+  * causados cujo FORM é <lema>do recebem Morph=<lema>-do em MISC, se
+    ainda não houver Morph (desde 25/11/2026 o causativo -do é sufixo;
+    ver scripts/apply_causative_suffix_do.py).
 
 Não altera: PRON=do que é o único nsubj do verbo (pode ser o próprio
 causador, ex.: 1SG=CAU 3SG=CAU 3-KILL); esses vão para a lista de revisão.
@@ -111,7 +112,7 @@ def main():
                 old_deprel, old_misc = c[7], c[9]
                 c[7] = new
                 if c[1].lower() == c[2].lower() + "do":
-                    c[9] = add_misc(c[9], "Morph", f"{c[2].lower()}=do")
+                    c[9] = add_misc(c[9], "Morph", f"{c[2].lower()}-do")  # -do é sufixo (decisão de 25/11/2026)
                 lines[k] = "\t".join(c)
                 causer = toks[(plain or cau)[0]]
                 log.append([sid, c[0], c[1], head, old_deprel, new, old_misc, c[9],

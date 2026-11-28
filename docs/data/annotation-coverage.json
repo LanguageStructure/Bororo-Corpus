@@ -1,6 +1,6 @@
 {
  "schema": "corbo-annotation-coverage/v1",
- "generated": "2026-11-26",
+ "generated": "2026-11-28",
  "source": "CorBo/Corpus_Files/CorBo.conllu",
  "definitions": {
   "gold": "anotação manual, sintaxe completa, sem erros estruturais",
@@ -9,20 +9,20 @@
   "pending_tokenization": "unidade documental ainda sem tokens"
  },
  "total": {
-  "units": 12020,
+  "units": 12769,
   "pending_tokenization": 260,
-  "sentences": 11760,
-  "tokens": 79521,
-  "sentences_full_syntax": 11172,
+  "sentences": 12509,
+  "tokens": 95162,
+  "sentences_full_syntax": 11921,
   "gold_sentences": 1900,
-  "silver_sentences": 8980,
+  "silver_sentences": 9729,
   "review_sentences": 880,
   "gold_tokens": 9802,
-  "silver_tokens": 61268,
+  "silver_tokens": 76909,
   "pct_tokens_lemma": 99.6,
-  "pct_tokens_upos": 99.6,
-  "pct_tokens_feats": 51.0,
-  "pct_tokens_automatic": 69.9
+  "pct_tokens_upos": 99.7,
+  "pct_tokens_feats": 52.0,
+  "pct_tokens_automatic": 74.3
  },
  "groups": {
   "numérico (NNN-N)": {
@@ -55,7 +55,23 @@
    "pct_tokens_lemma": 100.0,
    "pct_tokens_upos": 100.0,
    "pct_tokens_feats": 66.8,
-   "pct_tokens_automatic": 7.6
+   "pct_tokens_automatic": 8.1
+  },
+  "NT": {
+   "units": 749,
+   "pending_tokenization": 0,
+   "sentences": 749,
+   "tokens": 15641,
+   "sentences_full_syntax": 749,
+   "gold_sentences": 0,
+   "silver_sentences": 749,
+   "review_sentences": 0,
+   "gold_tokens": 0,
+   "silver_tokens": 15641,
+   "pct_tokens_lemma": 99.8,
+   "pct_tokens_upos": 100.0,
+   "pct_tokens_feats": 57.4,
+   "pct_tokens_automatic": 96.9
   },
   "boe_ero": {
    "units": 288,

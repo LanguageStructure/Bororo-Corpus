@@ -161,3 +161,21 @@ elisão do *o*. Nesse caso o `# text` recebe o espaço, e a grafia da fonte fica
 ## Formas decididas em 23/11/2026
 
 - *bito* 'matar' é verbo transitivo; o *-to* não é causativo. Todo o paradigma (*bito*, *iwido*, *awido*, *ewido*, *cewido*…) tem `LEMMA=bito`, sem `Voice=Cau` (131 tokens corrigidos por `scripts/apply_bito_lemma.py`). As formas de *bi* (*bire*, *ewire*, *bikare*…) não são afetadas. Formas derivadas (*bitodure*, *ewidodu*, *bitoduredu* com `Voice=CauPass`) aguardam revisão em `CorBo/validation/bito_lemma_review.tsv`.
+
+## Evangelho de Marcos (*Bakaru Maiwu*), integrado em 28/11/2026
+
+- Fonte: `CorBo_vNext/annotations/marcos-ochoa/MarcosEv_anotado.conllu` (749 sentenças, 15.641 tokens), com revisão geral
+  de FFG. IDs `NT-OCH-Mc-<capítulo>.<versículo>`; títulos de perícope como `…-tit`, com `# note = título de perícope`.
+- **Camada:** silver até a revisão fina, sentença a sentença (decisão de FFG, 28/11/2026). Toda sentença leva
+  `# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina`, que a mantém fora do gold.
+  Ao revisar uma sentença por completo, retire essa linha.
+- Integração por `scripts/integrate_marcos_ochoa.py`, que aplica ao Marcos as regras já decididas, sem `Auto=`:
+  correções seguras (`fix_conllu_safe.py`, agora também `Polarity=neg` → `Neg`), decisões de 21/11 (XPOS `cconj`,
+  `Voice=CauInc`), *Boe*/*boe* pela forma (22/11), causativas e *bito* (23/11); e `Morph=` copiado do CoNLL-U existente
+  quando o mesmo (forma, lema, UPOS) tem uma só análise manual (ex.: posposições `0-ji`, *egore* `e=ako=re`).
+  Registros: `CorBo/validation/marcos_ochoa_*_20261128.tsv`.
+- UPOS decididas por FFG em 28/11/2026 (`scripts/apply_upos_decisions.py`, registro
+  `CorBo/validation/marcos_ochoa_upos_revisao_20261128_aplicado.tsv`): *mil* = NUM (numeral do português),
+  *kr* = INTJ (onomatopeia), *sabactani* = X com `Foreign=Yes` (aramaico).
+- Pendente: casos de causativas e *bito* para revisão nos arquivos `…_review_20261128.tsv`.
+

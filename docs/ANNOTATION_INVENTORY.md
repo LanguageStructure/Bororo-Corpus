@@ -8,22 +8,22 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | UPOS | Descrição | Tokens |
 |---|---|---:|
-| `PUNCT` | pontuação | 18357 |
-| `VERB` | verbo | 15503 |
-| `NOUN` | substantivo | 13730 |
-| `ADV` | advérbio | 10286 |
-| `ADP` | posposição | 7112 |
-| `PRON` | pronome | 5383 |
-| `PROPN` | nome próprio | 2861 |
-| `DET` | determinante/artigo/demonstrativo | 2560 |
-| `X` | outro / não classificado | 1430 |
-| `PART` | partícula | 560 |
-| `AUX` | auxiliar | 514 |
-| `INTJ` | interjeição | 427 |
+| `PUNCT` | pontuação | 21018 |
+| `VERB` | verbo | 18149 |
+| `NOUN` | substantivo | 17230 |
+| `ADV` | advérbio | 11882 |
+| `ADP` | posposição | 9058 |
+| `PRON` | pronome | 6517 |
+| `PROPN` | nome próprio | 3635 |
+| `DET` | determinante/artigo/demonstrativo | 3167 |
+| `X` | outro / não classificado | 1730 |
+| `AUX` | auxiliar | 658 |
+| `PART` | partícula | 565 |
+| `CCONJ` | conjunção coordenativa | 453 |
+| `INTJ` | interjeição | 444 |
 | `_` | **fora do UD — revisar** | 298 |
-| `CCONJ` | conjunção coordenativa | 275 |
-| `SCONJ` | conjunção subordinativa | 167 |
-| `NUM` | numeral | 81 |
+| `SCONJ` | conjunção subordinativa | 234 |
+| `NUM` | numeral | 147 |
 | `dukeje` | **fora do UD — revisar** | 1 |
 | `reo` | **fora do UD — revisar** | 1 |
 
@@ -31,155 +31,164 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | XPOS | UPOS observados |
 |---|---|
-| `punct` | `PUNCT` (18355) |
-| `n` | `NOUN` (13669), `VERB` (10), `ADV` (6), `PROPN` (5), `PRON` (2), `NUM` (1), `X` (1), `ADP` (1) |
-| `v` | `VERB` (12026), `NOUN` (43), `ADV` (8) |
-| `adv` | `ADV` (10239), `NOUN` (1), `PRON` (1) |
-| `posp` | `ADP` (7103), `ADV` (2), `VERB` (1), `NOUN` (1) |
-| `bi` | `PRON` (4614), `PROPN` (1) |
-| `propn` | `PROPN` (2852) |
-| `vt` | `VERB` (2025) |
-| `dem` | `DET` (2000) |
-| `x` | `X` (1422), `AUX` (8) |
-| `vi` | `VERB` (1424) |
-| `pron` | `PRON` (759), `PROPN` (2) |
-| `prcl` | `PART` (560) |
-| `aux` | `AUX` (506) |
-| `det` | `DET` (464) |
-| `intj` | `INTJ` (427) |
-| `_` | `_` (298), `NOUN` (16), `VERB` (15), `ADV` (3), `ADP` (3), `PUNCT` (2), `DET` (1), `dukeje` (1), `X` (1), `PRON` (1), `PROPN` (1) |
-| `cconj` | `CCONJ` (275) |
-| `sconj` | `SCONJ` (167) |
-| `art` | `DET` (94) |
-| `num` | `NUM` (80) |
+| `punct` | `PUNCT` (21016) |
+| `n` | `NOUN` (17140), `VERB` (18), `ADV` (6), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (14064), `NOUN` (52), `ADV` (8) |
+| `adv` | `ADV` (11829), `NOUN` (1), `PRON` (1) |
+| `posp` | `ADP` (9048), `ADV` (3), `VERB` (1), `NOUN` (1) |
+| `bi` | `PRON` (5456), `PROPN` (1) |
+| `propn` | `PROPN` (3583) |
+| `dem` | `DET` (2404) |
+| `vt` | `VERB` (2325) |
+| `x` | `X` (1720), `AUX` (8), `ADV` (1) |
+| `vi` | `VERB` (1690) |
+| `pron` | `PRON` (1042), `PROPN` (2) |
+| `aux` | `AUX` (650) |
+| `det` | `DET` (649) |
+| `prcl` | `PART` (562) |
+| `cconj` | `CCONJ` (453) |
+| `_` | `_` (298), `VERB` (46), `PROPN` (44), `NOUN` (35), `PRON` (7), `ADV` (6), `ADP` (3), `PART` (3), `PUNCT` (2), `X` (2), `DET` (1), `dukeje` (1) |
+| `intj` | `INTJ` (444) |
+| `sconj` | `SCONJ` (234), `ADV` (1) |
+| `num` | `NUM` (146) |
+| `art` | `DET` (112) |
 | `advm` | `ADV` (26) |
 | `onom` | `X` (6) |
 | `adp` | `ADP` (4) |
 | `bu` | `PRON` (3) |
 | `p` | `PRON` (2), `ADP` (1) |
+| `vc` | `VERB` (3) |
 | `dir` | `ADV` (2) |
+| `e` | `PRON` (2) |
 | `vz` | `VERB` (1) |
 | `Definite=Ind|PronType=Art` | `DET` (1) |
 | `i` | `PRON` (1) |
 | `b` | `VERB` (1) |
 | `AUX` | `reo` (1) |
+| `Mood=Ind|Nomzr=Rel` | `NOUN` (1) |
 
 ## DEPREL
 
 | DEPREL | Tokens |
 |---|---:|
-| `punct` | 18336 |
-| `root` | 11399 |
-| `advmod` | 9489 |
-| `nsubj` | 8570 |
-| `obl` | 6935 |
-| `parataxis` | 3764 |
-| `case` | 3681 |
-| `nmod` | 3479 |
+| `punct` | 21027 |
+| `root` | 12148 |
+| `advmod` | 10965 |
+| `nsubj` | 10877 |
+| `obl` | 8348 |
+| `parataxis` | 5405 |
+| `nmod` | 4820 |
+| `case` | 4814 |
 | `_` | 3135 |
-| `ccomp` | 2624 |
-| `det` | 2141 |
-| `obj` | 2016 |
-| `flat` | 945 |
-| `dep` | 821 |
-| `conj` | 764 |
-| `aux` | 451 |
-| `discourse` | 311 |
-| `cc` | 263 |
-| `xcomp` | 116 |
-| `mark` | 82 |
-| `appos` | 61 |
-| `advcl` | 54 |
-| `iobj:agent` | 47 |
-| `dislocated` | 22 |
-| `vocative` | 13 |
+| `ccomp` | 3129 |
+| `det` | 2679 |
+| `obj` | 2456 |
+| `dep` | 1230 |
+| `flat` | 1207 |
+| `conj` | 871 |
+| `aux` | 597 |
+| `cc` | 438 |
+| `discourse` | 357 |
+| `xcomp` | 201 |
+| `mark` | 120 |
+| `appos` | 118 |
+| `iobj:agent` | 59 |
+| `advcl` | 58 |
+| `vocative` | 40 |
+| `obl:agent` | 32 |
+| `dislocated` | 29 |
 | `iobj` | 12 |
 | `acl` | 5 |
+| `nummod` | 3 |
 | `fixed` | 2 |
-| `nummod` | 2 |
 | `comp` | 1 |
 | `15` | 1 |
 | `6` | 1 |
 | `cae` | 1 |
-| `obl:agent` | 1 |
 | `5` | 1 |
 
 ## FEATS
 
 | Traço | Valor | Origem | Descrição | Tokens |
 |---|---|---|---|---:|
-| `Aspect` | `Inc` | CorBo | incoativo | 96 |
+| `Aspect` | `Inc` | CorBo | incoativo | 102 |
 | `Aspect` | `IncProg` | CorBo | incoativo-progressivo (-godu- + -nu-) | 4 |
-| `Aspect` | `Prog` | UD | progressivo | 436 |
-| `Clusivity` | `Ex` | UD | exclusivo | 2602 |
-| `Clusivity` | `In` | UD | inclusivo | 929 |
+| `Aspect` | `Prog` | UD | progressivo | 471 |
+| `Clusivity` | `Ex` | UD | exclusivo | 2695 |
+| `Clusivity` | `In` | UD | inclusivo | 1066 |
 | `Clusivity` | `Ind` | CorBo | (sem descrição) | 3 |
-| `Definite` | `Ind` | UD | indefinido | 563 |
+| `Definite` | `Ind` | UD | indefinido | 765 |
 | `Degree` | `Aug` | UD | aumentativo | 3 |
-| `Degree` | `Dim` | UD | diminutivo | 528 |
+| `Degree` | `Dim` | UD | diminutivo | 565 |
 | `Deixis` | `Dist` | UD | distal | 9 |
-| `Deixis` | `Med` | UD | medial | 1507 |
-| `Deixis` | `Prox` | UD | proximal | 434 |
+| `Deixis` | `Med` | UD | medial | 1829 |
+| `Deixis` | `Prox` | UD | proximal | 506 |
 | `Deixis` | `Remt` | UD | remoto (a confirmar) | 1 |
-| `Dub` | `Yes` | CorBo | (sem descrição) | 3 |
-| `Emph` | `Yes` | UD | enfático (a confirmar) | 39 |
+| `Dub` | `Yes` | CorBo | (sem descrição) | 8 |
+| `Emph` | `Yes` | UD | enfático (a confirmar) | 41 |
 | `Gender` | `Fem` | UD | feminino (empréstimos?) | 5 |
-| `Gender` | `Masc` | UD | masculino (empréstimos?) | 1 |
-| `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 18 |
-| `Mood` | `Imp` | UD | imperativo | 232 |
-| `Mood` | `Ind` | UD | indicativo | 14887 |
-| `Mood` | `Opt` | UD | optativo | 36 |
+| `Gender` | `Masc` | UD | masculino (empréstimos?) | 2 |
+| `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 29 |
+| `Mood` | `Imp` | UD | imperativo | 264 |
+| `Mood` | `Ind` | UD | indicativo | 17519 |
+| `Mood` | `Opt` | UD | optativo | 40 |
 | `Mood` | `Qop` | CorBo | (sem descrição) | 3 |
-| `Mood` | `Quot` | UD | quotativo (a confirmar) | 77 |
-| `Mood` | `Sub` | UD | subjuntivo/dependente (a confirmar) | 848 |
-| `Nomzr` | `Loc` | CorBo | nominalização locativa (a confirmar) | 10 |
-| `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 632 |
+| `Mood` | `Quot` | UD | quotativo (a confirmar) | 90 |
+| `Mood` | `Sub` | UD | subjuntivo/dependente (a confirmar) | 1033 |
+| `Nomzr` | `Loc` | CorBo | nominalização locativa (a confirmar) | 12 |
+| `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1273 |
+| `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 11147 |
-| `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 256 |
-| `Number` | `Sing` | UD | singular | 21270 |
+| `Number` | `Plur` | UD | plural | 13257 |
+| `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 404 |
+| `Number` | `Sing` | UD | singular | 25662 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 17 |
-| `Number[psor]` | `Sing` | UD | possuidor singular | 36 |
-| `Person` | `1` | UD | primeira pessoa | 8944 |
-| `Person` | `2` | UD | segunda pessoa | 1929 |
-| `Person` | `3` | UD | terceira pessoa | 18558 |
-| `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 39 |
+| `Number[psor]` | `Sing` | UD | possuidor singular | 37 |
+| `Person` | `1` | UD | primeira pessoa | 9589 |
+| `Person` | `2` | UD | segunda pessoa | 2316 |
+| `Person` | `21` | CorBo | (sem descrição) | 8 |
+| `Person` | `3` | UD | terceira pessoa | 23518 |
+| `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 40 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
-| `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 29 |
-| `Polarity` | `Neg` | UD | negativo | 1125 |
-| `PronType` | `Art` | UD | artigo | 561 |
-| `PronType` | `Dem` | UD | demonstrativo | 85 |
-| `PronType` | `Ind` | UD | indefinido | 33 |
-| `PronType` | `Int` | UD | interrogativo | 96 |
-| `PronType` | `Prs` | UD | pessoal | 361 |
-| `PronType` | `Rcp` | UD | recíproco | 52 |
-| `PronType` | `Tot` | UD | total/coletivo | 41 |
-| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 1264 |
-| `Speech` | `Ind` | CorBo | discurso indireto (a confirmar) | 113 |
-| `Speech` | `IndTrans` | CorBo | (a definir) | 5 |
-| `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 33 |
-| `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1010 |
-| `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 149 |
-| `Voice` | `CPass` | CorBo | (sem descrição) | 3 |
-| `Voice` | `Cau` | UD | causativo | 1788 |
-| `Voice` | `CauInc` | CorBo | causativo-incoativo, sufixo -go (ex.: epemegago, itaidugo) | 5 |
-| `Voice` | `CauPass` | CorBo | causativo-passivo (a confirmar) | 11 |
-| `Voice` | `Pass` | UD | passivo | 71 |
+| `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 32 |
+| `Polarity` | `Neg` | UD | negativo | 1400 |
+| `PronType` | `Art` | UD | artigo | 763 |
+| `PronType` | `Dem` | UD | demonstrativo | 95 |
+| `PronType` | `Ind` | UD | indefinido | 77 |
+| `PronType` | `Int` | UD | interrogativo | 149 |
+| `PronType` | `Prs` | UD | pessoal | 440 |
+| `PronType` | `Rcp` | UD | recíproco | 90 |
+| `PronType` | `Tot` | UD | total/coletivo | 85 |
+| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 1777 |
+| `Speech` | `Ind` | CorBo | discurso indireto (a confirmar) | 120 |
+| `Speech` | `IndTrans` | CorBo | (a definir) | 7 |
+| `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 38 |
+| `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1347 |
+| `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 336 |
+| `Voice` | `CPass` | CorBo | (sem descrição) | 7 |
+| `Voice` | `Cau` | UD | causativo | 2149 |
+| `Voice` | `CauInc` | CorBo | causativo-incoativo, sufixo -go (ex.: epemegago, itaidugo) | 14 |
+| `Voice` | `CauPass` | CorBo | causativo-passivo (a confirmar) | 21 |
+| `Voice` | `Pass` | UD | passivo | 79 |
 
 ## Valores raros ou não documentados (revisar)
 
 | Traço | Valor | Tokens |
 |---|---|---:|
 | `` | `Sing` | 1 |
+| `Aspect` | `CauInc` | 2 |
 | `Clusivity[psor]` | `Ex` | 1 |
+| `Foreign` | `Yes` | 1 |
 | `Mod` | `Imp` | 2 |
 | `Mod` | `Ind` | 1 |
+| `Mood` | `CauInc` | 1 |
 | `Mood` | `Imd` | 1 |
 | `Mood` | `In` | 1 |
 | `Mood` | `Qot` | 2 |
 | `Number` | `≈` | 1 |
-| `Person` | `21` | 1 |
 | `Person` | `S` | 1 |
 | `Plur` | `3` | 1 |
 | `PronType` | `Adv` | 1 |
 | `PronType` | `Med` | 1 |
+| `PronType` | `Plur` | 1 |
+| `Voice` | `CauPas` | 2 |
