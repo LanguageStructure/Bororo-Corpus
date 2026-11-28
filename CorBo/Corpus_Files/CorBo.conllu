@@ -190907,37 +190907,44 @@ X	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
 26	.	.	PUNCT	punct	_	25	punct	_	_
 
 # sent_id = NT-OCH-Mc-15.32
-# text = Kode Israeldoge eimejera kurirewunure ema, kode udo turawuje i piji ma, paeruduwo, pamearutoruwo. Nowu padure i keje apowuge emago pegare ji jamedu.
-# auto_tokens = 27/27
+# text = Kode Israeldoge eimejera kurirewunure ema, kode udo turawuje i piji ma, paeruduwo, pamearutoruwo.
+# text_por = O Cristo, o Rei de Israel, desça agora da cruz, para que o vejamos e acreditemos.
+# text_source = Kode Israeldoge eimejera kurirewunure ema, kode udo turawuje i piji ma, paeruduwo, pamearutoruwo. Nowu padure i keje apowuge emago pegare ji jamedu.
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Kode	kode	ADV	adv	_	4	advmod	_	_
-2	Israeldoge	Israeldoge	PROPN	propn	_	3	nsubj	_	_
-3	eimejera	imejera	NOUN	n	Number=Plur|Person=3	4	nsubj	_	_
-4	kurirewunure	kurirewu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	_
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Morph=ema
-6	,	,	PUNCT	punct	_	4	punct	_	_
+1	Kode	kode	ADV	adv	_	3	advmod	_	_
+2	Israeldoge	Israeldoge	PROPN	propn	_	3	nmod	_	_
+3	eimejera	imejera	NOUN	n	Number=Plur|Person=3	0	root	_	_
+4	kurirewunure	kurirewu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	3	nmod	_	_
+5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Morph=ema
+6	,	,	PUNCT	punct	_	3	punct	_	_
 7	kode	kode	ADV	adv	_	9	advmod	_	_
 8	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	9	nsubj	_	Morph=u-do
-9	turawuje	rawuje	VERB	v	Person=3|Reflex=Yes	4	parataxis	_	_
-10	i	i	NOUN	n	_	9	ccomp	_	_
-11	piji	piji	ADP	posp	Number=Sing|Person=3	10	obl	_	Morph=0-piji
+9	turawuje	rawuje	VERB	v	Person=3|Reflex=Yes	3	parataxis	_	_
+10	i	i	NOUN	n	_	9	obl	_	_
+11	piji	piji	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-piji
 12	ma	ma	X	x	_	9	dep	_	_
 13	,	,	PUNCT	punct	_	9	punct	_	_
-14	paeruduwo	aerudu	VERB	v	Mood=Sub|Number=Plur|Person=3	9	parataxis	_	_
+14	paeruduwo	aerudu	VERB	v	Mood=Sub|Number=Plur|Person=3	9	xcomp	_	_
 15	,	,	PUNCT	punct	_	14	punct	_	_
-16	pamearutoruwo	pammearudu	VERB	v	Mood=Sub|Number=Plur|Person=3	14	xcomp	_	_
+16	pamearutoruwo	pammearudu	VERB	v	Mood=Sub|Number=Plur|Person=3	14	conj	_	_
 17	.	.	PUNCT	punct	_	16	punct	_	_
-18	Nowu	nowu	DET	dem	Deixis=Med	19	det	_	_
-19	padure	tu	VERB	vi	Clusivity=In|Mood=Ind|Number=Plur|Person=1	16	parataxis	_	_
-20	i	i	NOUN	n	_	19	ccomp	_	_
-21	keje	keje	ADP	posp	Number=Sing|Person=3	20	case	_	Morph=0-keje
-22	apowuge	apowu	NOUN	n	Number=Plur	23	nsubj	_	_
-23	emago	mako	VERB	v	Number=Plur|Person=3	19	parataxis	_	_
-24	pegare	pega	NOUN	v	Mood=Ind	23	nsubj	_	_
-25	ji	ji	ADP	posp	Number=Sing|Person=3	24	case	_	Morph=0-ji
-26	jamedu	jamedu	ADV	adv	_	23	advmod	_	_
-27	.	.	PUNCT	punct	_	23	punct	_	_
+
+# sent_id = NT-OCH-Mc-15.32.2
+# text = Nowu padure i keje apowuge emago pegare ji jamedu .
+# text_por = Também os que com ele foram crucificados o injuriavam.
+# source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
+# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
+1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
+2	padure	tu	VERB	vi	Clusivity=In|Mood=Ind|Number=Plur|Person=1	6	parataxis	_	_
+3	i	i	NOUN	n	_	2	obl	_	_
+4	keje	keje	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-keje
+5	apowuge	apowu	NOUN	n	Number=Plur	2	nmod	_	_
+6	emago	mako	VERB	v	Number=Plur|Person=3	0	root	_	_
+7	pegare	pega	ADV	v	Mood=Ind	6	advmod	_	_
+8	ji	ji	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-ji
+9	jamedu	jamedu	ADV	adv	_	6	advmod	_	_
+10	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = NT-OCH-Mc-15.33-tit
 # text = Jesus biredu.

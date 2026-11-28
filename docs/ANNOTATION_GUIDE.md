@@ -185,5 +185,9 @@ elisão do *o*. Nesse caso o `# text` recebe o espaço, e a grafia da fonte fica
 - Mc 16:1 corrigida por FFG em 28/11/2026 (terceira versão): raiz *akirodo*; *akedure* `advcl` com *dukeje* SCONJ
   `mark`; *Maria Madalena* `nsubj`, com *Tiago uce* `nmod` e *Salome* `conj`; *roreboeji* separado em *roreboe* + *ji* (posposição, `Morph=0-ji`), também no `# text`; *Salome* (a fonte
   tinha *Salom*). O texto da fonte fica em `# text_source`.
+- Mc 15:32 dividida por FFG em 28/11/2026: `NT-OCH-Mc-15.32` fica com a primeira frase e `NT-OCH-Mc-15.32.2` é a
+  segunda (*Nowu padure i keje apowuge emago pegare ji jamedu.*), com `# text_por` próprio. Na correção, as raízes
+  vieram com HEAD `_`; passaram a HEAD 0 / `root` (*eimejera* e *emago*). Para dividir uma sentença, o bloco novo leva
+  `# after = <sent_id>` no arquivo de correção; o `sent_id` original fica com a primeira parte.
 - Pendente: casos de causativas e *bito* para revisão nos arquivos `…_review_20261128.tsv`.
 

@@ -10,8 +10,8 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 21016 |
 | `VERB` | verbo | 18150 |
-| `NOUN` | substantivo | 17230 |
-| `ADV` | advérbio | 11882 |
+| `NOUN` | substantivo | 17229 |
+| `ADV` | advérbio | 11883 |
 | `ADP` | posposição | 9058 |
 | `PRON` | pronome | 6517 |
 | `PROPN` | nome próprio | 3635 |
@@ -33,7 +33,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|
 | `punct` | `PUNCT` (21014) |
 | `n` | `NOUN` (17140), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (14065), `NOUN` (52), `ADV` (8) |
+| `v` | `VERB` (14065), `NOUN` (51), `ADV` (9) |
 | `adv` | `ADV` (11828), `NOUN` (1), `PRON` (1) |
 | `posp` | `ADP` (9048), `ADV` (3), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5456), `PROPN` (1) |
@@ -72,20 +72,20 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 21025 |
-| `root` | 12148 |
-| `advmod` | 10964 |
-| `nsubj` | 10877 |
-| `obl` | 8350 |
-| `parataxis` | 5399 |
-| `nmod` | 4821 |
+| `root` | 12149 |
+| `advmod` | 10965 |
+| `nsubj` | 10873 |
+| `obl` | 8352 |
+| `parataxis` | 5397 |
+| `nmod` | 4824 |
 | `case` | 4813 |
 | `_` | 3135 |
-| `ccomp` | 3129 |
+| `ccomp` | 3127 |
 | `det` | 2679 |
 | `obj` | 2455 |
 | `dep` | 1230 |
 | `flat` | 1205 |
-| `conj` | 875 |
+| `conj` | 876 |
 | `aux` | 597 |
 | `cc` | 438 |
 | `discourse` | 357 |
