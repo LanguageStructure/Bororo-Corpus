@@ -723,6 +723,7 @@ line	sent_id	severity	category	detail
 172766	NT-OCH-Mc-1.34	warning	feat_undocumented	Mood=CauInc
 173044	NT-OCH-Mc-1.44	warning	feat_undocumented	Aspect=CauInc
 173052	NT-OCH-Mc-1.44	warning	feat_undocumented	Aspect=CauInc
+191005	NT-OCH-Mc-15.34	warning	feat_undocumented	Foreign=Yes
 322	boe_ero_01_14-2	warning	head_deprel_mismatch	HEAD=2 DEPREL=_
 329	boe_ero_01_14-2	warning	head_deprel_mismatch	HEAD=2 DEPREL=_
 976	boe_ero_01_34	warning	head_deprel_mismatch	HEAD=_ DEPREL=punct

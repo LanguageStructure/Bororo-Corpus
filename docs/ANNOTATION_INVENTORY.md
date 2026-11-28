@@ -9,14 +9,14 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 21016 |
-| `VERB` | verbo | 18150 |
-| `NOUN` | substantivo | 17229 |
-| `ADV` | advérbio | 11883 |
+| `VERB` | verbo | 18149 |
+| `NOUN` | substantivo | 17230 |
+| `ADV` | advérbio | 11882 |
 | `ADP` | posposição | 9058 |
 | `PRON` | pronome | 6517 |
 | `PROPN` | nome próprio | 3635 |
 | `DET` | determinante/artigo/demonstrativo | 3167 |
-| `X` | outro / não classificado | 1729 |
+| `X` | outro / não classificado | 1730 |
 | `AUX` | auxiliar | 658 |
 | `PART` | partícula | 565 |
 | `CCONJ` | conjunção coordenativa | 453 |
@@ -32,15 +32,15 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (21014) |
-| `n` | `NOUN` (17140), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (14065), `NOUN` (51), `ADV` (9) |
+| `n` | `NOUN` (17141), `VERB` (18), `ADV` (6), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (14064), `NOUN` (51), `ADV` (9) |
 | `adv` | `ADV` (11828), `NOUN` (1), `PRON` (1) |
 | `posp` | `ADP` (9048), `ADV` (3), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5456), `PROPN` (1) |
 | `propn` | `PROPN` (3583) |
 | `dem` | `DET` (2404) |
 | `vt` | `VERB` (2325) |
-| `x` | `X` (1719), `AUX` (8), `ADV` (1) |
+| `x` | `X` (1720), `AUX` (8), `ADV` (1) |
 | `vi` | `VERB` (1690) |
 | `pron` | `PRON` (1042), `PROPN` (2) |
 | `aux` | `AUX` (650) |
@@ -74,18 +74,18 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `punct` | 21025 |
 | `root` | 12149 |
 | `advmod` | 10965 |
-| `nsubj` | 10874 |
+| `nsubj` | 10873 |
 | `obl` | 8352 |
-| `parataxis` | 5396 |
-| `nmod` | 4824 |
+| `parataxis` | 5397 |
+| `nmod` | 4825 |
 | `case` | 4814 |
 | `_` | 3135 |
-| `ccomp` | 3127 |
+| `ccomp` | 3126 |
 | `det` | 2679 |
 | `obj` | 2455 |
 | `dep` | 1230 |
-| `flat` | 1204 |
-| `conj` | 876 |
+| `flat` | 1205 |
+| `conj` | 875 |
 | `aux` | 597 |
 | `cc` | 438 |
 | `discourse` | 357 |
@@ -178,6 +178,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `` | `Sing` | 1 |
 | `Aspect` | `CauInc` | 2 |
 | `Clusivity[psor]` | `Ex` | 1 |
+| `Foreign` | `Yes` | 1 |
 | `Mod` | `Imp` | 2 |
 | `Mod` | `Ind` | 1 |
 | `Mood` | `CauInc` | 1 |

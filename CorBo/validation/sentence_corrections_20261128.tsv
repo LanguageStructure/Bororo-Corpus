@@ -97,3 +97,10 @@ NT-OCH-Mc-15.35	10	keje	"10	keje	keje	ADP	posp	Number=Sing|Person=3	6	obl	_	Morp
 NT-OCH-Mc-15.35	13	makonure	"13	Makonure	Makonure	PROPN	propn	_	12	ccomp	_	_"	"13	makonure	Makonure	PROPN	propn	_	12	ccomp	_	_"	NT-OCH-Mc-15.35_20261128.conllu
 NT-OCH-Mc-15.35	14	Elias	"14	Elias	Elias	PROPN	propn	_	13	flat	_	_"	"14	Elias	Elias	PROPN	propn	_	13	obl	_	_"	NT-OCH-Mc-15.35_20261128.conllu
 NT-OCH-Mc-15.35	15	bogai	"15	bogai	bogai	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-bogai"	"15	bogai	bogai	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-bogai"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.34	5	Jesusre	"5	Jesusre	Jesusre	PROPN	propn	_	6	nsubj	_	_"	"5	Jesusre	Jesusre	PROPN	propn	_	6	nmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	10	dutabo	"10	dutabo	dutabo	SCONJ	sconj	_	8	mark	_	_"	"10	dutabo	dutabo	SCONJ	sconj	_	6	mark	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	11	:	"11	:	:	PUNCT	punct	_	8	punct	_	_"	"11	:	:	PUNCT	punct	_	6	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	16	lamma	"16	lamma	lamma	ADV	n	_	17	advmod	_	_"	"16	lamma	lamma	NOUN	n	_	17	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	17	sabactani	"17	sabactani	sabactani	VERB	v	_	8	ccomp	_	_"	"17	sabactani	sabactani	X	x	Foreign=Yes	6	flat	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	18	Dure	"18	Dure	tu	ADV	adv	_	8	parataxis	_	_"	"18	Dure	tu	ADV	adv	_	6	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	23	ioga	"23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	conj	_	_"	"23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
