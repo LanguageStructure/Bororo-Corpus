@@ -191402,23 +191402,22 @@ X	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
 
 # sent_id = NT-OCH-Mc-15.47
 # text = Maria Madalena, mare José uce Maria, enoebatodure jice ure tuguwo kae.
-# auto_tokens = 14/14
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Maria	Maria	PROPN	propn	_	0	root	_	_
+1	Maria	Maria	PROPN	propn	_	9	nsubj	_	_
 2	Madalena	Madalena	PROPN	propn	_	1	flat	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	mare	mare	CCONJ	cconj	_	9	cc	_	_
+4	mare	mare	CCONJ	cconj	_	6	cc	_	_
 5	José	José	PROPN	propn	_	6	nmod	_	_
-6	uce	ce	NOUN	n	Number=Sing|Person=3	9	nsubj	_	_
-7	Maria	Maria	PROPN	propn	_	6	flat	_	_
+6	uce	ce	NOUN	n	Number=Sing|Person=3	1	conj	_	_
+7	Maria	Maria	PROPN	propn	_	6	appos	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
-9	enoebatodure	enoeba	VERB	v	Mood=Ind	1	parataxis	_	_
+9	enoebatodure	enoeba	VERB	v	Mood=Ind	0	root	_	_
 10	jice	jice	ADV	adv	_	9	advmod	_	_
 11	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	12	nsubj	_	Morph=u=re
-12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	parataxis	_	_
+12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	xcomp	_	_
 13	kae	kae	ADP	posp	Number=Sing|Person=3	12	obl	_	Morph=0-kae
-14	.	.	PUNCT	punct	_	9	punct	_	_
+14	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = NT-OCH-Mc-16.1
 # text = Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salom ere akirodo ia roreboeji tuwo reko Jesus joki.

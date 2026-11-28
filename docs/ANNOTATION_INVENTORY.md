@@ -76,7 +76,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `advmod` | 10965 |
 | `nsubj` | 10877 |
 | `obl` | 8348 |
-| `parataxis` | 5404 |
+| `parataxis` | 5402 |
 | `nmod` | 4820 |
 | `case` | 4814 |
 | `_` | 3135 |
@@ -84,14 +84,14 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `det` | 2679 |
 | `obj` | 2455 |
 | `dep` | 1230 |
-| `flat` | 1206 |
-| `conj` | 873 |
+| `flat` | 1205 |
+| `conj` | 874 |
 | `aux` | 597 |
 | `cc` | 438 |
 | `discourse` | 357 |
-| `xcomp` | 202 |
+| `xcomp` | 203 |
 | `mark` | 120 |
-| `appos` | 116 |
+| `appos` | 117 |
 | `iobj:agent` | 59 |
 | `advcl` | 58 |
 | `vocative` | 42 |

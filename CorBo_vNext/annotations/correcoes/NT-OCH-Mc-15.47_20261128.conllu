@@ -1,0 +1,18 @@
+# Correção de FFG (28/11/2026) para Mc 15:47.
+# Ajuste de Claude: XPOS de mare = cconj (decisão de 21/11/2026; a correção trazia conj). Morph= de ure e kae mantido pelo script.
+# sent_id = NT-OCH-Mc-15.47
+1	Maria	Maria	PROPN	propn	_	9	nsubj	_	_
+2	Madalena	Madalena	PROPN	propn	_	1	flat	_	_
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	mare	mare	CCONJ	cconj	_	6	cc	_	_
+5	José	José	PROPN	propn	_	6	nmod	_	_
+6	uce	ce	NOUN	n	Number=Sing|Person=3	1	conj	_	_
+7	Maria	Maria	PROPN	propn	_	6	appos	_	_
+8	,	,	PUNCT	punct	_	7	punct	_	_
+9	enoebatodure	enoeba	VERB	v	Mood=Ind	0	root	_	_
+10	jice	jice	ADV	adv	_	9	advmod	_	_
+11	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	12	nsubj	_	_
+12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	xcomp	_	_
+13	kae	kae	ADP	posp	Number=Sing|Person=3	12	obl	_	_
+14	.	.	PUNCT	punct	_	12	punct	_	_
+

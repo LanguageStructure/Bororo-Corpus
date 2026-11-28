@@ -3,7 +3,8 @@
 
 Cada arquivo em CorBo_vNext/annotations/correcoes/*.conllu traz uma ou mais sentenças no formato CoNLL-U, com
 `# sent_id`, `# text` e as linhas de token. Para cada uma:
-  * as linhas de token do CorBo.conllu são trocadas pelas da correção (colunas 1–10 como na correção);
+  * as linhas de token do CorBo.conllu são trocadas pelas da correção (colunas 1–10 como na correção), mas o
+    Morph= do token antigo é mantido quando a correção não traz Morph e o FORM é o mesmo;
   * se o `# text` muda, o anterior vai para `# text_source` (quando ainda não existe);
   * `# auto_tokens` (contagem da anotação automática) é retirado, porque deixa de valer;
   * os outros comentários (`# text_por`, `# source`, `# auto_annotation`…) ficam como estão.
@@ -69,6 +70,21 @@ def main():
                 continue
             out.append(l)
         oldmap = {t[0]: t for t in old_toks}
+        # Morph= do token antigo é mantido quando a correção não traz Morph e o FORM é o mesmo (mesmo ID ou,
+        # se a numeração mudou, a mesma ocorrência da forma na sentença).
+        occ = {}
+        old_by_form = {}
+        for t in old_toks:
+            old_by_form.setdefault(t[1], []).append(t)
+        for t in new_toks:
+            k = occ[t[1]] = occ.get(t[1], -1) + 1
+            if "Morph=" in t[9]:
+                continue
+            o = oldmap.get(t[0]) if oldmap.get(t[0], [None, None])[1] == t[1] else None
+            o = o or (old_by_form.get(t[1], [])[k] if k < len(old_by_form.get(t[1], [])) else None)
+            m = re.search(r"(?:^|\|)(Morph=[^|]+)", o[9]) if o else None
+            if m:
+                t[9] = m.group(1) if t[9] in ("_", "") else t[9] + "|" + m.group(1)
         for t in new_toks:
             o = oldmap.get(t[0])
             if o != t:

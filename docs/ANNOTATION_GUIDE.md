@@ -180,5 +180,7 @@ elisão do *o*. Nesse caso o `# text` recebe o espaço, e a grafia da fonte fica
 - Mc 15:34 corrigida por FFG em 28/11/2026 (`CorBo_vNext/annotations/correcoes/NT-OCH-Mc-15.34_20261128.conllu`,
   aplicada por `scripts/apply_sentence_corrections.py`): árvore nova, travessões retirados do `# text` (o anterior
   fica em `# text_source`) e *sabactani* como VERB (substitui a decisão X/`Foreign=Yes` do mesmo dia).
+- Mc 15:47 corrigida por FFG em 28/11/2026: raiz *enoebatodure*; *Maria Madalena* `nsubj`, coordenada com *José uce
+  Maria*; *tuguwo* `xcomp`. As correções de sentença inteira mantêm o `Morph=` dos tokens com a mesma forma.
 - Pendente: casos de causativas e *bito* para revisão nos arquivos `…_review_20261128.tsv`.
 

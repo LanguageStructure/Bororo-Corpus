@@ -24,3 +24,10 @@ NT-OCH-Mc-15.34	27	ipijido	"27	kodiba	kodiba	ADV	adv	_	29	advmod	_	_"	"27	ipijid
 NT-OCH-Mc-15.34	28	?	"28	are	a	PRON	bi	Number=Sing|Person=2	29	nsubj	_	_"	"28	?	?	PUNCT	punct	_	27	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
 NT-OCH-Mc-15.34	30	?	"30	?	?	PUNCT	punct	_	29	punct	_	_"	(retirado)	NT-OCH-Mc-15.34_20261128.conllu
 NT-OCH-Mc-15.34	29	ipijido	"29	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	7	parataxis	_	_"	(retirado)	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.47	1	Maria	"1	Maria	Maria	PROPN	propn	_	0	root	_	_"	"1	Maria	Maria	PROPN	propn	_	9	nsubj	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	4	mare	"4	mare	mare	CCONJ	cconj	_	9	cc	_	_"	"4	mare	mare	CCONJ	cconj	_	6	cc	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	6	uce	"6	uce	ce	NOUN	n	Number=Sing|Person=3	9	nsubj	_	_"	"6	uce	ce	NOUN	n	Number=Sing|Person=3	1	conj	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	7	Maria	"7	Maria	Maria	PROPN	propn	_	6	flat	_	_"	"7	Maria	Maria	PROPN	propn	_	6	appos	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	9	enoebatodure	"9	enoebatodure	enoeba	VERB	v	Mood=Ind	1	parataxis	_	_"	"9	enoebatodure	enoeba	VERB	v	Mood=Ind	0	root	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	12	tuguwo	"12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	parataxis	_	_"	"12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	xcomp	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	14	.	"14	.	.	PUNCT	punct	_	9	punct	_	_"	"14	.	.	PUNCT	punct	_	12	punct	_	_"	NT-OCH-Mc-15.47_20261128.conllu
