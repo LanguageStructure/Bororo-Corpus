@@ -46,3 +46,17 @@ NT-OCH-Mc-16.1	19	ia	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	22	obj	_	_"	"19
 NT-OCH-Mc-16.1	20	roreboeji	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	19	case	_	_"	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	18	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
 NT-OCH-Mc-16.1	22	reko	"22	reko	reko	VERB	vt	Number=Sing|Person=1	1	parataxis	_	_"	"22	reko	reko	VERB	vt	Number=Sing|Person=1	18	xcomp	_	_"	NT-OCH-Mc-16.1_20261128.conllu
 NT-OCH-Mc-16.1	23	Jesus	"23	Jesus	Jesus	PROPN	propn	_	22	ccomp	_	_"	"23	Jesus	Jesus	PROPN	propn	_	22	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1		# text	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salome ere akirodo ia roreboeji tuwo reko Jesus joki.	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salome ere akirodo ia roreboe ji tuwo reko Jesus joki.	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	7	Maria	"7	Maria	Maria	PROPN	propn	_	18	nsubj	_	_"	"7	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	10	mare	"10	mare	mare	CCONJ	cconj	_	12	cc	_	_"	"10	mare	mare	CCONJ	cconj	_	13	cc	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	12	uce	"12	uce	ce	NOUN	n	Number=Sing|Person=3	7	conj	_	_"	"12	uce	ce	NOUN	n	Number=Sing|Person=3	13	nmod	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	13	Maria	"13	Maria	Maria	PROPN	propn	_	12	parataxis	_	_"	"13	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	16	Salome	"16	Salome	Salome	PROPN	propn	_	7	conj	_	_"	"16	Salome	Salome	PROPN	propn	_	18	nsubj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	19	ia	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	20	det	_	_"	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	22	obj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	20	roreboe	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	18	obl	_	_"	"20	roreboe	roreboe	NOUN	n	_	19	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	21	ji	"21	tuwo	tu	PRON	bi	Mood=Sub|Person=3	22	nsubj	_	_"	"21	ji	ji	ADP	posp	Number=Sing|Person=3	20	case	_	Morph=0-ji"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	22	tuwo	"22	reko	reko	VERB	vt	Number=Sing|Person=1	18	xcomp	_	_"	"22	tuwo	tu	PRON	bi	Mood=Sub|Person=3	23	nsubj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	23	reko	"23	Jesus	Jesus	PROPN	propn	_	22	obl	_	_"	"23	reko	reko	VERB	vt	Number=Sing|Person=1	18	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	24	Jesus	"24	joki	joki	ADP	posp	Number=Sing|Person=3	23	case	_	_"	"24	Jesus	Jesus	PROPN	propn	_	23	ccomp	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	25	joki	"25	.	.	PUNCT	punct	_	22	punct	_	_"	"25	joki	joki	ADP	posp	Number=Sing|Person=3	24	case	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	26	.	(novo)	"26	.	.	PUNCT	punct	_	23	punct	_	_"	NT-OCH-Mc-16.1_20261128.conllu

@@ -10,7 +10,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 21016 |
 | `VERB` | verbo | 18150 |
-| `NOUN` | substantivo | 17229 |
+| `NOUN` | substantivo | 17230 |
 | `ADV` | advérbio | 11882 |
 | `ADP` | posposição | 9058 |
 | `PRON` | pronome | 6517 |
@@ -32,7 +32,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (21014) |
-| `n` | `NOUN` (17139), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (17140), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (14065), `NOUN` (52), `ADV` (8) |
 | `adv` | `ADV` (11828), `NOUN` (1), `PRON` (1) |
 | `posp` | `ADP` (9048), `ADV` (3), `VERB` (1), `NOUN` (1) |
@@ -75,21 +75,21 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `root` | 12148 |
 | `advmod` | 10964 |
 | `nsubj` | 10877 |
-| `obl` | 8351 |
-| `parataxis` | 5398 |
-| `nmod` | 4820 |
-| `case` | 4812 |
+| `obl` | 8350 |
+| `parataxis` | 5400 |
+| `nmod` | 4821 |
+| `case` | 4813 |
 | `_` | 3135 |
-| `ccomp` | 3128 |
-| `det` | 2680 |
-| `obj` | 2454 |
+| `ccomp` | 3129 |
+| `det` | 2679 |
+| `obj` | 2455 |
 | `dep` | 1230 |
 | `flat` | 1205 |
-| `conj` | 876 |
+| `conj` | 874 |
 | `aux` | 597 |
 | `cc` | 438 |
 | `discourse` | 357 |
-| `xcomp` | 204 |
+| `xcomp` | 203 |
 | `mark` | 121 |
 | `appos` | 117 |
 | `advcl` | 59 |
