@@ -182,8 +182,8 @@ elisão do *o*. Nesse caso o `# text` recebe o espaço, e a grafia da fonte fica
   fica em `# text_source`) e *sabactani* como VERB (substitui a decisão X/`Foreign=Yes` do mesmo dia).
 - Mc 15:47 corrigida por FFG em 28/11/2026: raiz *enoebatodure*; *Maria Madalena* `nsubj`, coordenada com *José uce
   Maria*; *tuguwo* `xcomp`. As correções de sentença inteira mantêm o `Morph=` dos tokens com a mesma forma.
-- Mc 16:1 corrigida por FFG em 28/11/2026 (segunda versão): raiz *akirodo*; *akedure* `advcl` com *dukeje* SCONJ
-  `mark`; *roreboeji* separado em *roreboe* + *ji* (posposição, `Morph=0-ji`), também no `# text`; *Salome* (a fonte
+- Mc 16:1 corrigida por FFG em 28/11/2026 (terceira versão): raiz *akirodo*; *akedure* `advcl` com *dukeje* SCONJ
+  `mark`; *Maria Madalena* `nsubj`, com *Tiago uce* `nmod` e *Salome* `conj`; *roreboeji* separado em *roreboe* + *ji* (posposição, `Morph=0-ji`), também no `# text`; *Salome* (a fonte
   tinha *Salom*). O texto da fonte fica em `# text_source`.
 - Pendente: casos de causativas e *bito* para revisão nos arquivos `…_review_20261128.tsv`.
 

@@ -76,7 +76,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `advmod` | 10964 |
 | `nsubj` | 10877 |
 | `obl` | 8350 |
-| `parataxis` | 5400 |
+| `parataxis` | 5399 |
 | `nmod` | 4821 |
 | `case` | 4813 |
 | `_` | 3135 |
@@ -85,7 +85,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `obj` | 2455 |
 | `dep` | 1230 |
 | `flat` | 1205 |
-| `conj` | 874 |
+| `conj` | 875 |
 | `aux` | 597 |
 | `cc` | 438 |
 | `discourse` | 357 |
