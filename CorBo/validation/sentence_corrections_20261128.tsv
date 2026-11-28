@@ -89,3 +89,11 @@ NT-OCH-Mc-15.32	26	jamedu	"26	jamedu	jamedu	ADV	adv	_	23	advmod	_	_"	(retirado)	
 NT-OCH-Mc-15.32	21	keje	"21	keje	keje	ADP	posp	Number=Sing|Person=3	20	case	_	Morph=0-keje"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
 NT-OCH-Mc-15.32	24	pegare	"24	pegare	pega	NOUN	v	Mood=Ind	23	nsubj	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
 NT-OCH-Mc-15.32.2		(nova sentença)		depois de NT-OCH-Mc-15.32; 10 tokens	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.35		# text	Icare ia jeture nonowuge, tumearudui nowu inodu jitu keje, egore Makonure Elias bogai.	Icare ia jeture nonowuge, tumearudui nowu inodu jitu keje, egore makonure Elias bogai.	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35		# text_por		E alguns dos que ali estavam, ouvindo isto, diziam: Eis que chama por Elias.	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	3	jeture	"3	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_"	"3	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	6	tumearudui	"6	tumearudui	jorudu	VERB	v	VerbForm=Ger	3	parataxis	_	_"	"6	tumearudui	jorudu	VERB	v	VerbForm=Ger	0	root	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	10	keje	"10	keje	keje	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-keje"	"10	keje	keje	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-keje"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	13	makonure	"13	Makonure	Makonure	PROPN	propn	_	12	ccomp	_	_"	"13	makonure	Makonure	PROPN	propn	_	12	ccomp	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	14	Elias	"14	Elias	Elias	PROPN	propn	_	13	flat	_	_"	"14	Elias	Elias	PROPN	propn	_	13	obl	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	15	bogai	"15	bogai	bogai	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-bogai"	"15	bogai	bogai	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-bogai"	NT-OCH-Mc-15.35_20261128.conllu

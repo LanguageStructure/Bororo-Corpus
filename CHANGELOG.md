@@ -12,7 +12,7 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
   existentes. UPOS de *mil* (NUM), *kr* (INTJ) e *sabactani* (X, `Foreign=Yes`) decididas por FFG.
   Camada anotada: 12.769 unidades, 95.162 tokens; gold sem mudança (1.900 sentenças, 0 erros); silver 9.729;
   a revisar 880; erros de validação: 706, como antes.
-- Mc 15:32 dividida em duas sentenças (15.32 e 15.32.2); Mc 15:34, 15:47 e 16:1 corrigidas por FFG (`scripts/apply_sentence_corrections.py`, que aplica sentenças inteiras corrigidas
+- Mc 15:32 dividida em duas sentenças (15.32 e 15.32.2); Mc 15:34, 15:35, 15:47 e 16:1 corrigidas por FFG (`scripts/apply_sentence_corrections.py`, que aplica sentenças inteiras corrigidas
   guardadas em `CorBo_vNext/annotations/correcoes/`).
 - `apply_causative_subjects.py` grava `Morph=<pessoa>-do` (sufixo, decisão de 25/11), não mais `=do`.
 - `split_gold_silver.py`: numa sentença com `# auto_annotation` e nenhum token com `Auto=`, todos os tokens
