@@ -31,3 +31,18 @@ NT-OCH-Mc-15.47	7	Maria	"7	Maria	Maria	PROPN	propn	_	6	flat	_	_"	"7	Maria	Maria	
 NT-OCH-Mc-15.47	9	enoebatodure	"9	enoebatodure	enoeba	VERB	v	Mood=Ind	1	parataxis	_	_"	"9	enoebatodure	enoeba	VERB	v	Mood=Ind	0	root	_	_"	NT-OCH-Mc-15.47_20261128.conllu
 NT-OCH-Mc-15.47	12	tuguwo	"12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	parataxis	_	_"	"12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	xcomp	_	_"	NT-OCH-Mc-15.47_20261128.conllu
 NT-OCH-Mc-15.47	14	.	"14	.	.	PUNCT	punct	_	9	punct	_	_"	"14	.	.	PUNCT	punct	_	12	punct	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-16.1		# text	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salom ere akirodo ia roreboeji tuwo reko Jesus joki.	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salome ere akirodo ia roreboeji tuwo reko Jesus joki.	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	1	Sabadore	"1	Sabadore	sabadore	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_"	"1	Sabadore	sabadore	VERB	v	Mood=Ind|Number=Sing|Person=1	3	nmod	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	2	jiwu	"2	jiwu	ji	ADP	posp	Nomzr=Rel	1	case	_	_"	"2	jiwu	ji	ADP	posp	Nomzr=Rel	1	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	4	akedure	"4	akedure	akedu	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	_"	"4	akedure	akedu	VERB	v	Mood=Ind|Number=Sing|Person=3	18	advcl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	5	dukeje	"5	dukeje	dukeje	ADV	adv	_	4	advmod	_	_"	"5	dukeje	dukeje	SCONJ	sconj	_	4	mark	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	7	Maria	"7	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	"7	Maria	Maria	PROPN	propn	_	18	nsubj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	10	mare	"10	mare	mare	CCONJ	cconj	_	13	cc	_	_"	"10	mare	mare	CCONJ	cconj	_	12	cc	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	12	uce	"12	uce	ce	NOUN	n	Number=Sing|Person=3	13	nmod	_	_"	"12	uce	ce	NOUN	n	Number=Sing|Person=3	7	conj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	13	Maria	"13	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	"13	Maria	Maria	PROPN	propn	_	12	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	16	Salome	"16	Salom	Salom	PROPN	propn	_	18	nsubj	_	_"	"16	Salome	Salome	PROPN	propn	_	7	conj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	18	akirodo	"18	akirodo	akiro	VERB	vt	Number=Sing|Person=2|Voice=Cau	22	parataxis	_	_"	"18	akirodo	akiro	VERB	vt	Number=Sing|Person=2|Voice=Cau	0	root	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	19	ia	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	22	obj	_	_"	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	20	det	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	20	roreboeji	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	19	case	_	_"	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	18	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	22	reko	"22	reko	reko	VERB	vt	Number=Sing|Person=1	1	parataxis	_	_"	"22	reko	reko	VERB	vt	Number=Sing|Person=1	18	xcomp	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	23	Jesus	"23	Jesus	Jesus	PROPN	propn	_	22	ccomp	_	_"	"23	Jesus	Jesus	PROPN	propn	_	22	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu

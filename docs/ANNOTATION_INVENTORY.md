@@ -11,7 +11,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `PUNCT` | pontuação | 21016 |
 | `VERB` | verbo | 18150 |
 | `NOUN` | substantivo | 17229 |
-| `ADV` | advérbio | 11883 |
+| `ADV` | advérbio | 11882 |
 | `ADP` | posposição | 9058 |
 | `PRON` | pronome | 6517 |
 | `PROPN` | nome próprio | 3635 |
@@ -22,7 +22,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `CCONJ` | conjunção coordenativa | 453 |
 | `INTJ` | interjeição | 444 |
 | `_` | **fora do UD — revisar** | 298 |
-| `SCONJ` | conjunção subordinativa | 234 |
+| `SCONJ` | conjunção subordinativa | 235 |
 | `NUM` | numeral | 147 |
 | `dukeje` | **fora do UD — revisar** | 1 |
 | `reo` | **fora do UD — revisar** | 1 |
@@ -34,7 +34,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `punct` | `PUNCT` (21014) |
 | `n` | `NOUN` (17139), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (14065), `NOUN` (52), `ADV` (8) |
-| `adv` | `ADV` (11829), `NOUN` (1), `PRON` (1) |
+| `adv` | `ADV` (11828), `NOUN` (1), `PRON` (1) |
 | `posp` | `ADP` (9048), `ADV` (3), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5456), `PROPN` (1) |
 | `propn` | `PROPN` (3583) |
@@ -49,7 +49,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `cconj` | `CCONJ` (453) |
 | `_` | `_` (298), `VERB` (46), `PROPN` (44), `NOUN` (35), `PRON` (7), `ADV` (6), `ADP` (3), `PART` (3), `PUNCT` (2), `X` (2), `DET` (1), `dukeje` (1) |
 | `intj` | `INTJ` (444) |
-| `sconj` | `SCONJ` (234), `ADV` (1) |
+| `sconj` | `SCONJ` (235), `ADV` (1) |
 | `num` | `NUM` (146) |
 | `art` | `DET` (112) |
 | `advm` | `ADV` (26) |
@@ -73,27 +73,27 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---:|
 | `punct` | 21025 |
 | `root` | 12148 |
-| `advmod` | 10965 |
+| `advmod` | 10964 |
 | `nsubj` | 10877 |
-| `obl` | 8348 |
-| `parataxis` | 5402 |
+| `obl` | 8351 |
+| `parataxis` | 5398 |
 | `nmod` | 4820 |
-| `case` | 4814 |
+| `case` | 4812 |
 | `_` | 3135 |
-| `ccomp` | 3129 |
-| `det` | 2679 |
-| `obj` | 2455 |
+| `ccomp` | 3128 |
+| `det` | 2680 |
+| `obj` | 2454 |
 | `dep` | 1230 |
 | `flat` | 1205 |
-| `conj` | 874 |
+| `conj` | 876 |
 | `aux` | 597 |
 | `cc` | 438 |
 | `discourse` | 357 |
-| `xcomp` | 203 |
-| `mark` | 120 |
+| `xcomp` | 204 |
+| `mark` | 121 |
 | `appos` | 117 |
+| `advcl` | 59 |
 | `iobj:agent` | 59 |
-| `advcl` | 58 |
 | `vocative` | 42 |
 | `obl:agent` | 32 |
 | `dislocated` | 29 |
