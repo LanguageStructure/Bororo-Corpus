@@ -190975,40 +190975,38 @@ X	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
 19	.	.	PUNCT	punct	_	14	punct	_	_
 
 # sent_id = NT-OCH-Mc-15.34
-# text = Meri jogodu kejere, Jesusre toiogwari rakaguragado tagoi oino dutabo: - Eloi, Eloi, lamma sabactani Dure oino: - Ioga, Ioga, kodiba are ipijido?
-# auto_tokens = 30/30
+# text = Meri jogodu kejere , Jesusre toiogwari rakaguragado tagoi oino dutabo : Eloi , Eloi , lamma sabactani Dure oino : ioga , ioga, kodiba are ipijido ?
+# text_source = Meri jogodu kejere, Jesusre toiogwari rakaguragado tagoi oino dutabo: - Eloi, Eloi, lamma sabactani Dure oino: - Ioga, Ioga, kodiba are ipijido?
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Meri	meri	NOUN	n	_	2	nsubj	_	_
-2	jogodu	jogodu	VERB	v	Number=Sing|Person=3	0	root	_	_
+1	Meri	meri	NOUN	n	_	2	nmod	_	_
+2	jogodu	jogodu	VERB	v	Number=Sing|Person=3	6	obl	_	_
 3	kejere	keje	ADP	posp	_	2	case	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
-5	Jesusre	Jesusre	PROPN	propn	_	6	nmod	_	_
-6	toiogwari	toiogwari	NOUN	n	_	7	obj	_	_
-7	rakaguragado	rakaguraga	VERB	v	Number=Sing|Person=3|Voice=Cau	2	parataxis	_	_
-8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	7	ccomp	_	_
+5	Jesusre	Jesusre	PROPN	propn	_	6	nsubj	_	_
+6	toiogwari	toiogwari	NOUN	n	_	0	root	_	_
+7	rakaguragado	rakaguraga	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_
+8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	6	xcomp	_	_
 9	oino	oino	ADV	adv	_	8	advmod	_	_
 10	dutabo	dutabo	SCONJ	sconj	_	8	mark	_	_
 11	:	:	PUNCT	punct	_	8	punct	_	_
-12	-	-	PUNCT	punct	_	7	punct	_	_
-13	Eloi	Eloi	PROPN	propn	_	7	appos	_	_
-14	,	,	PUNCT	punct	_	13	punct	_	_
-15	Eloi	Eloi	PROPN	propn	_	7	appos	_	_
-16	,	,	PUNCT	punct	_	15	punct	_	_
-17	lamma	lamma	NOUN	n	_	15	obl	_	_
-18	sabactani	sabactani	X	x	Foreign=Yes	17	flat	_	_
-19	Dure	tu	ADV	adv	_	7	advmod	_	_
-20	oino	oino	ADV	adv	_	19	advmod	_	_
-21	:	:	PUNCT	punct	_	7	punct	_	_
-22	-	-	PUNCT	punct	_	7	punct	_	_
-23	Ioga	oga	PROPN	propn	Person=1	7	parataxis	_	_
+12	Eloi	Eloi	PROPN	propn	_	17	vocative	_	_
+13	,	,	PUNCT	punct	_	12	punct	_	_
+14	Eloi	Eloi	PROPN	propn	_	12	conj	_	_
+15	,	,	PUNCT	punct	_	14	punct	_	_
+16	lamma	lamma	ADV	n	_	17	advmod	_	_
+17	sabactani	sabactani	VERB	v	_	8	ccomp	_	_
+18	Dure	tu	ADV	adv	_	8	parataxis	_	_
+19	oino	oino	ADV	adv	_	18	advmod	_	_
+20	:	:	PUNCT	punct	_	18	punct	_	_
+21	ioga	oga	PROPN	propn	Person=1	27	vocative	_	_
+22	,	,	PUNCT	punct	_	21	punct	_	_
+23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	conj	_	_
 24	,	,	PUNCT	punct	_	23	punct	_	_
-25	Ioga	oga	NOUN	n	Number=Sing|Person=1	7	parataxis	_	_
-26	,	,	PUNCT	punct	_	25	punct	_	_
-27	kodiba	kodiba	ADV	adv	_	29	advmod	_	_
-28	are	a	PRON	bi	Number=Sing|Person=2	29	nsubj	_	_
-29	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	7	parataxis	_	_
-30	?	?	PUNCT	punct	_	29	punct	_	_
+25	kodiba	kodiba	ADV	adv	_	27	advmod	_	_
+26	are	a	PRON	bi	Number=Sing|Person=2	27	nsubj	_	_
+27	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	18	parataxis	_	_
+28	?	?	PUNCT	punct	_	27	punct	_	_
 
 # sent_id = NT-OCH-Mc-15.35
 # text = Icare ia jeture nonowuge, tumearudui nowu inodu jitu keje, egore Makonure Elias bogai.

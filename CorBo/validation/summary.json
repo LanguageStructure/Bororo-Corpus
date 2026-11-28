@@ -4,7 +4,7 @@
     "blocks": 12769,
     "sentences": 12509,
     "manual_sentences": 2153,
-    "tokens": 95162,
+    "tokens": 95160,
     "sentences_with_full_syntax": 11920,
     "auto_sentences": 10356,
     "auto_tokens": 49570,
@@ -30,7 +30,7 @@
     "upos_not_ud": 2
   },
   "warnings": {
-    "feat_undocumented": 19,
+    "feat_undocumented": 18,
     "head_deprel_mismatch": 2430,
     "misc_malformed": 2,
     "pending_tokenization": 259,

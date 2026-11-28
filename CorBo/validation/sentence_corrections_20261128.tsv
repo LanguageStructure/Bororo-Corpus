@@ -1,0 +1,26 @@
+sent_id	token	form	antes	depois	arquivo
+NT-OCH-Mc-15.34		# text	Meri jogodu kejere, Jesusre toiogwari rakaguragado tagoi oino dutabo: - Eloi, Eloi, lamma sabactani Dure oino: - Ioga, Ioga, kodiba are ipijido?	Meri jogodu kejere , Jesusre toiogwari rakaguragado tagoi oino dutabo : Eloi , Eloi , lamma sabactani Dure oino : ioga , ioga, kodiba are ipijido ?	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	1	Meri	"1	Meri	meri	NOUN	n	_	2	nsubj	_	_"	"1	Meri	meri	NOUN	n	_	2	nmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	2	jogodu	"2	jogodu	jogodu	VERB	v	Number=Sing|Person=3	0	root	_	_"	"2	jogodu	jogodu	VERB	v	Number=Sing|Person=3	6	obl	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	5	Jesusre	"5	Jesusre	Jesusre	PROPN	propn	_	6	nmod	_	_"	"5	Jesusre	Jesusre	PROPN	propn	_	6	nsubj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	6	toiogwari	"6	toiogwari	toiogwari	NOUN	n	_	7	obj	_	_"	"6	toiogwari	toiogwari	NOUN	n	_	0	root	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	7	rakaguragado	"7	rakaguragado	rakaguraga	VERB	v	Number=Sing|Person=3|Voice=Cau	2	parataxis	_	_"	"7	rakaguragado	rakaguraga	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	8	tagoi	"8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	7	ccomp	_	_"	"8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	6	xcomp	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	12	Eloi	"12	-	-	PUNCT	punct	_	7	punct	_	_"	"12	Eloi	Eloi	PROPN	propn	_	17	vocative	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	13	,	"13	Eloi	Eloi	PROPN	propn	_	7	appos	_	_"	"13	,	,	PUNCT	punct	_	12	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	14	Eloi	"14	,	,	PUNCT	punct	_	13	punct	_	_"	"14	Eloi	Eloi	PROPN	propn	_	12	conj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	15	,	"15	Eloi	Eloi	PROPN	propn	_	7	appos	_	_"	"15	,	,	PUNCT	punct	_	14	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	16	lamma	"16	,	,	PUNCT	punct	_	15	punct	_	_"	"16	lamma	lamma	ADV	n	_	17	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	17	sabactani	"17	lamma	lamma	NOUN	n	_	15	obl	_	_"	"17	sabactani	sabactani	VERB	v	_	8	ccomp	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	18	Dure	"18	sabactani	sabactani	X	x	Foreign=Yes	17	flat	_	_"	"18	Dure	tu	ADV	adv	_	8	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	19	oino	"19	Dure	tu	ADV	adv	_	7	advmod	_	_"	"19	oino	oino	ADV	adv	_	18	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	20	:	"20	oino	oino	ADV	adv	_	19	advmod	_	_"	"20	:	:	PUNCT	punct	_	18	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	21	ioga	"21	:	:	PUNCT	punct	_	7	punct	_	_"	"21	ioga	oga	PROPN	propn	Person=1	27	vocative	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	22	,	"22	-	-	PUNCT	punct	_	7	punct	_	_"	"22	,	,	PUNCT	punct	_	21	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	23	ioga	"23	Ioga	oga	PROPN	propn	Person=1	7	parataxis	_	_"	"23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	conj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	25	kodiba	"25	Ioga	oga	NOUN	n	Number=Sing|Person=1	7	parataxis	_	_"	"25	kodiba	kodiba	ADV	adv	_	27	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	26	are	"26	,	,	PUNCT	punct	_	25	punct	_	_"	"26	are	a	PRON	bi	Number=Sing|Person=2	27	nsubj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	27	ipijido	"27	kodiba	kodiba	ADV	adv	_	29	advmod	_	_"	"27	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	18	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	28	?	"28	are	a	PRON	bi	Number=Sing|Person=2	29	nsubj	_	_"	"28	?	?	PUNCT	punct	_	27	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	30	?	"30	?	?	PUNCT	punct	_	29	punct	_	_"	(retirado)	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	29	ipijido	"29	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	7	parataxis	_	_"	(retirado)	NT-OCH-Mc-15.34_20261128.conllu

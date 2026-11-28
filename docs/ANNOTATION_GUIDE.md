@@ -177,5 +177,8 @@ elisão do *o*. Nesse caso o `# text` recebe o espaço, e a grafia da fonte fica
 - UPOS decididas por FFG em 28/11/2026 (`scripts/apply_upos_decisions.py`, registro
   `CorBo/validation/marcos_ochoa_upos_revisao_20261128_aplicado.tsv`): *mil* = NUM (numeral do português),
   *kr* = INTJ (onomatopeia), *sabactani* = X com `Foreign=Yes` (aramaico).
+- Mc 15:34 corrigida por FFG em 28/11/2026 (`CorBo_vNext/annotations/correcoes/NT-OCH-Mc-15.34_20261128.conllu`,
+  aplicada por `scripts/apply_sentence_corrections.py`): árvore nova, travessões retirados do `# text` (o anterior
+  fica em `# text_source`) e *sabactani* como VERB (substitui a decisão X/`Foreign=Yes` do mesmo dia).
 - Pendente: casos de causativas e *bito* para revisão nos arquivos `…_review_20261128.tsv`.
 

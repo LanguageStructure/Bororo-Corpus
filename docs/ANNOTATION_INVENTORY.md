@@ -8,15 +8,15 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | UPOS | Descrição | Tokens |
 |---|---|---:|
-| `PUNCT` | pontuação | 21018 |
-| `VERB` | verbo | 18149 |
-| `NOUN` | substantivo | 17230 |
-| `ADV` | advérbio | 11882 |
+| `PUNCT` | pontuação | 21016 |
+| `VERB` | verbo | 18150 |
+| `NOUN` | substantivo | 17229 |
+| `ADV` | advérbio | 11883 |
 | `ADP` | posposição | 9058 |
 | `PRON` | pronome | 6517 |
 | `PROPN` | nome próprio | 3635 |
 | `DET` | determinante/artigo/demonstrativo | 3167 |
-| `X` | outro / não classificado | 1730 |
+| `X` | outro / não classificado | 1729 |
 | `AUX` | auxiliar | 658 |
 | `PART` | partícula | 565 |
 | `CCONJ` | conjunção coordenativa | 453 |
@@ -31,16 +31,16 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | XPOS | UPOS observados |
 |---|---|
-| `punct` | `PUNCT` (21016) |
-| `n` | `NOUN` (17140), `VERB` (18), `ADV` (6), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (14064), `NOUN` (52), `ADV` (8) |
+| `punct` | `PUNCT` (21014) |
+| `n` | `NOUN` (17139), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (14065), `NOUN` (52), `ADV` (8) |
 | `adv` | `ADV` (11829), `NOUN` (1), `PRON` (1) |
 | `posp` | `ADP` (9048), `ADV` (3), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5456), `PROPN` (1) |
 | `propn` | `PROPN` (3583) |
 | `dem` | `DET` (2404) |
 | `vt` | `VERB` (2325) |
-| `x` | `X` (1720), `AUX` (8), `ADV` (1) |
+| `x` | `X` (1719), `AUX` (8), `ADV` (1) |
 | `vi` | `VERB` (1690) |
 | `pron` | `PRON` (1042), `PROPN` (2) |
 | `aux` | `AUX` (650) |
@@ -71,30 +71,30 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | DEPREL | Tokens |
 |---|---:|
-| `punct` | 21027 |
+| `punct` | 21025 |
 | `root` | 12148 |
 | `advmod` | 10965 |
 | `nsubj` | 10877 |
 | `obl` | 8348 |
-| `parataxis` | 5405 |
+| `parataxis` | 5404 |
 | `nmod` | 4820 |
 | `case` | 4814 |
 | `_` | 3135 |
 | `ccomp` | 3129 |
 | `det` | 2679 |
-| `obj` | 2456 |
+| `obj` | 2455 |
 | `dep` | 1230 |
-| `flat` | 1207 |
-| `conj` | 871 |
+| `flat` | 1206 |
+| `conj` | 873 |
 | `aux` | 597 |
 | `cc` | 438 |
 | `discourse` | 357 |
-| `xcomp` | 201 |
+| `xcomp` | 202 |
 | `mark` | 120 |
-| `appos` | 118 |
+| `appos` | 116 |
 | `iobj:agent` | 59 |
 | `advcl` | 58 |
-| `vocative` | 40 |
+| `vocative` | 42 |
 | `obl:agent` | 32 |
 | `dislocated` | 29 |
 | `iobj` | 12 |
@@ -178,7 +178,6 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `` | `Sing` | 1 |
 | `Aspect` | `CauInc` | 2 |
 | `Clusivity[psor]` | `Ex` | 1 |
-| `Foreign` | `Yes` | 1 |
 | `Mod` | `Imp` | 2 |
 | `Mod` | `Ind` | 1 |
 | `Mood` | `CauInc` | 1 |
