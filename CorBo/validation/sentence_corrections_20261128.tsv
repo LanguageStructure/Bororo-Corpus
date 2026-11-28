@@ -110,3 +110,14 @@ NT-OCH-Mc-16.19-tit	3	baru	"3	baru	baru	NOUN	n	_	4	nmod	_	_"	"3	baru	baru	NOUN	n
 NT-OCH-Mc-16.19-tit	4	todu	"4	todu	todu	NOUN	n	_	2	obl	_	_"	"4	todu	todu	ADP	posp	Number=Sing|Person=3	3	case	_	_"	NT-OCH-Mc-16.19-tit_20261128.conllu
 NT-OCH-Mc-16.19-tit	5	.	"5	.	.	PUNCT	punct	_	4	punct	_	_"	"5	.	.	PUNCT	punct	_	2	punct	_	_"	NT-OCH-Mc-16.19-tit_20261128.conllu
 NT-OCH-Mc-16.19-tit	2	rutui	"2	rutui	rutui	VERB	vi	Number=Sing|Person=2	0	root	_	_"	"2	rutui	rutui	VERB	vi	Number=Sing|Person=3|VerbForm=Ger	0	root	_	_"	NT-OCH-Mc-16.19-tit_20261128.conllu
+NT-OCH-Mc-16.12		# text	Ia kodiboe keje pugeje, ure towadudo pugeje ia turewo tabo nowuia ei pobedu etai etui boepato dukeje.	Ia kodiboe keje pugeje, ure towadudo pugeje ia turewo tabo nowuia ei pobedu etai etui boepa to dukeje.	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	2	kodiboe	"2	kodiboe	kodiboe	NOUN	n	_	0	root	_	_"	"2	kodiboe	kodiboe	NOUN	n	_	7	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	7	towadudo	"7	towadudo	towadu	VERB	v	Number=Sing|Person=2|Voice=Cau	2	parataxis	_	_"	"7	towadudo	towadu	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	10	turewo	"10	turewo	ture	VERB	v	Mood=Sub|Number=Sing|Person=21	7	parataxis	_	_"	"10	turewo	ture	VERB	v	Mood=Sub|Number=Sing|Person=21	7	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	12	nowuia	"12	nowuia	nowu	NOUN	n	_	14	nmod	_	_"	"12	nowuia	nowu	NOUN	n	_	7	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	14	pobedu	"14	pobedu	pobedu	NOUN	n	_	17	nmod	_	_"	"14	pobedu	pobedu	NOUN	n	_	12	conj	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	16	etui	"16	etui	etui	NOUN	n	Number=Plur|Person=3	17	nmod	_	_"	"16	etui	etui	NOUN	n	Number=Plur|Person=3	7	xcomp	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	17	boepa	"17	boepato	boepato	NOUN	n	_	10	parataxis	_	_"	"17	boepa	boepa	NOUN	n	_	16	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	18	to	"18	dukeje	dukeje	ADV	adv	_	17	advmod	_	_"	"18	to	to	NOUN	n	_	17	case	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	19	dukeje	"19	.	.	PUNCT	punct	_	17	punct	_	_"	"19	dukeje	dukeje	ADV	adv	_	16	advmod	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	20	.	(novo)	"20	.	.	PUNCT	punct	_	16	punct	_	_"	NT-OCH-Mc-16.12_20261128.conllu
