@@ -1,0 +1,10 @@
+# Correção de FFG (28/11/2026) para o título de perícope Mc 16:19: todu como posposição (case de baru); tradução.
+# sent_id = NT-OCH-Mc-16.19-tit
+# text = Jesus rutui baru todu .
+# text_por = Jesus sobe aos céus
+1	Jesus	Jesus	PROPN	propn	_	2	nsubj	_	_
+2	rutui	rutui	VERB	vi	Number=Sing|Person=2	0	root	_	_
+3	baru	baru	NOUN	n	_	2	obl	_	_
+4	todu	todu	ADP	posp	Number=Sing|Person=3	3	case	_	_
+5	.	.	PUNCT	punct	_	2	punct	_	_
+

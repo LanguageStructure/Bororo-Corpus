@@ -191966,16 +191966,17 @@ X	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
 23	.	.	PUNCT	punct	_	22	punct	_	_
 
 # sent_id = NT-OCH-Mc-16.19-tit
-# text = Jesus rutui baru todu.
+# text = Jesus rutui baru todu .
+# text_por = Jesus sobe aos céus
+# text_source = Jesus rutui baru todu.
 # note = título de perícope
-# auto_tokens = 5/5
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Jesus	Jesus	PROPN	propn	_	2	nsubj	_	_
 2	rutui	rutui	VERB	vi	Number=Sing|Person=2	0	root	_	_
-3	baru	baru	NOUN	n	_	4	nmod	_	_
-4	todu	todu	NOUN	n	_	2	obl	_	_
-5	.	.	PUNCT	punct	_	4	punct	_	_
+3	baru	baru	NOUN	n	_	2	obl	_	_
+4	todu	todu	ADP	posp	Number=Sing|Person=3	3	case	_	_
+5	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = NT-OCH-Mc-16.19
 # text = Pagimejera Jesus, tumagoi ei dukeje, rutudodure baruto tumugui Pao kana pemegarewu jaogwai du kae.
