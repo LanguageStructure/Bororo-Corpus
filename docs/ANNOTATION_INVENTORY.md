@@ -10,19 +10,19 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 21016 |
 | `VERB` | verbo | 18150 |
-| `NOUN` | substantivo | 17229 |
-| `ADV` | advérbio | 11882 |
-| `ADP` | posposição | 9060 |
+| `NOUN` | substantivo | 17228 |
+| `ADV` | advérbio | 11883 |
+| `ADP` | posposição | 9061 |
 | `PRON` | pronome | 6517 |
 | `PROPN` | nome próprio | 3634 |
 | `DET` | determinante/artigo/demonstrativo | 3167 |
-| `X` | outro / não classificado | 1730 |
+| `X` | outro / não classificado | 1728 |
 | `AUX` | auxiliar | 658 |
 | `PART` | partícula | 565 |
 | `CCONJ` | conjunção coordenativa | 453 |
 | `INTJ` | interjeição | 444 |
 | `_` | **fora do UD — revisar** | 298 |
-| `SCONJ` | conjunção subordinativa | 235 |
+| `SCONJ` | conjunção subordinativa | 237 |
 | `NUM` | numeral | 147 |
 | `dukeje` | **fora do UD — revisar** | 1 |
 | `reo` | **fora do UD — revisar** | 1 |
@@ -32,15 +32,15 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (21014) |
-| `n` | `NOUN` (17140), `VERB` (18), `ADV` (6), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (17139), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (14065), `NOUN` (51), `ADV` (9) |
 | `adv` | `ADV` (11828), `NOUN` (1), `PRON` (1) |
-| `posp` | `ADP` (9050), `ADV` (3), `VERB` (1), `NOUN` (1) |
+| `posp` | `ADP` (9051), `ADV` (3), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5456), `PROPN` (1) |
 | `propn` | `PROPN` (3582) |
 | `dem` | `DET` (2404) |
 | `vt` | `VERB` (2325) |
-| `x` | `X` (1720), `AUX` (8), `ADV` (1) |
+| `x` | `X` (1718), `AUX` (8), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1690) |
 | `pron` | `PRON` (1042), `PROPN` (2) |
 | `aux` | `AUX` (650) |
@@ -72,27 +72,27 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 21025 |
-| `root` | 12149 |
+| `root` | 12150 |
 | `advmod` | 10965 |
 | `nsubj` | 10873 |
-| `obl` | 8356 |
-| `parataxis` | 5394 |
+| `obl` | 8357 |
+| `parataxis` | 5392 |
 | `nmod` | 4821 |
 | `case` | 4816 |
 | `_` | 3135 |
-| `ccomp` | 3126 |
+| `ccomp` | 3125 |
 | `det` | 2679 |
 | `obj` | 2455 |
-| `dep` | 1230 |
+| `dep` | 1229 |
 | `flat` | 1205 |
 | `conj` | 876 |
 | `aux` | 597 |
 | `cc` | 438 |
-| `discourse` | 357 |
+| `discourse` | 356 |
 | `xcomp` | 204 |
-| `mark` | 121 |
+| `mark` | 123 |
 | `appos` | 117 |
-| `advcl` | 59 |
+| `advcl` | 61 |
 | `iobj:agent` | 59 |
 | `vocative` | 42 |
 | `obl:agent` | 32 |
@@ -163,7 +163,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Speech` | `Ind` | CorBo | discurso indireto (a confirmar) | 120 |
 | `Speech` | `IndTrans` | CorBo | (a definir) | 7 |
 | `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 38 |
-| `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1347 |
+| `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1348 |
 | `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 337 |
 | `Voice` | `CPass` | CorBo | (sem descrição) | 7 |
 | `Voice` | `Cau` | UD | causativo | 2149 |

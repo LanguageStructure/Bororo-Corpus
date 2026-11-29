@@ -4,7 +4,7 @@
 Cada arquivo em CorBo_vNext/annotations/correcoes/*.conllu traz uma ou mais sentenças no formato CoNLL-U, com
 `# sent_id`, `# text` e as linhas de token. Para cada uma:
   * as linhas de token do CorBo.conllu são trocadas pelas da correção (colunas 1–10 como na correção), mas o
-    Morph= do token antigo é mantido quando a correção não traz Morph e o FORM é o mesmo;
+    Morph= do token antigo é mantido quando a correção não traz Morph e FORM, lema e UPOS são os mesmos;
   * se o `# text` muda, o anterior vai para `# text_source` (quando ainda não existe);
   * `# auto_tokens` (contagem da anotação automática) é retirado, porque deixa de valer;
   * `# text_por`/`# text_eng` da correção, quando não vazios, substituem os existentes; os outros comentários
@@ -103,7 +103,8 @@ def main():
                 continue
             o = oldmap.get(t[0]) if oldmap.get(t[0], [None, None])[1] == t[1] else None
             o = o or (old_by_form.get(t[1], [])[k] if k < len(old_by_form.get(t[1], [])) else None)
-            m = re.search(r"(?:^|\|)(Morph=[^|]+)", o[9]) if o else None
+            # só quando a leitura é a mesma (lema e UPOS), para homógrafos não herdarem a análise um do outro
+            m = re.search(r"(?:^|\|)(Morph=[^|]+)", o[9]) if o and o[2] == t[2] and o[3] == t[3] else None
             if m:
                 t[9] = m.group(1) if t[9] in ("_", "") else t[9] + "|" + m.group(1)
         for t in new_toks:
@@ -134,7 +135,7 @@ def main():
         occ = {}
         for t in new_toks:
             k = occ[t[1]] = occ.get(t[1], -1) + 1
-            cands = [o for o in by_form.get(t[1], []) if re.search(r"(?:^|\|)Morph=", o[9])]
+            cands = [o for o in by_form.get(t[1], []) if re.search(r"(?:^|\|)Morph=", o[9]) and o[2] == t[2] and o[3] == t[3]]
             if "Morph=" not in t[9] and cands:
                 m = re.search(r"(?:^|\|)(Morph=[^|]+)", cands[min(k, len(cands) - 1)][9])
                 t[9] = m.group(1) if t[9] in ("_", "") else t[9] + "|" + m.group(1)

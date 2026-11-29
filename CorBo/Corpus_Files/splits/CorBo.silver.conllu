@@ -155688,33 +155688,41 @@
 19	.	.	PUNCT	punct	_	14	punct	_	_
 
 # sent_id = NT-OCH-Mc-16.18
-# text = Emode tugeragu awaguei, ekudumode jorubo pegarewu kuruce ma, ro pegamodukare ei. Emode tugera bu kogodurewuge ewugeje ma, epemegagodumode.
-# auto_tokens = 23/23
+# text = Emode tugeragu awaguei , ekudumode jorubo pegarewu kuru ce ma , ro pegamodukare ei .
+# text_por = Pegarão nas serpentes; e, se beberem alguma coisa mortífera, não lhes fará dano algum.
+# text_source = Emode tugeragu awaguei, ekudumode jorubo pegarewu kuruce ma, ro pegamodukare ei. Emode tugera bu kogodurewuge ewugeje ma, epemegagodumode.
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Emode	ce	PRON	bi	Mood=Ind|Number=Plur|Person=3|Status=Irr	2	nsubj	_	_
 2	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	0	root	_	_
 3	awaguei	awaguei	ADP	posp	Number=Sing	2	obl	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
-5	ekudumode	kudu	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	2	parataxis	_	_
-6	jorubo	jorubo	NOUN	n	_	5	obl	_	_
+5	ekudumode	kudu	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	12	advcl	_	_
+6	jorubo	jorubo	NOUN	n	_	8	obl	_	_
 7	pegarewu	pega	NOUN	n	Mood=Ind|Nomzr=Rel	6	nmod	_	_
-8	kuruce	kuruce	ADV	adv	_	6	advmod	_	_
-9	ma	ma	X	x	_	8	dep	_	_
-10	,	,	PUNCT	punct	_	6	punct	_	_
-11	ro	ro	VERB	v	Number=Sing|Person=3	5	ccomp	_	_
-12	pegamodukare	pega	NOUN	n	Mood=Ind|Polarity=Neg	11	obl	_	_
-13	ei	ji	ADP	posp	Number=Plur|Person=3	12	case	_	Morph=e=ji
-14	.	.	PUNCT	punct	_	12	punct	_	_
-15	Emode	ce	PRON	bi	Mood=Ind|Number=Plur|Person=3|Status=Irr	17	nsubj	_	_
-16	tugera	era	NOUN	n	Person=3|Reflex=Yes	17	obj	_	_
-17	bu	bu	VERB	vt	Number=Sing|Person=3	11	parataxis	_	Morph=0-bu
-18	kogodurewuge	kogodu	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	17	obl	_	_
-19	ewugeje	bukeje	ADP	posp	Number=Plur|Person=3	18	case	_	_
-20	ma	ma	X	x	_	17	discourse	_	_
-21	,	,	PUNCT	punct	_	17	punct	_	_
-22	epemegagodumode	epemegagodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	17	parataxis	_	_
-23	.	.	PUNCT	punct	_	22	punct	_	_
+8	kuru	kuru	ADV	adv	_	5	obl	_	_
+9	ce	ce	ADP	posp	_	8	case	_	_
+10	ma	ma	SCONJ	x	_	5	mark	_	_
+11	,	,	PUNCT	punct	_	5	punct	_	_
+12	ro	ro	VERB	v	Number=Sing|Person=3	2	parataxis	_	_
+13	pegamodukare	pega	ADV	n	Mood=Ind|Polarity=Neg|Status=Irr	12	advmod	_	_
+14	ei	ji	ADP	posp	Number=Plur|Person=3	12	obl	_	Morph=e=ji
+15	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = NT-OCH-Mc-16.18-2
+# text = Emode tugera bu kogodurewuge ewugeje ma , epemegagodumode .
+# text_por = e porão as mãos sobre os enfermos, e sararão.
+# source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
+# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
+1	Emode	ce	PRON	bi	Mood=Ind|Number=Plur|Person=3|Status=Irr	3	nsubj	_	_
+2	tugera	era	NOUN	n	Person=3|Reflex=Yes	3	obj	_	_
+3	bu	bu	VERB	vt	Number=Sing|Person=3	8	advcl	_	Morph=0-bu
+4	kogodurewuge	kogodu	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	3	obl	_	_
+5	ewugeje	bukeje	ADP	posp	Number=Plur|Person=3	4	case	_	_
+6	ma	ma	SCONJ	x	_	3	mark	_	_
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	epemegagodumode	epemegagodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	_
+9	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = NT-OCH-Mc-16.19-tit
 # text = Jesus rutui baru todu .
