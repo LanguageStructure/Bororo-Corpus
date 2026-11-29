@@ -1,6 +1,7 @@
 # Correção de FFG (28/11/2026) para Mc 16:1, terceira versão: Maria Madalena nsubj de akirodo, Salome conj de Maria.
 # Ajustes de Claude: XPOS de mare = cconj (decisão de 21/11); lema de Salome = Salome (a correção trazia Salom);
 # lema de ji = ji (a correção trazia roreboeji) e Morph=0-ji (posposição sem prefixo, como no resto do corpus).
+# Decisão de FFG (28/11/2026): lema Tiago (PROPN, com maiúscula).
 # sent_id = NT-OCH-Mc-16.1
 # text = Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salome ere akirodo ia roreboe ji tuwo reko Jesus joki.
 1	Sabadore	sabadore	VERB	v	Mood=Ind|Number=Sing|Person=1	3	nmod	_	_
@@ -13,7 +14,7 @@
 8	Madalena	Madalena	PROPN	propn	_	7	flat	_	_
 9	,	,	PUNCT	punct	_	7	punct	_	_
 10	mare	mare	CCONJ	cconj	_	12	cc	_	_
-11	Tiago	tiago	PROPN	propn	_	12	nmod	_	_
+11	Tiago	Tiago	PROPN	propn	_	12	nmod	_	_
 12	uce	ce	NOUN	n	Number=Sing|Person=3	7	nmod	_	_
 13	Maria	Maria	PROPN	propn	_	12	parataxis	_	_
 14	,	,	PUNCT	punct	_	13	punct	_	_

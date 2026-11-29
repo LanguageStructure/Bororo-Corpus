@@ -1,6 +1,6 @@
 sent_id	token	form	questao	opcoes	decisao
 NT-OCH-Mc-16.12	10	turewo	Person=21 parece erro de digitação (já estava assim antes da correção)	Person=1 | Person=2 | Person=3	
-NT-OCH-Mc-16.12	18	to	to separado de boepato está como NOUN/n com DEPREL case; no resto do corpus to é ADP posp (Morph=0-to)	ADP posp + Morph=0-to | NOUN (como está)	
-NT-OCH-Mc-15.35	13	makonure	FORM em minúscula, mas PROPN com lema Makonure; parece o verbo mako (=nure)	VERB, lema mako | PROPN (como está)	
-NT-OCH-Mc-16.1	11	Tiago	lema em minúscula (tiago); Maria, José e Jesus têm lema com maiúscula	Tiago | tiago (como está)	
-NT-OCH-Mc-16.19-tit	4	todu	posposição sem prefixo sem Morph	Morph=0-todu | sem Morph (como está)	
+NT-OCH-Mc-16.12	18	to	to separado de boepato está como NOUN/n com DEPREL case; no resto do corpus to é ADP posp (Morph=0-to)	ADP posp + Morph=0-to | NOUN (como está)	ADP posp + Morph=0-to (FFG, 28/11)
+NT-OCH-Mc-15.35	13	makonure	FORM em minúscula, mas PROPN com lema Makonure; parece o verbo mako (=nure)	VERB, lema mako | PROPN (como está)	VERB, lema mako (FFG, 28/11)
+NT-OCH-Mc-16.1	11	Tiago	lema em minúscula (tiago); Maria, José e Jesus têm lema com maiúscula	Tiago | tiago (como está)	Tiago (FFG, 28/11)
+NT-OCH-Mc-16.19-tit	4	todu	posposição sem prefixo sem Morph	Morph=0-todu | sem Morph (como está)	incerto (FFG, 28/11); fica sem Morph

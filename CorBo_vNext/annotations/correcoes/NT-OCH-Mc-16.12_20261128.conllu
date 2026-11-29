@@ -1,6 +1,7 @@
 # Correção de FFG (28/11/2026) para Mc 16:12: raiz towadudo; boepato separado em boepa + to (também no # text).
 # Aplicada como enviada; Person=21 de turewo e a classe de "to" (NOUN) ficam como pendência
 # (CorBo/validation/marcos_ochoa_pendencias_20261128.tsv).
+# Decisão de FFG (28/11/2026): to = ADP posp (Number=Sing|Person=3, Morph=0-to, como as outras posposições sem prefixo).
 # sent_id = NT-OCH-Mc-16.12
 # text = Ia kodiboe keje pugeje, ure towadudo pugeje ia turewo tabo nowuia ei pobedu etai etui boepa to dukeje.
 1	Ia	ia	DET	det	Definite=Ind|PronType=Art	2	det	_	_
@@ -20,7 +21,7 @@
 15	etai	ai	ADP	posp	Number=Plur|Person=3	14	case	_	_
 16	etui	etui	NOUN	n	Number=Plur|Person=3	7	xcomp	_	_
 17	boepa	boepa	NOUN	n	_	16	obl	_	_
-18	to	to	NOUN	n	_	17	case	_	_
+18	to	to	ADP	posp	Number=Sing|Person=3	17	case	_	Morph=0-to
 19	dukeje	dukeje	ADV	adv	_	16	advmod	_	_
 20	.	.	PUNCT	punct	_	16	punct	_	_
 

@@ -191033,7 +191033,7 @@ X	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
 10	keje	keje	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-keje
 11	,	,	PUNCT	punct	_	6	punct	_	_
 12	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	3	parataxis	_	Morph=e=ako=re
-13	makonure	Makonure	PROPN	propn	_	12	ccomp	_	_
+13	makonure	mako	VERB	v	_	12	ccomp	_	_
 14	Elias	Elias	PROPN	propn	_	13	obl	_	_
 15	bogai	bogai	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-bogai
 16	.	.	PUNCT	punct	_	12	punct	_	_
@@ -191442,7 +191442,7 @@ X	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
 8	Madalena	Madalena	PROPN	propn	_	7	flat	_	_
 9	,	,	PUNCT	punct	_	7	punct	_	_
 10	mare	mare	CCONJ	cconj	_	12	cc	_	_
-11	Tiago	tiago	PROPN	propn	_	12	nmod	_	_
+11	Tiago	Tiago	PROPN	propn	_	12	nmod	_	_
 12	uce	ce	NOUN	n	Number=Sing|Person=3	7	nmod	_	_
 13	Maria	Maria	PROPN	propn	_	12	parataxis	_	_
 14	,	,	PUNCT	punct	_	13	punct	_	_
@@ -191795,7 +191795,7 @@ X	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
 15	etai	ai	ADP	posp	Number=Plur|Person=3	14	case	_	_
 16	etui	etui	NOUN	n	Number=Plur|Person=3	7	xcomp	_	_
 17	boepa	boepa	NOUN	n	_	16	obl	_	_
-18	to	to	NOUN	n	_	17	case	_	_
+18	to	to	ADP	posp	Number=Sing|Person=3	17	case	_	Morph=0-to
 19	dukeje	dukeje	ADV	adv	_	16	advmod	_	_
 20	.	.	PUNCT	punct	_	16	punct	_	_
 
