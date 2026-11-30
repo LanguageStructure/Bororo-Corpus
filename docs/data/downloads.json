@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-11-30",
  "license": "CC BY 4.0",
  "doi": "10.5281/zenodo.12110451",
  "repository_zip": "https://github.com/LanguageStructure/Bororo-Corpus/archive/refs/heads/main.zip",
@@ -10,11 +10,11 @@
    "path": "docs/downloads/corbo-parallel.tsv",
    "url": "downloads/corbo-parallel.tsv",
    "format": "TSV (UTF-8)",
-   "bytes": 3056884,
+   "bytes": 3186400,
    "pt": "Todas as unidades documentais publicadas, com coleção, estado editorial, texto Bororo e tradução portuguesa quando existe.",
    "en": "All published documentary units, with collection, editorial status, Bororo text and Portuguese translation when available.",
-   "counts_pt": "12.097 unidades · 3.137 com tradução",
-   "counts_en": "12,097 units · 3,137 with translation"
+   "counts_pt": "12.683 unidades · 3.719 com tradução",
+   "counts_en": "12,683 units · 3,719 with translation"
   },
   {
    "group": "textos",
@@ -106,7 +106,7 @@
    "path": "docs/data/statistics-summary.json",
    "url": "data/statistics-summary.json",
    "format": "JSON",
-   "bytes": 2760,
+   "bytes": 2762,
    "pt": "Resumo estatístico: tokens por coleção, classes gramaticais, totais.",
    "en": "Statistical summary: tokens per collection, parts of speech, totals.",
    "counts_pt": "",
