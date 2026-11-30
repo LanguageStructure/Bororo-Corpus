@@ -82,4 +82,19 @@ Não as edite à mão: corrija a transcrição e gere de novo.
   branco): completa, 24 frases e 15 notas. A nota 3 é chamada duas vezes (frases 2 e 10) e a nota 8 duas vezes na
   frase 14, como no original. *Ao Kureuge* e *Kumo-doge* ficam como impressos (sem hífen antes de *-ge*, a regra
   -wu não se aplica); narrativa "travalhavam" e "coupana" (sic).
+- Lendas 14 e 15 e o começo da 16 (pp. 300–385) não foram enviadas ainda; o arquivo *cut-4.pdf* começa na p. 386.
+- Lenda 16, *(Os chefes) Uwaboreu-doge* (texto bororo pp. 386–399; título provisório tirado da tradução, porque
+  faltam o título, a introdução e a narrativa): 43 frases e 25 notas. A nota 22 (*u-ke-ji*) não tem chamada própria:
+  a frase 38 traz (23) em *u-ke-je*, e a frase 42 traz (23) outra vez.
+- Lenda 17, *Excursão do índio Nonogo Pori* (pp. 403–423): completa, 61 frases e 29 notas. Na frase 56, *nure*
+  vem depois de vírgula e fica separado.
+- Lenda 18, *Origem da gaita-colar, lembrança das almas* (pp. 427–435): completa, 9 frases e 15 notas. Na frase 9
+  a célula *tui-edaga, bogai.* está impressa sem glosa. Nota 13 "Jakomea Ekureu" (sic, por Jakomea Okwoda).
+- Lenda 19, *Origem dos cães* (pp. 437–449): completa, 31 frases e 34 notas. A nota 7 (*nowu*) não tem chamada.
+- Lenda 20, *Origem da coroa de fôlhas de acumã* (pp. 451–461): completa, 31 frases e 11 notas.
+- Lenda 21, *Origem de alguns peixes* (pp. 463–471): completa, 22 frases e 14 notas. Tradução 18 "Bokodori
+  Eceare" (sic).
+- Lenda 22, *Origem das estrêlas e de certos animais* (pp. 473–492): 60 frases; faltam a p. 493 (tradução das
+  frases 57–60 e notas 32–33). Tradução 43 "lígua" e 56 "tamaduá" (sic).
+- Contração *awug'e'bo* (lenda 17, frase 9) → *awuge ebo*, como *im'e'bo* → *ime ebo*.
 - Transcrição provisória, a conferir por FFG.
