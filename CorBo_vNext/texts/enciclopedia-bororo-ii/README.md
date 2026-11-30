@@ -28,7 +28,7 @@ Não as edite à mão: corrija a transcrição e gere de novo.
 - Texto paralelo = frase bororo + tradução numerada da Enciclopédia (não as glosas).
 - Sem hífens e sem apóstrofos no texto paralelo; *-u* depois de vogal = sufixo *-wu*, também antes de sufixo (*kurireu-re* → *kurirewure*; *ekureu-ge* → *ekurewuge*). Só depois de *a*, *e*, *o*: *kakodiu* (lenda 5), palavra própria da língua das lendas, fica como impressa. Ideofones (*peu*, *cou*, *pou*) ficam sem *-wu*.
 - Nomes próprios ficam como impressos, sem *-wu* (FFG, 26/11/2026): *Aroia Kurireu-re* → *Aroia Kurireure*, *Jakomea Kujagureu*, *Eigawa Enawureu*, *Pogubo Cereu*. Critério do script: palavra com maiúscula inicial que não abre frase, citação ou período. Assim *Aipobureu*, *Ipocereu* e *Pobogoreu-ge* com maiúscula (personagens da lenda 9) ficam como impressos, e *aipobureu* com minúscula (lista de animais) recebe *-wu* (confirmado por FFG).
-- Contrações com apóstrofo que se desfazem (FFG, 26/11/2026): *Adugo-dog'ei* → *Adugodoge ei*; *Adugo-dog'ebo* → *Adugodoge ebo*; *Korog'ebo* → *Koroge ebo*; *arem'ei* → *areme ei*; *Bo'ei* → *Boe ji* (*Bo'ei-boe* → *Boe ji boe*). Generalizado a consoante + *'ei*/*'ebo* (*kugur'ei* → *kugure ei*; *batarareu-g'ei* → *batararewuge ei*; *pa-dugareg'ei* → *padugarege ei*). Vogal + *'ei*: *ki'ei* → *kie ei*; *Aro'ei* → *Aroe ji*, como *Boe ji*; *Aroro'e'bo* → *Aroroe ebo*, como *ime ebo*.
+- Contrações com apóstrofo que se desfazem (FFG, 26/11/2026): *Adugo-dog'ei* → *Adugodoge ei*; *Adugo-dog'ebo* → *Adugodoge ebo*; *Korog'ebo* → *Koroge ebo*; *arem'ei* → *areme ei*; *Bo'ei* → *Boe ji* (*Bo'ei-boe* → *Boe ji boe*). Generalizado a consoante + *'ei*/*'ebo* (*kugur'ei* → *kugure ei*; *batarareu-g'ei* → *batararewuge ei*; *pa-dugareg'ei* → *padugarege ei*). Vogal + *'ei*: *ki'ei* → *kie ei*; *Aro'ei* → *Aroe ji*, como *Boe ji*; *Aroro'e'bo* → *Aroroe ebo*, como *ime ebo*. Também vogal *e* + *'bo*: *et-ore'bo* → *etore ebo* (generalização a conferir por FFG). Outras formas com apóstrofo (*biag'ai*, *mak'ai*, *in'ai-re*) só perdem o apóstrofo.
 - *i-aidu-re* → *itaidure*; *i-aidu-ka-re* → *itaidukare* (FFG, 26/11/2026; como no CorBo).
 - Hífens de formas bororo também saem dos títulos e dos textos em português (traduções, narrativa, notas, glosas):
   *Kaiamo-doge* → *Kaiamodoge*, *KAIAMO-DOGE JI-WU BAKARU* → *KAIAMODOGE JIWU BAKARU*. Os hífens do português ficam
@@ -82,7 +82,19 @@ Não as edite à mão: corrija a transcrição e gere de novo.
   branco): completa, 24 frases e 15 notas. A nota 3 é chamada duas vezes (frases 2 e 10) e a nota 8 duas vezes na
   frase 14, como no original. *Ao Kureuge* e *Kumo-doge* ficam como impressos (sem hífen antes de *-ge*, a regra
   -wu não se aplica); narrativa "travalhavam" e "coupana" (sic).
-- Lendas 14 e 15 e o começo da 16 (pp. 300–385) não foram enviadas ainda; o arquivo *cut-4.pdf* começa na p. 386.
+- Lenda 14, *Lenda do herói Toribugu* (pp. 303–359; intro e narrativa pp. 303–307, texto bororo pp. 308–359):
+  completa, 279 frases e 97 notas. Como no original: a frase 265 traz (90) em *Toribugu*, por (89), e a nota 89 fica
+  sem chamada; a frase 275 traz (95) em *"taci"*; a p. 332 traz *awu (44)* por (45). As traduções 214 e 223 vêm
+  impressas dentro das traduções 213 e 222 e foram separadas. Na frase 162, *tudu-re* está depois de *j'e-to* por causa
+  da diagramação; na frase 163 falta *ako-re* no impresso. Sic: narrativa "soberto"; traduções 37 "farezes", 66
+  "folha", 99 "Ê se colocou"; nota 29 "onaregedu filho"; glosa "meu imão maior" (frase 216).
+- Lenda 15, *O herói Ki Bakororo apodera-se dos espíritos Bokwojeba e Bure Ikabeo* (pp. 363–379; p. 378 só com o
+  fim do texto bororo): 50 frases e 33 notas. Falta a p. 365 (a narrativa da p. 364 termina no meio de uma fala).
+  A nota 3 é chamada quatro vezes (frases 2, 4 e 5) e a nota 25 duas vezes (frases 31 e 35), como no original. Na
+  frase 44, a glosa de *e-meru* é "palavra fêz:" (sic); glosa "Sua chagada" (frase 5) e nota 31 "folíodo" (sic).
+  *Aroroed'ae* (frase 50) fica *Aroroedae*, sem regra de contração (a conferir por FFG). A nota 18 traz impresso
+  *aro'ei = aroe ei*; a regra *Aro'ei* → *Aroe ji* transforma a cabeça da nota em *aroe ji = aroe ei* (a conferir).
+- Faltam as pp. 300–302, 360–362, 365 e 380–385 (título, introdução e narrativa da lenda 16).
 - Lenda 16, *(Os chefes) Uwaboreu-doge* (texto bororo pp. 386–399; título provisório tirado da tradução, porque
   faltam o título, a introdução e a narrativa): 43 frases e 25 notas. A nota 22 (*u-ke-ji*) não tem chamada própria:
   a frase 38 traz (23) em *u-ke-je*, e a frase 42 traz (23) outra vez.
