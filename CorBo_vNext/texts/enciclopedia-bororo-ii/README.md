@@ -26,16 +26,17 @@ Não as edite à mão: corrija a transcrição e gere de novo.
 
 - Bororo sem acentos e sem diacríticos subscritos (ẹ ọ ụ → e o u; k̲ d̲ t̲ → k d t; č → c; ǰ → j).
 - Texto paralelo = frase bororo + tradução numerada da Enciclopédia (não as glosas).
-- Sem hífens e sem apóstrofos no texto paralelo; *-u* depois de vogal = sufixo *-wu*, também antes de sufixo (*kurireu-re* → *kurirewure*; *ekureu-ge* → *ekurewuge*). Só depois de *a*, *e*, *o*: *kakodiu* (lenda 5), palavra própria da língua das lendas, fica como impressa. Ideofones (*peu*, *cou*, *pou*) ficam sem *-wu*.
-- Nomes próprios ficam como impressos, sem *-wu* (FFG, 26/11/2026): *Aroia Kurireu-re* → *Aroia Kurireure*, *Jakomea Kujagureu*, *Eigawa Enawureu*, *Pogubo Cereu*. Critério do script: palavra com maiúscula inicial que não abre frase, citação ou período. Assim *Aipobureu*, *Ipocereu* e *Pobogoreu-ge* com maiúscula (personagens da lenda 9) ficam como impressos, e *aipobureu* com minúscula (lista de animais) recebe *-wu* (confirmado por FFG).
-- Contrações com apóstrofo que se desfazem (FFG, 26/11/2026): *Adugo-dog'ei* → *Adugodoge ei*; *Adugo-dog'ebo* → *Adugodoge ebo*; *Korog'ebo* → *Koroge ebo*; *arem'ei* → *areme ei*; *Bo'ei* → *Boe ji* (*Bo'ei-boe* → *Boe ji boe*). Generalizado a consoante + *'ei*/*'ebo* (*kugur'ei* → *kugure ei*; *batarareu-g'ei* → *batararewuge ei*; *pa-dugareg'ei* → *padugarege ei*). Vogal + *'ei*: *ki'ei* → *kie ei*; *Aro'ei* → *Aroe ji*, como *Boe ji*; *Aroro'e'bo* → *Aroroe ebo*, como *ime ebo*. Também vogal *e* + *'bo*: *et-ore'bo* → *etore ebo* (generalização a conferir por FFG). Outras formas com apóstrofo (*biag'ai*, *mak'ai*, *in'ai-re*) só perdem o apóstrofo.
+- Sem hífens e sem apóstrofos no texto paralelo; *-u* depois de vogal = sufixo *-wu*, também antes de sufixo (*kurireu-re* → *kurirewure*; *ekureu-ge* → *ekurewuge*). Só depois de *a*, *e*, *o*: *kakodiu* (lenda 5), palavra própria da língua das lendas, fica como impressa. Ideofones (*peu*, *cou*, *pou*, *kau*; "f." nas notas) ficam sem *-wu*.
+- Nomes próprios ficam como impressos, sem *-wu* (FFG, 26/11/2026): *Aroia Kurireu-re* → *Aroia Kurireure*, *Jakomea Kujagureu*, *Eigawa Enawureu*, *Pogubo Cereu*. Critério do script: palavra com maiúscula inicial que não abre frase, citação ou período. Assim *Aipobureu*, *Ipocereu* e *Pobogoreu-ge* com maiúscula (personagens da lenda 9) ficam como impressos, e *aipobureu* com minúscula (lista de animais) recebe *-wu* (confirmado por FFG). A palavra que abre a frase segue a regra do *-wu*, mesmo que a forma apareça com maiúscula em português (FFG, 01/12/2026: "prefiro com -wu"): *Tuwagowu* (lenda 23, frase 30), *Uwaborewu* (lenda 16, frases 9 e 32), *Batararewu* (lenda 34, frase 4).
+- Contrações com apóstrofo que se desfazem (FFG, 26/11/2026): *Adugo-dog'ei* → *Adugodoge ei*; *Adugo-dog'ebo* → *Adugodoge ebo*; *Korog'ebo* → *Koroge ebo*; *arem'ei* → *areme ei*; *Bo'ei* → *Boe ji* (*Bo'ei-boe* → *Boe ji boe*). Generalizado a consoante + *'ei*/*'ebo* (*kugur'ei* → *kugure ei*; *batarareu-g'ei* → *batararewuge ei*; *pa-dugareg'ei* → *padugarege ei*). Vogal + *'ei*: *ki'ei* → *kie ei*; *aro'ei* → *aroe ei* (FFG, 01/12/2026, como na nota 18 da lenda 15); *Aroro'e'bo* → *Aroroe ebo*, como *ime ebo*. Também vogal *e* + *'bo*: *et-ore'bo* → *etore ebo* (FFG, 01/12/2026). Outras formas com apóstrofo (*biag'ai*, *mak'ai*, *in'ai-re*) só perdem o apóstrofo.
 - *i-aidu-re* → *itaidure*; *i-aidu-ka-re* → *itaidukare* (FFG, 26/11/2026; como no CorBo).
 - Hífens de formas bororo também saem dos títulos e dos textos em português (traduções, narrativa, notas, glosas):
   *Kaiamo-doge* → *Kaiamodoge*, *KAIAMO-DOGE JI-WU BAKARU* → *KAIAMODOGE JIWU BAKARU*. Os hífens do português ficam
   (*cipó-imbé*, *atiraram-se*, *cana-de-vassoura*). A transcrição guarda a forma impressa.
 - Formas contraídas que se separam (tabela `SPLIT` no script): *ime'bo*/*im'e'bo* → *ime ebo*; *ipare'bo*/*ipar'e'bo* →
   *ipare ebo*; *mano-to* → *mano to*.
-- *nure* e *rogu* se escrevem ligados à palavra anterior (*Boe nure* → *Boenure*; *nogedu rogu* → *nogedurogu*). No interlinear, a célula ligada tem `ligada=1`; no leitor, as glosas aparecem juntas ("menino + (com) pequenez").
+- *nure* e *rogu* se escrevem ligados à palavra anterior (*Boe nure* → *Boenure*; *nogedu rogu* → *nogedurogu*). No interlinear, a célula ligada tem `ligada=1`; no leitor, as glosas aparecem juntas ("menino + (com) pequenez"). Também *rogu* com sufixo (FFG, 01/12/2026): *nogedu rogu-re* → *nogedurogure*; mas *ce* e *ji* ficam separados: *iwabo rogu-ce* → *iwaborogu ce*, *nogedu rogu-ji* → *nogedurogu ji* (FFG, 01/12/2026: "-rogu ce, -rogu ji, -rogure"). *rogu-do* (lenda 14) e *rogu-boe* (lenda 25) ficam ligados (a conferir).
+- Posposição *-to* escrita separada (FFG, 01/12/2026): *pobo-to* → *pobo to*, *baa-to* → *baa to*; *uwai rogu-to* → *uwairogu to*. Não se separam *e-to* "sua ida" (com o prefixo pessoal *e-*), *a-wajiku-to* (lenda 8, a conferir) nem *-to* seguido de *-re* (*du-to-re* → *dutore*, *paru-to-re* → *parutore*; FFG, 01/12/2026). *-to-wu* separa-se: *baru-to-wu* → *baru towu* (lenda 24; FFG, 01/12/2026: "re é diferente de wu"). *Du-to-wo* (lenda 30, frase 94) fica *Dutowo* (a conferir).
 - Nomes bororo dentro do português sem diacríticos (Meriri Poro). Português na ortografia original (êle, fêz).
 - Erros de impressão mantidos (ex.: "aldeia cm"), salvo o hífen entre nome e sobrenome em *Aroia-Kurireu-ji* (lenda 2, frase 45), transcrito *Aroia Kurireu-ji* para não juntar os nomes.
 - As notas citam as formas bororo como impressas (com hífens, sem diacríticos).
@@ -89,15 +90,14 @@ Não as edite à mão: corrija a transcrição e gere de novo.
   da diagramação; na frase 163 falta *ako-re* no impresso. Sic: narrativa "soberto"; traduções 37 "farezes", 66
   "folha", 99 "Ê se colocou"; nota 29 "onaregedu filho"; glosa "meu imão maior" (frase 216).
 - Lenda 15, *O herói Ki Bakororo apodera-se dos espíritos Bokwojeba e Bure Ikabeo* (pp. 363–379; p. 378 só com o
-  fim do texto bororo): 50 frases e 33 notas. Falta a p. 365 (a narrativa da p. 364 termina no meio de uma fala).
+  fim do texto bororo): 50 frases e 33 notas. A narrativa da p. 364 termina sem fechar as aspas da fala (a p. 365 é imagem ou está em branco).
   A nota 3 é chamada quatro vezes (frases 2, 4 e 5) e a nota 25 duas vezes (frases 31 e 35), como no original. Na
   frase 44, a glosa de *e-meru* é "palavra fêz:" (sic); glosa "Sua chagada" (frase 5) e nota 31 "folíodo" (sic).
-  *Aroroed'ae* (frase 50) fica *Aroroedae*, sem regra de contração (a conferir por FFG). A nota 18 traz impresso
-  *aro'ei = aroe ei*; a regra *Aro'ei* → *Aroe ji* transforma a cabeça da nota em *aroe ji = aroe ei* (a conferir).
-- Faltam as pp. 300–302, 360–362, 365 e 380–385 (título, introdução e narrativa da lenda 16).
-- Lenda 16, *(Os chefes) Uwaboreu-doge* (texto bororo pp. 386–399; título provisório tirado da tradução, porque
-  faltam o título, a introdução e a narrativa): 43 frases e 25 notas. A nota 22 (*u-ke-ji*) não tem chamada própria:
-  a frase 38 traz (23) em *u-ke-je*, e a frase 42 traz (23) outra vez.
+  *Aroroed'ae* (frase 50) fica *Aroroedae*, sem regra de contração (a conferir por FFG).
+- Páginas em branco ou só com imagens, não incluídas nos PDFs (FFG, 01/12/2026): 300–302, 360–362, 365, 380, 382, 385, 497, 512, 518, 520–521, 532, 576, 579, 597, 614, 619, 662, 664, 667, 676, 684, 690, 696, 698 e 708. Pela numeração, faltam páginas com texto: 493 (lenda 22, traduções 57–60 e notas 32–33), 598 (lenda 29, frases 1–5 e começo da 6), 605 (lenda 29, traduções 31–42 e notas 19–24), 611 (lenda 29, traduções 67–72 e notas 35–38), 700 (lenda 35, título do texto bororo e frases 1–6) e 736 em diante (resto da lenda 36 e lendas seguintes; o último PDF termina na p. 735).
+- Lenda 16, *Encontro dos dois chefes Uwaboreu-doge* (pp. 381–399; p. 381 com o título da lenda, introdução e
+  narrativa pp. 383–384, texto bororo pp. 386–399): completa, 43 frases e 25 notas. A nota 22 (*u-ke-ji*) não tem
+  chamada própria: a frase 38 traz (23) em *u-ke-je*, e a frase 42 traz (23) outra vez.
 - Lenda 17, *Excursão do índio Nonogo Pori* (pp. 403–423): completa, 61 frases e 29 notas. Na frase 56, *nure*
   vem depois de vírgula e fica separado.
 - Lenda 18, *Origem da gaita-colar, lembrança das almas* (pp. 427–435): completa, 9 frases e 15 notas. Na frase 9
@@ -108,5 +108,36 @@ Não as edite à mão: corrija a transcrição e gere de novo.
   Eceare" (sic).
 - Lenda 22, *Origem das estrêlas e de certos animais* (pp. 473–492): 60 frases; faltam a p. 493 (tradução das
   frases 57–60 e notas 32–33). Tradução 43 "lígua" e 56 "tamaduá" (sic).
+- Lenda 23, *Origem do nome das estrêlas* (pp. 495–511): 43 frases e 25 notas. A nota 23
+  (*Jekurireu, Vênus*) não tem chamada. No início da frase 30, *Tuwagou* recebe
+  *-wu* (*Tuwagowu*), como as outras palavras que abrem frase (FFG, 01/12/2026).
+- Lenda 24, *Origem dos morros* (pp. 513–517): 8 frases e 4 notas. A nota 3 (*jamedu*) não tem
+  chamada.
+- Lenda 25, *Origem dos nós dos taquaris e de uma viseira* (pp. 519–531; inclui a estória de Baitogogo e a viseira de
+  penas, frases 33–40): 40 frases e 24 notas. 
+- Lenda 26, *Origem de certos colares e de alguns vegetais* (pp. 533–563; p. 562 só com o fim do texto bororo):
+  completa, 88 frases e 86 notas.
+- Lenda 27, *Encontro do tatu-canastra* (pp. 564–575): 37 frases e 14 notas. 
+- Lenda 28, *Origem das doenças* (pp. 577–591): 48 frases e 24 notas. Na frase 40, *Bo'ei*
+  segue a regra (*Boe ji*).
+- Lenda 29, *O macaco Juko cria os civilizados* (abre os *Contos do macaco Juko*, p. 593; pp. 595–613): 70 frases
+  (6–75) e 30 notas. Faltam as pp. 598 (frases 1–5 e começo da 6), 605 (traduções 31–42, notas 19–24) e 611
+  (traduções 67–72, notas 35–38). A chamada (5) aparece em *"pao"* várias vezes, como no original.
+- Lenda 30, *O macaco Juko e a onça Adugo* (pp. 615–661): completa, 145 frases e 87 notas; as frases 128–145 são a
+  variante impressa com o título "[Substitui os números de 51 a 54, inclusive]". Na frase 11 a glosa "íno | meu"
+  fica como no original.
+- Lenda 31, *A onça Adugo e o tamanduá Buke* (abre os *Contos da onça Adugo*; pp. 663–675): completa, 27 frases e
+  20 notas.
+- Lenda 32, *A onça Adugo e a cigarra Konorigi* (pp. 677–683): completa, 17 frases e 10 notas. A introdução da
+  p. 677 termina em "tímidos", sem ponto, como no original.
+- Lenda 33, *A onça Adugo e o caracol Ruwo* (pp. 685–689): completa, 15 frases e 9 notas. O texto da nota 7 está
+  truncado no original ("i.e., na").
+- Lenda 34, *A onça Adugo e a lagartixa Batarareu* (pp. 691–695): completa, 10 frases e 7 notas.
+- Lenda 35, *As pombas Metugoe e a viúva* (abre os *Contos das pombas Metugoe*; pp. 697–707): frases 6–24 e
+  12 notas; falta a p. 700 (título do texto bororo, frases 1–5 e começo da 6).
+- Lenda 36, *As pombas Metugoe e o índio Magurereu* (pp. 709–735): introdução, narrativa completa e texto bororo
+  até a frase 104 (notas 1–50); o resto está depois da p. 735, fora dos PDFs enviados. Chamadas numeradas errado
+  no original e mantidas: frase 11 *aiwo-re* (18), por (12); frase 67 *tu-ragoja-to* (39), por (36). Tradução 2
+  "guru guru" para *goro goro* e nota 10 "Mugurereu" (sic).
 - Contração *awug'e'bo* (lenda 17, frase 9) → *awuge ebo*, como *im'e'bo* → *ime ebo*.
 - Transcrição provisória, a conferir por FFG.
