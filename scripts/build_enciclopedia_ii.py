@@ -93,8 +93,10 @@ CONTR = [
     (re.compile(r"\b(B)o'ei\b", re.I), r"\1oe ji"),
     (re.compile(r"\b(A)ro'ei\b", re.I), r"\1roe ji"),                     # Aro'ei > Aroe ji, como Bo'ei
     (re.compile(r"\b(A)roro'e'bo\b", re.I), r"\1roroe ebo"),              # Aroro'e'bo > Aroroe ebo, como ime'bo
+    (re.compile(r"([b-df-hj-np-tv-z])'e'bo\b", re.I), r"\1e ebo"),          # awug'e'bo > awuge ebo, como im'e'bo
     (re.compile(r"([b-df-hj-np-tv-z])'(ei|ebo)\b", re.I), r"\1e \2"),
     (re.compile(r"([aiou])'ei\b", re.I), r"\1e ei"),                        # ki'ei > kie ei
+    (re.compile(r"([a-z])e'bo\b", re.I), r"\1e ebo"),                        # et-ore'bo > etore ebo, como ime'bo
 ]
 # 1.ª pessoa de aidu 'querer': i-aidu-re > itaidure, i-aidu-ka-re > itaidukare (FFG, 26/11/2026).
 IT_PREFIX = re.compile(r"\b([Ii])-(aidu)", re.I)
