@@ -42,7 +42,7 @@ NOTE = re.compile(r'\s*\((\d+)\)?')          # "(12)"; aceita "(12" sem fechar, 
 # -u depois de a, e, o vira -wu; depois de i, não (kakodiu, palavra da língua das lendas, fica como impressa).
 VOWEL_U = re.compile(r'([aeo])u$', re.I)
 # Ideofones e onomatopeias ficam como impressos (não recebem -wu).
-NO_WU = {'peu', 'cou', 'pou'}
+NO_WU = {'peu', 'cou', 'pou', 'kau'}   # ideofones (f. nas notas da Enciclopédia)
 WORD = re.compile(r"[A-Za-z][A-Za-z'\-]*[A-Za-z]|[A-Za-z]")
 
 
@@ -80,18 +80,18 @@ APOS = re.compile(r"(?<![A-Za-zÀ-ÿ])([dD])['’](?=[A-Za-zÀ-ÿ])|(?<=[A-Za-z�
 
 def strip_bororo_hyphens(text: str) -> str:
     """Hífens e apóstrofos de formas bororo saem; d'água e os hífens do português ficam."""
-    t = HYPH.sub(lambda m: m.group(0) if is_portuguese_hyphen(m.group(0)) else m.group(0).replace('-', ''), contract(text or ''))
+    t = HYPH.sub(lambda m: m.group(0) if is_portuguese_hyphen(m.group(0)) else m.group(0).replace('-', ''), split_to(contract(text or '')))
     return APOS.sub(lambda m: m.group(0) if m.group(1) else '', t)
 
 
 # Contrações impressas com apóstrofo que se desfazem (decisões de FFG, 26/11/2026):
 # Adugo-dog'ei > Adugodoge ei; Adugo-dog'ebo > Adugodoge ebo; Korog'ebo > Koroge ebo; arem'ei > areme ei;
 # Bo'ei > Boe ji. Generalizado para consoante + 'ei / 'ebo (kugur'ei > kugure ei, batarareu-g'ei > batarareuge ei).
-# Vogal + 'ei: ki'ei > kie ei; Aro'ei > Aroe ji, como Bo'ei; Aroro'e'bo > Aroroe ebo (FFG, 26/11/2026).
+# Vogal + 'ei: ki'ei > kie ei; aro'ei > aroe ei (FFG, 01/12/2026, como na nota 18 da lenda 15); Aroro'e'bo > Aroroe ebo.
+# e'bo depois de letra > e ebo (et-ore'bo > etore ebo; FFG, 01/12/2026).
 CONTR = [
     (re.compile(r"\b(B)o'ei-boe\b", re.I), r"\1oe ji boe"),
     (re.compile(r"\b(B)o'ei\b", re.I), r"\1oe ji"),
-    (re.compile(r"\b(A)ro'ei\b", re.I), r"\1roe ji"),                     # Aro'ei > Aroe ji, como Bo'ei
     (re.compile(r"\b(A)roro'e'bo\b", re.I), r"\1roroe ebo"),              # Aroro'e'bo > Aroroe ebo, como ime'bo
     (re.compile(r"([b-df-hj-np-tv-z])'e'bo\b", re.I), r"\1e ebo"),          # awug'e'bo > awuge ebo, como im'e'bo
     (re.compile(r"([b-df-hj-np-tv-z])'(ei|ebo)\b", re.I), r"\1e \2"),
@@ -117,6 +117,21 @@ SPLIT = {
     "mano-to": "mano to",                                  # caeté em
 }
 SPLIT_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*[A-Za-z]")
+# Posposição -to escrita separada (FFG, 01/12/2026): pobo-to > pobo to; rogu-to > rogu to (rogu ligado à
+# palavra anterior: nogedu rogu-to > nogedurogu to). Exceções: e-to "sua ida" (e- prefixo pessoal),
+# a-wajiku-to (a conferir). -to seguido de -re fica ligado (du-to-re > dutore, FFG 01/12/2026); seguido de -wu
+# separa-se como towu (baru-to-wu > baru towu: "re é diferente de wu", FFG 01/12/2026). Du-to-wo: a conferir.
+TOWU_RE = re.compile(r"\b([A-Za-z][A-Za-z'\-]*[A-Za-z])-to-wu\b(?![\-'A-Za-z])")
+# rogu-ce e rogu-ji: rogu ligado à palavra anterior, ce/ji separados (FFG, 01/12/2026: "-rogu ce, -rogu ji, -rogure").
+ROGU_SEP = re.compile(r"\b(rogu)-(ce|ji)\b", re.I)
+TO_RE = re.compile(r"\b([A-Za-z][A-Za-z'\-]*[A-Za-z])-to\b(?![\-'A-Za-z])")
+NO_TO_SPLIT = {"e", "a-wajiku"}
+
+
+def split_to(t: str) -> str:
+    t = ROGU_SEP.sub(r'\1 \2', t)
+    t = TOWU_RE.sub(lambda m: m.group(0) if m.group(1).lower() in NO_TO_SPLIT else m.group(1) + ' to-wu', t)
+    return TO_RE.sub(lambda m: m.group(0) if m.group(1).lower() in NO_TO_SPLIT else m.group(1) + ' to', t)
 
 
 def apply_split(t: str) -> str:
@@ -125,17 +140,21 @@ def apply_split(t: str) -> str:
         if r is None:
             return w
         return r[0].upper() + r[1:] if w[0].isupper() else r
-    return SPLIT_RE.sub(f, t)
+    return split_to(SPLIT_RE.sub(f, t))
 
 
 # Formas que se escrevem ligadas à palavra anterior (decisão de FFG, 25/11/2026).
 BOUND = {'nure', 'rogu'}
-BOUND_IN = re.compile(r"([A-Za-z])\s+(" + '|'.join(sorted(BOUND)) + r")\b")
+# rogu com sufixo também se liga (FFG, 01/12/2026): nogedu rogu-re > nogedurogure; rogu-to > ...rogu to;
+# rogu-ce > ...rogu ce; rogu-ji > ...rogu ji. rogu-do e rogu-boe ficam ligados (a conferir).
+BOUND_FORM = re.compile(r"^(nure|rogu(re|do|boe)?)$", re.I)
+BOUND_IN = re.compile(r"([A-Za-z])\s+(nure|rogu(?:re|do|boe)?)\b")
 
 
-def norm_text(t: str, at_start: bool = False, proper_seen: set | None = None) -> str:
+def norm_text(t: str, at_start: bool = False, proper_seen: set | None = None, pt_names: set | None = None) -> str:
     """Normaliza uma célula. Palavra com maiúscula inicial é nome próprio (fica sem -wu), menos a primeira
-    palavra quando a célula abre frase, citação ou período (at_start)."""
+    palavra quando a célula abre frase, citação ou período (at_start), que segue a regra do -wu mesmo que a
+    forma apareça com maiúscula em português (FFG, 01/12/2026: "prefiro com -wu"; pt_names não é usado)."""
     t = apply_split(contract(t))
     first = [True]
 
@@ -150,7 +169,8 @@ def norm_text(t: str, at_start: bool = False, proper_seen: set | None = None) ->
 
 
 def is_bound(cell_norm: str) -> bool:
-    return cell_norm.strip('.,;:!?"…').lower() in BOUND
+    first = cell_norm.strip('.,;:!?"…— ').split(' ')[0].strip('.,;:!?"…')
+    return bool(BOUND_FORM.match(first))
 
 
 def join_cells(cs) -> str:
@@ -175,7 +195,17 @@ def parse(path: Path):
         ordem += 1
         ed.append(dict(lenda=L['lenda'], ordem=ordem, tipo=tipo, rotulo=rotulo, pagina=page, texto=txt))
 
-    for n_line, raw in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
+    lines = path.read_text(encoding='utf-8').splitlines()
+    # Formas com maiúscula nas traduções, introdução, narrativa e variantes (nomes próprios citados em português).
+    pt_names = set()
+    for raw in lines:
+        ln = raw.strip()
+        if ln.startswith('@t '):
+            ln = ln[3:]
+        elif ln.startswith('@') or '|' in ln:
+            continue
+        pt_names.update(w for w in WORD.findall(ln) if w[0].isupper() and not w.isupper())
+    for n_line, raw in enumerate(lines, 1):
         line = raw.strip()
         if not line:
             continue
@@ -224,7 +254,7 @@ def parse(path: Path):
             prev = cells[-1]['bororo'] if cells and cells[-1]['sentenca'] == sent and cell_i > 1 else ''
             at_start = cell_i == 1 or bool(re.search(r'[.!?"—]\s*$', prev)) or bool(re.match(r'["“—]', bo))
             cells.append(dict(sentenca=sent, celula=cell_i, pagina=page, bororo=bo,
-                              bororo_norm=norm_text(bo, at_start, PROPER_SEEN), glosa=gl, nota=nota))
+                              bororo_norm=norm_text(bo, at_start, PROPER_SEEN, pt_names), glosa=gl, nota=nota))
         else:
             raise SystemExit(f'{path.name}:{n_line}: linha fora de bloco: {line[:60]}')
     return L, ed, cells, trans, notes
@@ -300,7 +330,7 @@ def build(write=True):
         if c['ligada'] and toks and ws:
             toks[-1] = (toks[-1][0] + ' ' + ws[0], toks[-1][1]); ws = ws[1:]
         for w in ws:
-            if toks and w.lower() in BOUND and toks[-1][1] == c['unit_id'] and len(ws) > 1:
+            if toks and BOUND_FORM.match(w.replace('-', '')) and toks[-1][1] == c['unit_id'] and len(ws) > 1:
                 toks[-1] = (toks[-1][0] + ' ' + w, toks[-1][1])
             else:
                 toks.append((w, c['unit_id']))
