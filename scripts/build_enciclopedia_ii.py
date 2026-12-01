@@ -29,8 +29,11 @@ Uso: python scripts/build_enciclopedia_ii.py [--check]
   --check  só confere a transcrição e mostra o resumo, sem gravar.
 """
 from __future__ import annotations
-import csv, glob, re, sys
+import collections, csv, glob, re, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ortografia_pt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 COL = ROOT / 'CorBo_vNext/texts/enciclopedia-bororo-ii'
@@ -66,11 +69,55 @@ PT_FIRST = {'cana', 'capim', 'chefe', 'formiga', 'formigas', 'oeste', 'semi', 't
             'araras', 'cachorros', 'arara', 'sem', 'bem', 'mal', 'guarda', 'beija', 'bem-te'}
 
 
+# Compostos do português sem acento (gaita-colar, marmelada-de-cachorro, porta-voz): cada parte aparece ao menos
+# duas vezes como palavra nas traduções e na prosa da Enciclopédia e nenhuma é forma bororo do CoNLL-U; de/da/do/dos/das
+# só no meio. Mais alguns compostos com partes raras. Antes esses hífens saíam como os do bororo (GAITACOLAR).
+PT_COMPOUNDS = {'tucum-da-mata', 'cupins-dos-campos', 'macacos-brancos', 'recem-fabricados', 'pacu-caranha',
+                'alimento-canto', 'pombas-mulheres'}
+PT_LINK = {'de', 'da', 'do', 'dos', 'das'}
+_PT_VOCAB: dict = {}
+
+
+def pt_vocab():
+    if not _PT_VOCAB:
+        pt, bor = {}, set()
+        conllu = ROOT / 'CorBo/Corpus_Files/CorBo.conllu'
+        if conllu.exists():
+            for line in conllu.open(encoding='utf-8'):
+                p = line.split('\t')
+                if len(p) == 10 and p[0].isdigit():
+                    bor.add(p[1].lower())
+        for f in sorted(SRC.glob('lenda*.txt')):
+            for ln in f.read_text(encoding='utf-8').splitlines():
+                if ln.startswith('@t ') or (not ln.startswith('@') and '|' not in ln):
+                    for w in re.findall(r'[a-zà-ÿ]+', ln.lower()):
+                        pt[w] = pt.get(w, 0) + 1
+        _PT_VOCAB.update(pt=pt, bor=bor)
+    return _PT_VOCAB
+
+
+def is_pt_compound(tok: str) -> bool:
+    if not (tok.islower() or tok.isupper()):
+        return False
+    segs = tok.lower().split('-')
+    if '-'.join(segs) in PT_COMPOUNDS:
+        return True
+    v = pt_vocab()
+    for i, x in enumerate(segs):
+        if x in PT_LINK and 0 < i < len(segs) - 1:
+            continue
+        if len(x) < 3 or x in v['bor'] or v['pt'].get(x, 0) < 2:
+            return False
+    return True
+
+
 def is_portuguese_hyphen(tok: str) -> bool:
     segs = tok.lower().split('-')
     if re.search(r'[À-ÿ]', tok):
         return True
     if segs[0] in PT_FIRST:
+        return True
+    if is_pt_compound(tok):
         return True
     return len(segs[0]) >= 3 and any(x in PT_CLITICS for x in segs[1:])
 
@@ -166,6 +213,18 @@ def norm_text(t: str, at_start: bool = False, proper_seen: set | None = None, pt
             proper_seen.add(w)
         return norm_word(w, proper)
     return BOUND_IN.sub(r'\1\2', WORD.sub(f, t))
+
+
+# ka-re negativo (ka 'não' + re indicativo) é sufixo e se liga à palavra anterior (FFG, 01/12/2026:
+# etaregodu ka-re > etaregodukare; Boe ka-re > Boekare). Só quando a glosa traz "não": kare 'peixes'
+# (plural de karo) e ka-re 'sua moqueação' (lenda 30) ficam separados.
+NEG_KARE = re.compile(r"^ka-?re$", re.I)
+NEG_KARE_IN = re.compile(r"([A-Za-z])\s+(kare)\b")
+
+
+def is_neg_kare(c) -> bool:
+    w = re.sub(r'\(\d+\)', '', c['bororo']).strip(' "(.,;:!?—…').split()
+    return bool(w) and bool(NEG_KARE.match(w[0].strip('.,;:!?"…'))) and 'não' in c['glosa'].lower()
 
 
 def is_bound(cell_norm: str) -> bool:
@@ -288,7 +347,9 @@ def build(write=True):
         for i, c in enumerate(cells):
             prev = cells[i - 1] if i else None
             c['ligada'] = ''
-            if is_bound(c['bororo_norm']):
+            if 'não' in c['glosa'].lower() and re.search(r"\ska-?re\b", c['bororo'], re.I):
+                c['bororo_norm'] = NEG_KARE_IN.sub(r'\1\2', c['bororo_norm'])
+            if is_bound(c['bororo_norm']) or is_neg_kare(c):
                 if prev and prev['sentenca'] == c['sentenca'] and prev['bororo_norm'][-1:].isalpha():
                     c['ligada'] = '1'
                 else:
@@ -350,10 +411,27 @@ def build(write=True):
     if not write:
         return problems
 
-    PT_FIELDS = {'titulo', 'texto_bororo_titulo', 'titulo_traducao', 'portuguese', 'texto', 'rotulo', 'glosa'}
+    PT_FIELDS = {'titulo', 'texto_bororo_titulo', 'titulo_traducao', 'portuguese', 'texto', 'rotulo', 'glosa', 'secao'}
+
+    # Português na ortografia atual (FFG, 01/12/2026; scripts/ortografia_pt.py); relatório das mudanças.
+    orto = collections.Counter()
+
+    seen = {}
+
+    def pt(v):
+        if v in seen:
+            return seen[v]
+        raw = v
+        v = strip_bororo_hyphens(v)
+        for m in ortografia_pt.WORD.finditer(v):
+            n = ortografia_pt.word(m.group(0))
+            if n != m.group(0):
+                orto[(m.group(0), n)] += 1
+        seen[raw] = ortografia_pt.texto(v)
+        return seen[raw]
 
     def w(name, rows, cols):
-        rows = [{k: (strip_bororo_hyphens(v) if k in PT_FIELDS and isinstance(v, str) else v) for k, v in r.items()} for r in rows]
+        rows = [{k: (pt(v) if k in PT_FIELDS and isinstance(v, str) else v) for k, v in r.items()} for r in rows]
         with open(COL / name, 'w', newline='', encoding='utf-8') as fh:
             wr = csv.DictWriter(fh, cols, delimiter='\t', extrasaction='ignore', lineterminator='\n')
             wr.writeheader(); wr.writerows(rows)
@@ -368,8 +446,11 @@ def build(write=True):
             sec = None
             for u in (x for x in U if x['lenda'] == ln):
                 if u['secao'] != sec:
-                    sec = u['secao']; fh.write(f'# {strip_bororo_hyphens(sec)}\n\n')
-                fh.write(f"{u['bororo']}\n{strip_bororo_hyphens(u['portuguese'])}\n\n")
+                    sec = u['secao']; fh.write(f'# {ortografia_pt.texto(strip_bororo_hyphens(sec))}\n\n')
+                fh.write(f"{u['bororo']}\n{ortografia_pt.texto(strip_bororo_hyphens(u['portuguese']))}\n\n")
+    OR = [dict(impressa=a, atual=b, ocorrencias=n) for (a, b), n in sorted(orto.items(), key=lambda x: (-x[1], x[0]))]
+    w('enciclopedia_ii_ortografia.tsv', OR, ['impressa', 'atual', 'ocorrencias'])
+    print(f'ortografia: {len(OR)} formas atualizadas, {sum(orto.values())} ocorrências')
     print(f'gravado em {COL.relative_to(ROOT)}')
     return problems
 
