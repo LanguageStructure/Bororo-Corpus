@@ -1,0 +1,34 @@
+# Correção de FFG (28/11/2026) para Mc 15:34, segunda versão: raiz toiogwari; sabactani X (flat de toiogwari).
+# Ajustes de Claude: toiogwari veio com HEAD "_" (obj) e passou a HEAD 0 / root; sabactani com lema sabactani,
+# XPOS x e Foreign=Yes (vieram vazios); FORM de 21 e 23 em minúscula (ioga), como no # text.
+# sent_id = NT-OCH-Mc-15.34
+# text = Meri jogodu kejere , Jesusre toiogwari rakaguragado tagoi oino dutabo : Eloi , Eloi , lamma sabactani Dure oino : ioga , ioga, kodiba are ipijido ?
+1	Meri	meri	NOUN	n	_	2	nmod	_	_
+2	jogodu	jogodu	VERB	v	Number=Sing|Person=3	6	obl	_	_
+3	kejere	keje	ADP	posp	_	2	case	_	_
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	Jesusre	Jesusre	PROPN	propn	_	6	nmod	_	_
+6	toiogwari	toiogwari	NOUN	n	_	0	root	_	_
+7	rakaguragado	rakaguraga	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_
+8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	6	xcomp	_	_
+9	oino	oino	ADV	adv	_	8	advmod	_	_
+10	dutabo	dutabo	SCONJ	sconj	_	6	mark	_	_
+11	:	:	PUNCT	punct	_	6	punct	_	_
+12	Eloi	Eloi	PROPN	propn	_	17	vocative	_	_
+13	,	,	PUNCT	punct	_	12	punct	_	_
+14	Eloi	Eloi	PROPN	propn	_	12	conj	_	_
+15	,	,	PUNCT	punct	_	14	punct	_	_
+16	lamma	lamma	NOUN	n	_	17	advmod	_	_
+17	sabactani	sabactani	X	x	Foreign=Yes	6	flat	_	_
+18	Dure	tu	ADV	adv	_	6	parataxis	_	_
+19	oino	oino	ADV	adv	_	18	advmod	_	_
+20	:	:	PUNCT	punct	_	18	punct	_	_
+21	ioga	oga	PROPN	propn	Person=1	27	vocative	_	_
+22	,	,	PUNCT	punct	_	21	punct	_	_
+23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	parataxis	_	_
+24	,	,	PUNCT	punct	_	23	punct	_	_
+25	kodiba	kodiba	ADV	adv	_	27	advmod	_	_
+26	are	a	PRON	bi	Number=Sing|Person=2	27	nsubj	_	_
+27	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	18	parataxis	_	_
+28	?	?	PUNCT	punct	_	27	punct	_	_
+

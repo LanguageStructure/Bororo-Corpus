@@ -1,0 +1,39 @@
+# Correção de FFG (28/11/2026): Mc 15:32 dividida em duas sentenças (15.32 e 15.32.2).
+# Ajustes de Claude: # text e # text_por de 15.32 só com a primeira frase; as raízes vieram com HEAD "_" e
+# passaram a HEAD 0 / root (15.32: eimejera, que vinha como nsubj; 15.32.2: emago, que vinha como parataxis).
+# sent_id = NT-OCH-Mc-15.32
+# text = Kode Israeldoge eimejera kurirewunure ema, kode udo turawuje i piji ma, paeruduwo, pamearutoruwo.
+# text_por = O Cristo, o Rei de Israel, desça agora da cruz, para que o vejamos e acreditemos.
+1	Kode	kode	ADV	adv	_	3	advmod	_	_
+2	Israeldoge	Israeldoge	PROPN	propn	_	3	nmod	_	_
+3	eimejera	imejera	NOUN	n	Number=Plur|Person=3	0	root	_	_
+4	kurirewunure	kurirewu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	3	nmod	_	_
+5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+6	,	,	PUNCT	punct	_	3	punct	_	_
+7	kode	kode	ADV	adv	_	9	advmod	_	_
+8	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	9	nsubj	_	_
+9	turawuje	rawuje	VERB	v	Person=3|Reflex=Yes	3	parataxis	_	_
+10	i	i	NOUN	n	_	9	obl	_	_
+11	piji	piji	ADP	posp	Number=Sing|Person=3	10	case	_	_
+12	ma	ma	X	x	_	9	dep	_	_
+13	,	,	PUNCT	punct	_	9	punct	_	_
+14	paeruduwo	aerudu	VERB	v	Mood=Sub|Number=Plur|Person=3	9	xcomp	_	_
+15	,	,	PUNCT	punct	_	14	punct	_	_
+16	pamearutoruwo	pammearudu	VERB	v	Mood=Sub|Number=Plur|Person=3	14	conj	_	_
+17	.	.	PUNCT	punct	_	16	punct	_	_
+
+# sent_id = NT-OCH-Mc-15.32.2
+# after = NT-OCH-Mc-15.32
+# text = Nowu padure i keje apowuge emago pegare ji jamedu .
+# text_por = Também os que com ele foram crucificados o injuriavam.
+1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
+2	padure	tu	VERB	vi	Clusivity=In|Mood=Ind|Number=Plur|Person=1	6	parataxis	_	_
+3	i	i	NOUN	n	_	2	obl	_	_
+4	keje	keje	ADP	posp	Number=Sing|Person=3	3	case	_	_
+5	apowuge	apowu	NOUN	n	Number=Plur	2	nmod	_	_
+6	emago	mako	VERB	v	Number=Plur|Person=3	0	root	_	_
+7	pegare	pega	ADV	v	Mood=Ind	6	advmod	_	_
+8	ji	ji	ADP	posp	Number=Sing|Person=3	6	obl	_	_
+9	jamedu	jamedu	ADV	adv	_	6	advmod	_	_
+10	.	.	PUNCT	punct	_	6	punct	_	_
+

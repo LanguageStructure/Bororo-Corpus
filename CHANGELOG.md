@@ -5,6 +5,21 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Camada anotada (CoNLL-U)
+- **Evangelho de Marcos** do *Bakaru Maiwu* (749 sentenças, 15.641 tokens) acrescentado ao `CorBo.conllu`
+  (`scripts/integrate_marcos_ochoa.py`), como **silver** até a revisão fina. Regras já decididas aplicadas
+  (correções seguras, *Boe*/*boe*, causativas, *bito*) e `Morph=` em 2.066 tokens, copiado das análises manuais
+  existentes. UPOS de *mil* (NUM), *kr* (INTJ) e *sabactani* (X, `Foreign=Yes`) decididas por FFG.
+  Camada anotada: 12.769 unidades, 95.162 tokens; gold sem mudança (1.900 sentenças, 0 erros); silver 9.729;
+  a revisar 880; erros de validação: 706, como antes.
+- Mc 15:32 e 16:18 divididas em duas sentenças (15.32 e 15.32.2; 16.18 e 16.18-2); Mc 15:34, 15:35, 15:47, 16:1, 16:12 e o título de 16:19 corrigidos por FFG
+  (dúvidas abertas em `CorBo/validation/marcos_ochoa_pendencias_20261128.tsv`) (`scripts/apply_sentence_corrections.py`, que aplica sentenças inteiras corrigidas
+  guardadas em `CorBo_vNext/annotations/correcoes/`).
+- `apply_causative_subjects.py` grava `Morph=<pessoa>-do` (sufixo, decisão de 25/11), não mais `=do`.
+- `split_gold_silver.py`: numa sentença com `# auto_annotation` e nenhum token com `Auto=`, todos os tokens
+  contam como automáticos na cobertura (`pct_tokens_automatic`); sem isso o Marcos baixava a porcentagem de
+  69,9% para 58,5%. Valor atual: 74,3%.
+
 ### Documentação
 - README: coleção *Enciclopédia Bororo II* na lista de coleções e totais do índice público em 30/11/2026 (20.964 unidades, 553.126 tokens, 21.674 formas). Página Sobre: números de reserva atualizados; `build_statistics_summary.py` passa a mantê-los em dia a cada build.
 
