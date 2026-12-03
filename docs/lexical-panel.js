@@ -163,7 +163,7 @@
     h += '<h4>Consultar</h4><div class="links">' +
       `<a href="word.html?form=${encodeURIComponent(word)}">Todas as ocorrências e concordância →</a>` +
       (ud?.sid ? `<a href="ud.html?sent_id=${encodeURIComponent(ud.sid)}">Árvore sintática de um exemplo →</a>` : '') +
-      `<a href="dicionario.html?lemma=${encodeURIComponent(lemma || word)}">Dicionário →</a></div>`;
+      `<a href="dicionario.html?lemma=${encodeURIComponent(lemma || word)}${lemma && lemma !== word ? '&form=' + encodeURIComponent(word) : ''}">Dicionário →</a></div>`;
     if (!rec) h = '<p class="muted">Sem informação lexical registrada para esta forma.</p>' + h;
     body.innerHTML = h;
     body.scrollTop = 0;

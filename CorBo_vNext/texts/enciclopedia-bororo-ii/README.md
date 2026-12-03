@@ -36,8 +36,9 @@ Não as edite à mão: corrija a transcrição e gere de novo.
 - Formas contraídas que se separam (tabela `SPLIT` no script): *ime'bo*/*im'e'bo* → *ime ebo*; *ipare'bo*/*ipar'e'bo* →
   *ipare ebo*; *mano-to* → *mano to*.
 - *nure* e *rogu* se escrevem ligados à palavra anterior (*Boe nure* → *Boenure*; *nogedu rogu* → *nogedurogu*). No interlinear, a célula ligada tem `ligada=1`; no leitor, as glosas aparecem juntas ("menino + (com) pequenez"). Também *rogu* com sufixo (FFG, 01/12/2026): *nogedu rogu-re* → *nogedurogure*; mas *ce* e *ji* ficam separados: *iwabo rogu-ce* → *iwaborogu ce*, *nogedu rogu-ji* → *nogedurogu ji* (FFG, 01/12/2026: "-rogu ce, -rogu ji, -rogure"). *rogu-do* (lenda 14) e *rogu-boe* (lenda 25) ficam ligados (a conferir).
+- *ka-re* negativo (*ka* 'não' + *re* indicativo) é sufixo e se liga à palavra anterior (FFG, 01/12/2026): *etaregodu ka-re* → *etaregodukare* (lenda 22), *Boe ka-re!* → *Boekare!*, *modu ka-re* → *modukare*. O script só liga quando a glosa traz "não"; *kare* 'peixes' (plural de *karo*) e *ka-re* "sua moqueação" (lenda 30, frase 129, a conferir) ficam separados. Depois de vírgula *ka-re* fica separado e vai para o relatório (lenda 16, frase 9; lenda 36, frase 36). *karega*, *karegao*, *kareganu* (palavras próprias) e *ka-iagu*, *ka-e*, *ka-do*, *ka-rade* não mudam (a conferir).
 - Posposição *-to* escrita separada (FFG, 01/12/2026): *pobo-to* → *pobo to*, *baa-to* → *baa to*; *uwai rogu-to* → *uwairogu to*. Não se separam *e-to* "sua ida" (com o prefixo pessoal *e-*), *a-wajiku-to* (lenda 8, a conferir) nem *-to* seguido de *-re* (*du-to-re* → *dutore*, *paru-to-re* → *parutore*; FFG, 01/12/2026). *-to-wu* separa-se: *baru-to-wu* → *baru towu* (lenda 24; FFG, 01/12/2026: "re é diferente de wu"). *Du-to-wo* (lenda 30, frase 94) fica *Dutowo* (a conferir).
-- Nomes bororo dentro do português sem diacríticos (Meriri Poro). Português na ortografia original (êle, fêz).
+- Nomes bororo dentro do português sem diacríticos (Meriri Poro). Português na ortografia atual (FFG, 01/12/2026; `scripts/ortografia_pt.py`): títulos, traduções, notas, glosas e textos editoriais saem sem o circunflexo diferencial e sem o acento grave de 1943 (*êle* → *ele*, *fêz* → *fez*, *sôbre* → *sobre*, *ESTRÊLAS* → *ESTRELAS*, *sòmente* → *somente*), sem trema (*tranqüilo* → *tranquilo*) e com as mudanças de 1990 (*idéia* → *ideia*, *vôo* → *voo*). Ficam *pôde*, *pôr*, *têm*, *vêm*, a crase e os acentos exigidos hoje (*gêmeos*, *gênio*, *você*). A transcrição guarda a grafia impressa; a lista das 216 formas atualizadas está em `enciclopedia_ii_ortografia.tsv`. Compostos do português (*gaita-colar*, *marmelada-de-cachorro*, *porta-voz*) mantêm o hífen. Os exemplos de erro impresso citados abaixo (sic) estão na grafia original.
 - Erros de impressão mantidos (ex.: "aldeia cm"), salvo o hífen entre nome e sobrenome em *Aroia-Kurireu-ji* (lenda 2, frase 45), transcrito *Aroia Kurireu-ji* para não juntar os nomes.
 - As notas citam as formas bororo como impressas (com hífens, sem diacríticos).
 
@@ -103,12 +104,12 @@ Não as edite à mão: corrija a transcrição e gere de novo.
 - Lenda 18, *Origem da gaita-colar, lembrança das almas* (pp. 427–435): completa, 9 frases e 15 notas. Na frase 9
   a célula *tui-edaga, bogai.* está impressa sem glosa. Nota 13 "Jakomea Ekureu" (sic, por Jakomea Okwoda).
 - Lenda 19, *Origem dos cães* (pp. 437–449): completa, 31 frases e 34 notas. A nota 7 (*nowu*) não tem chamada.
-- Lenda 20, *Origem da coroa de fôlhas de acumã* (pp. 451–461): completa, 31 frases e 11 notas.
+- Lenda 20, *Origem da coroa de folhas de acumã* (pp. 451–461): completa, 31 frases e 11 notas.
 - Lenda 21, *Origem de alguns peixes* (pp. 463–471): completa, 22 frases e 14 notas. Tradução 18 "Bokodori
   Eceare" (sic).
-- Lenda 22, *Origem das estrêlas e de certos animais* (pp. 473–492): 60 frases; faltam a p. 493 (tradução das
+- Lenda 22, *Origem das estrelas e de certos animais* (pp. 473–492): 60 frases; faltam a p. 493 (tradução das
   frases 57–60 e notas 32–33). Tradução 43 "lígua" e 56 "tamaduá" (sic).
-- Lenda 23, *Origem do nome das estrêlas* (pp. 495–511): 43 frases e 25 notas. A nota 23
+- Lenda 23, *Origem do nome das estrelas* (pp. 495–511): 43 frases e 25 notas. A nota 23
   (*Jekurireu, Vênus*) não tem chamada. No início da frase 30, *Tuwagou* recebe
   *-wu* (*Tuwagowu*), como as outras palavras que abrem frase (FFG, 01/12/2026).
 - Lenda 24, *Origem dos morros* (pp. 513–517): 8 frases e 4 notas. A nota 3 (*jamedu*) não tem
