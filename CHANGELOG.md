@@ -5,6 +5,13 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Textos escritos
+- Nova coleção **Textos escritos** (`CorBo_vNext/texts/textos-escritos/`): textos escritos em Bororo por falantes,
+  com crédito ao autor (CC BY 4.0). Primeiro texto: *Bai managajeu, Aroe Ewai (Baito)*, de **Fernando Kudoro**
+  ("Produção de texto na Língua Materna"), com ortografia revisada por FFG: 11 parágrafos, 21 frases
+  (`scripts/import_textos_escritos.py`; documento original em `source/`). Leitor `docs/textos-escritos.html`;
+  entra na busca e nas estatísticas. Tradução para o português a fornecer.
+
 ### Camada anotada (CoNLL-U)
 - **Evangelho de Marcos** do *Bakaru Maiwu* (749 sentenças, 15.641 tokens) acrescentado ao `CorBo.conllu`
   (`scripts/integrate_marcos_ochoa.py`), como **silver** até a revisão fina. Regras já decididas aplicadas
