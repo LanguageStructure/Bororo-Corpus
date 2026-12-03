@@ -6,7 +6,7 @@ da importação; o texto não é normalizado de novo pelo script.
 
 | doc_id | Autor | Título | Fonte |
 |---|---|---|---|
-| KUD001 | Fernando Kudoro | *Bai managajeu, Aroe Ewai (Baito)* — "Produção de texto na Língua Materna" | `source/Bai-Sprachmanagement-Anleitung.pages` (texto em `source/kudoro_bai_managajewu.txt`) |
+| KUD001 | Fernando Kudoro | *Bai managajewu, Aroe Ewai (Baito)* — "Produção de texto na Língua Materna" | `source/Bai-Sprachmanagement-Anleitung.pages` (texto em `source/kudoro_bai_managajewu.txt`) |
 
 ## Arquivos
 
