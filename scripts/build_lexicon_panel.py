@@ -35,6 +35,27 @@ def shard(form):
     return c if "a" <= c <= "z" else "_"
 
 
+def dkey(s):
+    """Chave do dicionário: sem acentos e sem número de homônimo (eró > ero; ako1 > ako; aia 2 > aia)."""
+    s = unicodedata.normalize("NFD", str(s or "")).casefold()
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    return re.sub(r"\s*\d+$", "", s).strip()
+
+
+def dkeys(entry):
+    """Chaves de uma entrada: a forma principal e as variantes entre parênteses
+    (karo (pl. kare) > karo, kare; care (icare) > care, icare; aredu (pl. are, areme) > aredu, are, areme)."""
+    e = str(entry or "")
+    main = dkey(e.split("(")[0])
+    keys = {main}
+    if " " in main:          # boe kado (ji): o parêntese indica regência, não variante
+        return keys - {""}
+    for inside in re.findall(r"\(([^)]*)\)", e):
+        inside = re.sub(r"\b(pl\.|plural|vrt\.|de|ou|simplesmente)\b", ",", inside).replace("?", "")
+        keys |= {k for k in (dkey(x) for x in re.split(r",|\s+e\s+", inside)) if len(k) > 1 and k.isalpha()}
+    return keys - {""}
+
+
 def top(counter, n=4):
     return [[k, v] for k, v in counter.most_common(n) if k and k != "_"]
 
@@ -90,9 +111,8 @@ def main():
     by_key = collections.defaultdict(list)
     for d in dic:
         item = {k: d.get(k, "") for k in ("entry", "ipa", "pos", "definition", "example_sent", "comment") if d.get(k)}
-        for k in {norm(d.get("entry")), norm(d.get("lemma_key"))} - {""}:
-            if len(by_key[k]) < 4:
-                by_key[k].append(item)
+        for k in dkeys(d.get("entry")) | dkeys(d.get("lemma_key")):
+            by_key[k].append(item)
 
     forms = set(lex) | set(conll)
     shards = collections.defaultdict(dict)
@@ -107,9 +127,13 @@ def main():
             if e["ex"]:
                 rec["ex"] = e["ex"]
         c = conll.get(f)
-        lemmas = []
+        lemmas, minor = [], []
         if c and c["n"]:
-            lemmas = [k for k, _ in c["lemma"].most_common(3) if k != "_"]
+            # O lema mais frequente e só os outros com peso real na forma: um lema anotado uma vez por engano (boe com lema ako) não traz
+            # entradas de outra palavra para o painel.
+            ranked = [(k, v) for k, v in c["lemma"].most_common(3) if k != "_"]
+            lemmas = [k for k, v in ranked if v == ranked[0][1] or v >= max(2, 0.1 * c["n"])]
+            minor = [k for k, _ in ranked if k not in lemmas]   # só usados se nada mais tiver entrada
             rec["ud"] = {"n": c["n"], "lemma": top(c["lemma"], 3), "upos": top(c["upos"], 3),
                          "feats": top(c["feats"], 3), "morph": top(c["morph"], 3),
                          "deprel": top(c["deprel"], 3), "gloss": top(c["gloss"], 3), "sid": c["sid"]}
@@ -124,13 +148,19 @@ def main():
                     rec["tok"]["support"] = a.get("support")
             if t.get("lang_suspect"):
                 rec["tok"]["pt"] = t.get("lang_evidence", "")
+        # Primeiro as entradas da própria forma (pao > "nosso Pai"), depois as dos lemas (o > "pai"...).
         entries = []
-        for k in [f] + [norm(x) for x in lemmas]:
+        for k in dict.fromkeys([dkey(f)] + [dkey(x) for x in lemmas]):
             for item in by_key.get(k, []):
                 if item not in entries:
                     entries.append(item)
+        if not entries:
+            for k in dict.fromkeys(dkey(x) for x in minor):
+                for item in by_key.get(k, []):
+                    if item not in entries:
+                        entries.append(item)
         if entries:
-            rec["dict"] = entries[:4]
+            rec["dict"] = entries[:6]
         if rec:
             shards[shard(f)][f] = rec
 

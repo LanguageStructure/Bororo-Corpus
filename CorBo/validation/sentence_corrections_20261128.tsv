@@ -1,0 +1,123 @@
+sent_id	token	form	antes	depois	arquivo
+NT-OCH-Mc-15.34		# text	Meri jogodu kejere, Jesusre toiogwari rakaguragado tagoi oino dutabo: - Eloi, Eloi, lamma sabactani Dure oino: - Ioga, Ioga, kodiba are ipijido?	Meri jogodu kejere , Jesusre toiogwari rakaguragado tagoi oino dutabo : Eloi , Eloi , lamma sabactani Dure oino : ioga , ioga, kodiba are ipijido ?	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	1	Meri	"1	Meri	meri	NOUN	n	_	2	nsubj	_	_"	"1	Meri	meri	NOUN	n	_	2	nmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	2	jogodu	"2	jogodu	jogodu	VERB	v	Number=Sing|Person=3	0	root	_	_"	"2	jogodu	jogodu	VERB	v	Number=Sing|Person=3	6	obl	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	5	Jesusre	"5	Jesusre	Jesusre	PROPN	propn	_	6	nmod	_	_"	"5	Jesusre	Jesusre	PROPN	propn	_	6	nsubj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	6	toiogwari	"6	toiogwari	toiogwari	NOUN	n	_	7	obj	_	_"	"6	toiogwari	toiogwari	NOUN	n	_	0	root	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	7	rakaguragado	"7	rakaguragado	rakaguraga	VERB	v	Number=Sing|Person=3|Voice=Cau	2	parataxis	_	_"	"7	rakaguragado	rakaguraga	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	8	tagoi	"8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	7	ccomp	_	_"	"8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	6	xcomp	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	12	Eloi	"12	-	-	PUNCT	punct	_	7	punct	_	_"	"12	Eloi	Eloi	PROPN	propn	_	17	vocative	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	13	,	"13	Eloi	Eloi	PROPN	propn	_	7	appos	_	_"	"13	,	,	PUNCT	punct	_	12	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	14	Eloi	"14	,	,	PUNCT	punct	_	13	punct	_	_"	"14	Eloi	Eloi	PROPN	propn	_	12	conj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	15	,	"15	Eloi	Eloi	PROPN	propn	_	7	appos	_	_"	"15	,	,	PUNCT	punct	_	14	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	16	lamma	"16	,	,	PUNCT	punct	_	15	punct	_	_"	"16	lamma	lamma	ADV	n	_	17	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	17	sabactani	"17	lamma	lamma	NOUN	n	_	15	obl	_	_"	"17	sabactani	sabactani	VERB	v	_	8	ccomp	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	18	Dure	"18	sabactani	sabactani	X	x	Foreign=Yes	17	flat	_	_"	"18	Dure	tu	ADV	adv	_	8	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	19	oino	"19	Dure	tu	ADV	adv	_	7	advmod	_	_"	"19	oino	oino	ADV	adv	_	18	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	20	:	"20	oino	oino	ADV	adv	_	19	advmod	_	_"	"20	:	:	PUNCT	punct	_	18	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	21	ioga	"21	:	:	PUNCT	punct	_	7	punct	_	_"	"21	ioga	oga	PROPN	propn	Person=1	27	vocative	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	22	,	"22	-	-	PUNCT	punct	_	7	punct	_	_"	"22	,	,	PUNCT	punct	_	21	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	23	ioga	"23	Ioga	oga	PROPN	propn	Person=1	7	parataxis	_	_"	"23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	conj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	25	kodiba	"25	Ioga	oga	NOUN	n	Number=Sing|Person=1	7	parataxis	_	_"	"25	kodiba	kodiba	ADV	adv	_	27	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	26	are	"26	,	,	PUNCT	punct	_	25	punct	_	_"	"26	are	a	PRON	bi	Number=Sing|Person=2	27	nsubj	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	27	ipijido	"27	kodiba	kodiba	ADV	adv	_	29	advmod	_	_"	"27	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	18	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	28	?	"28	are	a	PRON	bi	Number=Sing|Person=2	29	nsubj	_	_"	"28	?	?	PUNCT	punct	_	27	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	30	?	"30	?	?	PUNCT	punct	_	29	punct	_	_"	(retirado)	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	29	ipijido	"29	ipijido	ipiji	VERB	v	Number=Sing|Person=3|Voice=Cau	7	parataxis	_	_"	(retirado)	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.47	1	Maria	"1	Maria	Maria	PROPN	propn	_	0	root	_	_"	"1	Maria	Maria	PROPN	propn	_	9	nsubj	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	4	mare	"4	mare	mare	CCONJ	cconj	_	9	cc	_	_"	"4	mare	mare	CCONJ	cconj	_	6	cc	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	6	uce	"6	uce	ce	NOUN	n	Number=Sing|Person=3	9	nsubj	_	_"	"6	uce	ce	NOUN	n	Number=Sing|Person=3	1	conj	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	7	Maria	"7	Maria	Maria	PROPN	propn	_	6	flat	_	_"	"7	Maria	Maria	PROPN	propn	_	6	appos	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	9	enoebatodure	"9	enoebatodure	enoeba	VERB	v	Mood=Ind	1	parataxis	_	_"	"9	enoebatodure	enoeba	VERB	v	Mood=Ind	0	root	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	12	tuguwo	"12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	parataxis	_	_"	"12	tuguwo	tuguwo	VERB	v	Mood=Sub|Number=Sing|Person=3	9	xcomp	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-15.47	14	.	"14	.	.	PUNCT	punct	_	9	punct	_	_"	"14	.	.	PUNCT	punct	_	12	punct	_	_"	NT-OCH-Mc-15.47_20261128.conllu
+NT-OCH-Mc-16.1		# text	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salom ere akirodo ia roreboeji tuwo reko Jesus joki.	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salome ere akirodo ia roreboeji tuwo reko Jesus joki.	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	1	Sabadore	"1	Sabadore	sabadore	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_"	"1	Sabadore	sabadore	VERB	v	Mood=Ind|Number=Sing|Person=1	3	nmod	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	2	jiwu	"2	jiwu	ji	ADP	posp	Nomzr=Rel	1	case	_	_"	"2	jiwu	ji	ADP	posp	Nomzr=Rel	1	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	4	akedure	"4	akedure	akedu	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	_"	"4	akedure	akedu	VERB	v	Mood=Ind|Number=Sing|Person=3	18	advcl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	5	dukeje	"5	dukeje	dukeje	ADV	adv	_	4	advmod	_	_"	"5	dukeje	dukeje	SCONJ	sconj	_	4	mark	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	7	Maria	"7	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	"7	Maria	Maria	PROPN	propn	_	18	nsubj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	10	mare	"10	mare	mare	CCONJ	cconj	_	13	cc	_	_"	"10	mare	mare	CCONJ	cconj	_	12	cc	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	12	uce	"12	uce	ce	NOUN	n	Number=Sing|Person=3	13	nmod	_	_"	"12	uce	ce	NOUN	n	Number=Sing|Person=3	7	conj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	13	Maria	"13	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	"13	Maria	Maria	PROPN	propn	_	12	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	16	Salome	"16	Salom	Salom	PROPN	propn	_	18	nsubj	_	_"	"16	Salome	Salome	PROPN	propn	_	7	conj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	18	akirodo	"18	akirodo	akiro	VERB	vt	Number=Sing|Person=2|Voice=Cau	22	parataxis	_	_"	"18	akirodo	akiro	VERB	vt	Number=Sing|Person=2|Voice=Cau	0	root	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	19	ia	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	22	obj	_	_"	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	20	det	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	20	roreboeji	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	19	case	_	_"	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	18	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	22	reko	"22	reko	reko	VERB	vt	Number=Sing|Person=1	1	parataxis	_	_"	"22	reko	reko	VERB	vt	Number=Sing|Person=1	18	xcomp	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	23	Jesus	"23	Jesus	Jesus	PROPN	propn	_	22	ccomp	_	_"	"23	Jesus	Jesus	PROPN	propn	_	22	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1		# text	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salome ere akirodo ia roreboeji tuwo reko Jesus joki.	Sabadore jiwu meri akedure dukeje, Maria Madalena, mare Tiago uce Maria, mare Salome ere akirodo ia roreboe ji tuwo reko Jesus joki.	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	7	Maria	"7	Maria	Maria	PROPN	propn	_	18	nsubj	_	_"	"7	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	10	mare	"10	mare	mare	CCONJ	cconj	_	12	cc	_	_"	"10	mare	mare	CCONJ	cconj	_	13	cc	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	12	uce	"12	uce	ce	NOUN	n	Number=Sing|Person=3	7	conj	_	_"	"12	uce	ce	NOUN	n	Number=Sing|Person=3	13	nmod	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	13	Maria	"13	Maria	Maria	PROPN	propn	_	12	parataxis	_	_"	"13	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	16	Salome	"16	Salome	Salome	PROPN	propn	_	7	conj	_	_"	"16	Salome	Salome	PROPN	propn	_	18	nsubj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	19	ia	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	20	det	_	_"	"19	ia	ia	DET	det	Definite=Ind|PronType=Art	22	obj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	20	roreboe	"20	roreboeji	roreboeji	ADP	posp	Number=Sing|Person=3	18	obl	_	_"	"20	roreboe	roreboe	NOUN	n	_	19	obl	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	21	ji	"21	tuwo	tu	PRON	bi	Mood=Sub|Person=3	22	nsubj	_	_"	"21	ji	ji	ADP	posp	Number=Sing|Person=3	20	case	_	Morph=0-ji"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	22	tuwo	"22	reko	reko	VERB	vt	Number=Sing|Person=1	18	xcomp	_	_"	"22	tuwo	tu	PRON	bi	Mood=Sub|Person=3	23	nsubj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	23	reko	"23	Jesus	Jesus	PROPN	propn	_	22	obl	_	_"	"23	reko	reko	VERB	vt	Number=Sing|Person=1	18	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	24	Jesus	"24	joki	joki	ADP	posp	Number=Sing|Person=3	23	case	_	_"	"24	Jesus	Jesus	PROPN	propn	_	23	ccomp	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	25	joki	"25	.	.	PUNCT	punct	_	22	punct	_	_"	"25	joki	joki	ADP	posp	Number=Sing|Person=3	24	case	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	26	.	(novo)	"26	.	.	PUNCT	punct	_	23	punct	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	7	Maria	"7	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	"7	Maria	Maria	PROPN	propn	_	18	nsubj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	10	mare	"10	mare	mare	CCONJ	cconj	_	13	cc	_	_"	"10	mare	mare	CCONJ	cconj	_	12	cc	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	12	uce	"12	uce	ce	NOUN	n	Number=Sing|Person=3	13	nmod	_	_"	"12	uce	ce	NOUN	n	Number=Sing|Person=3	7	nmod	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	13	Maria	"13	Maria	Maria	PROPN	propn	_	1	parataxis	_	_"	"13	Maria	Maria	PROPN	propn	_	12	parataxis	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.1	16	Salome	"16	Salome	Salome	PROPN	propn	_	18	nsubj	_	_"	"16	Salome	Salome	PROPN	propn	_	7	conj	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-15.32		# text	Kode Israeldoge eimejera kurirewunure ema, kode udo turawuje i piji ma, paeruduwo, pamearutoruwo. Nowu padure i keje apowuge emago pegare ji jamedu.	Kode Israeldoge eimejera kurirewunure ema, kode udo turawuje i piji ma, paeruduwo, pamearutoruwo.	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32		# text_por		O Cristo, o Rei de Israel, desça agora da cruz, para que o vejamos e acreditemos.	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	1	Kode	"1	Kode	kode	ADV	adv	_	4	advmod	_	_"	"1	Kode	kode	ADV	adv	_	3	advmod	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	2	Israeldoge	"2	Israeldoge	Israeldoge	PROPN	propn	_	3	nsubj	_	_"	"2	Israeldoge	Israeldoge	PROPN	propn	_	3	nmod	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	3	eimejera	"3	eimejera	imejera	NOUN	n	Number=Plur|Person=3	4	nsubj	_	_"	"3	eimejera	imejera	NOUN	n	Number=Plur|Person=3	0	root	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	4	kurirewunure	"4	kurirewunure	kurirewu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	_"	"4	kurirewunure	kurirewu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	3	nmod	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	5	ema	"5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Morph=ema"	"5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Morph=ema"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	6	,	"6	,	,	PUNCT	punct	_	4	punct	_	_"	"6	,	,	PUNCT	punct	_	3	punct	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	9	turawuje	"9	turawuje	rawuje	VERB	v	Person=3|Reflex=Yes	4	parataxis	_	_"	"9	turawuje	rawuje	VERB	v	Person=3|Reflex=Yes	3	parataxis	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	10	i	"10	i	i	NOUN	n	_	9	ccomp	_	_"	"10	i	i	NOUN	n	_	9	obl	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	11	piji	"11	piji	piji	ADP	posp	Number=Sing|Person=3	10	obl	_	Morph=0-piji"	"11	piji	piji	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-piji"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	14	paeruduwo	"14	paeruduwo	aerudu	VERB	v	Mood=Sub|Number=Plur|Person=3	9	parataxis	_	_"	"14	paeruduwo	aerudu	VERB	v	Mood=Sub|Number=Plur|Person=3	9	xcomp	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	16	pamearutoruwo	"16	pamearutoruwo	pammearudu	VERB	v	Mood=Sub|Number=Plur|Person=3	14	xcomp	_	_"	"16	pamearutoruwo	pammearudu	VERB	v	Mood=Sub|Number=Plur|Person=3	14	conj	_	_"	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	19	padure	"19	padure	tu	VERB	vi	Clusivity=In|Mood=Ind|Number=Plur|Person=1	16	parataxis	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	25	ji	"25	ji	ji	ADP	posp	Number=Sing|Person=3	24	case	_	Morph=0-ji"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	27	.	"27	.	.	PUNCT	punct	_	23	punct	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	18	Nowu	"18	Nowu	nowu	DET	dem	Deixis=Med	19	det	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	22	apowuge	"22	apowuge	apowu	NOUN	n	Number=Plur	23	nsubj	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	23	emago	"23	emago	mako	VERB	v	Number=Plur|Person=3	19	parataxis	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	20	i	"20	i	i	NOUN	n	_	19	ccomp	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	26	jamedu	"26	jamedu	jamedu	ADV	adv	_	23	advmod	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	21	keje	"21	keje	keje	ADP	posp	Number=Sing|Person=3	20	case	_	Morph=0-keje"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32	24	pegare	"24	pegare	pega	NOUN	v	Mood=Ind	23	nsubj	_	_"	(retirado)	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.32.2		(nova sentença)		depois de NT-OCH-Mc-15.32; 10 tokens	NT-OCH-Mc-15.32_20261128.conllu
+NT-OCH-Mc-15.35		# text	Icare ia jeture nonowuge, tumearudui nowu inodu jitu keje, egore Makonure Elias bogai.	Icare ia jeture nonowuge, tumearudui nowu inodu jitu keje, egore makonure Elias bogai.	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35		# text_por		E alguns dos que ali estavam, ouvindo isto, diziam: Eis que chama por Elias.	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	3	jeture	"3	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_"	"3	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	6	tumearudui	"6	tumearudui	jorudu	VERB	v	VerbForm=Ger	3	parataxis	_	_"	"6	tumearudui	jorudu	VERB	v	VerbForm=Ger	0	root	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	10	keje	"10	keje	keje	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-keje"	"10	keje	keje	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-keje"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	13	makonure	"13	Makonure	Makonure	PROPN	propn	_	12	ccomp	_	_"	"13	makonure	Makonure	PROPN	propn	_	12	ccomp	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	14	Elias	"14	Elias	Elias	PROPN	propn	_	13	flat	_	_"	"14	Elias	Elias	PROPN	propn	_	13	obl	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.35	15	bogai	"15	bogai	bogai	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-bogai"	"15	bogai	bogai	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-bogai"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-15.34	5	Jesusre	"5	Jesusre	Jesusre	PROPN	propn	_	6	nsubj	_	_"	"5	Jesusre	Jesusre	PROPN	propn	_	6	nmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	10	dutabo	"10	dutabo	dutabo	SCONJ	sconj	_	8	mark	_	_"	"10	dutabo	dutabo	SCONJ	sconj	_	6	mark	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	11	:	"11	:	:	PUNCT	punct	_	8	punct	_	_"	"11	:	:	PUNCT	punct	_	6	punct	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	16	lamma	"16	lamma	lamma	ADV	n	_	17	advmod	_	_"	"16	lamma	lamma	NOUN	n	_	17	advmod	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	17	sabactani	"17	sabactani	sabactani	VERB	v	_	8	ccomp	_	_"	"17	sabactani	sabactani	X	x	Foreign=Yes	6	flat	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	18	Dure	"18	Dure	tu	ADV	adv	_	8	parataxis	_	_"	"18	Dure	tu	ADV	adv	_	6	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-15.34	23	ioga	"23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	conj	_	_"	"23	ioga	oga	NOUN	n	Number=Sing|Person=1	21	parataxis	_	_"	NT-OCH-Mc-15.34_20261128.conllu
+NT-OCH-Mc-16.19-tit		# text	Jesus rutui baru todu.	Jesus rutui baru todu .	NT-OCH-Mc-16.19-tit_20261128.conllu
+NT-OCH-Mc-16.19-tit		# text_por		Jesus sobe aos céus	NT-OCH-Mc-16.19-tit_20261128.conllu
+NT-OCH-Mc-16.19-tit	3	baru	"3	baru	baru	NOUN	n	_	4	nmod	_	_"	"3	baru	baru	NOUN	n	_	2	obl	_	_"	NT-OCH-Mc-16.19-tit_20261128.conllu
+NT-OCH-Mc-16.19-tit	4	todu	"4	todu	todu	NOUN	n	_	2	obl	_	_"	"4	todu	todu	ADP	posp	Number=Sing|Person=3	3	case	_	_"	NT-OCH-Mc-16.19-tit_20261128.conllu
+NT-OCH-Mc-16.19-tit	5	.	"5	.	.	PUNCT	punct	_	4	punct	_	_"	"5	.	.	PUNCT	punct	_	2	punct	_	_"	NT-OCH-Mc-16.19-tit_20261128.conllu
+NT-OCH-Mc-16.19-tit	2	rutui	"2	rutui	rutui	VERB	vi	Number=Sing|Person=2	0	root	_	_"	"2	rutui	rutui	VERB	vi	Number=Sing|Person=3|VerbForm=Ger	0	root	_	_"	NT-OCH-Mc-16.19-tit_20261128.conllu
+NT-OCH-Mc-16.12		# text	Ia kodiboe keje pugeje, ure towadudo pugeje ia turewo tabo nowuia ei pobedu etai etui boepato dukeje.	Ia kodiboe keje pugeje, ure towadudo pugeje ia turewo tabo nowuia ei pobedu etai etui boepa to dukeje.	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	2	kodiboe	"2	kodiboe	kodiboe	NOUN	n	_	0	root	_	_"	"2	kodiboe	kodiboe	NOUN	n	_	7	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	7	towadudo	"7	towadudo	towadu	VERB	v	Number=Sing|Person=2|Voice=Cau	2	parataxis	_	_"	"7	towadudo	towadu	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	10	turewo	"10	turewo	ture	VERB	v	Mood=Sub|Number=Sing|Person=21	7	parataxis	_	_"	"10	turewo	ture	VERB	v	Mood=Sub|Number=Sing|Person=21	7	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	12	nowuia	"12	nowuia	nowu	NOUN	n	_	14	nmod	_	_"	"12	nowuia	nowu	NOUN	n	_	7	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	14	pobedu	"14	pobedu	pobedu	NOUN	n	_	17	nmod	_	_"	"14	pobedu	pobedu	NOUN	n	_	12	conj	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	16	etui	"16	etui	etui	NOUN	n	Number=Plur|Person=3	17	nmod	_	_"	"16	etui	etui	NOUN	n	Number=Plur|Person=3	7	xcomp	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	17	boepa	"17	boepato	boepato	NOUN	n	_	10	parataxis	_	_"	"17	boepa	boepa	NOUN	n	_	16	obl	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	18	to	"18	dukeje	dukeje	ADV	adv	_	17	advmod	_	_"	"18	to	to	NOUN	n	_	17	case	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	19	dukeje	"19	.	.	PUNCT	punct	_	17	punct	_	_"	"19	dukeje	dukeje	ADV	adv	_	16	advmod	_	_"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.12	20	.	(novo)	"20	.	.	PUNCT	punct	_	16	punct	_	_"	NT-OCH-Mc-16.12_20261128.conllu

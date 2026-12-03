@@ -1,0 +1,23 @@
+# Correção de FFG (28/11/2026) para Mc 15:35.
+# Ajuste de Claude: tumearudui veio com HEAD "_" (parataxis) e é o único token sem núcleo; passou a HEAD 0 / root.
+# Decisão de FFG (28/11/2026): makonure = VERB, lema mako.
+# sent_id = NT-OCH-Mc-15.35
+# text = Icare ia jeture nonowuge, tumearudui nowu inodu jitu keje, egore makonure Elias bogai.
+# text_por = E alguns dos que ali estavam, ouvindo isto, diziam: Eis que chama por Elias.
+1	Icare	icare	ADV	adv	_	3	advmod	_	_
+2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	nsubj	_	_
+3	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	_
+4	nonowuge	nonowu	NOUN	n	Nomzr=Rel|Number=Plur	3	appos	_	_
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	tumearudui	jorudu	VERB	v	VerbForm=Ger	0	root	_	_
+7	nowu	nowu	DET	dem	Deixis=Med	8	det	_	_
+8	inodu	inodu	NOUN	n	_	6	obl	_	_
+9	jitu	jitu	ADP	posp	Number=Sing|Person=3	8	case	_	_
+10	keje	keje	ADP	posp	Number=Sing|Person=3	8	case	_	_
+11	,	,	PUNCT	punct	_	6	punct	_	_
+12	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	3	parataxis	_	_
+13	makonure	mako	VERB	v	_	12	ccomp	_	_
+14	Elias	Elias	PROPN	propn	_	13	obl	_	_
+15	bogai	bogai	ADP	posp	Number=Sing|Person=3	14	case	_	_
+16	.	.	PUNCT	punct	_	12	punct	_	_
+

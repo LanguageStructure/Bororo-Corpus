@@ -161,3 +161,34 @@ elisão do *o*. Nesse caso o `# text` recebe o espaço, e a grafia da fonte fica
 ## Formas decididas em 23/11/2026
 
 - *bito* 'matar' é verbo transitivo; o *-to* não é causativo. Todo o paradigma (*bito*, *iwido*, *awido*, *ewido*, *cewido*…) tem `LEMMA=bito`, sem `Voice=Cau` (131 tokens corrigidos por `scripts/apply_bito_lemma.py`). As formas de *bi* (*bire*, *ewire*, *bikare*…) não são afetadas. Formas derivadas (*bitodure*, *ewidodu*, *bitoduredu* com `Voice=CauPass`) aguardam revisão em `CorBo/validation/bito_lemma_review.tsv`.
+
+## Evangelho de Marcos (*Bakaru Maiwu*), integrado em 28/11/2026
+
+- Fonte: `CorBo_vNext/annotations/marcos-ochoa/MarcosEv_anotado.conllu` (749 sentenças, 15.641 tokens), com revisão geral
+  de FFG. IDs `NT-OCH-Mc-<capítulo>.<versículo>`; títulos de perícope como `…-tit`, com `# note = título de perícope`.
+- **Camada:** silver até a revisão fina, sentença a sentença (decisão de FFG, 28/11/2026). Toda sentença leva
+  `# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina`, que a mantém fora do gold.
+  Ao revisar uma sentença por completo, retire essa linha.
+- Integração por `scripts/integrate_marcos_ochoa.py`, que aplica ao Marcos as regras já decididas, sem `Auto=`:
+  correções seguras (`fix_conllu_safe.py`, agora também `Polarity=neg` → `Neg`), decisões de 21/11 (XPOS `cconj`,
+  `Voice=CauInc`), *Boe*/*boe* pela forma (22/11), causativas e *bito* (23/11); e `Morph=` copiado do CoNLL-U existente
+  quando o mesmo (forma, lema, UPOS) tem uma só análise manual (ex.: posposições `0-ji`, *egore* `e=ako=re`).
+  Registros: `CorBo/validation/marcos_ochoa_*_20261128.tsv`.
+- UPOS decididas por FFG em 28/11/2026 (`scripts/apply_upos_decisions.py`, registro
+  `CorBo/validation/marcos_ochoa_upos_revisao_20261128_aplicado.tsv`): *mil* = NUM (numeral do português),
+  *kr* = INTJ (onomatopeia), *sabactani* = X com `Foreign=Yes` (aramaico).
+- Mc 15:34 corrigida por FFG em 28/11/2026 (`CorBo_vNext/annotations/correcoes/NT-OCH-Mc-15.34_20261128.conllu`,
+  aplicada por `scripts/apply_sentence_corrections.py`): árvore nova, travessões retirados do `# text` (o anterior
+  fica em `# text_source`). Segunda versão (mesmo dia): raiz *toiogwari*; *sabactani* volta a X com `Foreign=Yes`,
+  `flat` de *toiogwari*.
+- Mc 15:47 corrigida por FFG em 28/11/2026: raiz *enoebatodure*; *Maria Madalena* `nsubj`, coordenada com *José uce
+  Maria*; *tuguwo* `xcomp`. As correções de sentença inteira mantêm o `Morph=` dos tokens com a mesma forma.
+- Mc 16:1 corrigida por FFG em 28/11/2026 (terceira versão): raiz *akirodo*; *akedure* `advcl` com *dukeje* SCONJ
+  `mark`; *Maria Madalena* `nsubj`, com *Tiago uce* `nmod` e *Salome* `conj`; *roreboeji* separado em *roreboe* + *ji* (posposição, `Morph=0-ji`), também no `# text`; *Salome* (a fonte
+  tinha *Salom*). O texto da fonte fica em `# text_source`.
+- Mc 15:32 dividida por FFG em 28/11/2026: `NT-OCH-Mc-15.32` fica com a primeira frase e `NT-OCH-Mc-15.32.2` é a
+  segunda (*Nowu padure i keje apowuge emago pegare ji jamedu.*), com `# text_por` próprio. Na correção, as raízes
+  vieram com HEAD `_`; passaram a HEAD 0 / `root` (*eimejera* e *emago*). Para dividir uma sentença, o bloco novo leva
+  `# after = <sent_id>` no arquivo de correção; o `sent_id` original fica com a primeira parte.
+- Pendente: casos de causativas e *bito* para revisão nos arquivos `…_review_20261128.tsv`.
+

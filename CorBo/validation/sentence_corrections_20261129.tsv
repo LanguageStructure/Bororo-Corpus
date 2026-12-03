@@ -1,0 +1,25 @@
+sent_id	token	form	antes	depois	arquivo
+NT-OCH-Mc-15.35	13	makonure	"13	makonure	Makonure	PROPN	propn	_	12	ccomp	_	_"	"13	makonure	mako	VERB	v	_	12	ccomp	_	_"	NT-OCH-Mc-15.35_20261128.conllu
+NT-OCH-Mc-16.1	11	Tiago	"11	Tiago	tiago	PROPN	propn	_	12	nmod	_	_"	"11	Tiago	Tiago	PROPN	propn	_	12	nmod	_	_"	NT-OCH-Mc-16.1_20261128.conllu
+NT-OCH-Mc-16.12	18	to	"18	to	to	NOUN	n	_	17	case	_	_"	"18	to	to	ADP	posp	Number=Sing|Person=3	17	case	_	Morph=0-to"	NT-OCH-Mc-16.12_20261128.conllu
+NT-OCH-Mc-16.18		# text	Emode tugeragu awaguei, ekudumode jorubo pegarewu kuruce ma, ro pegamodukare ei. Emode tugera bu kogodurewuge ewugeje ma, epemegagodumode.	Emode tugeragu awaguei , ekudumode jorubo pegarewu kuru ce ma , ro pegamodukare ei .	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18		# text_por		Pegarão nas serpentes; e, se beberem alguma coisa mortífera, não lhes fará dano algum.	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	5	ekudumode	"5	ekudumode	kudu	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	2	parataxis	_	_"	"5	ekudumode	kudu	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	12	advcl	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	6	jorubo	"6	jorubo	jorubo	NOUN	n	_	5	obl	_	_"	"6	jorubo	jorubo	NOUN	n	_	8	obl	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	8	kuru	"8	kuruce	kuruce	ADV	adv	_	6	advmod	_	_"	"8	kuru	kuru	ADV	adv	_	5	obl	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	9	ce	"9	ma	ma	X	x	_	8	dep	_	_"	"9	ce	ce	ADP	posp	_	8	case	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	10	ma	"10	,	,	PUNCT	punct	_	6	punct	_	_"	"10	ma	ma	SCONJ	x	_	5	mark	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	11	,	"11	ro	ro	VERB	v	Number=Sing|Person=3	5	ccomp	_	_"	"11	,	,	PUNCT	punct	_	5	punct	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	12	ro	"12	pegamodukare	pega	NOUN	n	Mood=Ind|Polarity=Neg	11	obl	_	_"	"12	ro	ro	VERB	v	Number=Sing|Person=3	2	parataxis	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	13	pegamodukare	"13	ei	ji	ADP	posp	Number=Plur|Person=3	12	case	_	Morph=e=ji"	"13	pegamodukare	pega	ADV	n	Mood=Ind|Polarity=Neg|Status=Irr	12	advmod	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	14	ei	"14	.	.	PUNCT	punct	_	12	punct	_	_"	"14	ei	ji	ADP	posp	Number=Plur|Person=3	12	obl	_	Morph=e=ji"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	15	.	"15	Emode	ce	PRON	bi	Mood=Ind|Number=Plur|Person=3|Status=Irr	17	nsubj	_	_"	"15	.	.	PUNCT	punct	_	12	punct	_	_"	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	19	ewugeje	"19	ewugeje	bukeje	ADP	posp	Number=Plur|Person=3	18	case	_	_"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	16	tugera	"16	tugera	era	NOUN	n	Person=3|Reflex=Yes	17	obj	_	_"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	21	,	"21	,	,	PUNCT	punct	_	17	punct	_	_"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	23	.	"23	.	.	PUNCT	punct	_	22	punct	_	_"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	22	epemegagodumode	"22	epemegagodumode	epemegagodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	17	parataxis	_	_"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	20	ma	"20	ma	ma	X	x	_	17	discourse	_	_"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	18	kogodurewuge	"18	kogodurewuge	kogodu	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	17	obl	_	_"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18	17	bu	"17	bu	bu	VERB	vt	Number=Sing|Person=3	11	parataxis	_	Morph=0-bu"	(retirado)	NT-OCH-Mc-16.18_20261128.conllu
+NT-OCH-Mc-16.18-2		(nova sentença)		depois de NT-OCH-Mc-16.18; 9 tokens	NT-OCH-Mc-16.18_20261128.conllu

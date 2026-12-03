@@ -29,8 +29,11 @@ Uso: python scripts/build_enciclopedia_ii.py [--check]
   --check  só confere a transcrição e mostra o resumo, sem gravar.
 """
 from __future__ import annotations
-import csv, glob, re, sys
+import collections, csv, glob, re, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ortografia_pt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 COL = ROOT / 'CorBo_vNext/texts/enciclopedia-bororo-ii'
@@ -42,16 +45,17 @@ NOTE = re.compile(r'\s*\((\d+)\)?')          # "(12)"; aceita "(12" sem fechar, 
 # -u depois de a, e, o vira -wu; depois de i, não (kakodiu, palavra da língua das lendas, fica como impressa).
 VOWEL_U = re.compile(r'([aeo])u$', re.I)
 # Ideofones e onomatopeias ficam como impressos (não recebem -wu).
-NO_WU = {'peu', 'cou', 'pou'}
+NO_WU = {'peu', 'cou', 'pou', 'kau'}   # ideofones (f. nas notas da Enciclopédia)
 WORD = re.compile(r"[A-Za-z][A-Za-z'\-]*[A-Za-z]|[A-Za-z]")
 
 
-def norm_word(w: str) -> str:
+def norm_word(w: str, proper: bool = False) -> str:
     """-u depois de vogal vira -wu em cada segmento, também antes de sufixo
-    (Kurireu > Kurirewu; Kurireu-re > Kurirewure, decisão de FFG, 25/11/2026);
-    depois saem hífens e apóstrofos."""
+    (kurireu > kurirewu; kurireu-re > kurirewure); depois saem hífens e apóstrofos.
+    Nomes próprios ficam como impressos, sem -wu (decisão de FFG, 26/11/2026: Aroia Kurireu-re > Aroia Kurireure)."""
     segs = [seg.replace("'", '') for seg in w.split('-')]
-    segs = [x if x.lower() in NO_WU else VOWEL_U.sub(r'\1wu', x) for x in segs]
+    if not proper:
+        segs = [x if x.lower() in NO_WU else VOWEL_U.sub(r'\1wu', x) for x in segs]
     return ''.join(segs)
 
 
@@ -65,11 +69,55 @@ PT_FIRST = {'cana', 'capim', 'chefe', 'formiga', 'formigas', 'oeste', 'semi', 't
             'araras', 'cachorros', 'arara', 'sem', 'bem', 'mal', 'guarda', 'beija', 'bem-te'}
 
 
+# Compostos do português sem acento (gaita-colar, marmelada-de-cachorro, porta-voz): cada parte aparece ao menos
+# duas vezes como palavra nas traduções e na prosa da Enciclopédia e nenhuma é forma bororo do CoNLL-U; de/da/do/dos/das
+# só no meio. Mais alguns compostos com partes raras. Antes esses hífens saíam como os do bororo (GAITACOLAR).
+PT_COMPOUNDS = {'tucum-da-mata', 'cupins-dos-campos', 'macacos-brancos', 'recem-fabricados', 'pacu-caranha',
+                'alimento-canto', 'pombas-mulheres'}
+PT_LINK = {'de', 'da', 'do', 'dos', 'das'}
+_PT_VOCAB: dict = {}
+
+
+def pt_vocab():
+    if not _PT_VOCAB:
+        pt, bor = {}, set()
+        conllu = ROOT / 'CorBo/Corpus_Files/CorBo.conllu'
+        if conllu.exists():
+            for line in conllu.open(encoding='utf-8'):
+                p = line.split('\t')
+                if len(p) == 10 and p[0].isdigit():
+                    bor.add(p[1].lower())
+        for f in sorted(SRC.glob('lenda*.txt')):
+            for ln in f.read_text(encoding='utf-8').splitlines():
+                if ln.startswith('@t ') or (not ln.startswith('@') and '|' not in ln):
+                    for w in re.findall(r'[a-zà-ÿ]+', ln.lower()):
+                        pt[w] = pt.get(w, 0) + 1
+        _PT_VOCAB.update(pt=pt, bor=bor)
+    return _PT_VOCAB
+
+
+def is_pt_compound(tok: str) -> bool:
+    if not (tok.islower() or tok.isupper()):
+        return False
+    segs = tok.lower().split('-')
+    if '-'.join(segs) in PT_COMPOUNDS:
+        return True
+    v = pt_vocab()
+    for i, x in enumerate(segs):
+        if x in PT_LINK and 0 < i < len(segs) - 1:
+            continue
+        if len(x) < 3 or x in v['bor'] or v['pt'].get(x, 0) < 2:
+            return False
+    return True
+
+
 def is_portuguese_hyphen(tok: str) -> bool:
     segs = tok.lower().split('-')
     if re.search(r'[À-ÿ]', tok):
         return True
     if segs[0] in PT_FIRST:
+        return True
+    if is_pt_compound(tok):
         return True
     return len(segs[0]) >= 3 and any(x in PT_CLITICS for x in segs[1:])
 
@@ -79,8 +127,33 @@ APOS = re.compile(r"(?<![A-Za-zÀ-ÿ])([dD])['’](?=[A-Za-zÀ-ÿ])|(?<=[A-Za-z�
 
 def strip_bororo_hyphens(text: str) -> str:
     """Hífens e apóstrofos de formas bororo saem; d'água e os hífens do português ficam."""
-    t = HYPH.sub(lambda m: m.group(0) if is_portuguese_hyphen(m.group(0)) else m.group(0).replace('-', ''), text or '')
+    t = HYPH.sub(lambda m: m.group(0) if is_portuguese_hyphen(m.group(0)) else m.group(0).replace('-', ''), split_to(contract(text or '')))
     return APOS.sub(lambda m: m.group(0) if m.group(1) else '', t)
+
+
+# Contrações impressas com apóstrofo que se desfazem (decisões de FFG, 26/11/2026):
+# Adugo-dog'ei > Adugodoge ei; Adugo-dog'ebo > Adugodoge ebo; Korog'ebo > Koroge ebo; arem'ei > areme ei;
+# Bo'ei > Boe ji. Generalizado para consoante + 'ei / 'ebo (kugur'ei > kugure ei, batarareu-g'ei > batarareuge ei).
+# Vogal + 'ei: ki'ei > kie ei; aro'ei > aroe ei (FFG, 01/12/2026, como na nota 18 da lenda 15); Aroro'e'bo > Aroroe ebo.
+# e'bo depois de letra > e ebo (et-ore'bo > etore ebo; FFG, 01/12/2026).
+CONTR = [
+    (re.compile(r"\b(B)o'ei-boe\b", re.I), r"\1oe ji boe"),
+    (re.compile(r"\b(B)o'ei\b", re.I), r"\1oe ji"),
+    (re.compile(r"\b(A)roro'e'bo\b", re.I), r"\1roroe ebo"),              # Aroro'e'bo > Aroroe ebo, como ime'bo
+    (re.compile(r"([b-df-hj-np-tv-z])'e'bo\b", re.I), r"\1e ebo"),          # awug'e'bo > awuge ebo, como im'e'bo
+    (re.compile(r"([b-df-hj-np-tv-z])'(ei|ebo)\b", re.I), r"\1e \2"),
+    (re.compile(r"([aiou])'ei\b", re.I), r"\1e ei"),                        # ki'ei > kie ei
+    (re.compile(r"([a-z])e'bo\b", re.I), r"\1e ebo"),                        # et-ore'bo > etore ebo, como ime'bo
+]
+# 1.ª pessoa de aidu 'querer': i-aidu-re > itaidure, i-aidu-ka-re > itaidukare (FFG, 26/11/2026).
+IT_PREFIX = re.compile(r"\b([Ii])-(aidu)", re.I)
+
+
+def contract(t: str) -> str:
+    t = IT_PREFIX.sub(r"\1t-\2", t or '')
+    for rx, rep in CONTR:
+        t = rx.sub(rep, t)
+    return t
 
 
 # Formas impressas que se separam na ortografia do CorBo (decisões de FFG, 26/11/2026).
@@ -91,6 +164,21 @@ SPLIT = {
     "mano-to": "mano to",                                  # caeté em
 }
 SPLIT_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*[A-Za-z]")
+# Posposição -to escrita separada (FFG, 01/12/2026): pobo-to > pobo to; rogu-to > rogu to (rogu ligado à
+# palavra anterior: nogedu rogu-to > nogedurogu to). Exceções: e-to "sua ida" (e- prefixo pessoal),
+# a-wajiku-to (a conferir). -to seguido de -re fica ligado (du-to-re > dutore, FFG 01/12/2026); seguido de -wu
+# separa-se como towu (baru-to-wu > baru towu: "re é diferente de wu", FFG 01/12/2026). Du-to-wo: a conferir.
+TOWU_RE = re.compile(r"\b([A-Za-z][A-Za-z'\-]*[A-Za-z])-to-wu\b(?![\-'A-Za-z])")
+# rogu-ce e rogu-ji: rogu ligado à palavra anterior, ce/ji separados (FFG, 01/12/2026: "-rogu ce, -rogu ji, -rogure").
+ROGU_SEP = re.compile(r"\b(rogu)-(ce|ji)\b", re.I)
+TO_RE = re.compile(r"\b([A-Za-z][A-Za-z'\-]*[A-Za-z])-to\b(?![\-'A-Za-z])")
+NO_TO_SPLIT = {"e", "a-wajiku"}
+
+
+def split_to(t: str) -> str:
+    t = ROGU_SEP.sub(r'\1 \2', t)
+    t = TOWU_RE.sub(lambda m: m.group(0) if m.group(1).lower() in NO_TO_SPLIT else m.group(1) + ' to-wu', t)
+    return TO_RE.sub(lambda m: m.group(0) if m.group(1).lower() in NO_TO_SPLIT else m.group(1) + ' to', t)
 
 
 def apply_split(t: str) -> str:
@@ -99,21 +187,49 @@ def apply_split(t: str) -> str:
         if r is None:
             return w
         return r[0].upper() + r[1:] if w[0].isupper() else r
-    return SPLIT_RE.sub(f, t)
+    return split_to(SPLIT_RE.sub(f, t))
 
 
 # Formas que se escrevem ligadas à palavra anterior (decisão de FFG, 25/11/2026).
 BOUND = {'nure', 'rogu'}
-BOUND_IN = re.compile(r"([A-Za-z])\s+(" + '|'.join(sorted(BOUND)) + r")\b")
+# rogu com sufixo também se liga (FFG, 01/12/2026): nogedu rogu-re > nogedurogure; rogu-to > ...rogu to;
+# rogu-ce > ...rogu ce; rogu-ji > ...rogu ji. rogu-do e rogu-boe ficam ligados (a conferir).
+BOUND_FORM = re.compile(r"^(nure|rogu(re|do|boe)?)$", re.I)
+BOUND_IN = re.compile(r"([A-Za-z])\s+(nure|rogu(?:re|do|boe)?)\b")
 
 
-def norm_text(t: str) -> str:
-    t = apply_split(t)
-    return BOUND_IN.sub(r'\1\2', WORD.sub(lambda m: norm_word(m.group(0)), t))
+def norm_text(t: str, at_start: bool = False, proper_seen: set | None = None, pt_names: set | None = None) -> str:
+    """Normaliza uma célula. Palavra com maiúscula inicial é nome próprio (fica sem -wu), menos a primeira
+    palavra quando a célula abre frase, citação ou período (at_start), que segue a regra do -wu mesmo que a
+    forma apareça com maiúscula em português (FFG, 01/12/2026: "prefiro com -wu"; pt_names não é usado)."""
+    t = apply_split(contract(t))
+    first = [True]
+
+    def f(m):
+        w = m.group(0)
+        is_first = first[0]; first[0] = False
+        proper = w[0].isupper() and not (is_first and at_start)
+        if proper and proper_seen is not None:
+            proper_seen.add(w)
+        return norm_word(w, proper)
+    return BOUND_IN.sub(r'\1\2', WORD.sub(f, t))
+
+
+# ka-re negativo (ka 'não' + re indicativo) é sufixo e se liga à palavra anterior (FFG, 01/12/2026:
+# etaregodu ka-re > etaregodukare; Boe ka-re > Boekare). Só quando a glosa traz "não": kare 'peixes'
+# (plural de karo) e ka-re 'sua moqueação' (lenda 30) ficam separados.
+NEG_KARE = re.compile(r"^ka-?re$", re.I)
+NEG_KARE_IN = re.compile(r"([A-Za-z])\s+(kare)\b")
+
+
+def is_neg_kare(c) -> bool:
+    w = re.sub(r'\(\d+\)', '', c['bororo']).strip(' "(.,;:!?—…').split()
+    return bool(w) and bool(NEG_KARE.match(w[0].strip('.,;:!?"…'))) and 'não' in c['glosa'].lower()
 
 
 def is_bound(cell_norm: str) -> bool:
-    return cell_norm.strip('.,;:!?"…').lower() in BOUND
+    first = cell_norm.strip('.,;:!?"…— ').split(' ')[0].strip('.,;:!?"…')
+    return bool(BOUND_FORM.match(first))
 
 
 def join_cells(cs) -> str:
@@ -123,6 +239,9 @@ def join_cells(cs) -> str:
     for c in cs:
         out = out + c['bororo_norm'] if c.get('ligada') else (out + ' ' + c['bororo_norm']).strip()
     return out
+
+
+PROPER_SEEN: set = set()   # formas impressas tratadas como nome próprio
 
 
 def parse(path: Path):
@@ -135,7 +254,17 @@ def parse(path: Path):
         ordem += 1
         ed.append(dict(lenda=L['lenda'], ordem=ordem, tipo=tipo, rotulo=rotulo, pagina=page, texto=txt))
 
-    for n_line, raw in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
+    lines = path.read_text(encoding='utf-8').splitlines()
+    # Formas com maiúscula nas traduções, introdução, narrativa e variantes (nomes próprios citados em português).
+    pt_names = set()
+    for raw in lines:
+        ln = raw.strip()
+        if ln.startswith('@t '):
+            ln = ln[3:]
+        elif ln.startswith('@') or '|' in ln:
+            continue
+        pt_names.update(w for w in WORD.findall(ln) if w[0].isupper() and not w.isupper())
+    for n_line, raw in enumerate(lines, 1):
         line = raw.strip()
         if not line:
             continue
@@ -181,8 +310,10 @@ def parse(path: Path):
             if m:
                 nota = m.group(1); bo = (bo[:m.start()] + bo[m.end():]).strip()
             cell_i += 1
+            prev = cells[-1]['bororo'] if cells and cells[-1]['sentenca'] == sent and cell_i > 1 else ''
+            at_start = cell_i == 1 or bool(re.search(r'[.!?"—]\s*$', prev)) or bool(re.match(r'["“—]', bo))
             cells.append(dict(sentenca=sent, celula=cell_i, pagina=page, bororo=bo,
-                              bororo_norm=norm_text(bo), glosa=gl, nota=nota))
+                              bororo_norm=norm_text(bo, at_start, PROPER_SEEN, pt_names), glosa=gl, nota=nota))
         else:
             raise SystemExit(f'{path.name}:{n_line}: linha fora de bloco: {line[:60]}')
     return L, ed, cells, trans, notes
@@ -216,7 +347,9 @@ def build(write=True):
         for i, c in enumerate(cells):
             prev = cells[i - 1] if i else None
             c['ligada'] = ''
-            if is_bound(c['bororo_norm']):
+            if 'não' in c['glosa'].lower() and re.search(r"\ska-?re\b", c['bororo'], re.I):
+                c['bororo_norm'] = NEG_KARE_IN.sub(r'\1\2', c['bororo_norm'])
+            if is_bound(c['bororo_norm']) or is_neg_kare(c):
                 if prev and prev['sentenca'] == c['sentenca'] and prev['bororo_norm'][-1:].isalpha():
                     c['ligada'] = '1'
                 else:
@@ -258,16 +391,16 @@ def build(write=True):
         if c['ligada'] and toks and ws:
             toks[-1] = (toks[-1][0] + ' ' + ws[0], toks[-1][1]); ws = ws[1:]
         for w in ws:
-            if toks and w.lower() in BOUND and toks[-1][1] == c['unit_id'] and len(ws) > 1:
+            if toks and BOUND_FORM.match(w.replace('-', '')) and toks[-1][1] == c['unit_id'] and len(ws) > 1:
                 toks[-1] = (toks[-1][0] + ' ' + w, toks[-1][1])
             else:
                 toks.append((w, c['unit_id']))
     for w0, uid in toks:
-        if True:
-            n = norm_text(w0).lower()
+        proper = w0.split()[0] in PROPER_SEEN
+        for n in norm_text(w0, at_start=not proper).lower().split():
             r = rep.setdefault(n, dict(normalizada=n, originais=set(), ocorrencias=0, unidades=[], regra_wu=''))
             r['originais'].add(w0); r['ocorrencias'] += 1; r['unidades'].append(uid)
-            if any(VOWEL_U.search(seg.replace("'", '')) for seg in w0.split('-')):
+            if not proper and any(VOWEL_U.search(seg.replace("'", '')) for seg in w0.split('-')):
                 r['regra_wu'] = 'sim'
     for r in rep.values():
         r['atestada'] = 'sim' if r['normalizada'] in vocab else 'não'
@@ -278,10 +411,27 @@ def build(write=True):
     if not write:
         return problems
 
-    PT_FIELDS = {'titulo', 'texto_bororo_titulo', 'titulo_traducao', 'portuguese', 'texto', 'rotulo', 'glosa'}
+    PT_FIELDS = {'titulo', 'texto_bororo_titulo', 'titulo_traducao', 'portuguese', 'texto', 'rotulo', 'glosa', 'secao'}
+
+    # Português na ortografia atual (FFG, 01/12/2026; scripts/ortografia_pt.py); relatório das mudanças.
+    orto = collections.Counter()
+
+    seen = {}
+
+    def pt(v):
+        if v in seen:
+            return seen[v]
+        raw = v
+        v = strip_bororo_hyphens(v)
+        for m in ortografia_pt.WORD.finditer(v):
+            n = ortografia_pt.word(m.group(0))
+            if n != m.group(0):
+                orto[(m.group(0), n)] += 1
+        seen[raw] = ortografia_pt.texto(v)
+        return seen[raw]
 
     def w(name, rows, cols):
-        rows = [{k: (strip_bororo_hyphens(v) if k in PT_FIELDS and isinstance(v, str) else v) for k, v in r.items()} for r in rows]
+        rows = [{k: (pt(v) if k in PT_FIELDS and isinstance(v, str) else v) for k, v in r.items()} for r in rows]
         with open(COL / name, 'w', newline='', encoding='utf-8') as fh:
             wr = csv.DictWriter(fh, cols, delimiter='\t', extrasaction='ignore', lineterminator='\n')
             wr.writeheader(); wr.writerows(rows)
@@ -296,8 +446,11 @@ def build(write=True):
             sec = None
             for u in (x for x in U if x['lenda'] == ln):
                 if u['secao'] != sec:
-                    sec = u['secao']; fh.write(f'# {strip_bororo_hyphens(sec)}\n\n')
-                fh.write(f"{u['bororo']}\n{strip_bororo_hyphens(u['portuguese'])}\n\n")
+                    sec = u['secao']; fh.write(f'# {ortografia_pt.texto(strip_bororo_hyphens(sec))}\n\n')
+                fh.write(f"{u['bororo']}\n{ortografia_pt.texto(strip_bororo_hyphens(u['portuguese']))}\n\n")
+    OR = [dict(impressa=a, atual=b, ocorrencias=n) for (a, b), n in sorted(orto.items(), key=lambda x: (-x[1], x[0]))]
+    w('enciclopedia_ii_ortografia.tsv', OR, ['impressa', 'atual', 'ocorrencias'])
+    print(f'ortografia: {len(OR)} formas atualizadas, {sum(orto.values())} ocorrências')
     print(f'gravado em {COL.relative_to(ROOT)}')
     return problems
 

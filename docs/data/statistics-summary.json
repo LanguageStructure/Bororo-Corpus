@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-26",
- "units": 20378,
- "tokens": 547694,
- "types": 21431,
+ "generated": "2026-12-03",
+ "units": 21635,
+ "tokens": 559563,
+ "types": 21980,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
@@ -21,8 +21,8 @@
   ],
   [
    "Enciclopédia Bororo II",
-   890,
-   8577
+   2147,
+   20446
   ],
   [
    "História Mítica",
@@ -198,8 +198,8 @@
   ],
   [
    "Documentary texts",
-   2338,
-   68573
+   3595,
+   80442
   ],
   [
    "Antigo Testamento",
@@ -233,70 +233,70 @@
   ]
  ],
  "conllu": {
-  "sentences": 11760,
-  "tokens": 79521,
+  "sentences": 12511,
+  "tokens": 95163,
   "gold_sentences": 1900,
-  "silver_sentences": 8980,
+  "silver_sentences": 9731,
   "review_sentences": 880,
   "pending_tokenization": 260,
-  "pct_tokens_automatic": 69.9
+  "pct_tokens_automatic": 74.3
  },
  "upos": [
   [
    "VERB",
-   15503
+   18150
   ],
   [
    "NOUN",
-   13730
+   17228
   ],
   [
    "ADV",
-   10286
+   11883
   ],
   [
    "ADP",
-   7107
+   9056
   ],
   [
    "PRON",
-   5383
+   6517
   ],
   [
    "PROPN",
-   2861
+   3634
   ],
   [
    "DET",
-   2560
+   3167
   ],
   [
    "X",
-   1430
-  ],
-  [
-   "PART",
-   560
+   1728
   ],
   [
    "AUX",
-   514
+   658
   ],
   [
-   "INTJ",
-   427
+   "PART",
+   565
   ],
   [
    "CCONJ",
-   275
+   453
+  ],
+  [
+   "INTJ",
+   444
   ],
   [
    "SCONJ",
-   167
+   237
   ],
   [
    "NUM",
-   81
+   147
   ],
   [
    "dukeje",

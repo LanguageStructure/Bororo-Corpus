@@ -34,7 +34,7 @@ FEAT_VALUE_FIX = {
     ("Clusivity", "EX"): "Ex", ("Mood", "ind"): "Ind", ("Mood", "imp"): "Imp",
     ("Status", "irr"): "Irr", ("Number", "sing"): "Sing", ("Number", "SIng"): "Sing",
     ("Number", "Sinf"): "Sing", ("Voice", "Pas"): "Pass", ("Person", "3_"): "3",
-    ("Person", "3 n"): "3", ("Reflex", "Ye"): "Yes", ("Reflex", "Yex"): "Yes",
+    ("Person", "3 n"): "3", ("Reflex", "Ye"): "Yes", ("Reflex", "Yex"): "Yes", ("Polarity", "neg"): "Neg",
 }
 # XPOS: variantes de caixa/espaço/digitação do mesmo rótulo do projeto.
 XPOS_FIX = {
