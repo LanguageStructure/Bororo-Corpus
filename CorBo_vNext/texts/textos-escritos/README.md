@@ -1,8 +1,8 @@
 # Textos escritos
 
 Textos escritos em Bororo por falantes da língua, publicados com autorização e crédito aos autores
-(licença CC BY 4.0, como o restante do CorBo). A ortografia foi revisada e adaptada à do CorBo por
-Fabrício Ferraz Gerardi antes da importação; o texto não é normalizado de novo pelo script.
+(licença CC BY 4.0, como o restante do CorBo). A ortografia foi revisada e adaptada à do CorBo antes
+da importação; o texto não é normalizado de novo pelo script.
 
 | doc_id | Autor | Título | Fonte |
 |---|---|---|---|
