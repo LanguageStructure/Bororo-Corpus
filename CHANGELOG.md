@@ -5,6 +5,30 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Textos escritos
+- Nova coleção **Textos escritos** (`CorBo_vNext/texts/textos-escritos/`): textos escritos em Bororo por falantes,
+  com crédito ao autor (CC BY 4.0). Primeiro texto: *Bai managajeu, Aroe Ewai (Baito)*, de **Fernando Kudoro**
+  ("Produção de texto na Língua Materna"), com ortografia revisada por FFG: 11 parágrafos, 21 frases
+  (`scripts/import_textos_escritos.py`; documento original em `source/`). Leitor `docs/textos-escritos.html`;
+  entra na busca e nas estatísticas. Tradução para o português a fornecer.
+
+### Camada anotada (CoNLL-U)
+- **Evangelho de Marcos** do *Bakaru Maiwu* (749 sentenças, 15.641 tokens) acrescentado ao `CorBo.conllu`
+  (`scripts/integrate_marcos_ochoa.py`), como **silver** até a revisão fina. Regras já decididas aplicadas
+  (correções seguras, *Boe*/*boe*, causativas, *bito*) e `Morph=` em 2.066 tokens, copiado das análises manuais
+  existentes. UPOS de *mil* (NUM), *kr* (INTJ) e *sabactani* (X, `Foreign=Yes`) decididas por FFG.
+  Camada anotada: 12.769 unidades, 95.162 tokens; gold sem mudança (1.900 sentenças, 0 erros); silver 9.729;
+  a revisar 880; erros de validação: 706, como antes.
+- Mc 15:32 e 16:18 divididas em duas sentenças (15.32 e 15.32.2; 16.18 e 16.18-2); Mc 15:34, 15:35, 15:47, 16:1, 16:12 e o título de 16:19 corrigidos por FFG
+  (dúvidas abertas em `CorBo/validation/marcos_ochoa_pendencias_20261128.tsv`) (`scripts/apply_sentence_corrections.py`, que aplica sentenças inteiras corrigidas
+  guardadas em `CorBo_vNext/annotations/correcoes/`).
+- `apply_causative_subjects.py` grava `Morph=<pessoa>-do` (sufixo, decisão de 25/11), não mais `=do`.
+- `split_gold_silver.py`: numa sentença com `# auto_annotation` e nenhum token com `Auto=`, todos os tokens
+  contam como automáticos na cobertura (`pct_tokens_automatic`); sem isso o Marcos baixava a porcentagem de
+  69,9% para 58,5%. Valor atual: 74,3%.
+
+### Documentação
+- README: coleção *Enciclopédia Bororo II* na lista de coleções e totais do índice público em 01/12/2026 (21.635 unidades, 559.862 tokens, 21.962 formas). Página Sobre: números de reserva atualizados; `build_statistics_summary.py` passa a mantê-los em dia a cada build.
 ### Tokenizador
 - **Inventário v6** (`scripts/build_tokenizer_v6.py` → `docs/data/tokenizer-v6-site.json`), usado pelo site:
   as 50 formas com `Morph=` manual no CoNLL-U passam a confirmadas, com a análise do CoNLL-U (`=` clítico,

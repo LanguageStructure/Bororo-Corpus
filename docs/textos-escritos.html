@@ -1,0 +1,24 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Textos escritos · CorBo</title><style>:root{font-family:system-ui,sans-serif;color:#202624;background:#fbfcfb;--soft:#eef3f1;--accent:#3f5f55;--line:#e3e7e4;--muted:#6d7672}*{box-sizing:border-box}body{margin:0}header{background:#fff;color:#202624;padding:18px 24px;border-bottom:1px solid var(--line)}header a{color:#527066}.wrap{max-width:1000px;margin:auto;padding:36px 24px}h1,h2{font-family:Georgia,serif}.notice{background:var(--soft);border-left:3px solid #527066;padding:12px 15px;font-size:14px;line-height:1.5}.notice a{color:var(--accent)}.doc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 26px;margin:22px 0}.doc h2{margin:0 0 4px}.meta{color:var(--muted);font-size:14px;margin-bottom:16px}.par{margin:0 0 14px}.bor{font:18px/1.75 Georgia,serif}.pt{color:#59635f;font-size:15px;line-height:1.55;margin:4px 0 0;padding-left:12px;border-left:2px solid var(--line)}.s{border-radius:3px}.s:target,.s.hl{background:#fff4c2}.pn{font:11px ui-monospace,monospace;color:#8a948f;margin-right:6px;vertical-align:super}.word{cursor:pointer;border-radius:3px}.word:hover{background:var(--soft);color:var(--accent)}.tools{display:flex;gap:14px;align-items:center;font-size:14px;margin:6px 0 0}#status{color:var(--muted);font-size:14px}</style><script src="site-header.js" defer></script></head><body><header><div class="bar"><div class="brand">CorBo · Textos escritos</div><nav><a href="./">Início</a> · <a href="./#collections">Textos</a> · <a href="forms.html">Formas</a> · <a href="morphemes.html">Morfemas</a> · <a href="relations.html">Relações</a> · <a href="ud.html">UD</a> · <a href="statistics.html">Estatísticas</a> · <a href="about.html">Sobre</a></nav></div></header><main class="wrap"><h1>Textos escritos</h1>
+<p class="notice">Textos escritos em Bororo por falantes da língua, publicados com autorização e crédito aos autores. A ortografia foi revisada e adaptada à do CorBo por Fabrício Ferraz Gerardi. Cada frase é uma unidade do corpus, com link próprio; clique numa palavra para ver suas ocorrências.</p>
+<div class="tools"><label><input type="checkbox" id="showPt" checked> mostrar tradução (quando houver)</label><span id="status">Carregando…</span></div>
+<div id="docs"></div>
+<footer style="border-top:1px solid #e3e7e4;margin-top:42px;padding:24px 0;font-size:13px;color:#6d7672"><div style="margin-bottom:12px"><strong style="color:#202624">Como citar:</strong> o autor do texto e GERARDI, Fabrício Ferraz. <i>CorBo: Corpus da Língua Bororo</i>. DOI: <a href="https://doi.org/10.5281/zenodo.12110451">10.5281/zenodo.12110451</a> · <a href="about.html">Sobre o CorBo</a></div><div>Textos e dados: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, com atribuição ao autor de cada texto.</div></footer></main>
+<script>
+const $=x=>document.getElementById(x),esc=s=>{let d=document.createElement('div');d.textContent=s==null?'':String(s);return d.innerHTML};
+const clickable=s=>esc(s).replace(/([\p{L}]+(?:[’'][\p{L}]+)?)/gu,'<span class="word">$1</span>');
+let data=[];
+function render(){
+ const showPt=$('showPt').checked, docs=[...new Set(data.map(u=>u.doc_id))];
+ $('docs').innerHTML=docs.map(d=>{
+  const us=data.filter(u=>u.doc_id===d), first=us[0]||{}, pars=[...new Set(us.map(u=>u.paragraph))];
+  const body=pars.map(p=>{const ps=us.filter(u=>u.paragraph===p);
+   const bor=ps.map(u=>`<span class="s" id="${esc(u.id)}" title="${esc(u.id)}">${clickable(u.b)}</span>`).join(' ');
+   const pt=ps.map(u=>u.p).filter(Boolean).join(' ');
+   return `<div class="par"><div class="bor"><span class="pn">${esc(p)}</span>${bor}</div>${showPt&&pt?`<p class="pt">${esc(pt)}</p>`:''}</div>`}).join('');
+  return `<article class="doc" id="${esc(d)}"><h2>${esc(first.title)}</h2><div class="meta">${esc(first.author)} · ${esc(first.genre||'')} · ${us.length} frases${us.some(u=>u.p)?'':' · tradução ainda não disponível'}</div>${body}</article>`}).join('');
+ $('docs').querySelectorAll('.word').forEach(w=>w.onclick=()=>location.href='word.html?form='+encodeURIComponent(w.textContent));
+ $('status').textContent=`${docs.length} texto(s) · ${data.length} frases`;
+ const h=decodeURIComponent(location.hash.slice(1)),el=h&&document.getElementById(h);if(el){el.classList.add('hl');el.scrollIntoView({block:'center'})}
+}
+fetch('data/textos-escritos-units.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{data=x;render();$('showPt').onchange=render;addEventListener('hashchange',render)}).catch(()=>$('status').textContent='Os dados ainda estão sendo gerados.');
+</script><script src="./ud-pt.js"></script><script src="./lexical-sidepanel.js"></script></body></html>
