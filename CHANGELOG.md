@@ -11,8 +11,8 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
   ("Produção de texto na Língua Materna"), com ortografia revisada por FFG: 11 parágrafos, 21 frases
   (`scripts/import_textos_escritos.py`; documento original em `source/`). Leitor `docs/textos-escritos.html`;
   entra na busca e nas estatísticas. Tradução para o português a fornecer.
-- Kudoro, §§ 1 e 3: correções de FFG na coluna `reviewed` (ex.: *remawure*, *Baraere*, *oino*, *Dukodire*,
-  *joruduiwado*, *Tugaregere*, *etawararegere*); o texto entregue fica em `source`.
+- Kudoro, §§ 1, 3, 5 e 6: correções de FFG na coluna `reviewed` (ex.: *remawure*, *Baraere*, *oino*, *Dukodire*,
+  *joruduiwado*, *Tugaregere*, *etawararegere*, *Ecerae*, *tuioruduwo*); o texto entregue fica em `source`.
 
 ### Camada anotada (CoNLL-U)
 - **Evangelho de Marcos** do *Bakaru Maiwu* (749 sentenças, 15.641 tokens) acrescentado ao `CorBo.conllu`
