@@ -5,6 +5,21 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Grafia de *oino* (04/12/2026)
+- Decisão de FFG: *aino* → *oino*, *inagoino* → *inago oino* (*inago* = `i=ako`), por `scripts/apply_grafia_oino.py`:
+  2.608 ocorrências no *Pao Kurirewu Bataru Kurirewu* (texto-fonte adaptado), 53 em outras coleções (coluna `reviewed`) e
+  38 no CoNLL-U, onde os 24 tokens *inagoino* foram divididos em *inago* + *oino*. Faltam `coqueiro_parallel.tsv` e três
+  JSON bíblicos, que têm alterações locais. Erros de validação: 706, como antes.
+
+### Tokenizador (04/12/2026)
+- Planilha de revisão por frequência (`scripts/prepare_tokenizer_frequency_review.py` →
+  `CorBo/validation/tokenizer_revisao_frequencia.tsv`): as 200 formas mais frequentes sem segmentação confirmada,
+  com sugestões; decididas, levam a cobertura confirmada de 16% para cerca de 64% dos tokens. As decisões entram no
+  inventário v6 (`build_tokenizer_v6.py`), que o CI passa a reconstruir quando o CoNLL-U ou as planilhas mudam.
+  Primeiro bloco (1–50) decidido por FFG: cobertura confirmada de 16% para cerca de 42%.
+- `Morph=` copiado para 285 tokens da mesma (forma, lema, UPOS) de análises manuais (`scripts/harmonize_morph.py`;
+  102 sentenças gold, lista no registro `morph_harmonizacao_20261204.tsv`). Erros de validação: 706, como antes.
+
 ### Textos escritos
 - Nova coleção **Textos escritos** (`CorBo_vNext/texts/textos-escritos/`): textos escritos em Bororo por falantes,
   com crédito ao autor (CC BY 4.0). Primeiro texto: *Bai managajewu, Aroe Ewai (Baito)*, de **Fernando Kudoro**

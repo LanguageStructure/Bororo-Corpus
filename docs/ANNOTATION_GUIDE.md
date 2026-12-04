@@ -192,3 +192,19 @@ elisão do *o*. Nesse caso o `# text` recebe o espaço, e a grafia da fonte fica
   `# after = <sent_id>` no arquivo de correção; o `sent_id` original fica com a primeira parte.
 - Pendente: casos de causativas e *bito* para revisão nos arquivos `…_review_20261128.tsv`.
 
+## Morph= copiado entre tokens da mesma leitura (04/12/2026)
+
+`scripts/harmonize_morph.py`: um token sem `Morph=` recebe a análise manual única que o corpus já dá ao mesmo
+(forma, lema, UPOS); formas com mais de uma análise manual ficam de fora, e *inagu* (`ai=aku`, em dúvida) não é
+copiado. Aplicado a 285 tokens em 257 sentenças (102 gold; lista no registro
+`CorBo/validation/morph_harmonizacao_20261204.tsv`, coluna `camada`). Regra mecânica, sem `Auto=`.
+
+## Grafia de *oino* (decisão de FFG, 04/12/2026)
+
+- *aino* → *oino*; *inagoino* → *inago oino*, com *inago* = `i=ako`.
+- `scripts/apply_grafia_oino.py`: no CoNLL-U, `# text` corrigido (anterior em `# text_source`) e tokens *aino* → *oino*
+  (lema *oino*); os 24 tokens *inagoino* foram divididos em *inago* + *oino* por `scripts/apply_text_token_decisions.py`
+  (regra de 22/11 para formas fundidas com *oino*). No corpus documental: texto-fonte adaptado do *Pao Kurirewu Bataru
+  Kurirewu* e coluna `reviewed` das coleções em TSV. Registro: `CorBo/validation/grafia_oino_20261204.tsv`.
+- Ainda não corrigidos (alterações locais de FFG sem commit nesses arquivos): `coqueiro_parallel.tsv` (26) e os JSON de
+  1 Samuel, Deuteronômio e Jonas (2 cada).

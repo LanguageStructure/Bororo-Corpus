@@ -1,5 +1,10 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-12-04",
+ "frequency_review": {
+  "decisions": 39,
+  "applied": 39,
+  "not_applied": []
+ },
  "conllu_morph": {
   "forms_applied": 50,
   "changes": {
@@ -19,19 +24,19 @@
      "ji/ADP"
     ],
     "other_readings": {
-     "jii/ADV": 301
+     "jii/ADV": 315
     }
    }
   ],
   "tokens_with_auto_morph_ignored": 155
  },
  "closed_class": {
-  "rows": 254,
+  "rows": 252,
   "suggestions": {
    "revisar: índice pessoal + base": 140,
-   "revisar: base + =re": 76,
-   "remover": 20,
-   "revisar": 18
+   "revisar: base + =re": 74,
+   "remover": 19,
+   "revisar": 19
   },
   "decided_remove": 0
  },
@@ -42,9 +47,9 @@
   "proposed_low_support": 148
  },
  "review_status_counts_v6": {
-  "confirmed": 122,
-  "proposed": 560,
+  "confirmed": 160,
+  "proposed": 557,
   "proposed_low_support": 146,
-  "unanalysed": 6091
+  "unanalysed": 6056
  }
 }

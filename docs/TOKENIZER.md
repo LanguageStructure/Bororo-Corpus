@@ -34,6 +34,18 @@ Relatório do v5: `CorBo/validation/tokenizer_v5_report.json` (formas suspeitas 
   confirmadas no desenvolvimento estão em `CorBo/validation/tokenizer_gold_teste_vazamento.tsv` e devem sair do
   teste ou passar para `train`.
 
+## Revisão por frequência (04/12/2026)
+
+`python3 scripts/prepare_tokenizer_frequency_review.py --n 200 --apply` gera
+`CorBo/validation/tokenizer_revisao_frequencia.tsv`: as formas mais frequentes do corpus documental ainda sem
+segmentação confirmada, com leituras do CoNLL-U, exemplo e uma sugestão heurística na notação do `Morph=`. Com as 200
+primeiras, a cobertura confirmada passa de 16% para cerca de 64% dos tokens. Na coluna `decisao`: `ok` (aceita a
+sugestão), a análise (`e=ako=re`, `0-tada`, `indivisível`) ou `pular`. O `build_tokenizer_v6.py` aplica as decisões
+(`source: ffg_revisao_frequencia`); fronteiras sem tipo (`+`) não são aplicadas e, se a forma tem `Morph=` no CoNLL-U,
+vale o CoNLL-U. Formas decididas assim são de desenvolvimento: não entram no teste cego.
+
+O fluxo `tokenizer-model.yml` reconstrói `docs/data/tokenizer-v6-site.json` quando o CoNLL-U ou as planilhas mudam.
+
 ## Estados de revisão (v5)
 
 | `review_status` | Significado |
