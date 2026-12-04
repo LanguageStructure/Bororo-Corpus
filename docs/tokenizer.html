@@ -206,7 +206,7 @@ function corboV4Tokens(t){
   // v6: análise do Morph= do CoNLL-U (anotação manual), com '=' clítico, '-' afixo e '0' expoente zero.
   const fromMorph=alternatives.find(x=>x.morph&&x.status==='confirmed');
   if(fromMorph&&(!Array.isArray(fromMorph.surface_segments)||fromMorph.surface_segments.length<2))
-    return [{...t,status:'confirmed',whole:t.form,analysis:fromMorph.morph+' (análise do CoNLL-U; '+(fromMorph.surface_segments?'sem fronteira na grafia':'superfície não concatenativa')+')'+ptNote,v4:true}];
+    return [{...t,status:'confirmed',whole:t.form,analysis:fromMorph.morph+' ('+(fromMorph.source==='conllu_morph'?'análise do CoNLL-U':'análise confirmada por FFG')+'; '+(fromMorph.surface_segments?'sem fronteira na grafia':'superfície não concatenativa')+')'+ptNote,v4:true}];
   const candidate=fromMorph||alternatives.find(x=>Array.isArray(x.segments)&&x.segments.length>1&&x.segments.every(s=>typeof s==='string'&&s.length));
   if(!candidate)return [{...t,status:'unanalysed',analysis:(entry.note?entry.note+'; ':'Forma reconhecida; ')+'sem segmentação registrada'+ptNote}];
   // Hipóteses fracas (forma sem análise, só com radical produtivo atestado) não são exibidas como proposta.
@@ -215,7 +215,7 @@ function corboV4Tokens(t){
   const parts=candidate.surface_segments||candidate.segments;
   const status=candidate.status==='confirmed'?'confirmed':'proposed';
   const support=candidate.low_support?' · suporte baixo ('+candidate.support+' ocorrência(s) da família lexical)':'';
-  const label=(candidate.morph?candidate.morph+' (análise do CoNLL-U) · superfície ':'')+parts.join(' + ')+support+ptNote;
+  const label=(candidate.morph?candidate.morph+(candidate.source==='conllu_morph'?' (análise do CoNLL-U)':' (análise confirmada por FFG)')+' · superfície ':'')+parts.join(' + ')+support+ptNote;
   // Representações subjacentes/alomórficas não são fatias da palavra escrita.
   if(parts.join('').toLocaleLowerCase('pt-BR')!==word)
     return [{...t,status,whole:t.form,analysis:label+' (representação morfológica; superfície não concatenativa)',v4:true}];

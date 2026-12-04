@@ -11,6 +11,10 @@ registradas em planilha):
      - `surface_segments`: as fatias da grafia, quando a análise é concatenativa; senão, a segmentação de
        superfície confirmada no v5, se houver (ex.: *egore* `e+go+re` ↔ `e=ako=re`).
    A análise anterior do v5 fica registrada em `CorBo/validation/tokenizer_v6_morph_<data>.tsv`.
+1b. **Planilha de revisão por frequência** (CorBo/validation/tokenizer_revisao_frequencia.tsv, gerada por
+   scripts/prepare_tokenizer_frequency_review.py): decisões de FFG na coluna `decisao` ("ok" aceita a sugestão;
+   ou a análise na notação do Morph=, ou "indivisível") passam a `confirmed`, com source ffg_revisao_frequencia.
+   Fronteiras sem tipo ("+") não são aplicadas. Se a forma tem Morph= no CoNLL-U, vale o CoNLL-U.
 2. **Hipóteses em palavras de classe fechada.** Formas cuja classe majoritária no CoNLL-U é ADP, ADV, PRON,
    DET, SCONJ, CCONJ, PART, INTJ, AUX ou NUM e que têm segmentação não confirmada no v5 vão para
    `CorBo/validation/tokenizer_v6_classe_fechada.tsv` (colunas `sugestao` e `decisao`). Só as linhas com
@@ -35,6 +39,7 @@ OUT = ROOT / "docs/data/tokenizer-v6-site.json"
 CONLLU = ROOT / "CorBo/Corpus_Files/CorBo.conllu"
 VAL = ROOT / "CorBo/validation"
 CLOSED_TSV = VAL / "tokenizer_v6_classe_fechada.tsv"
+FREQ_TSV = VAL / "tokenizer_revisao_frequencia.tsv"
 REPORT = VAL / "tokenizer_v6_report.json"
 CLOSED = {"ADP", "ADV", "PRON", "DET", "SCONJ", "CCONJ", "PART", "INTJ", "AUX", "NUM"}
 CLOSED_SHARE = 0.8
@@ -160,6 +165,45 @@ def main():
                     "tokens": n, "status_v5": (old or {}).get("review_status", "ausente"),
                     "analise_v5": fmt(olda), "fonte_v5": (olda or {}).get("source", ""), "mudanca": change})
 
+    # 1b. decisões de FFG na planilha de revisão por frequência (prepare_tokenizer_frequency_review.py)
+    freq_log = []
+    if FREQ_TSV.exists():
+        with FREQ_TSV.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                d = (r.get("decisao") or "").strip()
+                form = r["form"].strip()
+                if not d or d.casefold() == "pular":
+                    continue
+                value = (r.get("sugestao") or "").strip() if d.casefold() == "ok" else d
+                if not value:
+                    freq_log.append({"form": form, "decisao": d, "resultado": "ok sem sugestão: não aplicado"})
+                    continue
+                applied = {x["form"]: x["morph"] for x in log}   # só as formas confirmadas pelo CoNLL-U (sem homógrafos)
+                if form in applied and value != applied[form]:
+                    freq_log.append({"form": form, "decisao": d, "resultado": f"difere do Morph do CoNLL-U ({applied[form]}): mantido o CoNLL-U"})
+                    continue
+                if value.casefold() in ("indivisível", "indivisivel"):
+                    pieces, seps = [form], []
+                else:
+                    if "+" in value:
+                        freq_log.append({"form": form, "decisao": d, "resultado": "fronteira sem tipo (+): não aplicado"})
+                        continue
+                    pieces, seps = parse_morph(value)
+                nonzero = [p for p in pieces if p != "0"]
+                surface = nonzero if "".join(nonzero) == form else None
+                old = forms.get(form)
+                forms.setdefault(form, {"category": "ffg_review", "status": "segmented",
+                                        "frequency": int(r.get("frequency") or 0)})
+                forms[form]["analyses"] = [{
+                    "segments": surface or nonzero, "surface_segments": surface, "underlying_morphemes": nonzero,
+                    "morph": form if value.casefold().startswith("indivis") else value, "boundaries": seps,
+                    "zero_morphemes": pieces.count("0"), "source": "ffg_revisao_frequencia", "status": "confirmed",
+                    "kind": "lexical", "concatenative": bool(surface)}]
+                forms[form]["review_status"] = "confirmed"
+                freq_log.append({"form": form, "decisao": d, "resultado": "confirmada: " + forms[form]["analyses"][0]["morph"]
+                                 + ("" if surface else " (superfície não concatenativa)")
+                                 + ("" if old else " (forma nova no inventário)")})
+
     # 2. classe fechada: planilha de decisão (preserva decisões já tomadas)
     prev = {}
     if CLOSED_TSV.exists():
@@ -203,7 +247,8 @@ def main():
     out.update({
         "schema": "corbo-tokenizer-v6-site/v1",
         "generated": today,
-        "derived_from": ["docs/data/tokenizer-v5-site.json", "CorBo/Corpus_Files/CorBo.conllu (MISC Morph=)"],
+        "derived_from": ["docs/data/tokenizer-v5-site.json", "CorBo/Corpus_Files/CorBo.conllu (MISC Morph=)",
+                         "CorBo/validation/tokenizer_revisao_frequencia.tsv (decisões de FFG)"],
         "policy": v5.get("policy", "") + " Análises com 'morph' vêm do Morph= do CoNLL-U, anotado à mão "
                   "('=' clítico, '-' afixo, '0' expoente zero).",
         "review_status_counts": dict(sorted(counts.items())),
@@ -212,6 +257,9 @@ def main():
     })
     report = {
         "generated": today,
+        "frequency_review": {"decisions": len(freq_log),
+                             "applied": sum(r["resultado"].startswith("confirmada") for r in freq_log),
+                             "not_applied": [r for r in freq_log if not r["resultado"].startswith("confirmada")]},
         "conllu_morph": {"forms_applied": len(log), "changes": dict(collections.Counter(r["mudanca"] for r in log)),
                          "conflicting_forms": conflicts, "homographs_not_generalized": homographs,
                          "tokens_with_auto_morph_ignored": sum(morph_auto.values())},

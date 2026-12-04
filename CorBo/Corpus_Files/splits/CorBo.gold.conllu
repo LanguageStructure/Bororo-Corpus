@@ -55,7 +55,7 @@
 9	icare	icare	ADV	adv	_	12	advmod	_	_
 10	Boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	12	nsubj	_	_
 11	rogu	rogu	X	x	_	12	discourse	_	_
-12	bu	bu	VERB	v	_	2	parataxis	_	_
+12	bu	bu	VERB	v	_	2	parataxis	_	Morph=0-bu
 13	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = boe_ero_01_05
@@ -234,11 +234,12 @@
 13	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = boe_ero_01_18
-# text = Egore arokaba aino .
+# text = Egore arokaba oino .
+# text_source = Egore arokaba aino .
 # text_por = Eles falam: "Não faça isso".
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	arokaba	ro	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	1	ccomp	_	_
-3	aino	aino	ADV	adv	_	2	advmod	_	_
+3	oino	oino	ADV	adv	_	2	advmod	_	_
 4	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = boe_ero_02_03
@@ -246,10 +247,10 @@
 # text_por = Ah! Sim ela mesmo, ela mesmo.
 1	Uu	uu	INTJ	intj	_	4	discourse	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
-3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	nsubj	_	Morph=ema
 4	rugadu	rugadu	ADV	adv	_	0	root	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	7	nsubj	_	Morph=ema
 7	rugadu	rugadu	ADV	adv	_	4	parataxis	_	_
 8	.	.	PUNCT	punct	_	7	punct	_	_
 
@@ -472,13 +473,14 @@
 13	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = boe_ero_08_06
-# text = Arodo aino , akagodo aino .
+# text = Arodo oino , akagodo oino .
+# text_source = Arodo aino , akagodo aino .
 # text_por = Faça assim, fale assim.
 1	Arodo	ro	VERB	v	Number=Plur|Person=2	0	root	_	_
-2	aino	aino	ADV	adv	_	1	advmod	_	_
+2	oino	oino	ADV	adv	_	1	advmod	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	akagodo	ako	VERB	v	Number=Plur|Person=2	1	parataxis	_	_
-5	aino	aino	ADV	adv	_	4	advmod	_	_
+5	oino	oino	ADV	adv	_	4	advmod	_	_
 6	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = boe_ero_08_07
@@ -845,7 +847,7 @@
 3	oino	oino	ADV	adv	_	2	advmod	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	nono	nono	ADV	adv	_	6	advmod	_	_
-6	aregodure	aregodu	VERB	v	Number=Sing|Person=3	2	parataxis	_	_
+6	aregodure	aregodu	VERB	v	Number=Sing|Person=3	2	parataxis	_	Morph=0=are=godu=re
 7	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = Jussila-13a
@@ -1046,7 +1048,7 @@
 8	eragodumode	rakodu	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	5	parataxis	_	_
 9	apo	apo	ADP	posp	Number=Sing|Person=3	8	obl	_	Morph=0-apo
 10	,	,	PUNCT	punct	_	8	punct	_	_
-11	tado	ta	PRON	bi	Number=Plur|Person=2|Voice=Cau	12	nsubj	_	_
+11	tado	ta	PRON	bi	Number=Plur|Person=2|Voice=Cau	12	nsubj	_	Morph=ta-do
 12	tarugadu	rugadu	VERB	v	Number=Plur|Person=2	5	parataxis	_	_
 13	,	,	PUNCT	punct	_	12	punct	_	_
 14	taragodumode	rakodu	VERB	v	Mood=Ind|Number=Plur|Person=2|Status=Irr	12	conj	_	_
@@ -1061,7 +1063,7 @@
 3	uwadodure	badodu	VERB	v	Mood=Ind	0	root	_	_
 4	,	,	PUNCT	punct	_	6	punct	_	_
 5	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0-ako=re
-6	tado	ta	PRON	bi	Number=Plur|Person=2|Voice=Cau	5	ccomp	_	_
+6	tado	ta	PRON	bi	Number=Plur|Person=2|Voice=Cau	5	ccomp	_	Morph=ta-do
 7	tarugadu	rugadu	VERB	v	Number=Plur|Person=2	6	advmod	_	_
 8	,	,	PUNCT	punct	_	6	punct	_	_
 9	tagogududo	kogudu	VERB	v	Mood=Imp|Number=Plur|Person=2	6	conj	_	_
@@ -1307,7 +1309,7 @@
 10	eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=tu=re
 11	,	,	PUNCT	punct	_	10	punct	_	_
 12	adugo	adugo	NOUN	n	_	10	obl	_	_
-13	apo	apo	ADP	posp	Number=Plur|Person=3	12	case	_	_
+13	apo	apo	ADP	posp	Number=Plur|Person=3	12	case	_	Morph=0-apo
 14	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = AdugoBiri-2.10#2
@@ -2303,7 +2305,7 @@
 4	bataru	bataru	NOUN	n	Number=Sing	5	nsubj	_	_
 5	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are=godu=re
 6	paiagu	pa	PRON	bi	Clusivity=In|Mood=Qot|Number=Plur|Person=1	8	nsubj	_	_
-7	pado	pa	PRON	bi	Clusivity=In|Number=Plur|Person=1|Voice=Cau	6	dep	_	_
+7	pado	pa	PRON	bi	Clusivity=In|Number=Plur|Person=1|Voice=Cau	6	dep	_	Morph=pa-do
 8	parugadu	rugadu	VERB	v	Person=3|Reflex=Yes	5	xcomp	_	_
 9	tudogi	togi	ADP	posp	Person=3|Reflex=Yes	8	obl	_	_
 10	,	,	PUNCT	punct	_	8	punct	_	_
@@ -2877,10 +2879,10 @@
 1	Kode	kode	ADV	adv	_	4	advmod	_	_
 2	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Morph=i=re
 3	kare	karo	NOUN	n	Number=Plur	4	obj	_	_
-4	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_
+4	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Morph=e=bito
 5	tu	tu	ADV	adv	_	4	advmod	_	_
 6	,	,	PUNCT	punct	_	4	punct	_	_
-7	ewido	bito	VERB	vt	Number=Plur|Person=3	4	conj	_	_
+7	ewido	bito	VERB	vt	Number=Plur|Person=3	4	conj	_	Morph=e=bito
 8	tu	tu	ADV	adv	_	7	advmod	_	_
 9	,	,	PUNCT	punct	_	7	punct	_	_
 10	ekeje	keje	ADP	posp	Number=Plur|Person=3	7	obl	_	_
@@ -3032,7 +3034,7 @@
 # text = Aregodure tabowu tapira kodu , aroe , boe kaguru , padura kuru , jukudu .
 # text_por = e voltou trazendo carne, arroz, gordura, rapadura e farinha de mandioca.
 # text_eng =
-1	Aregodure	aregodu	VERB	v	Number=Sing|Person=3	0	root	_	_
+1	Aregodure	aregodu	VERB	v	Number=Sing|Person=3	0	root	_	Morph=0=are=godu=re
 2	tabowu	tabo	ADP	posp	Nomzr=Rel	1	nsubj	_	Gloss=portador,trazendo
 3	tapira	tapira	NOUN	n	Number=Sing	4	nmod	_	_
 4	kodu	kodu	NOUN	n	_	2	nsubj	_	_
@@ -3272,7 +3274,7 @@
 # text = Ado arugadu !
 # text_por = Fique pronto.
 # text_eng =
-1	Ado	a	PRON	bi	Mood=Imp|Number=Sing|Person=2	0	root	_	_
+1	Ado	a	PRON	bi	Mood=Imp|Number=Sing|Person=2	0	root	_	Morph=a-do
 2	arugadu	rugadu	NOUN	n	Number=Sing|Person=2	1	ccomp	_	_
 3	!	!	PUNCT	punct	_	2	punct	_	_
 
@@ -3473,7 +3475,7 @@
 # text = Cegodo jii .
 # text_por = Andamos longe
 # text_eng =
-1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	_
+1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -3629,7 +3631,7 @@
 # text = Cegodo jii ... cedaregodure ia pobo moturewu kae .
 # text_por = Andamos bastante e chegamos a um córrego bonito.
 # text_eng =
-1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	_
+1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
 3	...	...	PUNCT	punct	_	1	punct	_	_
 4	cedaregodure	aregodu	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	1	parataxis	_	Morph=ce=are=godu=re
@@ -3785,7 +3787,7 @@
 3	tamagodo	mako	VERB	v	Mood=Imp|Number=Plur|Person=2	2	ccomp	_	_
 4	jewu	jewu	DET	dem	Deixis=Remt	5	det	_	_
 5	índio	índio	NOUN	n	_	3	obl	_	_
-6	ae	ae	ADP	posp	_	5	case	_	_
+6	ae	ae	ADP	posp	_	5	case	_	Morph=0-ae
 7	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = 59-6
@@ -3905,7 +3907,7 @@
 9	tamagodo	mako	VERB	v	Mood=Imp|Number=Plur|Person=2	8	ccomp	_	_
 10	ji	ji	ADP	posp	Number=Sing|Person=3	9	obl	_	Morph=0-ji
 11	,	,	PUNCT	punct	_	9	punct	_	_
-12	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	9	xcomp	_	_
+12	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	9	xcomp	_	Morph=rekodu=modu=re
 13	tapiradoge	tapira	NOUN	n	Number=Plur	12	obl	_	_
 14	ewogai	bogai	ADP	posp	Number=Plur|Person=3	13	case	_	_
 15	du	du	X	x	_	12	dep	_	_
@@ -3976,7 +3978,7 @@
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 4	tamagodo	mako	VERB	v	Number=Plur|Person=2|Voice=Cau	3	ccomp	_	_
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	Morph=0-ji
-6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	ccomp	_	_
+6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	ccomp	_	Morph=rekodu=modu=re
 7	rugadu	rugadu	ADV	adv	Mood=Ind|Number=Sing|Person=3	6	advmod	_	_
 8	du	du	X	x	_	6	dep	_	_
 9	bogai	bogai	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-bogai
@@ -4096,7 +4098,7 @@
 # text_eng =
 1	Du	du	ADV	adv	_	3	advmod	_	_
 2	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	Morph=i=re
-3	bu	bu	VERB	v	_	0	root	_	_
+3	bu	bu	VERB	v	_	0	root	_	Morph=0-bu
 4	aroe	aroe	NOUN	n	Number=Plur	3	obl	_	_
 5	keje	keje	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-keje
 6	,	,	PUNCT	punct	_	5	punct	_	_
@@ -4606,7 +4608,7 @@
 # text = Ema rugadu !
 # text_por = É isso mesmo.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	_
 
@@ -4895,7 +4897,7 @@
 # text = Cegodo jii .. .
 # text_por = Andamos bastante.
 # text_eng =
-1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	_
+1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
 3	..	..	PUNCT	punct	_	1	punct	_	_
 4	.	.	PUNCT	punct	_	1	punct	_	_
@@ -4995,7 +4997,7 @@
 # text = Ema rugadu , ema rugadu , ema rugadu !
 # text_por = Está certo, está certo, está certo!!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	flat	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema
@@ -5195,7 +5197,7 @@
 # text_eng =
 1	Icare	icare	ADV	adv	_	3	advmod	_	_
 2	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nmod	_	Morph=i=re
-3	ido	i	PRON	bi	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+3	ido	i	PRON	bi	Number=Sing|Person=1|Voice=Cau	0	root	_	Morph=i-do
 4	kh	kh	X	x	_	3	discourse	_	_
 5	kh	kh	X	x	_	4	flat	_	_
 6	,	,	PUNCT	punct	_	3	punct	_	_
@@ -5321,7 +5323,7 @@
 # text = Ema rugadu !
 # text_por = Isso mesmo!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	flat	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	_
 
@@ -5427,7 +5429,7 @@
 # text = Ema rugadu !
 # text_por = disse Sim!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	_
 
@@ -5649,7 +5651,7 @@
 # text_eng =
 1	Aroroedo	Aroroe	PROPN	propn	Gender=Fem	0	root	_	_
 2	Cebegiwudonure	Cebegiwu	PROPN	propn	Aspect=Prog|Gender=Fem|Mood=Ind	1	flat	_	_
-3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	nsubj	_	_
+3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	nsubj	_	Morph=ema
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 118-10
@@ -5801,13 +5803,13 @@
 # text_por = Ele disse Sim!
 # text_eng =
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	nsubj	_	Morph=ema
 3	rugadu	rugadu	ADV	adv	_	1	ccomp	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
-5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	6	nsubj	_	Morph=ema
 6	rugadu	rugadu	ADV	adv	_	3	conj	_	_
 7	,	,	PUNCT	punct	_	5	punct	_	_
-8	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+8	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	9	nsubj	_	Morph=ema
 9	rugadu	rugadu	ADV	adv	_	3	conj	_	_
 10	.	.	PUNCT	punct	_	9	punct	_	_
 
@@ -6146,7 +6148,7 @@
 # text = Ema rugadu .
 # text_por = É isso mesmo.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6235,7 +6237,7 @@
 # text_eng =
 1	Boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	3	nsubj	_	_
 2	kare	karo	NOUN	n	Number=Plur	3	obj	_	_
-3	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_
+3	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Morph=e=bito
 4	rugadu	rugadu	ADV	adv	_	3	advmod	_	_
 5	.	.	PUNCT	punct	_	3	punct	_	_
 
@@ -6733,7 +6735,7 @@
 # text = Ema rugadu .
 # text_por = Isso mesmo.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6766,7 +6768,7 @@
 # text = Ema rugadu .
 # text_por = Isso mesmo!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6774,7 +6776,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6791,7 +6793,7 @@
 # text = Ema rugadu .
 # text_por = Ele disse Sim!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6799,7 +6801,7 @@
 # text = Ema rugadu .
 # text_por = É isso mesmo.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6807,7 +6809,7 @@
 # text = Ema rugadu .
 # text_por = Depois disseram O que ouvimos dizer foi isto: Ela está mexendo com o branco que chegou aqui.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6815,7 +6817,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6832,7 +6834,7 @@
 # text = Ema rugadu .
 # text_por = Respondeu Sim!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6840,7 +6842,7 @@
 # text = Ema rugadu .
 # text_por = Respondeu Sim!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -6885,7 +6887,7 @@
 # text = Ema rugadu .
 # text_por = Isso mesmo.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -7030,10 +7032,10 @@
 # text_eng =
 1	Buke	buke	NOUN	n	_	3	nsubj	_	_
 2	jamedu	jamedu	ADV	adv	_	3	advmod	_	_
-3	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	_
+3	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=rekodu=modu=re
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	nono	nono	ADV	adv	_	6	advmod	_	_
-6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	parataxis	_	_
+6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	parataxis	_	Morph=rekodu=modu=re
 7	ji	ji	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-ji
 8	.	.	PUNCT	punct	_	6	punct	_	_
 
@@ -7969,7 +7971,7 @@
 # text = Ema rugadu .
 # text_por = Mas não tenham medo.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -8291,13 +8293,13 @@
 # text = Ema rugadu, ema rugadu, ema rugadu !
 # text_por = Sim!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	_
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	_
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema
 8	rugadu	rugadu	ADV	adv	_	7	advmod	_	_
 9	!	!	PUNCT	punct	_	7	punct	_	_
 
@@ -8305,13 +8307,13 @@
 # text = Ema rugadu, ema rugadu, ema rugadu !
 # text_por = Isso mesmo, isso mesmo, isso mesmo!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	_
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
-7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	_
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema
 8	rugadu	rugadu	ADV	adv	_	7	advmod	_	_
 9	!	!	PUNCT	punct	_	7	punct	_	_
 
@@ -8376,7 +8378,7 @@
 # text = Ema rugadu .
 # text_por = E fui embora.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -8452,7 +8454,7 @@
 # text = Ema rugadu .
 # text_por = Então nós fomos embora, mesmo a contra gosto meu.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -8601,7 +8603,7 @@
 # text_por = amanhã partiremos de novo
 # text_eng =
 1	Barogwa	barogwa	NOUN	n	_	4	obl	_	_
-2	to	to	ADP	posp	Number=Sing|Person=3	1	case	_	_
+2	to	to	ADP	posp	Number=Sing|Person=3	1	case	_	Morph=0-to
 3	icare	icare	ADV	adv	_	4	advmod	_	_
 4	padumode	tu	VERB	vi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr	0	root	_	_
 5	pugeje	pugeje	ADV	adv	_	4	advmod	_	_
@@ -8636,7 +8638,7 @@
 # text = Cegodo apo jii nonogo ikaguru to .
 # text_por = Andamos bastante no rumo do córrego do Urucum.
 # text_eng =
-1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	_
+1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	apo	apo	ADP	posp	Number=Sing|Person=3	1	obl	_	Morph=0-apo
 3	jii	jii	ADV	adv	_	1	advmod	_	_
 4	nonogo	nonogo	NOUN	n	_	5	nmod	_	_
@@ -8800,7 +8802,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -8808,7 +8810,7 @@
 # text = Ema rugadu .
 # text_por = Ele disse Sim!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -9500,7 +9502,7 @@
 # text = Ema rugadu .
 # text_por = O!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -9865,7 +9867,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -10319,7 +10321,7 @@
 # text = Ema rugadu .
 # text_por = Eu disse Sim!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -10392,7 +10394,7 @@
 # text = Ema rugadu .
 # text_por = Logo depois levantamos a beirada da lona.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -10896,7 +10898,7 @@
 # text_por = Nós não os matamos, mas estávamos alegres, não zangamos.
 # text_eng =
 1	Cekare	ce	PRON	bi	Clusivity=Ex|Number=Plur|Person=1|Polarity=Neg	2	nsubj	_	_
-2	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_
+2	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Morph=e=bito
 3	,	,	PUNCT	punct	_	2	punct	_	_
 4	mare	mare	CCONJ	cconj	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	5	cc	_	_
 5	ceegarere	egare	VERB	v	_	2	parataxis	_	_
@@ -10923,7 +10925,7 @@
 # text_por = Aí nos os matamos.
 # text_eng =
 1	Cere	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	2	nsubj	_	Morph=ce=re
-2	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_
+2	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Morph=e=bito
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 862-6
@@ -10966,7 +10968,7 @@
 # text_por = Nós os matamos.
 # text_eng =
 1	Cere	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	2	nsubj	_	Morph=ce=re
-2	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_
+2	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Morph=e=bito
 3	pugeje	pugeje	ADV	adv	_	2	advmod	_	_
 4	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -11265,7 +11267,7 @@
 # text = Ema pa ?
 # text_por = Aonde está?
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	nsubj	_	Morph=ema
 2	pa	pa	ADV	adv	Int=Yes	0	root	_	_
 3	?	?	PUNCT	punct	_	2	punct	_	_
 
@@ -11274,7 +11276,7 @@
 # text_por = Está lá.
 # text_eng =
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	ccomp	_	_
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	ccomp	_	Morph=ema
 3	reo	reo	AUX	aux	_	2	aux	_	_
 4	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -11594,7 +11596,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -11610,7 +11612,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -11618,7 +11620,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -11666,7 +11668,7 @@
 # text = Ema rugadu .
 # text_por = Eu já estou fraco de dor de bexiga,Outro disse A!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -11900,7 +11902,7 @@
 # text = Ema rugadu .
 # text_por =
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -11927,7 +11929,7 @@
 # text = Ema rugadu .
 # text_por = Encontro com o Pe.
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -12249,7 +12251,7 @@
 # text = Ema rugadu .
 # text_por = Entre!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -12338,7 +12340,7 @@
 # text = Ema rugadu !
 # text_por = Certo!
 # text_eng =
-1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	flat	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	_
 
@@ -12433,7 +12435,7 @@
 # text = ema rece .
 # text_por = ele está lá.
 # text_eng =
-1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rece	rece	AUX	aux	_	1	aux	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -13869,7 +13871,7 @@
 # text = ire baiporo jado .
 # text_por = eu abri a porta.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 2	baiporo	baiporo	NOUN	n	Number=Sing|Person=1	3	obj	_	_
 3	jado	jado	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -13878,7 +13880,7 @@
 # text = ire pobo jagajagado .
 # text_por = fiz a água ondular.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 2	pobo	pobo	NOUN	n	Number=Sing|Person=1	3	obj	_	_
 3	jagajagado	jagajaga	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -14301,7 +14303,7 @@
 # text = ire ikirudo .
 # text_por = eu engatinhei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	ikirudo	iru	VERB	v	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -14309,7 +14311,7 @@
 # text = ire irudo .
 # text_por = eu o anastei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	irudo	iru	NOUN	n	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -14371,7 +14373,7 @@
 # text_eng =
 1	iworigidumode	iwori	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	_
 2	kuido	kuido	NOUN	n	_	1	obl	_	_
-3	apo	apo	ADP	posp	Number=Sing|Person=1	2	case	_	_
+3	apo	apo	ADP	posp	Number=Sing|Person=1	2	case	_	Morph=0-apo
 4	akai	a	PRON	bi	Number=Sing|Person=2	1	obl	_	_
 5	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -14449,7 +14451,7 @@
 # text = ire aegaredo .
 # text_por = eu alegro você.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	aegaredo	egare	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -14474,7 +14476,7 @@
 # text = ire iiwodo tagai woe .
 # text_por = eu me entreguei aqui por você.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	iiwodo	iwodo	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 3	tagai	ta	PRON	bi	Number=Plur|Person=2|Polarity=Neg|VerbForm=Ger	2	obl	_	_
 4	woe	woe	ADV	adv	_	2	advmod	_	_
@@ -14800,7 +14802,7 @@
 # text = ema reno .
 # text_por = ele está aí.
 # text_eng =
-1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	reno	reno	AUX	aux	_	1	aux	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -14822,7 +14824,7 @@
 # text = ema reo .
 # text_por = ele está aqui.
 # text_eng =
-1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	reo	reo	AUX	aux	_	1	aux	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -14951,7 +14953,7 @@
 # text_eng =
 1	okwa	okwa	NOUN	n	_	2	nmod	_	_
 2	jerebarire	jerebari	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
-3	apo	apo	ADP	posp	Number=Sing|Person=1	2	obl	_	_
+3	apo	apo	ADP	posp	Number=Sing|Person=1	2	obl	_	Morph=0-apo
 4	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = dic_0985
@@ -15030,7 +15032,7 @@
 # text = ema pa ?
 # text_por = cadê ele? onde ele está?
 # text_eng =
-1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	_
+1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	pa	pa	ADV	adv	_	1	advmod	_	_
 3	?	?	PUNCT	punct	_	1	punct	_	_
 
@@ -15543,7 +15545,7 @@
 # text_eng =
 1	iwo	i	PRON	bi	Mood=Sub|Number=Sing|Person=1	2	nsubj	_	_
 2	tukutaido	tukutai	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_
-3	ei	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	_
+3	ei	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=e=ji
 4	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = dic_1286
@@ -15626,7 +15628,7 @@
 # text = aregodure tuwo boe maku .
 # text_por = chegou para dar algo.
 # text_eng =
-1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	_
+1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	Morph=0=are=godu=re
 2	tuwo	tu	PRON	bi	Mood=Sub|Person=3	3	obj	_	_
 3	boe	boe	NOUN	n	Number=Sing	4	obj	_	_
 4	maku	maku	VERB	vt	Number=Sing|Person=3	1	xcomp	_	Morph=0-maku
@@ -15636,7 +15638,7 @@
 # text = aregodure tuwo maragodudo .
 # text_por = chegou para o fazer trabalhar.
 # text_eng =
-1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	_
+1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	Morph=0=are=godu=re
 2	tuwo	tu	PRON	bi	Mood=Sub|Person=3	3	nsubj	_	_
 3	maragodudo	maragodu	VERB	v	Number=Sing|Person=3|Voice=Cau	1	xcomp	_	_
 4	.	.	PUNCT	punct	_	1	punct	_	_
@@ -15645,7 +15647,7 @@
 # text = aregodure tuwo tumagu .
 # text_por = chegou para se entregar.
 # text_eng =
-1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	_
+1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	Morph=0=are=godu=re
 2	tuwo	tu	PRON	bi	Mood=Sub|Person=3	3	nsubj	_	_
 3	tumagu	maku	VERB	v	Person=3|Reflex=Yes	1	xcomp	_	_
 4	.	.	PUNCT	punct	_	1	punct	_	_
@@ -15654,7 +15656,7 @@
 # text = aregodure tuwo tugeragu boe ji .
 # text_por = chegou para pegar algo.
 # text_eng =
-1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	_
+1	aregodure	aregodu	VERB	vi	Mood=Ind	0	root	_	Morph=0=are=godu=re
 2	tuwo	tu	PRON	bi	Mood=Sub|Person=3	3	obj	_	_
 3	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	1	ccomp	_	_
 4	boe	boe	NOUN	n	Number=Sing	3	obl	_	_
@@ -16194,7 +16196,7 @@
 # text = ire akaidudo .
 # text_por = eu fiz você querer.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	akaidudo	aidu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -16210,7 +16212,7 @@
 # text = akore aie boe maku .
 # text_por = falou que você deu algo.
 # text_eng =
-1	akore	ako	VERB	v	Mood=Ind	0	root	_	_
+1	akore	ako	VERB	v	Mood=Ind	0	root	_	Morph=0-ako=re
 2	aie	a	PRON	bi	Number=Sing|Person=2|Speech=Ind	4	nsubj	_	_
 3	boe	boe	NOUN	n	Number=Sing	4	obj	_	_
 4	maku	maku	VERB	vt	Number=Sing|Person=3	1	ccomp	_	Morph=0-maku
@@ -16220,7 +16222,7 @@
 # text = akore aie imaragodudo .
 # text_por = falou que você me fez trabalhar.
 # text_eng =
-1	akore	ako	VERB	v	Mood=Ind	0	root	_	_
+1	akore	ako	VERB	v	Mood=Ind	0	root	_	Morph=0-ako=re
 2	aie	a	PRON	bi	Number=Sing|Person=2|Speech=Ind	3	nsubj	_	_
 3	imaragodudo	maragodu	VERB	vt	Number=Sing|Person=1|Voice=Cau	1	ccomp	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -16229,7 +16231,7 @@
 # text = akore aie amagu .
 # text_por = falou que você se entregou.
 # text_eng =
-1	akore	ako	VERB	v	Mood=Ind	0	root	_	_
+1	akore	ako	VERB	v	Mood=Ind	0	root	_	Morph=0-ako=re
 2	aie	a	PRON	bi	Number=Sing|Person=2|Speech=Ind	3	nsubj	_	_
 3	amagu	maku	VERB	vt	Number=Sing|Person=2	1	ccomp	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -16446,7 +16448,7 @@
 # text = ire akedudo .
 # text_por = eu o acabei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	akedudo	akedu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -16685,7 +16687,7 @@
 # text = ire amudo .
 # text_por = eu o soquei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	amudo	amu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -16747,7 +16749,7 @@
 # text = eture pudona ji .
 # text_por = foram embora um depois do outro.
 # text_eng =
-1	eture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
+1	eture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=e=tu=re
 2	pudona	pudona	NOUN	n	_	1	obl	_	_
 3	ji	ji	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-ji
 4	.	.	PUNCT	punct	_	1	punct	_	_
@@ -16803,7 +16805,7 @@
 # text = ire bu ipo apadoda .
 # text_por = eu o coloquei na forquilha do pau.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	bu	bu	VERB	v	Number=Sing|Person=3	0	root	_	Morph=0-bu
 3	ipo	ipo	NOUN	n	_	4	nmod	_	_
 4	apadoda	apado	NOUN	n	Nomzr=Loc	2	obl	_	_
@@ -16823,7 +16825,7 @@
 # text_eng =
 1	uture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 2	kawaru	kawaru	NOUN	n	_	1	obl	_	_
-3	apo	apo	ADP	posp	Number=Sing|Person=1	2	case	_	_
+3	apo	apo	ADP	posp	Number=Sing|Person=1	2	case	_	Morph=0-apo
 4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0170
@@ -17749,7 +17751,7 @@
 # text = ire ikeragu ji .
 # text_por = eu o apanhei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	ikeragu	eragu	VERB	v	Number=Sing|Person=1	0	root	_	_
 3	ji	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=0-ji
 4	.	.	PUNCT	punct	_	2	punct	_	_
@@ -17976,7 +17978,7 @@
 # text = ire ikinoi .
 # text_por = eu estou sozinho.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	ikinoi	inoi	ADV	adv	_	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -18042,7 +18044,7 @@
 # text = ire boe maku .
 # text_por = eu dei algo.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 2	boe	boe	NOUN	n	Number=Sing	3	obj	_	_
 3	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-maku
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -18051,7 +18053,7 @@
 # text = ire amaragodudo .
 # text_por = eu fiz você trabalhar.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	amaragodudo	maragodu	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -18059,7 +18061,7 @@
 # text = ire imagu .
 # text_por = eu me entreguei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	imagu	maku	VERB	vt	Number=Sing|Person=1	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -18067,7 +18069,7 @@
 # text = ire ikeragu .
 # text_por = eu peguei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	ikeragu	eragu	VERB	v	Number=Sing|Person=1	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -18490,7 +18492,7 @@
 # text = ire ikera ramu .
 # text_por = eu machuquei minha mão.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 2	ikera	era	NOUN	n	Number=Sing|Person=1	3	obj	_	_
 3	ramu	ramu	VERB	vt	Number=Sing|Person=3	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -18499,7 +18501,7 @@
 # text = ire irawuje .
 # text_por = eu desci.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	irawuje	rawuje	VERB	vt	Number=Sing|Person=3	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -18507,7 +18509,7 @@
 # text = ire tudureboe rawuje .
 # text_por = eu colhi frutas.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 2	tudureboe	tudureboe	NOUN	n	Number=Plur	3	obj	_	_
 3	rawuje	rawuje	VERB	vt	Number=Sing|Person=3	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -18591,7 +18593,7 @@
 # text = ire boe remo .
 # text_por = eu meti alguma coisa.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 2	boe	boe	NOUN	n	Number=Sing	3	obj	_	_
 3	remo	remo	VERB	vt	Number=Sing|Person=3	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -18870,7 +18872,7 @@
 # text = ire ju tawuje .
 # text_por = eu arranquei mandioca.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 2	ju	ju	NOUN	n	_	3	obj	_	_
 3	tawuje	tawuje	VERB	vt	Number=Sing|Person=3	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -19313,7 +19315,7 @@
 # text = ire bie .
 # text_por = eu lhe avisei.
 # text_eng =
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Morph=i=re
 2	bie	bie	VERB	vt	Number=Sing|Person=1	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 

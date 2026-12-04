@@ -39,3 +39,4 @@ de numeração vão para `CorBo/validation/pao_kurirewu_bataru_import.tsv` (colu
 - O Apocalipse não tem linha com o nome do livro na fonte; foi identificado pela posição (depois de Judas).
 - O título "Hebrewus" da fonte corresponde a Hebreus.
 - Numerais do texto (40, 25 mil, 60…) não são tratados como versículos; estão listados no relatório.
+- 04/12/2026: no texto-fonte adaptado, *aino* → *oino* e *inagoino* → *inago oino* (decisão de FFG; `scripts/apply_grafia_oino.py`).

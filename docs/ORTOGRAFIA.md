@@ -166,3 +166,7 @@ mesma função de normalização. Hoje cada um tem uma versão própria, todas e
 | 5 | Função de `***` | 6 |
 | 6 | Aspas do *Boe Ero* | 6 |
 | 7 | ~~Normalização sem acentos~~: não, o acento é mantido (22/11) | 8 |
+
+## *oino* (04/12/2026)
+
+A grafia é *oino* (não *aino*); *inagoino* escreve-se *inago oino*. Ver `docs/ANNOTATION_GUIDE.md`.
