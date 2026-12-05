@@ -1,0 +1,79 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Enciclopédia Bororo III · Cantos · CorBo</title><style>
+:root{--ink:#202624;--muted:#6d7672;--paper:#fbfcfb;--line:#e3e7e4;--accent:#527066;--soft:#eef3f1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,-apple-system,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}.bar{max-width:1050px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between}.bar a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1050px;margin:auto;padding:38px 24px 70px}h1{font:700 42px Georgia,serif;margin:5px 0}.muted{color:var(--muted)}
+.notice{border-left:3px solid var(--accent);padding:12px 15px;background:var(--soft);margin:22px 0}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:22px 0 8px}
+select,input[type=search]{padding:9px 11px;border:1px solid var(--line);border-radius:7px;font:inherit;background:#fff}
+input[type=search]{flex:1;min-width:220px}label.tg{font-size:14px;color:var(--muted);cursor:pointer;user-select:none}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:18px 0 0;flex-wrap:wrap}
+.tabs button{border:1px solid transparent;border-bottom:0;background:none;padding:9px 15px;font:inherit;color:var(--muted);cursor:pointer;border-radius:8px 8px 0 0}
+.tabs button[aria-selected=true]{background:#fff;border-color:var(--line);color:var(--ink);margin-bottom:-1px;font-weight:600}
+.panel{background:#fff;border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;padding:22px 24px}
+.lhead h2{font:700 28px Georgia,serif;margin:0}.lhead .sub{font:italic 17px Georgia,serif;color:#3f4844}.lhead .meta{color:var(--muted);font-size:13px;margin-top:2px}
+.sec{font:600 12px/1 system-ui;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin:28px 0 2px}
+.unit{display:grid;grid-template-columns:44px 1fr 1fr;gap:4px 22px;padding:10px 0;border-bottom:1px solid var(--line)}
+.unit:target,.unit.hl{background:#f7faf8}.num{color:var(--muted);font-size:13px;padding-top:4px}.num a{color:inherit;text-decoration:none}
+.bor{font:18px/1.6 Georgia,serif}.por{color:#4b5450}
+.rep{font:12px system-ui;color:var(--accent);background:var(--soft);border-radius:4px;padding:0 6px;margin-left:6px;white-space:nowrap}
+.word{cursor:pointer;border-radius:3px}.word:hover{background:var(--soft);color:var(--accent)}
+.unit .cb-unit-tools{grid-column:2/4;margin-top:0}
+.src{grid-column:2/4;font:13px Georgia,serif;color:var(--muted)}.hide-src .src{display:none}
+.ednote{padding:10px 0 10px 66px;border-bottom:1px solid var(--line);font-style:italic;color:var(--muted)}
+.meta-list p{max-width:78ch;margin:0 0 12px}.about dt{font-weight:600;margin-top:12px}.about dd{margin:2px 0 0}
+.warn{background:#fff8e6;border-left:3px solid #c99a2e;padding:8px 12px;font-size:14px;margin:12px 0}
+@media(max-width:760px){.unit{grid-template-columns:34px 1fr}.por,.src{grid-column:2}.ednote{padding-left:46px}}
+</style><script src="site-header.js" defer></script><script data-cb-reader>/* leitor próprio; dispensa os modos de leitura genéricos (reader-view.js) */</script></head><body>
+<header><div class="bar"><div class="brand">CorBo · Enciclopédia Bororo III</div><nav><a href="./">Início</a> · <a href="catalogo.html">Textos</a> · <a href="forms.html">Formas</a> · <a href="statistics.html">Estatísticas</a> · <a href="about.html">Sobre</a></nav></div></header>
+<main class="wrap">
+<div class="muted">COLEÇÃO EM PREPARAÇÃO</div>
+<h1>Enciclopédia Bororo III · Cantos</h1>
+<p>Cantos de caça e pesca do vol. III, parte I, da <i>Enciclopédia Bororo</i> (Albisetti &amp; Venturelli, 1976), em corpus paralelo: cada verso bororo com a tradução da edição, por estrofe. Clique numa palavra bororo para ver suas ocorrências no corpus e a entrada do dicionário.</p>
+<div class="controls">
+<label>Canto <select id="sel"></select></label>
+<input id="q" type="search" placeholder="Filtrar versos (bororo ou português)">
+<label class="tg"><input type="checkbox" id="tgSrc"> forma da fonte</label>
+</div>
+<div class="tabs" role="tablist">
+<button role="tab" data-t="texto" aria-selected="true">Texto paralelo</button>
+<button role="tab" data-t="metadados" aria-selected="false">Metadados e notas</button>
+<button role="tab" data-t="fonte" aria-selected="false">Sobre a fonte</button>
+</div>
+<div class="panel" id="out"><span class="muted">Carregando…</span></div>
+<footer style="border-top:1px solid #e3e7e4;margin-top:42px;padding:24px 0;font-size:13px;color:#6d7672"><div style="margin-bottom:12px"><strong style="color:#202624">Como citar:</strong> GERARDI, Fabrício Ferraz. <i>CorBo: Corpus da Língua Bororo</i>. 2026. DOI: <a href="https://doi.org/10.5281/zenodo.12110451">10.5281/zenodo.12110451</a> · <a href="about.html">Sobre o CorBo</a></div><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><a href="https://creativecommons.org/licenses/by/4.0/" rel="license"><img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png" width="88" height="31" alt="CC BY 4.0"></a><span>Dados e conteúdos: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, salvo indicação específica em contrário.</span></div></footer>
+</main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let units=[],texts={cantos:[]},tab='texto',cur=1;
+const words=s=>String(s??'').split(/([\p{L}]+)/u).map((t,i)=>i%2?`<span class="word">${esc(t)}</span>`:esc(t)).join('');
+const cantoOf=n=>texts.cantos.find(c=>c.canto===n)||{meta:[]};
+function head(C,extra){return `<div class="lhead"><h2>${esc(C.canto)}. ${esc(C.title)}</h2>${C.subtitle?`<div class="sub">${esc(C.subtitle)}</div>`:''}<div class="meta">${extra}</div></div>`}
+function renderTexto(C){const x=$('q').value.trim().toLocaleLowerCase('pt-BR');
+ const all=units.filter(u=>u.canto===cur),rows=all.filter(u=>!x||(u.b+' '+u.source+' '+u.p).toLocaleLowerCase('pt-BR').includes(x));
+ let last='',h=head(C,`${rows.length} de ${all.length} versos · ${C.stanzas} estrofes${C.pages?` · pp. ${esc(C.pages)}`:''}`);
+ if(C.check)h+=`<div class="warn">Cobertura a conferir: ${esc(C.coverage)} (${esc(C.check)}).</div>`;
+ for(const u of rows){if(u.stanza!==last){last=u.stanza;h+=`<div class="sec">Estrofe ${esc(u.stanza)}</div>`}
+  h+=`<section class="unit" id="${esc(u.id)}"><div class="num"><a href="#${esc(u.id)}" title="${esc(u.id)}">${u.verse}</a></div><div class="bor">${words(u.b)}${u.repeat?`<span class="rep" title="Indicação da edição">${esc(u.repeat)}</span>`:''}</div><div class="por">${esc(u.p||'—')}</div><div class="src">${esc(u.source)}</div></section>`;
+  if(u.editorial_note&&!x)h+=`<div class="ednote">${esc(u.editorial_note)}</div>`}
+ return h}
+function renderMeta(C){return head(C,esc(C.coverage||''))+`<div class="sec">${esc(C.meta_label||'Metadados')}</div><div class="meta-list">${C.meta.map(p=>`<p>${esc(p)}</p>`).join('')||'<p class="muted">Sem metadados na fonte.</p>'}</div>`}
+function renderFonte(){const tot=units.length;return `<dl class="about"><dt>Fonte</dt><dd>${esc(texts.source||'')}.</dd>
+<dt>O que o CorBo publica</dt><dd>${texts.cantos.length} cantos, ${tot.toLocaleString('pt-BR')} versos. Cada verso é uma unidade do corpus, com link próprio, numerado por estrofe e verso como na edição; ao lado, a tradução da Enciclopédia (tradução corrida, sem as glosas interlineares).</dd>
+<dt>Ortografia</dt><dd>Texto bororo sem apóstrofos (<i>j'akomema</i> → <i>jakomema</i>, <i>t'abo</i> → <i>tabo</i>). As indicações “(bis)” e “(seis vezes)” são da edição e aparecem à parte, não no texto bororo. A forma da fonte fica preservada (opção “forma da fonte”). As divergências da edição foram mantidas.</dd>
+<dt>Vocabulário ritual</dt><dd>Os cantos usam formas próprias da linguagem ritual; as entradas do dicionário para essas formas estão sendo acrescentadas.</dd>
+<dt>Dados</dt><dd><code>CorBo_vNext/texts/enciclopedia-bororo-iii/</code> no repositório (texto paralelo, metadados dos cantos e registro de normalização em TSV).</dd></dl>`}
+function render(){const C=cantoOf(cur),o=$('out');o.className='panel'+($('tgSrc').checked?'':' hide-src');
+ o.innerHTML=tab==='texto'?renderTexto(C):tab==='metadados'?renderMeta(C):renderFonte();
+ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));$('q').disabled=tab!=='texto'}
+function go(id){tab='texto';$('q').value='';const u=units.find(x=>x.id===id);if(u)cur=u.canto;$('sel').value=cur;render();
+ const e=document.getElementById(id);if(e){e.classList.add('hl');e.scrollIntoView({block:'center'});history.replaceState(null,'','#'+id)}}
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b){tab=b.dataset.t;render();history.replaceState(null,'','#'+tab)}};
+$('q').oninput=render;$('tgSrc').onchange=render;$('sel').onchange=()=>{cur=+$('sel').value;render()};
+Promise.all([fetch('./data/enciclopedia-bororo-iii-units.json').then(r=>{if(!r.ok)throw Error();return r.json()}),fetch('./data/enciclopedia-bororo-iii-texts.json').then(r=>r.json())]).then(([u,t])=>{units=u;texts=t;
+ $('sel').innerHTML=t.cantos.map(c=>`<option value="${c.canto}">${c.canto}. ${esc(c.title)}${c.subtitle?' — '+esc(c.subtitle):''}</option>`).join('');
+ cur=t.cantos[0]?.canto||1;const h=decodeURIComponent(location.hash.slice(1));
+ if(h.startsWith('BOR-CORBO-ENC3'))go(h);else{if(['texto','metadados','fonte'].includes(h))tab=h;render()}})
+ .catch(()=>{$('out').innerHTML='<span class="muted">O índice público da Enciclopédia Bororo III ainda não foi gerado.</span>'});
+</script><script src="./ud-pt.js"></script><script src="./lexical-sidepanel.js"></script></body></html>

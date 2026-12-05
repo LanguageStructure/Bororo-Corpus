@@ -5,6 +5,18 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Enciclopédia Bororo III · Cantos (05/12/2026)
+- Nova coleção **Enciclopédia Bororo III** (`CorBo_vNext/texts/enciclopedia-bororo-iii/`): 9 cantos de caça e pesca
+  do vol. III, parte I, da *Enciclopédia Bororo* (Albisetti & Venturelli, 1976), em corpus paralelo preparado por FFG:
+  1.116 versos (uma unidade por verso, numerados por estrofe e verso como na edição), com a tradução da edição e os
+  metadados e notas de cada canto. Importação por `scripts/build_enciclopedia_iii.py` a partir de
+  `source/cantos_bororo.html`; IDs `BOR-CORBO-ENC3-<canto>-<verso>`.
+- Ortografia (FFG): o texto bororo perde os apóstrofos (*j'akomema* → *jakomema*, *t'abo* → *tabo*; 333 casos);
+  "(bis)", "[bis]" e "(seis vezes)" saem do texto bororo para a coluna `repeticao` (33 casos). Registro em
+  `enciclopedia_iii_normalizacao.tsv`.
+- Leitor `docs/enciclopedia-bororo-iii.html` (palavras clicáveis, com o painel lexical); entra na busca, nas
+  estatísticas e no painel lexical. Índice público: 22.772 unidades, 567.404 tokens, 22.343 formas, 39 coleções.
+
 ### Grafia de *oino* (04/12/2026)
 - Decisão de FFG: *aino* → *oino*, *inagoino* → *inago oino* (*inago* = `i=ako`), por `scripts/apply_grafia_oino.py`:
   2.608 ocorrências no *Pao Kurirewu Bataru Kurirewu* (texto-fonte adaptado), 53 em outras coleções (coluna `reviewed`) e

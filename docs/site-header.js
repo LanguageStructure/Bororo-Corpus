@@ -8,6 +8,7 @@
       ['catalogo.html', 'Catálogo de textos'],
       ['boe-ero.html', 'Boe Ero'],
       ['enciclopedia-bororo-ii.html', 'Enciclopédia Bororo II'],
+      ['enciclopedia-bororo-iii.html', 'Enciclopédia Bororo III'],
       ['oieigo.html', 'Oiegos'],
       ['catalogo.html#biblicos', 'Textos bíblicos'],
       ['dicionario.html', 'Dicionário'],

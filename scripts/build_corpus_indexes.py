@@ -9,6 +9,7 @@ COQ=ROOT/'CorBo_vNext/texts/coqueiro/coqueiro_parallel.tsv'; ETN=ROOT/'CorBo_vNe
 BIBLES={'jonas':('Jonas','CorBo/Corpus_Files/bíblia/jonas_2-orthophon.txt','CorBo_vNext/texts/biblia/jonas_review.tsv','JON'),'ageu':('Ageu','CorBo/Corpus_Files/bíblia/ageu_2-orthophon.txt','CorBo_vNext/texts/biblia/ageu_review.tsv','AGE'),'cantico':('Cântico dos Cânticos','CorBo/Corpus_Files/bíblia/cantico_dos_canticos_2-orthophon.txt','CorBo_vNext/texts/biblia/cantico_review.tsv','CAN')}
 BIBOR=ROOT/'CorBo_vNext/texts/biblia-oral/biblia_oral_interlinear.tsv'
 ENC2=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-ii'
+ENC3=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-iii'
 TOKEN_RE=re.compile(r"[A-Za-zÀ-ÿ]+(?:['’][A-Za-zÀ-ÿ]+)?",re.UNICODE)
 def normalize_bororo_y(s):
  return str(s or '').replace('Y','U').replace('y','u')
@@ -673,6 +674,19 @@ def enciclopedia_ii_texts():
   ln=int(r['unit_id'].split('-')[3]);lendas[ln]['cells'].setdefault(r['unit_id'],[]).append([r['bororo_norm'],r['bororo'],r['glosa'],int(r['nota']) if r['nota'] else None,r.get('ligada')=='1'])
  return {'collection':'Enciclopédia Bororo II','source':'Albisetti, C. & Venturelli, A. J. Enciclopédia Bororo, vol. II: Lendas e antropônimos (1969)','lendas':[lendas[k] for k in sorted(lendas)]}
 
+def enciclopedia_iii_units():
+ """Enciclopédia Bororo III, parte I (Cantos): um verso por unidade, bororo na ortografia do CorBo + tradução da edição; forma da fonte em `source`."""
+ p=ENC3/'enciclopedia_iii_parallel.tsv'
+ if not p.exists():return []
+ rows=tsv(p);require(rows,['id','canto','titulo','estrofe','verso','source','bororo','portuguese'],p)
+ return [{'id':r['id'].strip(),'b':r['bororo'].strip(),'source':r['source'].strip(),'p':(r.get('portuguese') or '').strip(),'collection':'Enciclopédia Bororo III','group':'Documentary texts','canto':int(r['canto']),'title':r['titulo'].strip(),'stanza':r['estrofe'].strip(),'verse':int(r['verso']),'repeat':(r.get('repeticao') or '').strip(),'editorial_note':(r.get('editorial_note') or '').strip(),'reviewed':False,'status':'provisional'} for r in rows]
+def enciclopedia_iii_texts():
+ """Títulos, cobertura e metadados de cada canto (docs/enciclopedia-bororo-iii.html)."""
+ p=ENC3/'enciclopedia_iii_cantos.tsv'
+ if not p.exists():return {'cantos':[]}
+ cs=[{'canto':int(r['canto']),'title':r['titulo'],'subtitle':r.get('subtitulo',''),'coverage':r.get('cobertura_fonte',''),'pages':r.get('paginas',''),'verses':int(r['versos']),'stanzas':int(r['estrofes']),'check':r.get('confere',''),'meta_label':r.get('metadados_rotulo',''),'meta':[x.strip() for x in (r.get('metadados') or '').split(' ¶ ') if x.strip()]} for r in tsv(p)]
+ return {'collection':'Enciclopédia Bororo III','source':'Albisetti, César; Venturelli, Ângelo Jayme. Enciclopédia Bororo, vol. III, parte I. Campo Grande: Museu Regional Dom Bosco, 1976','cantos':sorted(cs,key=lambda c:c['canto'])}
+
 def main():
  if not CORBO_CONLLU.is_file():
   raise SystemExit(f'CoNLL-U principal ausente: {CORBO_CONLLU}. Publique o arquivo antes de reconstruir os indices.')
@@ -695,11 +709,12 @@ def main():
    source=(r.get('source') or '').strip()
    reviewed=(r.get('reviewed') or '').strip()
    biboral.append({'id':r['id'].strip(),'b':reviewed or source,'source':source,'p':(r.get('portuguese_reviewed') or r.get('portuguese') or '').strip(),'collection':'Marigudu','group':'Documentary texts','title':'Marigudu','subtitle':'Criação segundo a Bíblia','reviewed':False,'status':'provisional','editorial_note':(r.get('editorial_note') or '').strip()})
- enc2=enciclopedia_ii_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+bib+biboral+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
+ enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+bib+biboral+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
  bakdocs=bakarudoge_documents();(OUT/'bakarudoge-documents.json').write_text(json.dumps(bakdocs,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
- outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'biblia-units.json':bib,'marigudu-units.json':biboral,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
+ outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'biblia-units.json':bib,'marigudu-units.json':biboral,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
  for name,data in outputs.items():(OUT/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  write_nt_parallel(bm,pkb)
+ (OUT/'enciclopedia-bororo-iii-texts.json').write_text(json.dumps(enciclopedia_iii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'enciclopedia-bororo-ii-texts.json').write_text(json.dumps(enciclopedia_ii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  fs=forms(allu)
  by_collection=Counter(u.get('collection') or '(sem coleção)' for u in allu)
