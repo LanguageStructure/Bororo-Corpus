@@ -5,6 +5,14 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+## [0.11.0] — 2026-12-05
+
+Resumo: três coleções novas ou completadas (*Enciclopédia Bororo II*, lendas 1–36; *Textos escritos*;
+*Enciclopédia Bororo III*, 9 cantos), o Evangelho de Marcos na camada anotada (silver), a grafia *oino* e o
+tokenizador v6. Corpus documental: 22.772 unidades, 567.404 tokens, 22.343 formas, 39 coleções (sem os textos
+bíblicos: 5.658 unidades, 112.812 tokens). Camada anotada: 12.771 unidades, 95.188 tokens; gold 1.900 sentenças
+(9.802 tokens), silver 9.731, a revisar 880; 706 erros de validação. Notas: `docs/RELEASE_NOTES_v0.11.0.md`.
+
 ### Enciclopédia Bororo III · Cantos (05/12/2026)
 - Nova coleção **Enciclopédia Bororo III** (`CorBo_vNext/texts/enciclopedia-bororo-iii/`): 9 cantos de caça e pesca
   do vol. III, parte I, da *Enciclopédia Bororo* (Albisetti & Venturelli, 1976), em corpus paralelo preparado por FFG:
@@ -82,7 +90,7 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
   tabelas geradas por `scripts/build_enciclopedia_ii.py`; leitor em `docs/enciclopedia-bororo-ii.html` (texto paralelo,
   palavras clicáveis, notas, introdução e narrativa, glosas da Enciclopédia opcionais).
 
-## [0.10.2] — 2026-11-25
+## [0.10.2] — 2026-11-25 · DOI [10.5281/zenodo.24539905](https://doi.org/10.5281/zenodo.24539905)
 
 ### Anotação (CoNLL-U)
 - **Causativo *-do* como sufixo** (decisão de FFG, 25/11/2026): o marcador causativo é sufixo do índice pessoal,
