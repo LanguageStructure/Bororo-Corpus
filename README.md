@@ -53,6 +53,7 @@ O corpus inclui, entre outros materiais:
 - **Adugo Biri** — unidades com fonte, revisão e tradução;
 - **Boe Ero** — 8 textos e 276 unidades paralelas, com numeração original, créditos, tradução e metadados editoriais; o arquivo de trabalho expandido integra o CoNLL-U autoritativo e o [CoNLL-U autônomo](CorBo_vNext/texts/boe-ero/boe_ero_unannotated.conllu) permanece como base documental regenerável;
 - **Enciclopédia Bororo II · Lendas** — 36 lendas do vol. II da *Enciclopédia Bororo* (Albisetti & Venturelli, 1969), 2.147 frases em texto paralelo (frase bororo + tradução numerada), com introdução, narrativa, variantes, glosas interlineares e notas ([leitor](https://languagestructure.github.io/Bororo-Corpus/enciclopedia-bororo-ii.html); [convenções](CorBo_vNext/texts/enciclopedia-bororo-ii/README.md));
+- **Enciclopédia Bororo III · Cantos** — 9 cantos de caça e pesca do vol. III, parte I, da *Enciclopédia Bororo* (Albisetti & Venturelli, 1976), 1.116 versos em corpus paralelo (verso bororo + tradução da edição, por estrofe), com metadados e notas de cada canto ([leitor](https://languagestructure.github.io/Bororo-Corpus/enciclopedia-bororo-iii.html); [convenções](CorBo_vNext/texts/enciclopedia-bororo-iii/README.md));
 - **Oiegos** — cantos Oieigo e documentos relacionados, preservados como textos independentes;
 - **História da Corujinha — Tagogorogu** — narrativa de tradição oral;
 - **Etnobotânica** — unidades incorporadas a partir de material tabular;
@@ -66,7 +67,7 @@ As coleções não têm necessariamente o mesmo grau de tradução, revisão ou 
 
 Após a integração documental de outubro de 2026, o índice público contém **10.268 unidades**. Esse total inclui **261 unidades de Pemo–Coqueiro**, **226 Archive additions** e **305 Archive parallel witnesses**. A incorporação dessas fontes usa uma camada explícita de colação: unidades `confirmed` ou `component` não são republicadas como novas unidades; `unique` e `parallel_formulaic` podem entrar no índice público; unidades `unresolved` permanecem fora até revisão humana.
 
-Em 1.º de dezembro de 2026, com a inclusão de 36 lendas da *Enciclopédia Bororo II* (2.147 unidades, 20.745 tokens), o índice público contém **21.635 unidades**, **559.862 tokens** e **21.962 formas gráficas distintas**. Os números atuais ficam em [`docs/data/statistics-summary.json`](docs/data/statistics-summary.json) e na [página de estatísticas](https://languagestructure.github.io/Bororo-Corpus/statistics.html), recalculados a cada push no `main`.
+Em 1.º de dezembro de 2026, com a inclusão de 36 lendas da *Enciclopédia Bororo II* (2.147 unidades, 20.745 tokens), o índice público contém **21.635 unidades**, **559.862 tokens** e **21.962 formas gráficas distintas**. Em 5 de dezembro de 2026, com os 9 cantos da *Enciclopédia Bororo III* (1.116 unidades, 6.329 tokens), passa a **22.772 unidades**, **567.404 tokens** e **22.343 formas gráficas distintas**, em 39 coleções. Os números atuais ficam em [`docs/data/statistics-summary.json`](docs/data/statistics-summary.json) e na [página de estatísticas](https://languagestructure.github.io/Bororo-Corpus/statistics.html), recalculados a cada push no `main`.
 
 ## Organização dos dados
 
