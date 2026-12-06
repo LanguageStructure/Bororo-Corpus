@@ -33,6 +33,8 @@
   #corboLexPanel .dict{border-left:3px solid #527066;padding:2px 0 2px 10px;margin:8px 0}
   #corboLexPanel .dict .ipa{color:#6d7672;font-size:13px;margin-left:6px}
   #corboLexPanel .dict .pos{font-size:11px;color:#527066;border:1px solid #c9d6cf;border-radius:4px;padding:0 5px;margin-left:6px}
+  #corboLexPanel .dict .reg{font-size:11px;color:#6b3f86;background:#f3ecf7;border:1px solid #dccbe6;border-radius:4px;padding:0 5px;margin-left:6px}
+  #corboLexPanel .dict.ritual{border-left-color:#6b3f86}
   #corboLexPanel .ex{background:#f7f9f8;border-radius:9px;padding:9px 11px;margin:8px 0}
   #corboLexPanel .ex .b{font:16px/1.5 "Charis SIL","Gentium Book Plus",Georgia,serif}
   #corboLexPanel .ex mark{background:#dcebe3;border-radius:3px;padding:0 2px}
@@ -147,8 +149,11 @@
     if (ud?.gloss?.length) h += '<h4>Glosa</h4>' + ud.gloss.map(([g]) => esc(g)).join(' · ');
     if (rec?.dict?.length) {
       h += '<h4>Dicionário</h4>';
-      for (const d of rec.dict) h += `<div class="dict"><b>${esc(d.entry.replace(/\d+$/, ''))}${/\d+$/.test(d.entry) ? `<sup>${esc(d.entry.match(/\d+$/)[0])}</sup>` : ''}</b>${d.ipa ? `<span class="ipa">[${esc(d.ipa)}]</span>` : ''}${d.pos ? `<span class="pos">${esc(d.pos)}</span>` : ''}` +
-        `<div>${esc(d.definition || '')}</div>${d.example_sent ? `<div class="muted">${esc(d.example_sent)}</div>` : ''}</div>`;
+      const regLabel = r => /ritual|canto|chant/i.test(r) ? 'linguagem ritual' : r;
+      for (const d of rec.dict) h += `<div class="dict${d.register ? ' ritual' : ''}"><b>${esc(d.entry.replace(/\d+$/, ''))}${/\d+$/.test(d.entry) ? `<sup>${esc(d.entry.match(/\d+$/)[0])}</sup>` : ''}</b>${d.ipa ? `<span class="ipa">[${esc(d.ipa)}]</span>` : ''}${d.pos ? `<span class="pos">${esc(d.pos)}</span>` : ''}${d.register ? `<span class="reg" title="${esc(d.register)}">${esc(regLabel(d.register))}</span>` : ''}` +
+        `<div>${esc(d.definition || '')}</div>${d.example_sent ? `<div class="muted">${esc(d.example_sent)}</div>` : ''}` +
+        // Na linguagem ritual o comentário traz a forma comum e a fonte; o selo já diz o registro.
+        `${d.register && d.comment ? `<div class="muted">${esc(d.comment.replace(/^\s*linguagem ritual\/do canto\.?\s*/i, ''))}</div>` : ''}</div>`;
     }
     if (rec?.ex?.length) {
       h += '<h4>No corpus</h4>';
