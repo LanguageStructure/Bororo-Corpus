@@ -110,9 +110,17 @@ def main():
     dic = json.loads((DATA / "dicionario-bororo-publico.json").read_text(encoding="utf-8")).get("entries", [])
     by_key = collections.defaultdict(list)
     for d in dic:
-        item = {k: d.get(k, "") for k in ("entry", "ipa", "pos", "definition", "example_sent", "comment") if d.get(k)}
+        item = {k: d.get(k, "") for k in ("entry", "ipa", "pos", "register", "definition", "example_sent", "comment") if d.get(k)}
         for k in dkeys(d.get("entry")) | dkeys(d.get("lemma_key")):
             by_key[k].append(item)
+        # Expressões da linguagem ritual (akuruie eimejera, marido koda) também aparecem
+        # na primeira palavra, para quem clica nela num canto. Só as rituais: as
+        # expressões comuns (boe ...) encheriam o painel das palavras frequentes.
+        main = dkey(str(d.get("entry") or "").split("(")[0])
+        if d.get("register") and " " in main and main.split()[0] != main:
+            first = main.split()[0]
+            if item not in by_key[first]:
+                by_key[first].append(item)
 
     forms = set(lex) | set(conll)
     shards = collections.defaultdict(dict)

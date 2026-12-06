@@ -5,6 +5,19 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Dicionário: linguagem ritual/do canto
+- 105 formas da linguagem ritual/do canto (Albisetti & Venturelli, *Enciclopédia Bororo* v. II, pp. 273–277),
+  vindas do `data/dictionary.tsv` do Boe Enomoto (commit 1370f81), entram no índice público do dicionário como
+  entradas próprias, ao lado dos homógrafos comuns (*baka*, *iro*, *marido*…); *aromeri*, *imaiari* e *Orowaribo*
+  recebem a marca e o comentário novos. Script `scripts/merge_dictionary_ritual.py`; registro em
+  `CorBo/validation/dicionario_linguagem_ritual_20261206.tsv`. O resto do índice não muda.
+- O painel lexical mostra essas entradas com o selo "linguagem ritual", a forma comum e a fonte; as expressões
+  rituais (*marido koda*, *akuruie eimejera*) aparecem também na primeira palavra. Nos 9 cantos da
+  *Enciclopédia Bororo III*, as formas com entrada no painel passam de 246 para 289 (3.083 → 3.787 ocorrências);
+  75 formas (1.563 ocorrências) mostram uma entrada ritual.
+- `scripts/export_dictionary_public.py` lê também o TSV do Boe Enomoto (número de homônimo em coluna própria) e
+  marca o registro ritual pelo comentário; grava o JSON no formato compacto já publicado.
+
 ## [0.11.0] — 2026-12-05
 
 Resumo: três coleções novas ou completadas (*Enciclopédia Bororo II*, lendas 1–36; *Textos escritos*;
