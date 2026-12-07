@@ -12,7 +12,6 @@
       ['oieigo.html', 'Oiegos'],
       ['catalogo.html#biblicos', 'Textos bíblicos'],
       ['dicionario.html', 'Dicionário'],
-      ['vocabulario-tematico.html', 'Vocabulário temático'],
       ['downloads.html', 'Downloads'],
     ]],
     ['Ferramentas', [
@@ -35,6 +34,8 @@
     ]],
     ['Aprender', [
       ['aprendizagem.html', 'Aprendizagem'],
+      ['licoes.html', 'Lições'],
+      ['vocabulario-tematico.html', 'Vocabulário (cartões)'],
       ['exercicios.html', 'Exercícios'],
       ['como-usar.html', 'Como usar o site'],
     ]],
@@ -77,7 +78,7 @@
     'Relações linguísticas': 'Linguistic relations', 'Paradigmas revisados': 'Reviewed paradigms', 'Visualizador CoNLL-U': 'CoNLL-U viewer',
     'Tokenizador': 'Tokenizer', 'Gerador': 'Generator', 'Estatísticas e n-grams': 'Statistics and n-grams',
     'Cobertura da anotação': 'Annotation coverage', 'Palavras-chave': 'Keywords', 'Crescimento lexical': 'Lexical growth',
-    'Aprendizagem': 'Learning', 'Exercícios': 'Exercises', 'Como usar o site': 'How to use the site', 'Corpus da Língua Bororo': 'Bororo Language Corpus'};
+    'Aprendizagem': 'Learning', 'Lições': 'Lessons', 'Vocabulário (cartões)': 'Vocabulary (flashcards)', 'Exercícios': 'Exercises', 'Como usar o site': 'How to use the site', 'Corpus da Língua Bororo': 'Bororo Language Corpus'};
   const page = (location.pathname.split('/').pop() || 'index.html');
   const isEn = document.documentElement.lang.startsWith('en');
   const L = t => isEn ? (EN[t] || t) : t;

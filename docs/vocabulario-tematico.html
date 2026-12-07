@@ -1,1 +1,189 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vocabulário temático · CorBo</title><style>:root{--ink:#202624;--muted:#6d7672;--paper:#fbfcfb;--line:#e3e7e4;--accent:#527066;--soft:#eef3f1}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui}header{background:#fff;border-bottom:1px solid var(--line)}.bar,main{max-width:1050px;margin:auto;padding:20px 25px}.bar{display:flex;justify-content:space-between;gap:20px}.bar a,a{color:var(--accent)}h1{font:700 45px Georgia,serif;margin:24px 0 8px}.muted{color:var(--muted)}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}select,input,button{border:1px solid #cbd7d0;border-radius:7px;padding:10px 13px;font:inherit;background:#fff}button{cursor:pointer}.tabs button.active{background:var(--accent);color:#fff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:19px}.card h2{font:600 25px Georgia,serif;margin:0 0 5px}.card p{margin:5px 0}.notice{background:var(--soft);border-radius:8px;padding:17px 20px;margin:24px 0}.answer{font-size:19px}.small{font-size:13px}.hide{display:none}</style><script src="site-header.js" defer></script></head><body><header><div class="bar"><strong>CorBo · Aprendizagem</strong><nav><a href="aprendizagem.html">Aprendizagem</a> · <a href="./">Início</a></nav></div></header><main><h1>Vocabulário temático</h1><p class="muted">Consulta, cartões e exercícios organizados por assunto. Somente entradas autorizadas para publicação serão apresentadas nesta página.</p><div class="notice">A versão pública está preparada, mas ainda não contém os arquivos privados de fauna e etnobotânica. As entradas serão disponibilizadas somente após seleção e autorização.</div><div class="tools"><label>Tema <select id="theme"><option value="">Todos os temas</option></select></label><label>Buscar <input id="q" type="search" placeholder="Bororo ou português"></label></div><div class="tools tabs"><button data-mode="list" class="active">Consultar</button><button data-mode="cards">Cartões</button><button data-mode="quiz">Exercícios</button><button id="next">Próxima palavra</button></div><p id="count" class="muted"></p><div id="results"></div></main><script>const THEMES=['Fauna','Flora e etnobotânica','Corpo humano','Cores','Parentesco','Verbos e ações','Alimentação','Território e natureza'];const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;': '&quot;',"'":'&#39;'}[c]));let entries=[],mode='list',cursor=0;theme.innerHTML+=[...THEMES].map(t=>'<option>'+esc(t)+'</option>').join('');function filtered(){const v=q.value.trim().toLocaleLowerCase('pt-BR');return entries.filter(e=>(!theme.value||e.tema===theme.value)&&(!v||[e.bororo,e.portugues,e.tema].join(' ').toLocaleLowerCase('pt-BR').includes(v)))}function render(){const x=filtered();count.textContent=x.length+' entrada(s) autorizada(s)';if(!x.length){results.innerHTML='<div class="card">Nenhuma entrada publicada neste tema. Os dados privados não são carregados por esta página.</div>';return}if(mode==='list'){results.innerHTML='<div class="grid">'+x.map(e=>'<article class="card"><h2>'+esc(e.bororo)+'</h2><p>'+esc(e.portugues)+'</p><p class="small muted">'+esc(e.tema)+'</p></article>').join('')+'</div>';return}const e=x[cursor%x.length];if(mode==='cards'){results.innerHTML='<div class="card"><h2>'+esc(e.bororo)+'</h2><button id="reveal">Revelar tradução</button><p class="answer" id="answer" hidden>'+esc(e.portugues)+'</p></div>';reveal.onclick=()=>answer.hidden=false;return}const opts=[e,...x.filter(y=>y.portugues!==e.portugues).sort(()=>Math.random()-.5).slice(0,3)];if(opts.length<2){results.innerHTML='<div class="card">São necessárias pelo menos duas traduções distintas para esta atividade.</div>';return}results.innerHTML='<div class="card"><h2>Qual é a tradução de '+esc(e.bororo)+'?</h2>'+opts.sort(()=>Math.random()-.5).map(o=>'<p><button class="choice" data-ok="'+(o===e)+'">'+esc(o.portugues)+'</button></p>').join('')+'<p id="feedback" aria-live="polite"></p></div>';results.querySelectorAll('.choice').forEach(b=>b.onclick=()=>{feedback.textContent=b.dataset.ok==='true'?'Correto.':'A resposta correta é: '+e.portugues;results.querySelectorAll('.choice').forEach(z=>z.disabled=true)})}theme.onchange=()=>{cursor=0;render()};q.oninput=()=>{cursor=0;render()};next.onclick=()=>{cursor++;render()};document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll('[data-mode]').forEach(z=>z.classList.toggle('active',z===b));render()});fetch('./data/vocabulario-tematico-publico.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{entries=Array.isArray(d)?d.filter(e=>e&&THEMES.includes(e.tema)&&typeof e.bororo==='string'&&typeof e.portugues==='string'&&e.bororo.trim()&&e.portugues.trim()):[];render()}).catch(()=>render())</script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vocabulário · Aprendizagem CorBo</title>
+<link rel="stylesheet" href="aprendizagem.css">
+<script src="site-header.js" defer></script>
+</head>
+<body>
+<header></header>
+<main>
+<p class="small"><a href="aprendizagem.html">← Aprendizagem</a></p>
+<h1>Vocabulário</h1>
+<p class="muted">Cartões, exercícios e consulta com as entradas do <a href="dicionario.html">dicionário público do CorBo</a>. No modo Estudar, as palavras voltam em intervalos cada vez maiores conforme você acerta (repetição espaçada em cinco caixas). O progresso fica salvo apenas neste navegador.</p>
+
+<div class="row spread">
+  <div class="row" style="margin:0" role="tablist" aria-label="Modo">
+    <button data-modo="estudar">Estudar</button>
+    <button data-modo="quiz">Exercício</button>
+    <button data-modo="lista">Consultar</button>
+  </div>
+  <span data-term-switch></span>
+</div>
+<div class="row">
+  <label class="small muted">Conjunto
+    <select id="tema">
+      <option value="">Todo o dicionário</option>
+      <option value="img">Com imagem</option>
+      <option value="sci">Fauna e flora (com nome científico)</option>
+      <option value="ex">Com frase de exemplo</option>
+      <option value="ritual">Registro ritual</option>
+      <option value="morf">Morfemas (sufixos e índices pessoais)</option>
+    </select>
+  </label>
+  <label class="small muted">Classe <select id="classe"><option value="">Todas</option></select></label>
+  <span class="seg" id="dirBox"><button data-dir="bp">Bororo → português</button><button data-dir="pb">português → Bororo</button></span>
+  <input id="q" type="search" placeholder="Buscar em Bororo ou português" hidden>
+</div>
+<div class="stats" id="stats"></div>
+<p id="status" class="muted small">Carregando o dicionário…</p>
+<div id="area" aria-live="polite"></div>
+<p class="muted small">As classes seguem os códigos da planilha do dicionário (por exemplo, S, VC, POSP); com «Termos: português» elas aparecem por extenso. Números depois da palavra distinguem homônimos.</p>
+</main>
+<script src="aprendizagem.js"></script>
+<script>
+(() => {
+'use strict';
+const L = window.CorBoLearn, {esc, shuffle, pick} = L;
+const $ = id => document.getElementById(id);
+const BOX_DAYS = [0, 0, 1, 3, 7, 16]; // caixa 1 volta no mesmo dia; caixa 5, em 16 dias
+const NEW_PER_DAY = 15;
+const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+let V = [], byId = {}, modo = L.get('vo-modo', 'estudar'), dir = L.get('vo-dir', 'bp'), shown = 60, fila = [], atual = null;
+const prog = () => L.get('vocab', {});
+
+function filtrados() {
+  const tema = $('tema').value, cl = $('classe').value, q = $('q').value.trim().toLocaleLowerCase('pt-BR');
+  return V.filter(e => (!cl || e.pos === cl) &&
+    (!tema || (tema === 'img' ? e.img : tema === 'sci' ? e.sci : tema === 'ex' ? e.ex : tema === 'ritual' ? e.reg === 'ritual' : tema === 'morf' ? ['SUF', 'IP'].includes(e.pos) : true)) &&
+    (modo !== 'lista' || !q || (e.bo + ' ' + e.pt + ' ' + (e.sci || '')).toLocaleLowerCase('pt-BR').includes(q)));
+}
+const head = e => esc(e.bo) + (e.h ? '<sup class="muted" style="font-size:.5em">' + esc(e.h) + '</sup>' : '');
+const posTag = e => '<span class="badge">' + esc(L.dictPos(e.pos)) + '</span>';
+function back(e) {
+  let h = '<p style="font-size:20px;margin:8px 0">' + esc(e.pt) + '</p><p>' + posTag(e) + (e.reg ? ' <span class="badge draft">' + esc(e.reg) + '</span>' : '') + '</p>';
+  if (e.sci) h += '<p class="small"><i>' + esc(e.sci) + '</i></p>';
+  if (e.img) h += '<img src="' + esc(e.img) + '" alt="' + esc(e.pt) + '" loading="lazy" referrerpolicy="no-referrer">';
+  if (e.ex) h += '<p class="small muted">Exemplo: ' + esc(e.ex) + '</p>';
+  return h;
+}
+
+function stats() {
+  const p = prog(), set = filtrados(), d = today();
+  let due = 0, nov = 0, mastered = 0;
+  for (const e of set) { const s = p[e.id]; if (!s) nov++; else { if (s[1] <= d) due++; if (s[0] >= 5) mastered++; } }
+  const novosHoje = L.get('vocab-novos', {})[d] || 0;
+  $('stats').innerHTML = modo === 'lista' ? '<span><b>' + set.length.toLocaleString('pt-BR') + '</b> entradas</span>' :
+    '<span>Para revisar hoje: <b>' + due + '</b></span><span>Novas hoje: <b>' + novosHoje + '</b> de ' + NEW_PER_DAY + '</span><span>Ainda não vistas: <b>' + nov.toLocaleString('pt-BR') + '</b></span><span>Na caixa 5: <b>' + mastered + '</b></span>';
+}
+
+function montarFila() {
+  const p = prog(), d = today(), set = filtrados();
+  const due = shuffle(set.filter(e => p[e.id] && p[e.id][1] <= d)).sort((a, b) => p[a.id][0] - p[b.id][0]);
+  const novosHoje = L.get('vocab-novos', {})[d] || 0;
+  const novos = shuffle(set.filter(e => !p[e.id])).slice(0, Math.max(0, NEW_PER_DAY - novosHoje));
+  fila = [...due, ...novos].map(e => e.id);
+}
+
+function estudar() {
+  if (!fila.length) montarFila();
+  if (!fila.length) {
+    $('area').innerHTML = '<div class="card flash"><h2>Tudo em dia neste conjunto.</h2><p class="muted">Você já viu as ' + NEW_PER_DAY + ' palavras novas de hoje e não há revisões pendentes. Volte amanhã, escolha outro conjunto ou <button id="mais">estude mais palavras novas agora</button>.</p></div>';
+    $('mais').onclick = () => { const n = L.get('vocab-novos', {}); n[today()] = 0; L.set('vocab-novos', n); render(); };
+    return;
+  }
+  atual = byId[fila[0]];
+  const e = atual, s = prog()[e.id];
+  const frente = dir === 'bp' ? '<div class="bor">' + head(e) + '</div>' + (e.ipa ? '<div class="ipa">[' + esc(e.ipa) + ']</div>' : '') : '<p style="font-size:22px">' + esc(e.pt) + '</p>' + posTag(e);
+  $('area').innerHTML = '<div class="card flash"><p class="small muted" style="margin-top:0">' + (s ? 'Caixa <span class="box">' + s[0] + '</span>' : '<span class="badge">nova</span>') + ' · ' + fila.length + ' na fila</p>' + frente +
+    '<div id="verso" hidden>' + (dir === 'bp' ? back(e) : '<div class="bor">' + head(e) + '</div>' + (e.ipa ? '<div class="ipa">[' + esc(e.ipa) + ']</div>' : '') + (e.img ? '<img src="' + esc(e.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '') + (e.ex ? '<p class="small muted">Exemplo: ' + esc(e.ex) + '</p>' : '')) + '</div>' +
+    '<div class="row" style="justify-content:center"><button id="virar" class="primary">Mostrar a resposta (espaço)</button></div>' +
+    '<div class="row" id="notas" style="justify-content:center" hidden><button id="nao" class="wrong">Não sabia (1)</button><button id="quase">Quase (2)</button><button id="sim" class="correct">Sabia (3)</button></div></div>';
+  $('virar').onclick = () => { $('verso').hidden = false; $('virar').parentElement.hidden = true; $('notas').hidden = false; };
+  $('nao').onclick = () => nota(0); $('quase').onclick = () => nota(1); $('sim').onclick = () => nota(2);
+}
+function nota(n) {
+  const p = prog(), d = today(), e = atual, s = p[e.id];
+  if (!s) { const nv = L.get('vocab-novos', {}); nv[d] = (nv[d] || 0) + 1; for (const k in nv) if (+k < d - 7) delete nv[k]; L.set('vocab-novos', nv); }
+  let box = s ? s[0] : 0;
+  box = n === 0 ? 1 : n === 1 ? Math.max(1, box) : (s ? Math.min(5, box + 1) : 2);
+  p[e.id] = [box, d + BOX_DAYS[box]];
+  L.set('vocab', p);
+  fila.shift();
+  if (n === 0) fila.splice(Math.min(fila.length, 4), 0, e.id); // volta daqui a pouco
+  stats(); estudar();
+}
+
+function quiz() {
+  const set = filtrados();
+  if (set.length < 4) { $('area').innerHTML = '<div class="card">São necessárias pelo menos quatro entradas neste conjunto.</div>'; return; }
+  const e = pick(set), key = dir === 'bp' ? 'pt' : 'bo';
+  const pool = set.filter(x => x[key] !== e[key] && (x.pos === e.pos || set.length < 50));
+  const opts = [];
+  for (const x of shuffle(pool.length >= 3 ? pool : set.filter(x => x[key] !== e[key]))) { if (!opts.some(o => o[key] === x[key])) opts.push(x); if (opts.length === 3) break; }
+  const all = shuffle([e, ...opts]);
+  $('area').innerHTML = '<div class="card"><p class="muted small" style="margin-top:0">' + (dir === 'bp' ? 'O que significa esta palavra?' : 'Como se diz em Bororo?') + '</p>' +
+    (dir === 'bp' ? '<div class="bor">' + head(e) + '</div>' + (e.ipa ? '<div class="ipa">[' + esc(e.ipa) + ']</div>' : '') : '<p style="font-size:22px">' + esc(e.pt) + '</p>') +
+    all.map((x, i) => '<button class="option" data-ok="' + (x === e) + '"><span class="muted small">' + (i + 1) + '</span>  ' + (dir === 'bp' ? esc(x.pt) : '<span style="font-family:Georgia,serif;font-size:18px">' + head(x) + '</span>') + '</button>').join('') +
+    '<div class="feedback" id="fb"></div><div id="exp"></div><div class="row"><button id="prox" class="primary">Próxima ›</button></div></div>';
+  $('area').querySelectorAll('.option').forEach(b => b.onclick = () => {
+    if (b.disabled) return;
+    const ok = b.dataset.ok === 'true';
+    $('area').querySelectorAll('.option').forEach(x => { x.disabled = true; if (x.dataset.ok === 'true') x.classList.add('correct'); else if (x === b) x.classList.add('wrong'); });
+    $('fb').className = 'feedback ' + (ok ? 'ok' : 'bad'); $('fb').textContent = ok ? 'Correto.' : 'A resposta certa está em verde.';
+    $('exp').innerHTML = '<div class="explica"><b style="font-family:Georgia,serif;font-size:20px">' + head(e) + '</b>' + (e.ipa ? ' <span class="ipa">[' + esc(e.ipa) + ']</span>' : '') + back(e) + '</div>';
+    const sc = L.get('vocab-quiz', {ok: 0, n: 0}); sc.n++; if (ok) sc.ok++; L.set('vocab-quiz', sc);
+    $('stats').innerHTML = '<span>Exercício, no total: <b>' + sc.ok + '</b> de ' + sc.n + '</span>';
+  });
+  $('prox').onclick = quiz;
+  const sc = L.get('vocab-quiz', {ok: 0, n: 0});
+  $('stats').innerHTML = '<span>Exercício, no total: <b>' + sc.ok + '</b> de ' + sc.n + '</span>';
+}
+
+function lista() {
+  const set = filtrados(), p = prog();
+  $('area').innerHTML = '<div class="grid">' + set.slice(0, shown).map(e => '<div class="card" style="margin:0"><h3 style="font-size:21px">' + head(e) + (p[e.id] ? ' <span class="box" title="caixa">' + p[e.id][0] + '</span>' : '') + '</h3>' + (e.ipa ? '<div class="ipa">[' + esc(e.ipa) + ']</div>' : '') + '<p style="margin:6px 0">' + esc(e.pt) + '</p>' + posTag(e) + (e.sci ? '<p class="small"><i>' + esc(e.sci) + '</i></p>' : '') + '</div>').join('') + '</div>' +
+    (set.length > shown ? '<div class="row" style="justify-content:center"><button id="mais">Mostrar mais (' + (set.length - shown).toLocaleString('pt-BR') + ' restantes)</button></div>' : '');
+  if ($('mais')) $('mais').onclick = () => { shown += 120; lista(); };
+}
+
+function render() {
+  document.querySelectorAll('[data-modo]').forEach(b => b.classList.toggle('active', b.dataset.modo === modo));
+  document.querySelectorAll('[data-dir]').forEach(b => b.classList.toggle('active', b.dataset.dir === dir));
+  $('dirBox').hidden = modo === 'lista'; $('q').hidden = modo !== 'lista';
+  stats();
+  if (modo === 'estudar') estudar(); else if (modo === 'quiz') quiz(); else lista();
+}
+const refiltrar = () => { fila = []; shown = 60; render(); };
+document.querySelectorAll('[data-modo]').forEach(b => b.onclick = () => { modo = b.dataset.modo; L.set('vo-modo', modo); refiltrar(); });
+document.querySelectorAll('[data-dir]').forEach(b => b.onclick = () => { dir = b.dataset.dir; L.set('vo-dir', dir); render(); });
+$('tema').onchange = $('classe').onchange = refiltrar;
+$('q').oninput = () => { shown = 60; render(); };
+L.termSwitch(() => { fillClasses(); render(); });
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input,select,textarea') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (modo === 'estudar') {
+    if (e.key === ' ' && $('virar') && !$('virar').parentElement.hidden) { e.preventDefault(); $('virar').click(); }
+    else if (['1', '2', '3'].includes(e.key) && $('notas') && !$('notas').hidden) nota(+e.key - 1);
+  } else if (modo === 'quiz') {
+    if (/^[1-4]$/.test(e.key)) { const b = $('area').querySelectorAll('.option')[+e.key - 1]; if (b) b.click(); }
+    else if (e.key === 'Enter') quiz();
+  }
+});
+function fillClasses() {
+  const c = {}; V.forEach(e => c[e.pos] = (c[e.pos] || 0) + 1);
+  const cur = $('classe').value;
+  $('classe').innerHTML = '<option value="">Todas</option>' + Object.entries(c).sort((a, b) => b[1] - a[1]).map(([k, n]) => '<option value="' + esc(k) + '">' + esc(L.dictPos(k)) + ' (' + n + ')</option>').join('');
+  $('classe').value = cur;
+}
+L.load('vocabulario').then(d => {
+  V = d.entradas; V.forEach(e => byId[e.id] = e); fillClasses();
+  $('status').textContent = V.length.toLocaleString('pt-BR') + ' entradas do dicionário público.';
+  render();
+}).catch(() => { $('status').textContent = 'Não foi possível carregar o vocabulário.'; });
+})();
+</script>
+</body>
+</html>

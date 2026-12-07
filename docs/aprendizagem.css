@@ -1,0 +1,54 @@
+/* Estilos comuns do módulo de aprendizagem. */
+:root{--ink:#202624;--muted:#6d7672;--paper:#fbfcfb;--line:#e3e7e4;--accent:#527066;--soft:#eef3f1;--ok:#287c51;--okbg:#e8f5ec;--bad:#a44;--badbg:#fff0f0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+#topo,.card{scroll-margin-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:auto;padding:20px 25px 60px}
+a{color:var(--accent)}
+h1{font:700 42px/1.15 Georgia,serif;margin:24px 0 8px}
+h2{font:600 24px/1.3 Georgia,serif;margin:0 0 12px}
+h3{font:600 18px/1.3 Georgia,serif;margin:0 0 6px}
+.muted{color:var(--muted)}.small{font-size:13px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.row.spread{justify-content:space-between}
+button,select,input{background:#fff;border:1px solid #ccd8d1;border-radius:7px;padding:9px 13px;font:inherit;color:inherit}
+button{cursor:pointer}button:hover:not(:disabled){border-color:var(--accent)}
+button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button:disabled{cursor:default;opacity:.85}
+[data-term-switch] button{padding:4px 10px;font-size:13px;margin-left:2px}
+.seg{display:inline-flex;gap:0}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:7px 0 0 7px}.seg button:last-child{border-radius:0 7px 7px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;margin:16px 0}
+.bor{font:24px/1.7 "Charis SIL","Gentium Book Plus",Georgia,serif;margin:6px 0 12px}
+.bor .word{cursor:pointer;border-radius:3px}.bor .word:hover{background:var(--soft)}
+.bor .alvo{background:#fff3c4;border-bottom:2px solid #c99a00;padding:0 3px}
+.bor .lacuna{color:var(--accent);letter-spacing:.05em}
+.pt{color:#3d4743;font-style:italic}
+.option{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 14px}
+.correct{border-color:var(--ok)!important;background:var(--okbg)!important;color:var(--ink)!important}
+.wrong{border-color:var(--bad)!important;background:var(--badbg)!important;color:var(--ink)!important}
+.feedback{font-weight:600;margin-top:14px;min-height:1.6em}
+.feedback.ok{color:var(--ok)}.feedback.bad{color:var(--bad)}
+.explica{background:var(--soft);border-radius:8px;padding:12px 14px;margin-top:12px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;min-height:48px;padding:8px;border:1px dashed #c9d6cf;border-radius:8px;margin:10px 0}
+.chips button{font:20px "Charis SIL","Gentium Book Plus",Georgia,serif;padding:6px 12px}
+.chips.alvo-area{background:var(--soft)}
+.stats{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+.stats b{font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+a.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;color:var(--ink);text-decoration:none}
+a.tile:hover{border-color:var(--accent)}
+a.tile p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.badge{display:inline-block;font-size:12px;border-radius:5px;padding:1px 8px;background:var(--soft);color:var(--accent);margin-left:6px;vertical-align:middle}
+.badge.draft{background:#fff3d9;color:#7a5600}
+.notice{background:#fff8e6;border:1px solid #f0dca8;border-radius:8px;padding:10px 14px;font-size:14px;margin:12px 0}
+.box{display:inline-block;min-width:26px;text-align:center;border-radius:5px;padding:0 6px;font-size:12px;background:var(--soft)}
+.flash{text-align:center;padding:36px 24px}
+.flash .bor{font-size:34px}
+.flash img{max-width:260px;max-height:200px;border-radius:8px;margin:10px auto;display:block}
+.ipa{color:var(--muted);font-size:15px}
+table.ex{width:100%;border-collapse:collapse;margin:8px 0 4px}
+table.ex td{border-top:1px solid var(--line);padding:8px 6px;vertical-align:top}
+.morph{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#6b3f86}
+@media (max-width:600px){h1{font-size:32px}.bor{font-size:21px}.card{padding:18px}}

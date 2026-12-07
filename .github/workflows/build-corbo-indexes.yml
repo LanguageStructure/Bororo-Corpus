@@ -12,6 +12,9 @@ on:
       - 'scripts/build_corpus_indexes.py'
       - 'scripts/split_gold_silver.py'
       - 'scripts/build_annotation_inventory.py'
+      - 'scripts/build_learning_data.py'
+      - 'CorBo_vNext/learning/**'
+      - 'docs/data/dicionario-bororo-publico.json'
   workflow_dispatch:
 
 permissions:
@@ -46,6 +49,8 @@ jobs:
           python scripts/build_corpus_indexes.py
           python scripts/build_annotation_inventory.py
           python scripts/split_gold_silver.py
+          # Depois do split: as atividades de aprendizagem usam o gold recém-gerado.
+          python scripts/build_learning_data.py
 
       - name: Registrar índices gerados
         run: |

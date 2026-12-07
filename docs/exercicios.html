@@ -1,1 +1,282 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exercícios · Aprendizagem CorBo</title><style>:root{--ink:#202624;--muted:#6d7672;--paper:#fbfcfb;--line:#e3e7e4;--accent:#527066;--soft:#eef3f1}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui}header{background:white;border-bottom:1px solid var(--line)}.bar,main{max-width:950px;margin:auto;padding:20px 25px}.bar{display:flex;justify-content:space-between;gap:15px}a{color:var(--accent)}h1{font:700 45px Georgia,serif;margin:24px 0 8px}.muted{color:var(--muted)}.tabs,.actions{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}button,select{background:white;border:1px solid #ccd8d1;border-radius:7px;padding:10px 14px;cursor:pointer;font:inherit}button.active{background:var(--accent);color:white}.card{background:white;border:1px solid var(--line);border-radius:10px;padding:24px;margin:18px 0}.bor{font:25px/1.6 Georgia,serif}.option{display:block;width:100%;text-align:left;margin:9px 0}.option:disabled{cursor:default}.correct{border-color:#287c51;background:#e8f5ec}.wrong{border-color:#a44;background:#fff0f0}.feedback{font-weight:600;margin-top:16px}.small{font-size:13px}.card strong{color:#30473b}</style><script src="site-header.js" defer></script></head><body><header><div class="bar"><strong>CorBo · Aprendizagem</strong><nav><a href="aprendizagem.html">Aprendizagem</a> · <a href="interlinear.html">Leitor interlinear</a> · <a href="./">Início</a></nav></div></header><main><h1>Exercícios</h1><p class="muted">Atividades construídas com sentenças e anotações CoNLL-U. As alternativas incorretas são outras traduções documentadas, não traduções inventadas. A classe gramatical corresponde à anotação da ocorrência.</p><div class="tabs"><button data-kind="translation" class="active">Tradução</button><button data-kind="class">Classe gramatical</button><button data-kind="cards">Cartões de estudo</button></div><div class="actions"><button id="new">Próxima atividade</button><span id="score" class="muted"></span></div><div id="status" class="muted">Carregando dados…</div><div id="area"></div></main><script src="./ud-pt.js"></script><script>const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),valid=x=>typeof x==='string'&&x.trim()&&x!=='_',pick=a=>a[Math.floor(Math.random()*a.length)],shuffle=a=>a.sort(()=>Math.random()-.5),pt=window.CorBoUDpt;let D=[],kind='translation',seen=new Set(),right=0,total=0,active=null;function eligible(s){return valid(s.text)&&valid(s.text_por)&&s.text_por.trim().length>5}function source(s){return '<p class="small muted">Fonte: sentença anotada '+esc(s.sent_id||'')+'</p>'}function next(){if(!D.length)return;const candidates=kind==='translation'?D.filter(eligible):D.filter(s=>(s.tokens||[]).some(t=>valid(t.form)&&valid(t.upos)&&t.upos!=='PUNCT'));if(!candidates.length){area.innerHTML='<div class="card">Não há dados anotados suficientes para esta atividade.</div>';return}if(seen.size>=candidates.length)seen.clear();let choices=candidates.filter(s=>!seen.has(s.sent_id||D.indexOf(s)));let s=pick(choices.length?choices:candidates);seen.add(s.sent_id||D.indexOf(s));active=s;let h='<div class="card">';if(kind==='translation'){const other=shuffle([...new Set(D.filter(eligible).map(x=>x.text_por.trim()).filter(x=>x!==s.text_por.trim()))]).slice(0,3);if(other.length<3){area.innerHTML='<div class="card">Não há traduções distintas suficientes para formar quatro alternativas.</div>';return}const opts=shuffle([s.text_por.trim(),...other]);h+='<h2>Qual tradução corresponde à frase?</h2><div class="bor">'+esc(s.text)+'</div>'+opts.map((v,i)=>'<button class="option" data-correct="'+(v===s.text_por.trim())+'">'+esc(v)+'</button>').join('')}else{const t=pick(s.tokens.filter(t=>valid(t.form)&&valid(t.upos)&&t.upos!=='PUNCT'));active={s,t};if(kind==='class'){const classes=[...new Set(D.flatMap(x=>(x.tokens||[]).map(t=>t.upos)).filter(x=>valid(x)&&x!=='PUNCT'&&x!==t.upos))];const opts=shuffle([t.upos,...shuffle(classes).slice(0,3)]);h+='<h2>Qual é a classe anotada para a palavra destacada?</h2><p class="bor">'+esc(s.text)+'</p><p>Palavra: <strong>'+esc(t.form)+'</strong></p>'+opts.map(v=>'<button class="option" data-correct="'+(v===t.upos)+'">'+esc(pt.classe(v))+'</button>').join('')}else{h+='<h2>Cartão de estudo</h2><p class="bor">'+esc(t.form)+'</p><p class="muted">Tente recordar o lema e a classe gramatical anotados nesta ocorrência.</p><button id="reveal">Revelar análise</button><div id="answer" hidden><p><strong>Lema:</strong> '+esc(valid(t.lemma)?t.lemma:'não anotado')+'</p><p><strong>Classe:</strong> '+esc(pt.classe(t.upos))+'</p><p><strong>Frase:</strong> '+esc(s.text||'')+'</p>'+(valid(s.text_por)?'<p><strong>Tradução da frase:</strong> '+esc(s.text_por)+'</p>':'')+'</div>'}}h+=source(s)+'<div class="feedback" id="feedback" aria-live="polite"></div></div>';area.innerHTML=h;if(kind==='cards'){reveal.onclick=()=>{answer.hidden=false;reveal.disabled=true}}else area.querySelectorAll('.option').forEach(b=>b.onclick=()=>{const ok=b.dataset.correct==='true';total++;if(ok)right++;score.textContent=right+' / '+total+' respostas corretas';area.querySelectorAll('.option').forEach(x=>{x.disabled=true;if(x.dataset.correct==='true')x.classList.add('correct');else if(x===b)x.classList.add('wrong')});feedback.textContent=ok?'Correto.':'A alternativa correta está destacada.'})}document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{kind=b.dataset.kind;seen.clear();document.querySelectorAll('[data-kind]').forEach(x=>x.classList.toggle('active',x===b));next()});document.getElementById('new').onclick=next;fetch('./data/ud-sentences.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{D=x.filter(s=>(s.tokens||[]).length);status.textContent=D.length.toLocaleString('pt-BR')+' sentenças disponíveis para seleção; atividades dependem das anotações de cada frase.';next()}).catch(()=>status.textContent='Não foi possível carregar as sentenças do CoNLL-U.')</script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exercícios · Aprendizagem CorBo</title>
+<link rel="stylesheet" href="aprendizagem.css">
+<script src="site-header.js" defer></script>
+<script src="lexical-panel.js" defer></script>
+</head>
+<body>
+<header></header>
+<main>
+<p class="small"><a href="aprendizagem.html">← Aprendizagem</a></p>
+<h1>Exercícios</h1>
+<p class="muted">Todas as atividades usam somente as frases <b>gold</b> do CorBo, isto é, com anotação feita inteiramente à mão. As respostas são as anotações e as traduções registradas no corpus; as alternativas erradas também são formas e traduções reais de outras frases. Depois de responder, clique em qualquer palavra para ver o painel lexical.</p>
+
+<div class="row" id="tipos" role="tablist" aria-label="Tipo de exercício">
+  <button data-tipo="traducao">Tradução</button>
+  <button data-tipo="montar">Montar a frase</button>
+  <button data-tipo="lacuna">Lacuna</button>
+  <button data-tipo="classe">Classe de palavra</button>
+  <button data-tipo="pessoa">Pessoa do verbo</button>
+  <button data-tipo="morf">Análise morfológica</button>
+</div>
+<div class="row spread">
+  <div class="row" style="margin:0">
+    <label class="small muted" for="nivel">Nível</label>
+    <select id="nivel">
+      <option value="0">Todos</option>
+      <option value="1">Iniciante (até 5 palavras)</option>
+      <option value="2">Intermediário (6 a 10)</option>
+      <option value="3">Avançado (mais de 10)</option>
+    </select>
+    <span id="direcaoBox" class="seg" hidden>
+      <button data-dir="bp">Bororo → português</button><button data-dir="pb">português → Bororo</button>
+    </span>
+  </div>
+  <span data-term-switch></span>
+</div>
+<div class="row spread">
+  <div class="stats" id="stats"></div>
+  <div class="row" style="margin:0"><button id="rever" hidden></button><button id="proxima" class="primary">Próxima ›</button></div>
+</div>
+<p id="status" class="muted small">Carregando frases gold…</p>
+<div id="area" aria-live="polite"></div>
+<p class="muted small">Atalhos: teclas 1 a 4 escolhem a alternativa; Enter passa para a próxima. O progresso fica salvo apenas neste navegador.</p>
+</main>
+<script src="aprendizagem.js"></script>
+<script>
+(() => {
+'use strict';
+const L = window.CorBoLearn, {esc, shuffle, pick} = L;
+const $ = id => document.getElementById(id);
+const INFO = {
+  traducao: 'Escolha a tradução que corresponde à frase.',
+  montar: 'Clique nas palavras na ordem em que aparecem na frase original.',
+  lacuna: 'Escolha a palavra que completa a frase. A tradução ajuda.',
+  classe: 'Qual é a classe da palavra destacada, segundo a anotação gold?',
+  pessoa: 'Qual é a pessoa e o número do verbo destacado?',
+  morf: 'Qual é a análise morfológica (campo Morph) da palavra destacada?'
+};
+const LACUNA_UPOS = new Set(['NOUN', 'VERB', 'ADV', 'PRON', 'ADP']);
+const params = new URLSearchParams(location.search);
+let F = [], byId = {}, tipo = params.get('tipo') || L.get('ex-tipo', 'traducao'), nivel = +(params.get('nivel') || L.get('ex-nivel', 0));
+let dir = L.get('ex-dir', 'bp'), modoRever = false, atual = null, respondido = false, sessao = {ok: 0, n: 0};
+const recent = [];
+if (!INFO[tipo]) tipo = 'traducao';
+
+const words = f => f.t.map((t, i) => [t, i]).filter(([t]) => t[2] !== 'PUNCT');
+const okLevel = f => !nivel || f.nivel === nivel;
+
+// Itens possíveis por tipo: {fid, alvo}
+function pool(k) {
+  const out = [];
+  for (const f of F) {
+    if (!okLevel(f)) continue;
+    const w = words(f);
+    if (k === 'traducao') { if (f.pt) out.push({fid: f.id}); }
+    else if (k === 'montar') { if (f.pt && w.length >= 3 && w.length <= 12 && new Set(w.map(([t]) => t[0])).size > 1) out.push({fid: f.id}); }
+    else if (k === 'lacuna') { if (f.pt && w.length >= 3) w.forEach(([t, i]) => { if (LACUNA_UPOS.has(t[2])) out.push({fid: f.id, alvo: i}); }); }
+    else if (k === 'classe') w.forEach(([t, i]) => { if (t[2] !== 'X') out.push({fid: f.id, alvo: i}); });
+    else if (k === 'pessoa') w.forEach(([t, i]) => { if (t[2] === 'VERB' && L.personKey(t[3])) out.push({fid: f.id, alvo: i}); });
+    else if (k === 'morf') w.forEach(([t, i]) => { if (/[=-]/.test(t[4]) && morphOptions(t).length >= 3) out.push({fid: f.id, alvo: i}); });
+  }
+  return out;
+}
+
+// Índices auxiliares
+let formsByUpos = {}, morphByLemma = {}, morphByShape = {}, levelsPt = {};
+function index() {
+  for (const f of F) {
+    (levelsPt[f.nivel] = levelsPt[f.nivel] || []);
+    if (f.pt) levelsPt[f.nivel].push(f);
+    for (const t of f.t) {
+      if (t[2] === 'PUNCT') continue;
+      (formsByUpos[t[2]] = formsByUpos[t[2]] || new Map()).set(t[0].toLowerCase(), t);
+      if (/[=-]/.test(t[4])) {
+        (morphByLemma[t[1]] = morphByLemma[t[1]] || new Set()).add(t[4]);
+        const shape = t[2] + ':' + t[4].split(/[=-]/).length;
+        (morphByShape[shape] = morphByShape[shape] || new Set()).add(t[4]);
+      }
+    }
+  }
+}
+function morphOptions(t) {
+  const same = [...(morphByLemma[t[1]] || [])].filter(m => m !== t[4]);
+  let opts = shuffle(same).slice(0, 3);
+  if (opts.length < 3) {
+    const shape = [...(morphByShape[t[2] + ':' + t[4].split(/[=-]/).length] || [])].filter(m => m !== t[4] && !opts.includes(m));
+    opts = opts.concat(shuffle(shape).slice(0, 3 - opts.length));
+  }
+  return opts.length >= 2 ? [t[4], ...opts] : [];
+}
+
+function translationDistractors(f) {
+  const key = dir === 'bp' ? 'pt' : 'bo';
+  const len = f[key].length;
+  const others = (nivel ? levelsPt[f.nivel] : F.filter(x => x.pt)).filter(x => x.id !== f.id && x.pt !== f.pt && x.bo !== f.bo);
+  const sample = shuffle(others).slice(0, 250);
+  sample.sort((a, b) => Math.abs(a[key].length - len) - Math.abs(b[key].length - len));
+  const seen = new Set([f[key]]), out = [];
+  for (const x of sample) { if (!seen.has(x[key])) { seen.add(x[key]); out.push(x[key]); } if (out.length === 3) break; }
+  return out;
+}
+
+function stats() {
+  const all = L.get('stats', {}), s = all[tipo] || {ok: 0, n: 0};
+  const rev = L.get('revisar', []).filter(x => x.tipo === tipo).length;
+  $('stats').innerHTML = '<span>Nesta sessão: <b>' + sessao.ok + '</b> de ' + sessao.n + '</span><span>Neste tipo, no total: <b>' + s.ok + '</b> de ' + s.n + '</span>';
+  $('rever').hidden = !rev && !modoRever;
+  $('rever').textContent = modoRever ? 'Sair da revisão' : 'Rever erros (' + rev + ')';
+  $('rever').classList.toggle('active', modoRever);
+}
+function record(ok) {
+  sessao.n++; if (ok) sessao.ok++;
+  const all = L.get('stats', {}), s = all[tipo] || {ok: 0, n: 0};
+  s.n++; if (ok) s.ok++; all[tipo] = s; L.set('stats', all);
+  let rev = L.get('revisar', []);
+  const same = x => x.tipo === tipo && x.fid === atual.fid && x.alvo === atual.alvo;
+  if (ok) rev = rev.filter(x => !same(x));
+  else if (!rev.some(same)) rev.unshift({tipo, fid: atual.fid, alvo: atual.alvo});
+  L.set('revisar', rev.slice(0, 200));
+  stats();
+}
+
+function explain(f, alvo) {
+  let h = '<div class="explica"><div class="bor" style="font-size:20px;margin:0 0 4px">' + L.sentenceHTML(f.t, {alvo}) + '</div>';
+  if (f.pt) h += '<div class="pt">' + esc(f.pt) + '</div>';
+  if (alvo != null) {
+    const t = f.t[alvo], bits = ['<b>' + esc(t[0]) + '</b>', 'lema <i>' + esc(t[1]) + '</i>', esc(L.upos(t[2]))];
+    const pk = L.personKey(t[3]); if (pk && t[2] === 'VERB') bits.push(esc(L.person(pk)));
+    if (t[4]) bits.push('<span class="morph">' + esc(t[4]) + '</span>');
+    if (L.term() === 'ud' && t[3] !== '_') bits.push('<span class="morph">' + esc(t[3]) + '</span>');
+    h += '<div class="small" style="margin-top:6px">' + bits.join(' · ') + '</div>';
+  }
+  h += '<div class="small muted" style="margin-top:6px">Frase gold <code>' + esc(f.id) + '</code> · <a href="ud.html?sent_id=' + encodeURIComponent(f.id) + '" target="_blank" rel="noopener">ver a análise completa</a></div></div>';
+  return h;
+}
+
+function choose() {
+  if (modoRever) {
+    const rev = L.get('revisar', []).filter(x => x.tipo === tipo && byId[x.fid]);
+    if (!rev.length) { modoRever = false; stats(); }
+    else return pick(rev.slice(0, 20));
+  }
+  const p = pool(tipo);
+  if (!p.length) return null;
+  let it, tries = 0;
+  do { it = pick(p); tries++; } while (recent.includes(it.fid) && tries < 30);
+  recent.push(it.fid); if (recent.length > 40) recent.shift();
+  return it;
+}
+
+function options(correct, opts, label = x => esc(x)) {
+  return shuffle([correct, ...opts]).map((v, i) => '<button class="option" data-v="' + esc(v) + '"><span class="muted small">' + (i + 1) + '</span>  ' + label(v) + '</button>').join('');
+}
+function bindOptions(correct, f, alvo) {
+  $('area').querySelectorAll('.option').forEach(b => b.onclick = () => {
+    if (respondido) return;
+    respondido = true;
+    const ok = b.dataset.v === String(correct);
+    $('area').querySelectorAll('.option').forEach(x => { x.disabled = true; if (x.dataset.v === String(correct)) x.classList.add('correct'); else if (x === b) x.classList.add('wrong'); });
+    $('fb').className = 'feedback ' + (ok ? 'ok' : 'bad');
+    $('fb').textContent = ok ? 'Correto.' : 'Não é essa. A resposta certa está em verde.';
+    $('exp').innerHTML = explain(f, alvo);
+    record(ok);
+  });
+}
+
+function render() {
+  respondido = false;
+  $('direcaoBox').hidden = tipo !== 'traducao';
+  document.querySelectorAll('[data-tipo]').forEach(b => b.classList.toggle('active', b.dataset.tipo === tipo));
+  document.querySelectorAll('[data-dir]').forEach(b => b.classList.toggle('active', b.dataset.dir === dir));
+  const it = choose();
+  stats();
+  if (!it) { $('area').innerHTML = '<div class="card">Não há frases gold suficientes para este exercício neste nível. Escolha outro nível.</div>'; return; }
+  atual = it;
+  const f = byId[it.fid], t = it.alvo != null ? f.t[it.alvo] : null;
+  let h = '<div class="card"><p class="muted small" style="margin-top:0">' + INFO[tipo] + (modoRever ? ' <span class="badge">revisão</span>' : '') + '</p>';
+  let correct, opts, label;
+  if (tipo === 'traducao') {
+    const q = dir === 'bp' ? f.bo : f.pt;
+    correct = dir === 'bp' ? f.pt : f.bo;
+    opts = translationDistractors(f);
+    h += dir === 'bp' ? '<div class="bor">' + L.sentenceHTML(f.t) + '</div>' : '<p class="pt" style="font-size:20px">' + esc(q) + '</p>';
+    label = dir === 'bp' ? (x => esc(x)) : (x => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(x) + '</span>');
+  } else if (tipo === 'lacuna') {
+    const forms = [...(formsByUpos[t[2]] || new Map()).values()].filter(x => x[0].toLowerCase() !== t[0].toLowerCase() && x[1] !== t[1]);
+    correct = t[0]; opts = shuffle(forms).slice(0, 3).map(x => x[0]);
+    h += '<div class="bor">' + L.sentenceHTML(f.t, {lacuna: it.alvo}) + '</div><p class="pt">' + esc(f.pt) + '</p>';
+    label = x => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(x) + '</span>';
+  } else if (tipo === 'classe') {
+    const all = Object.keys(L.UPOS).filter(u => u !== 'PUNCT' && u !== 'X' && u !== t[2] && formsByUpos[u]);
+    correct = t[2]; opts = shuffle(all).slice(0, 3); label = x => esc(L.upos(x));
+    h += '<div class="bor">' + L.sentenceHTML(f.t, {alvo: it.alvo}) + '</div>' + (f.pt ? '<p class="pt">' + esc(f.pt) + '</p>' : '');
+  } else if (tipo === 'pessoa') {
+    const pk = L.personKey(t[3]);
+    const keys = Object.keys(L.PERSON).filter(k => k !== pk && k !== '1pl');
+    correct = pk; opts = shuffle(keys).slice(0, 3); label = x => esc(L.person(x));
+    h += '<div class="bor">' + L.sentenceHTML(f.t, {alvo: it.alvo}) + '</div>' + (f.pt ? '<details><summary class="small muted">Mostrar a tradução</summary><p class="pt">' + esc(f.pt) + '</p></details>' : '');
+  } else if (tipo === 'morf') {
+    const all = morphOptions(t); correct = all[0]; opts = all.slice(1);
+    label = x => '<span class="morph" style="font-size:16px">' + esc(x) + '</span>';
+    h += '<div class="bor">' + L.sentenceHTML(f.t, {alvo: it.alvo}) + '</div>' + (f.pt ? '<p class="pt">' + esc(f.pt) + '</p>' : '') + '<p class="small muted">Lema: <i>' + esc(t[1]) + '</i>. Na análise, <code>=</code> e <code>-</code> separam os morfemas; a análise usa as formas de base, que podem diferir da forma escrita.</p>';
+  }
+  if (tipo === 'montar') {
+    const w = words(f).map(([x]) => x[0]);
+    // sem maiúscula inicial, que revelaria a primeira palavra (nomes próprios ficam como estão)
+    const show = words(f).map(([x], k) => k === 0 && x[2] !== 'PROPN' ? x[0].charAt(0).toLowerCase() + x[0].slice(1) : x[0]);
+    let s = shuffle(w.map((x, i) => i)); if (s.every((x, i) => x === i)) s = s.reverse();
+    h += '<p class="pt">' + esc(f.pt) + '</p><div class="chips alvo-area" id="resp" aria-label="Sua resposta"></div><div class="chips" id="banco">' +
+      s.map(i => '<button data-i="' + i + '">' + esc(show[i]) + '</button>').join('') + '</div><div class="row"><button id="conferir" class="primary" disabled>Conferir</button><button id="limpar">Recomeçar</button></div>';
+    h += '<div class="feedback" id="fb"></div><div id="exp"></div></div>';
+    $('area').innerHTML = h;
+    const resp = $('resp'), banco = $('banco');
+    const upd = () => { $('conferir').disabled = banco.children.length > 0; };
+    banco.onclick = e => { const b = e.target.closest('button'); if (b && !respondido) { resp.append(b); upd(); } };
+    resp.onclick = e => { const b = e.target.closest('button'); if (b && !respondido) { banco.append(b); upd(); } };
+    $('limpar').onclick = () => { if (!respondido) { [...resp.children].forEach(b => banco.append(b)); upd(); } };
+    $('conferir').onclick = () => {
+      respondido = true;
+      const got = [...resp.children].map(b => w[+b.dataset.i]);
+      const ok = got.join(' ') === w.join(' ');
+      [...resp.children].forEach((b, i) => { b.disabled = true; b.classList.add(got[i] === w[i] ? 'correct' : 'wrong'); });
+      $('conferir').disabled = $('limpar').disabled = true;
+      $('fb').className = 'feedback ' + (ok ? 'ok' : 'bad');
+      $('fb').textContent = ok ? 'Correto: é a ordem do texto original.' : 'A ordem do texto original está abaixo. Outras ordens podem ser possíveis em Bororo; o exercício confere só a ordem registrada.';
+      $('exp').innerHTML = explain(f, null);
+      record(ok);
+    };
+    return;
+  }
+  if (!opts || opts.length < 2) { $('area').innerHTML = '<div class="card">Não há alternativas suficientes para esta frase. <button onclick="document.getElementById(\'proxima\').click()">Outra</button></div>'; return; }
+  h += options(correct, opts, label) + '<div class="feedback" id="fb"></div><div id="exp"></div></div>';
+  $('area').innerHTML = h;
+  bindOptions(correct, f, it.alvo);
+}
+
+document.querySelectorAll('[data-tipo]').forEach(b => b.onclick = () => { tipo = b.dataset.tipo; L.set('ex-tipo', tipo); modoRever = false; render(); });
+document.querySelectorAll('[data-dir]').forEach(b => b.onclick = () => { dir = b.dataset.dir; L.set('ex-dir', dir); render(); });
+$('nivel').value = String(nivel);
+$('nivel').onchange = () => { nivel = +$('nivel').value; L.set('ex-nivel', nivel); render(); };
+$('proxima').onclick = render;
+$('rever').onclick = () => { modoRever = !modoRever; render(); };
+L.termSwitch(() => { if (atual) render(); });
+document.addEventListener('keydown', e => {
+  if (e.target.matches('input,select,textarea') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (/^[1-4]$/.test(e.key)) { const b = $('area').querySelectorAll('.option')[+e.key - 1]; if (b) b.click(); }
+  else if (e.key === 'Enter' && respondido) { e.preventDefault(); render(); }
+});
+
+L.load('frases').then(d => {
+  F = d.frases; F.forEach(f => byId[f.id] = f); index();
+  $('status').textContent = F.length.toLocaleString('pt-BR') + ' frases gold (' + F.filter(f => f.pt).length.toLocaleString('pt-BR') + ' com tradução).';
+  render();
+}).catch(() => { $('status').textContent = 'Não foi possível carregar as frases gold.'; });
+})();
+</script>
+</body>
+</html>
