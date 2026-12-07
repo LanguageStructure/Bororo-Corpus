@@ -12,7 +12,7 @@
   <oai:granularity>YYYY-MM-DD</oai:granularity>
   <oai:description>
    <olac-archive xmlns="http://www.language-archives.org/OLAC/1.1/olac-archive" type="institutional"
-     currentAsOf="2026-12-05" xsi:schemaLocation="http://www.language-archives.org/OLAC/1.1/olac-archive http://www.language-archives.org/OLAC/1.1/olac-archive.xsd">
+     currentAsOf="2026-12-07" xsi:schemaLocation="http://www.language-archives.org/OLAC/1.1/olac-archive http://www.language-archives.org/OLAC/1.1/olac-archive.xsd">
     <archiveURL>https://languagestructure.github.io/Bororo-Corpus/</archiveURL>
     <participant name="Fabrício Ferraz Gerardi" role="Curator" email="A_PREENCHER@example.org"/>
     <institution>Boe eno moto</institution>
@@ -28,7 +28,7 @@
    <oai:metadataNamespace>http://www.language-archives.org/OLAC/1.1/</oai:metadataNamespace></oai:metadataFormat>
  </ListMetadataFormats>
  <ListRecords metadataPrefix="olac">
-  <oai:record><oai:header><oai:identifier>oai:languagestructure.github.io:Bororo-Corpus</oai:identifier><oai:datestamp>2026-12-05</oai:datestamp></oai:header>
+  <oai:record><oai:header><oai:identifier>oai:languagestructure.github.io:Bororo-Corpus</oai:identifier><oai:datestamp>2026-12-07</oai:datestamp></oai:header>
    <oai:metadata>
     <olac:olac xmlns:olac="http://www.language-archives.org/OLAC/1.1/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"
       xsi:schemaLocation="http://www.language-archives.org/OLAC/1.1/ http://www.language-archives.org/OLAC/1.1/olac.xsd">
