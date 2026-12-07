@@ -1,0 +1,109 @@
+{
+  "_nota": "Fonte das lições guiadas de docs/licoes.html. Os textos marcados com \"rascunho\": true foram redigidos a partir das definições do dicionário público e das anotações gold e aguardam revisão de FFG. Os exemplos são escolhidos automaticamente por scripts/build_learning_data.py segundo o filtro de cada lição (somente frases gold).",
+  "licoes": [
+    {
+      "id": "pessoa-no-verbo",
+      "titulo": "Quem faz a ação: pessoa e número no verbo",
+      "nivel": 1,
+      "rascunho": true,
+      "texto": [
+        "Nas frases gold, cada verbo traz anotados a pessoa e o número do sujeito (traços Person e Number; na 1ª pessoa do plural, também Clusivity, que distingue o «nós» que inclui o ouvinte do «nós» que o exclui).",
+        "Os exemplos abaixo estão agrupados por essas categorias. Quando a análise morfológica foi registrada (campo Morph), ela aparece ao lado da forma, com o prefixo de pessoa separado por = ou -."
+      ],
+      "dicionario": ["3957", "4631"],
+      "filtro": {"upos": ["VERB"], "feats_tem": ["Person", "Number"]},
+      "agrupar": "pessoa",
+      "exemplos_por_grupo": 3,
+      "exercicio": "pessoa"
+    },
+    {
+      "id": "indicativo-re",
+      "titulo": "O sufixo -re",
+      "nivel": 1,
+      "rascunho": true,
+      "texto": [
+        "O dicionário define -re como marca do modo indicativo. Nas frases gold, a análise morfológica mostra =re no fim de muitos verbos e de outras palavras.",
+        "Compare a forma da palavra com a análise: o -re aparece separado da raiz."
+      ],
+      "dicionario": [],
+      "dicionario_entradas": ["-re"],
+      "filtro": {"morph": "[=-]re$"},
+      "agrupar": "upos",
+      "exemplos_por_grupo": 4,
+      "exercicio": "traducao"
+    },
+    {
+      "id": "posposicoes",
+      "titulo": "Posposições: ji, to, tabo, bogai, ae…",
+      "nivel": 2,
+      "rascunho": true,
+      "texto": [
+        "Onde o português usa preposições antes do nome, o Bororo usa posposições depois dele. Os exemplos mostram as posposições mais frequentes do gold, com a definição do dicionário quando ela existe."
+      ],
+      "dicionario": ["40", "1179", "2781"],
+      "dicionario_entradas": ["to", "tabo", "bogai"],
+      "dicionario_classe": "POSP",
+      "filtro": {"upos": ["ADP"], "lemma": ["ji", "to", "tabo", "bogai", "apo", "keje", "kae", "ae", "piji", "ce", "koia"]},
+      "agrupar": "lemma",
+      "exemplos_por_grupo": 2,
+      "exercicio": "traducao"
+    },
+    {
+      "id": "causativo",
+      "titulo": "Fazer fazer: o causativo",
+      "nivel": 2,
+      "rascunho": true,
+      "texto": [
+        "O dicionário registra um sufixo -do causativo («ure iorudiwado awara ji» = ele me ensinou o caminho) e uma série de verbos causativos (classe VC), como aiwodo «fazer olhar, fazer ver».",
+        "Nas frases gold, esses verbos levam o traço Voice=Cau."
+      ],
+      "dicionario": ["3"],
+      "filtro": {"feats": ["Voice=Cau"]},
+      "agrupar": null,
+      "exemplos_por_grupo": 8,
+      "exercicio": "traducao"
+    },
+    {
+      "id": "imperativo",
+      "titulo": "Dar ordens: o imperativo",
+      "nivel": 2,
+      "rascunho": true,
+      "texto": [
+        "O dicionário registra -do também como imperativo de verbos intransitivos («atudo mato!» = vem aqui!). Nas frases gold, as formas de imperativo levam o traço Mood=Imp."
+      ],
+      "dicionario": ["2"],
+      "filtro": {"feats": ["Mood=Imp"]},
+      "agrupar": null,
+      "exemplos_por_grupo": 8,
+      "exercicio": "traducao"
+    },
+    {
+      "id": "negacao",
+      "titulo": "Dizer não: a negação",
+      "nivel": 2,
+      "rascunho": true,
+      "texto": [
+        "O dicionário define -ka como «não; indicador de forma negativa dos verbos». Nas frases gold, as formas negativas levam o traço Polarity=Neg."
+      ],
+      "dicionario": ["17"],
+      "filtro": {"feats": ["Polarity=Neg"]},
+      "agrupar": null,
+      "exemplos_por_grupo": 8,
+      "exercicio": "traducao"
+    },
+    {
+      "id": "inceptivo",
+      "titulo": "Começar a fazer: o inceptivo -godu",
+      "nivel": 3,
+      "rascunho": true,
+      "texto": [
+        "O dicionário define -godu como aspecto inceptivo, que indica ação que começa («akaciagodure» = você começou a espirrar). Nas frases gold, essas formas levam o traço Aspect=Inc."
+      ],
+      "dicionario": ["10"],
+      "filtro": {"feats": ["Aspect=Inc"]},
+      "agrupar": null,
+      "exemplos_por_grupo": 8,
+      "exercicio": "traducao"
+    }
+  ]
+}

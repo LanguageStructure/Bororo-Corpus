@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lições · Aprendizagem CorBo</title>
+<link rel="stylesheet" href="aprendizagem.css">
+<script src="site-header.js" defer></script>
+<script src="lexical-panel.js" defer></script>
+</head>
+<body>
+<header></header>
+<main>
+<p class="small"><a href="aprendizagem.html">← Aprendizagem</a></p>
+<h1>Lições</h1>
+<p class="muted">Cada lição apresenta um ponto da gramática com exemplos tirados das frases gold do CorBo e termina com uma prática curta. Os exemplos são escolhidos automaticamente pela anotação; clique numa palavra para abrir o painel lexical.</p>
+<div class="row spread"><span id="status" class="muted small">Carregando…</span><span data-term-switch></span></div>
+<div id="lista" class="grid"></div>
+<div id="licao"></div>
+</main>
+<script src="aprendizagem.js"></script>
+<script>
+(() => {
+'use strict';
+const L = window.CorBoLearn, {esc, shuffle} = L;
+const $ = id => document.getElementById(id);
+const NIVEL = {1: 'iniciante', 2: 'intermediário', 3: 'avançado'};
+let LS = [], byId = {}, cur = null;
+
+function keyLabel(les, k) {
+  if (les.agrupar === 'pessoa') return L.person(k);
+  if (les.agrupar === 'upos') return L.upos(k);
+  return k;
+}
+function lista() {
+  const feitas = L.get('licoes-feitas', {});
+  $('lista').innerHTML = LS.map((l, i) => '<a class="tile" href="#' + esc(l.id) + '"' + (cur && cur.id === l.id ? ' style="border-color:var(--accent)"' : '') + '><h3>' + (i + 1) + '. ' + esc(l.titulo) + (feitas[l.id] ? ' <span class="badge">✓ feita</span>' : '') + '</h3><p>' + NIVEL[l.nivel] + ' · ' + l.grupos.reduce((n, g) => n + g.total, 0).toLocaleString('pt-BR') + ' ocorrências no gold' + (l.rascunho ? ' · <span class="badge draft">rascunho</span>' : '') + '</p></a>').join('');
+}
+function exRow(x) {
+  const f = byId[x.id], t = f.t[x.alvo];
+  return '<tr><td><div class="bor" style="font-size:20px;margin:0">' + L.sentenceHTML(f.t, {alvo: x.alvo}) + '</div><div class="pt small">' + esc(f.pt) + '</div></td><td class="small" style="white-space:nowrap"><b>' + esc(t[0]) + '</b>' + (t[4] ? '<br><span class="morph">' + esc(t[4]) + '</span>' : '') + (L.term() === 'ud' ? '<br><span class="morph">' + esc(t[3]) + '</span>' : '') + '</td></tr>';
+}
+function show(id) {
+  cur = LS.find(l => l.id === id);
+  lista();
+  if (!cur) { $('licao').innerHTML = ''; return; }
+  const l = cur;
+  let h = '<div class="card" id="topo"><h2>' + esc(l.titulo) + ' <span class="badge">' + NIVEL[l.nivel] + '</span></h2>';
+  if (l.rascunho) h += '<div class="notice">Rascunho: o texto desta lição foi montado a partir das definições do dicionário e das anotações gold e ainda aguarda revisão.</div>';
+  h += l.texto.map(p => '<p>' + esc(p) + '</p>').join('');
+  if (l.dicionario.length) h += '<div class="explica"><b class="small">No dicionário</b>' + l.dicionario.map(d => '<div style="margin-top:6px"><b style="font-family:Georgia,serif">' + esc(d.bo) + '</b> <span class="badge">' + esc(L.dictPos(d.pos)) + '</span> ' + esc(d.pt) + (d.ex ? '<div class="small muted">' + esc(d.ex) + '</div>' : '') + '</div>').join('') + '</div>';
+  h += '</div>';
+  l.grupos.forEach((g, gi) => {
+    h += '<div class="card"><h3>' + (l.agrupar ? esc(keyLabel(l, g.chave)) : 'Exemplos') + ' <span class="muted small">' + g.total + ' no gold</span></h3><table class="ex" id="g' + gi + '">' + g.exemplos.map(exRow).join('') + '</table>' +
+      (g.todos.length > g.exemplos.length ? '<button data-mais="' + gi + '">Mais exemplos</button>' : '') + '</div>';
+  });
+  h += '<div class="card" id="pratica"></div>';
+  $('licao').innerHTML = h;
+  $('licao').querySelectorAll('[data-mais]').forEach(b => b.onclick = () => {
+    const gi = +b.dataset.mais, g = l.grupos[gi], tb = $('g' + gi), n = tb.rows.length;
+    tb.insertAdjacentHTML('beforeend', g.todos.slice(n, n + 5).map(exRow).join(''));
+    if (tb.rows.length >= g.todos.length) b.remove();
+  });
+  pratica();
+  $('topo').scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+
+function pratica() {
+  const l = cur, todos = l.grupos.flatMap(g => g.todos.map(x => ({...x, chave: g.chave})));
+  const itens = shuffle(todos).slice(0, 5);
+  let i = 0, acertos = 0;
+  const box = $('pratica');
+  const step = () => {
+    if (i >= itens.length) {
+      const ok = acertos >= 4;
+      if (ok) { const f = L.get('licoes-feitas', {}); f[l.id] = Date.now(); L.set('licoes-feitas', f); lista(); }
+      box.innerHTML = '<h3>Prática</h3><p class="feedback ' + (ok ? 'ok' : 'bad') + '">' + acertos + ' de ' + itens.length + ' corretas.' + (ok ? ' Lição concluída.' : ' Tente de novo: são necessárias 4 de 5.') + '</p><div class="row"><button id="denovo">Praticar de novo</button>' +
+        (l.exercicio === 'pessoa' ? '<a href="exercicios.html?tipo=pessoa">Mais exercícios de pessoa do verbo ›</a>' : '<a href="exercicios.html?tipo=traducao&nivel=' + l.nivel + '">Mais exercícios de tradução ›</a>') + '</div>';
+      $('denovo').onclick = pratica;
+      return;
+    }
+    const x = itens[i], f = byId[x.id];
+    let pergunta, correct, opts, label = v => esc(v);
+    if (l.exercicio === 'pessoa') {
+      const pk = L.personKey(f.t[x.alvo][3]);
+      pergunta = 'Qual é a pessoa e o número do verbo destacado?';
+      correct = pk; opts = shuffle(Object.keys(L.PERSON).filter(k => k !== pk && k !== '1pl')).slice(0, 3); label = v => esc(L.person(v));
+    } else {
+      pergunta = 'Qual é a tradução?';
+      correct = f.pt;
+      opts = [];
+      for (const y of shuffle(todos)) { const p = byId[y.id].pt; if (p !== correct && !opts.includes(p)) opts.push(p); if (opts.length === 3) break; }
+    }
+    box.innerHTML = '<h3>Prática <span class="muted small">' + (i + 1) + ' de ' + itens.length + '</span></h3><p class="muted small">' + pergunta + '</p><div class="bor">' + L.sentenceHTML(f.t, {alvo: x.alvo}) + '</div>' +
+      shuffle([correct, ...opts]).map(v => '<button class="option" data-v="' + esc(v) + '">' + label(v) + '</button>').join('') + '<div class="feedback" id="fb"></div><div class="row"><button id="seg" class="primary" hidden>Continuar ›</button></div>';
+    box.querySelectorAll('.option').forEach(b => b.onclick = () => {
+      if (b.disabled) return;
+      const ok = b.dataset.v === String(correct); if (ok) acertos++;
+      box.querySelectorAll('.option').forEach(o => { o.disabled = true; if (o.dataset.v === String(correct)) o.classList.add('correct'); else if (o === b) o.classList.add('wrong'); });
+      $('fb').className = 'feedback ' + (ok ? 'ok' : 'bad'); $('fb').textContent = ok ? 'Correto.' : 'A resposta certa está em verde.' + (l.exercicio === 'pessoa' && f.pt ? ' Tradução: ' + f.pt : '');
+      $('seg').hidden = false; $('seg').onclick = () => { i++; step(); };
+    });
+  };
+  step();
+}
+
+L.termSwitch(() => { if (cur) show(cur.id); });
+window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+Promise.all([L.load('licoes'), L.load('frases')]).then(([dl, df]) => {
+  LS = dl.licoes; df.frases.forEach(f => byId[f.id] = f);
+  $('status').textContent = LS.length + ' lições.';
+  lista();
+  if (location.hash) show(location.hash.slice(1));
+}).catch(() => { $('status').textContent = 'Não foi possível carregar as lições.'; });
+})();
+</script>
+</body>
+</html>

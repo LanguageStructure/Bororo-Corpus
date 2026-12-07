@@ -1,5 +1,12 @@
 # Vocabulário temático: revisão e publicação
 
+> **Atualização (07/12/2026, decisão de FFG):** a página `docs/vocabulario-tematico.html` passou a ser o módulo
+> **Vocabulário** da aprendizagem e lê `docs/data/aprendizagem-vocabulario.json`, gerado por
+> `scripts/build_learning_data.py` a partir do **dicionário público inteiro** (`docs/data/dicionario-bororo-publico.json`,
+> já publicado no site). O fluxo abaixo (planilha privada, `export_approved_vocabulary.py`,
+> `vocabulario-tematico-publico.json`) fica sem uso, mas a regra continua valendo: **os arquivos privados de fauna e
+> etnobotânica não entram no repositório.**
+
 A interface pública está em `docs/vocabulario-tematico.html` e lê apenas `docs/data/vocabulario-tematico-publico.json`.
 
 **Nunca adicionar arquivos privados de fauna ou etnobotânica ao repositório, inclusive em commits antigos, testes, exemplos ou histórico.** Não copiar suas entradas para a página pública sem autorização específica.

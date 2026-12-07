@@ -5,6 +5,25 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Aprendizagem (07/12/2026)
+- **Só frases gold.** Os exercícios sorteavam entre todas as frases de `ud-sentences.json`, inclusive as silver
+  (`Auto=`); agora usam somente `splits/CorBo.gold.conllu` (1.900 frases, 1.813 com tradução), em três níveis
+  (até 5 palavras, 6 a 10, mais de 10).
+- `exercicios.html` reescrita: tradução nos dois sentidos (alternativas de tamanho parecido), montar a frase, lacuna,
+  classe de palavra, pessoa do verbo e análise morfológica (alternativas = análises `Morph` atestadas do mesmo lema);
+  revisão dos erros, progresso salvo no navegador, atalhos de teclado, link para a análise completa (`ud.html`) e
+  painel lexical nas palavras.
+- `vocabulario-tematico.html` passa a ser o **Vocabulário**: cartões com repetição espaçada (5 caixas), exercício e
+  consulta, a partir do dicionário público inteiro (decisão de FFG); filtros por classe, imagem, nome científico,
+  exemplo, registro ritual e morfemas.
+- Nova `licoes.html`: 7 lições (pessoa no verbo, -re, posposições, causativo, imperativo, negação, inceptivo) com
+  exemplos gold escolhidos pela anotação e prática curta. **Textos em rascunho**, a revisar por FFG
+  (`CorBo_vNext/learning/licoes.json`).
+- `aprendizagem.html` com percurso sugerido e resumo do progresso; seletor de terminologia (português ou UD) nas
+  páginas do módulo; menu "Aprender" com Lições e Vocabulário.
+- Dados: `scripts/build_learning_data.py` gera `docs/data/aprendizagem-{frases,vocabulario,licoes}.json`; o fluxo
+  `build-corbo-indexes.yml` roda o script depois de `split_gold_silver.py`.
+
 ### Dicionário: linguagem ritual/do canto
 - 105 formas da linguagem ritual/do canto (Albisetti & Venturelli, *Enciclopédia Bororo* v. II, pp. 273–277),
   vindas do `data/dictionary.tsv` do Boe Enomoto (commit 1370f81), entram no índice público do dicionário como
