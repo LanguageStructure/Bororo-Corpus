@@ -9,7 +9,10 @@
   const css = `
   #corboLexPanel{position:fixed;z-index:2200;right:16px;top:16px;bottom:16px;width:400px;max-width:calc(100vw - 32px);
     display:flex;flex-direction:column;background:#fff;color:#202624;border:1px solid #dbe3de;border-radius:14px;
-    box-shadow:0 16px 40px rgba(0,0,0,.14);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box}
+    box-shadow:0 16px 40px rgba(0,0,0,.14);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;
+    /* O painel é um <aside>: páginas com regra própria para aside (texts.html: align-self:start) encolhiam o
+       painel fixo até a altura do conteúdo. Estas propriedades o mantêm esticado de top a bottom. */
+    align-self:stretch;justify-self:auto;height:auto;max-height:none;margin:0}
   #corboLexPanel[hidden]{display:none}
   #corboLexPanel *{box-sizing:border-box}
   #corboLexPanel .lp-head{padding:18px 20px 12px;border-bottom:1px solid #e8ece9;position:relative}
