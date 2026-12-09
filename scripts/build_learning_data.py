@@ -10,6 +10,7 @@ Saídas:
   - docs/data/aprendizagem-frases.json      frases gold compactas (exercícios)
   - docs/data/aprendizagem-vocabulario.json entradas do dicionário para cartões
   - docs/data/aprendizagem-licoes.json      lições com exemplos gold resolvidos
+  - docs/data/aprendizagem-degraus.json     degraus de complexidade do percurso
 
 Nada é inferido: as respostas dos exercícios são as anotações gold e as
 definições do dicionário. Uso: python3 scripts/build_learning_data.py
@@ -25,6 +26,8 @@ ROOT = Path(__file__).resolve().parents[1]
 GOLD = ROOT / 'CorBo/Corpus_Files/splits/CorBo.gold.conllu'
 DICT = ROOT / 'docs/data/dicionario-bororo-publico.json'
 LESSONS = ROOT / 'CorBo_vNext/learning/licoes.json'
+STEPS = ROOT / 'CorBo_vNext/learning/degraus.json'
+REVIEW = ROOT / 'CorBo_vNext/learning/traducoes_em_revisao.txt'
 OUT = ROOT / 'docs/data'
 
 PERSON_ORDER = ['1sg', '2sg', '3sg', '1pl.in', '1pl.ex', '1pl', '2pl', '3pl']
@@ -75,19 +78,66 @@ def read_gold() -> list[dict]:
     return sents
 
 
+def docs_in_review() -> set[str]:
+    if not REVIEW.exists():
+        return set()
+    return {l.strip() for l in REVIEW.read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')}
+
+
+IN_REVIEW = docs_in_review()
+
+
+def in_review(sent_id: str) -> bool:
+    m = re.fullmatch(r'(\d+)-\d+', sent_id)
+    return bool(m and m.group(1) in IN_REVIEW)
+
+
 def compact(s: dict) -> dict:
     pt = s.get('text_por', '')
     pt = '' if pt in ('_', '') else pt
+    rev = bool(pt) and in_review(s['sent_id'])
+    if rev:
+        pt = ''  # tradução possivelmente deslocada: fora das atividades com tradução
     words = [t for t in s['tokens'] if t['upos'] != 'PUNCT']
     return {
         'id': s['sent_id'],
         'bo': s.get('text', ' '.join(t['form'] for t in s['tokens'])),
         'pt': pt,
         'nivel': level(len(words)),
+        'degrau': degrau(s['tokens']),
         # forma, lema, UPOS, traços, Morph, núcleo, relação
+        **({'rev': 1} if rev else {}),
         't': [[t['form'], t['lemma'], t['upos'], t['feats'], t['morph'], t['head'], t['deprel']]
               for t in s['tokens']],
     }
+
+
+# Degraus de complexidade (regras de FFG, 09/12/2026). Textos em CorBo_vNext/learning/degraus.json.
+DEPENDENT = {'ccomp', 'advcl', 'acl', 'xcomp', 'csubj'}
+QUOTATIVE = {'ako', 'mako'}          # verbos de dizer: ccomp deles = discurso citado
+CORE = {'nsubj', 'obj', 'iobj'}      # obl não conta como argumento
+STEP_ORDER = ['1a', '1b', '2', '3', '4', '5', '6', '7', '8']
+
+
+def degrau(tokens: list[dict]) -> str:
+    base = lambda t: t['deprel'].split(':')[0]
+    roots = [i for i, t in enumerate(tokens) if t['deprel'] == 'root']
+    root = tokens[roots[0]] if roots else tokens[0]
+    rid = (roots[0] + 1) if roots else 1
+    dep = [t for t in tokens if base(t) in DEPENDENT]
+    coord = [t for t in tokens if base(t) in ('conj', 'parataxis') and t['upos'] in ('VERB', 'AUX')]
+    if not dep and not coord:
+        if root['upos'] in ('VERB', 'AUX'):
+            n = sum(1 for t in tokens if t['head'] == rid and base(t) in CORE)
+            return '2' if n == 0 else '3' if n == 1 else '4'
+        return '1b' if root['form'].lower().endswith('re') else '1a'
+    if len(dep) == 1 and not coord:
+        d = dep[0]
+        head = tokens[d['head'] - 1] if d['head'] else root
+        return '5' if base(d) == 'ccomp' and head['lemma'] in QUOTATIVE else '7'
+    if not dep:
+        return '6'
+    return '8'
 
 
 def homonym_split(entry: str) -> tuple[str, str]:
@@ -140,7 +190,7 @@ def build_lessons(gold: list[dict], dict_entries: list[dict]) -> list[dict]:
         groups: dict[str, list] = defaultdict(list)
         for s in gold:
             pt = s.get('text_por', '')
-            if pt in ('', '_'):
+            if pt in ('', '_') or in_review(s['sent_id']):
                 continue
             for i, t in enumerate(s['tokens']):
                 if not matches(t, les['filtro']):
@@ -196,6 +246,11 @@ def main() -> None:
     d = json.loads(DICT.read_text(encoding='utf-8'))
     vocab = build_vocab(d['entries'])
     lessons = build_lessons(gold, d['entries'])
+    by_step = Counter(f['degrau'] for f in frases)
+    steps_src = json.loads(STEPS.read_text(encoding='utf-8'))['degraus']
+    assert [d['id'] for d in steps_src] == STEP_ORDER, 'degraus.json fora da ordem das regras'
+    steps = [{**d, 'frases': by_step[d['id']],
+              'com_traducao': sum(1 for f in frases if f['degrau'] == d['id'] and f['pt'])} for d in steps_src]
     used = {x['id'] for les in lessons for g in les['grupos'] for x in g['todos']}
     dump = lambda obj: json.dumps(obj, ensure_ascii=False, separators=(',', ':'))
     (OUT / 'aprendizagem-frases.json').write_text(dump({
@@ -205,10 +260,15 @@ def main() -> None:
         'fonte': str(DICT.relative_to(ROOT)), 'entradas': vocab}), encoding='utf-8')
     (OUT / 'aprendizagem-licoes.json').write_text(dump({
         'fonte': str(LESSONS.relative_to(ROOT)), 'licoes': lessons}), encoding='utf-8')
+    (OUT / 'aprendizagem-degraus.json').write_text(dump({
+        'fonte': str(STEPS.relative_to(ROOT)), 'degraus': steps}), encoding='utf-8')
     lv = Counter(f['nivel'] for f in frases)
     print(f'Aprendizagem: {len(frases)} frases gold ({sum(1 for f in frases if f["pt"])} com tradução; '
           f'níveis {dict(sorted(lv.items()))}), {len(vocab)} entradas de vocabulário, '
           f'{len(lessons)} lições com {len(used)} frases de exemplo.')
+    print(f'Traduções em revisão (fora das atividades): {sum(1 for f in frases if f.get("rev"))} frases gold '
+          f'de {len(IN_REVIEW)} documentos.')
+    print('Degraus: ' + ', '.join(f'{k} = {by_step[k]}' for k in STEP_ORDER))
 
 
 if __name__ == '__main__':

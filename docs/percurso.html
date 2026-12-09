@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Percurso por complexidade · Aprendizagem CorBo</title>
+<link rel="stylesheet" href="aprendizagem.css">
+<style>
+.tile.locked{opacity:.55}
+.tile .st{float:right;font-size:13px}
+.pager{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:10px}
+</style>
+<script src="site-header.js" defer></script>
+<script src="lexical-panel.js" defer></script>
+</head>
+<body>
+<header></header>
+<main>
+<p class="small"><a href="aprendizagem.html">← Aprendizagem</a></p>
+<h1>Percurso por complexidade</h1>
+<p class="muted">As frases gold do CorBo divididas em degraus, das mais simples às mais complexas: sintagmas nominais, predicações nominais, verbos com cada vez mais argumentos, discurso citado, coordenação e subordinação. Em cada degrau, leia as frases com a tradução e depois pratique; com 8 acertos em 10, o degrau seguinte é liberado. O degrau de cada frase é calculado pela árvore de dependências anotada à mão.</p>
+<div class="row spread">
+  <label class="small muted"><input type="checkbox" id="livre"> Liberar todos os degraus (para professores e pesquisadores)</label>
+  <span data-term-switch></span>
+</div>
+<p id="status" class="muted small">Carregando…</p>
+<div id="lista" class="grid"></div>
+<div id="degrau"></div>
+</main>
+<script src="aprendizagem.js"></script>
+<script>
+(() => {
+'use strict';
+const L = window.CorBoLearn, {esc, shuffle, pick} = L;
+const $ = id => document.getElementById(id);
+const POR_PAGINA = 10, META = 8, N_PRATICA = 10;
+const LACUNA_UPOS = new Set(['NOUN', 'VERB', 'ADV', 'PRON', 'ADP']);
+let D = [], F = [], porDegrau = {}, formsByUpos = {}, cur = null, aba = 'ler', pagina = 0;
+
+const prog = () => L.get('percurso', {});
+const words = f => f.t.map((t, i) => [t, i]).filter(([t]) => t[2] !== 'PUNCT');
+function liberado(i) {
+  if (prog().livre || i === 0) return true;
+  return !!prog()[D[i - 1].id];
+}
+function lista() {
+  const p = prog();
+  $('lista').innerHTML = D.map((d, i) => {
+    const ok = liberado(i), feito = p[d.id];
+    return '<a class="tile' + (ok ? '' : ' locked') + '" href="' + (ok ? '#' + d.id : 'javascript:void 0') + '"' + (cur && cur.id === d.id ? ' style="border-color:var(--accent)"' : '') + (ok ? '' : ' title="Conclua o degrau anterior"') + '>' +
+      '<span class="st">' + (feito ? '✓ ' + feito + '/10' : ok ? '' : '🔒') + '</span><h3>' + esc(d.id) + '. ' + esc(d.titulo) + '</h3><p>' + d.frases.toLocaleString('pt-BR') + ' frases gold</p></a>';
+  }).join('');
+}
+
+function frasesHTML(fs) {
+  return '<table class="ex">' + fs.map(f => '<tr><td><div class="bor" style="font-size:20px;margin:0">' + L.sentenceHTML(f.t) + '</div>' +
+    (f.pt ? '<div class="pt small">' + esc(f.pt) + '</div>' : '<div class="small muted">' + (f.rev ? 'tradução em revisão' : 'sem tradução') + '</div>') +
+    '</td><td class="small" style="white-space:nowrap;text-align:right"><a href="ud.html?sent_id=' + encodeURIComponent(f.id) + '" target="_blank" rel="noopener" title="Árvore e traços">análise</a></td></tr>').join('') + '</table>';
+}
+
+function show(id) {
+  const i = D.findIndex(d => d.id === id);
+  if (i < 0 || !liberado(i)) { cur = null; $('degrau').innerHTML = ''; lista(); return; }
+  cur = D[i]; pagina = 0; aba = 'ler';
+  lista(); render();
+  $('degrau').scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+function render() {
+  const d = cur, fs = porDegrau[d.id];
+  let h = '<div class="card" id="topo"><h2>' + esc(d.id) + '. ' + esc(d.titulo) + '</h2>' +
+    (d.rascunho ? '<div class="notice">Rascunho: a descrição deste degrau aguarda revisão.</div>' : '') +
+    '<p>' + esc(d.texto) + '</p><details' + (L.term() === 'ud' ? ' open' : '') + '><summary class="small muted">Regra na anotação</summary><p class="small">' + esc(d.regra) + '</p></details>' +
+    '<p class="small muted">' + d.frases + ' frases, ' + d.com_traducao + ' com tradução.</p>' +
+    '<div class="row seg"><button data-aba="ler">Ler</button><button data-aba="praticar">Praticar</button></div></div><div id="conteudo"></div>';
+  $('degrau').innerHTML = h;
+  $('degrau').querySelectorAll('[data-aba]').forEach(b => { b.classList.toggle('active', b.dataset.aba === aba); b.onclick = () => { aba = b.dataset.aba; render(); }; });
+  if (aba === 'ler') ler(fs); else praticar(fs);
+}
+function ler(fs) {
+  const n = Math.ceil(fs.length / POR_PAGINA);
+  $('conteudo').innerHTML = '<div class="card">' + frasesHTML(fs.slice(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA)) +
+    '<div class="pager"><button id="ant"' + (pagina ? '' : ' disabled') + '>‹ Anteriores</button><span class="small muted">' + (pagina + 1) + ' de ' + n + '</span><button id="seg"' + (pagina < n - 1 ? '' : ' disabled') + '>Seguintes ›</button></div>' +
+    '<div class="row" style="justify-content:center"><button class="primary" id="irPraticar">Praticar este degrau ›</button></div></div>';
+  $('ant').onclick = () => { pagina--; ler(fs); };
+  $('seg').onclick = () => { pagina++; ler(fs); };
+  $('irPraticar').onclick = () => { aba = 'praticar'; render(); };
+}
+
+// Prática: tradução (nos dois sentidos), montar a frase e lacuna, só com frases do degrau.
+function itens(fs) {
+  const comPt = fs.filter(f => f.pt);
+  const out = [];
+  for (const f of shuffle(comPt)) {
+    const w = words(f), tipos = ['bp', 'pb'];
+    if (w.length >= 3 && w.length <= 12 && new Set(w.map(([t]) => t[0])).size > 1) tipos.push('montar');
+    const lac = w.filter(([t]) => LACUNA_UPOS.has(t[2]));
+    if (w.length >= 2 && lac.length) tipos.push('lacuna');
+    const tipo = pick(tipos);
+    out.push({f, tipo, alvo: tipo === 'lacuna' ? pick(lac)[1] : null});
+    if (out.length === N_PRATICA) break;
+  }
+  return out;
+}
+function distratores(f, key, fs) {
+  const len = f[key].length, seen = new Set([f[key]]), out = [];
+  const pool = shuffle(fs.filter(x => x.pt && x.id !== f.id)).slice(0, 250).sort((a, b) => Math.abs(a[key].length - len) - Math.abs(b[key].length - len));
+  for (const x of pool) { if (!seen.has(x[key])) { seen.add(x[key]); out.push(x[key]); } if (out.length === 3) break; }
+  if (out.length < 3) for (const x of shuffle(F.filter(x => x.pt))) { if (!seen.has(x[key])) { seen.add(x[key]); out.push(x[key]); } if (out.length === 3) break; }
+  return out;
+}
+function praticar(fs) {
+  const its = itens(fs);
+  if (its.length < 5) { $('conteudo').innerHTML = '<div class="card">Há poucas frases com tradução neste degrau para uma prática.</div>'; return; }
+  let k = 0, acertos = 0;
+  const box = () => $('conteudo');
+  const fim = () => {
+    const total = its.length, ok = acertos >= Math.ceil(META * total / N_PRATICA);
+    if (ok) { const p = prog(); p[cur.id] = Math.max(p[cur.id] || 0, Math.round(acertos * N_PRATICA / total)); L.set('percurso', p); lista(); }
+    const i = D.indexOf(cur), prox = D[i + 1];
+    box().innerHTML = '<div class="card"><h3>Resultado</h3><p class="feedback ' + (ok ? 'ok' : 'bad') + '">' + acertos + ' de ' + total + ' corretas. ' + (ok ? (prox ? 'O degrau ' + esc(prox.id) + ' está liberado.' : 'Você concluiu o percurso.') : 'São necessárias ' + Math.ceil(META * total / N_PRATICA) + '. Releia as frases e tente de novo.') + '</p>' +
+      '<div class="row"><button id="denovo">Praticar de novo</button><button id="reler">Ler as frases</button>' + (ok && prox ? '<a class="tile" style="padding:8px 14px" href="#' + esc(prox.id) + '">Ir para ' + esc(prox.id) + '. ' + esc(prox.titulo) + ' ›</a>' : '') + '</div></div>';
+    $('denovo').onclick = () => praticar(fs);
+    $('reler').onclick = () => { aba = 'ler'; render(); };
+  };
+  const passo = () => {
+    if (k >= its.length) return fim();
+    const {f, tipo, alvo} = its[k];
+    const cab = '<div class="card"><p class="muted small" style="margin-top:0">' + (k + 1) + ' de ' + its.length + ' · ';
+    const resposta = ok => {
+      if (ok) acertos++;
+      $('fb').className = 'feedback ' + (ok ? 'ok' : 'bad');
+      $('fb').textContent = ok ? 'Correto.' : (tipo === 'montar' ? 'A ordem do texto original está abaixo; outras ordens podem ser possíveis.' : 'A resposta certa está em verde.');
+      $('exp').innerHTML = '<div class="explica"><div class="bor" style="font-size:20px;margin:0">' + L.sentenceHTML(f.t, {alvo}) + '</div><div class="pt">' + esc(f.pt) + '</div></div>';
+      $('cont').hidden = false;
+    };
+    const rodape = '<div class="feedback" id="fb"></div><div id="exp"></div><div class="row"><button id="cont" class="primary" hidden>Continuar ›</button></div></div>';
+    if (tipo === 'montar') {
+      const w = words(f).map(([x]) => x[0]);
+      const show = words(f).map(([x], j) => j === 0 && x[2] !== 'PROPN' ? x[0].charAt(0).toLowerCase() + x[0].slice(1) : x[0]);
+      let s = shuffle(w.map((x, j) => j)); if (s.every((x, j) => x === j)) s.reverse();
+      box().innerHTML = cab + 'Monte a frase na ordem original.</p><p class="pt">' + esc(f.pt) + '</p><div class="chips alvo-area" id="resp"></div><div class="chips" id="banco">' +
+        s.map(j => '<button data-i="' + j + '">' + esc(show[j]) + '</button>').join('') + '</div><div class="row"><button id="conferir" class="primary" disabled>Conferir</button></div>' + rodape;
+      const resp = $('resp'), banco = $('banco'); let feito = false;
+      const upd = () => { $('conferir').disabled = banco.children.length > 0; };
+      banco.onclick = e => { const b = e.target.closest('button'); if (b && !feito) { resp.append(b); upd(); } };
+      resp.onclick = e => { const b = e.target.closest('button'); if (b && !feito) { banco.append(b); upd(); } };
+      $('conferir').onclick = () => {
+        feito = true; $('conferir').disabled = true;
+        const got = [...resp.children].map(b => w[+b.dataset.i]);
+        [...resp.children].forEach((b, j) => { b.disabled = true; b.classList.add(got[j] === w[j] ? 'correct' : 'wrong'); });
+        resposta(got.join(' ') === w.join(' '));
+      };
+    } else {
+      let pergunta, correct, opts, label = v => esc(v), frase = '';
+      if (tipo === 'bp') { pergunta = 'Qual é a tradução?'; frase = '<div class="bor">' + L.sentenceHTML(f.t) + '</div>'; correct = f.pt; opts = distratores(f, 'pt', fs); }
+      else if (tipo === 'pb') { pergunta = 'Como se diz em Bororo?'; frase = '<p class="pt" style="font-size:20px">' + esc(f.pt) + '</p>'; correct = f.bo; opts = distratores(f, 'bo', fs); label = v => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(v) + '</span>'; }
+      else {
+        const t = f.t[alvo];
+        pergunta = 'Qual palavra completa a frase?';
+        frase = '<div class="bor">' + L.sentenceHTML(f.t, {lacuna: alvo}) + '</div><p class="pt">' + esc(f.pt) + '</p>';
+        correct = t[0];
+        opts = shuffle([...(formsByUpos[t[2]] || new Map()).values()].filter(x => x[0].toLowerCase() !== t[0].toLowerCase() && x[1] !== t[1])).slice(0, 3).map(x => x[0]);
+        label = v => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(v) + '</span>';
+      }
+      box().innerHTML = cab + pergunta + '</p>' + frase + shuffle([correct, ...opts]).map(v => '<button class="option" data-v="' + esc(v) + '">' + label(v) + '</button>').join('') + rodape;
+      box().querySelectorAll('.option').forEach(b => b.onclick = () => {
+        if (b.disabled) return;
+        const ok = b.dataset.v === correct;
+        box().querySelectorAll('.option').forEach(o => { o.disabled = true; if (o.dataset.v === correct) o.classList.add('correct'); else if (o === b) o.classList.add('wrong'); });
+        resposta(ok);
+      });
+    }
+    $('cont').onclick = () => { k++; passo(); };
+  };
+  passo();
+}
+
+$('livre').onchange = () => { const p = prog(); p.livre = $('livre').checked; L.set('percurso', p); lista(); if (location.hash) show(location.hash.slice(1)); };
+L.termSwitch(() => { if (cur) render(); });
+window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+Promise.all([L.load('degraus'), L.load('frases')]).then(([dd, df]) => {
+  D = dd.degraus; F = df.frases;
+  D.forEach(d => porDegrau[d.id] = []);
+  for (const f of F) {
+    if (porDegrau[f.degrau]) porDegrau[f.degrau].push(f);
+    for (const t of f.t) if (t[2] !== 'PUNCT') (formsByUpos[t[2]] = formsByUpos[t[2]] || new Map()).set(t[0].toLowerCase(), t);
+  }
+  const nw = f => words(f).length;
+  for (const k in porDegrau) porDegrau[k].sort((a, b) => nw(a) - nw(b) || (b.pt ? 1 : 0) - (a.pt ? 1 : 0) || a.id.localeCompare(b.id));
+  $('livre').checked = !!prog().livre;
+  $('status').textContent = D.length + ' degraus, ' + F.length.toLocaleString('pt-BR') + ' frases gold.';
+  lista();
+  if (location.hash) show(location.hash.slice(1));
+}).catch(() => { $('status').textContent = 'Não foi possível carregar o percurso.'; });
+})();
+</script>
+</body>
+</html>

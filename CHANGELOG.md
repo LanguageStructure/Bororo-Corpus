@@ -5,6 +5,18 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Aprendizagem: percurso por complexidade (09/12/2026)
+- Nova `percurso.html`: as frases gold em 9 degraus, com leitura paginada, prática de 10 questões (tradução nos
+  dois sentidos, montar a frase, lacuna) e liberação do degrau seguinte com 8 acertos; opção de liberar todos.
+- Regras de FFG, calculadas pela árvore gold em `scripts/build_learning_data.py` (`degrau`): 1a sintagma nominal e
+  1b predicação nominal (raiz não verbal; 1b se a forma da raiz termina em -re); 2–4 oração verbal simples com 0, 1
+  ou 2+ argumentos nucleares (nsubj, obj, iobj; obl não conta); 5 discurso citado (ccomp de *ako*/*mako*);
+  6 coordenação/parataxe; 7 outra oração dependente; 8 complexa. Textos dos degraus em
+  `CorBo_vNext/learning/degraus.json` (rascunho); saída `docs/data/aprendizagem-degraus.json`.
+- Traduções possivelmente deslocadas (1–2 frases) em documentos numerados do Coqueiro: os documentos listados em
+  `CorBo_vNext/learning/traducoes_em_revisao.txt` (120, detectados por frases-âncora) ficam fora das atividades com
+  tradução (52 frases gold); no percurso aparecem como «tradução em revisão».
+
 ### Aprendizagem (07/12/2026)
 - **Só frases gold.** Os exercícios sorteavam entre todas as frases de `ud-sentences.json`, inclusive as silver
   (`Auto=`); agora usam somente `splits/CorBo.gold.conllu` (1.900 frases, 1.813 com tradução), em três níveis

@@ -18,9 +18,10 @@
 <h2 style="margin-top:28px">Percurso sugerido</h2>
 <div class="grid">
   <a class="tile" href="licoes.html"><h3>1. Lições</h3><p>Pontos da gramática (pessoa no verbo, -re, posposições, causativo, negação…) explicados com exemplos gold e uma prática curta.</p></a>
-  <a class="tile" href="vocabulario-tematico.html"><h3>2. Vocabulário</h3><p>Cartões com repetição espaçada, exercício e consulta, a partir do dicionário público. Filtros por classe, imagem, fauna e flora.</p></a>
-  <a class="tile" href="exercicios.html"><h3>3. Exercícios</h3><p>Tradução nos dois sentidos, montar a frase, lacuna, classe de palavra, pessoa do verbo e análise morfológica, em três níveis.</p></a>
-  <a class="tile" href="interlinear.html"><h3>4. Ler textos</h3><p>Frases reais com tradução, lema, classe e análise. Depois, os textos completos do <a href="catalogo.html">catálogo</a>.</p></a>
+  <a class="tile" href="percurso.html"><h3>2. Percurso por complexidade</h3><p>Frases gold em degraus: sintagmas nominais, predicações nominais, verbos com mais argumentos, discurso citado, coordenação e subordinação. Cada degrau libera o seguinte.</p></a>
+  <a class="tile" href="vocabulario-tematico.html"><h3>3. Vocabulário</h3><p>Cartões com repetição espaçada, exercício e consulta, a partir do dicionário público. Filtros por classe, imagem, fauna e flora.</p></a>
+  <a class="tile" href="exercicios.html"><h3>4. Exercícios</h3><p>Tradução nos dois sentidos, montar a frase, lacuna, classe de palavra, pessoa do verbo e análise morfológica, em três níveis.</p></a>
+  <a class="tile" href="interlinear.html"><h3>5. Ler textos</h3><p>Frases reais com tradução, lema, classe e análise. Depois, os textos completos do <a href="catalogo.html">catálogo</a>.</p></a>
 </div>
 
 <h2 style="margin-top:28px">Consultar</h2>
@@ -44,11 +45,12 @@
 (() => {
   const L = window.CorBoLearn, st = L.get('stats', {}), v = L.get('vocab', {}), lf = L.get('licoes-feitas', {});
   const n = Object.values(st).reduce((a, s) => a + s.n, 0), ok = Object.values(st).reduce((a, s) => a + s.ok, 0);
+  const pc = Object.keys(L.get('percurso', {})).filter(k => k !== 'livre').length;
   const vistas = Object.keys(v).length, cx5 = Object.values(v).filter(s => s[0] >= 5).length, lic = Object.keys(lf).length;
-  if (!n && !vistas && !lic) return;
+  if (!n && !vistas && !lic && !pc) return;
   const el = document.getElementById('progresso');
   el.hidden = false;
-  el.innerHTML = '<h3>Seu progresso neste navegador</h3><div class="stats"><span>Lições concluídas: <b>' + lic + '</b></span><span>Palavras estudadas: <b>' + vistas + '</b> (' + cx5 + ' na caixa 5)</span><span>Exercícios: <b>' + ok + '</b> corretos de ' + n + '</span></div>';
+  el.innerHTML = '<h3>Seu progresso neste navegador</h3><div class="stats"><span>Lições concluídas: <b>' + lic + '</b></span><span>Degraus concluídos: <b>' + pc + '</b> de 9</span><span>Palavras estudadas: <b>' + vistas + '</b> (' + cx5 + ' na caixa 5)</span><span>Exercícios: <b>' + ok + '</b> corretos de ' + n + '</span></div>';
 })();
 </script>
 </body>
