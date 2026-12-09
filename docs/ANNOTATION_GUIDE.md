@@ -208,3 +208,13 @@ copiado. Aplicado a 285 tokens em 257 sentenças (102 gold; lista no registro
   Kurirewu* e coluna `reviewed` das coleções em TSV. Registro: `CorBo/validation/grafia_oino_20261204.tsv`.
 - Ainda não corrigidos (alterações locais de FFG sem commit nesses arquivos): `coqueiro_parallel.tsv` (26) e os JSON de
   1 Samuel, Deuteronômio e Jonas (2 cada).
+
+## Traços de *ema* (decisão de FFG, 09/12/2026)
+
+*ema* é o pronome pessoal independente da 3.ª pessoa do singular. `scripts/apply_ema_feats.py`: todo token de forma
+*ema* (sem sufixos), lema *ema* e UPOS PRON recebe `FEATS = Number=Sing|Person=3|PronType=Prs`. Aplicado a 126
+tokens (125 tinham `Person=1`; 1 tinha `Mood=Ind`); 8 tokens gold em 5 sentenças (17-2, 366-6, 367-5, 88-5, 90-8).
+As formas derivadas (*emare*, *emage*, *emagere*, *emarogu*, *emageie*, *emawuge*, *emarema*) não foram tocadas.
+Registro: `CorBo/validation/ema_feats_applied_20261209.tsv`. Regra mecânica, sem `Auto=`.
+- Em aberto: relação de *rugadu* (advérbio de modo) quando depende de *ema* (no gold, 35 `advmod`, 8 `flat`, 2 `fixed`);
+  `Mood=In` em *emare* na 873-9.

@@ -7015,7 +7015,7 @@
 7	boetojiwu	boeotoji	NOUN	n	Nomzr=Rel	5	nmod	_	Auto=deprel|AutoLowConf=Yes
 8	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	9	nsubj	_	_
 9	o	o	NOUN	n	Number=Sing|Person=3	5	parataxis	_	_
-10	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	9	aux	_	Morph=ema
+10	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	9	aux	_	Morph=ema
 11	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = 1-0.FFG-FW
@@ -9276,7 +9276,7 @@
 9	inai	ai	ADP	posp	Number=Sing|Person=1	8	obl	_	Auto=deprel+head
 10	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	_
 11	ikemode	ike	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	8	xcomp	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-12	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	11	advmod	_	Morph=ema|Auto=deprel+head
+12	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	11	advmod	_	Morph=ema|Auto=deprel+head
 13	.	.	PUNCT	punct	_	11	punct	_	Auto=head
 
 # sent_id = 122-6
@@ -10809,10 +10809,10 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 6/6
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	Auto=head
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -10835,13 +10835,13 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 9/9
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	conj	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	conj	_	Morph=ema|Auto=deprel+head
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	Auto=head
 6	,	,	PUNCT	punct	_	4	punct	_	Auto=head
-7	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	conj	_	Morph=ema|Auto=deprel+head
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	conj	_	Morph=ema|Auto=deprel+head
 8	rugadu	rugadu	ADV	adv	_	7	advmod	_	Auto=head
 9	.	.	PUNCT	punct	_	7	punct	_	Auto=head
 
@@ -15173,10 +15173,10 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 6/6
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	Auto=head
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -17435,13 +17435,13 @@
 1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 3	..	..	PUNCT	punct	_	2	punct	_	Auto=head
-4	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	advmod	_	Morph=ema|Auto=deprel+head
+4	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	advmod	_	Morph=ema|Auto=deprel+head
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	Auto=head
 6	,	,	PUNCT	punct	_	4	punct	_	Auto=head
-7	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	conj	_	Morph=ema|Auto=deprel+head
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	conj	_	Morph=ema|Auto=deprel+head
 8	rugadu	rugadu	ADV	adv	_	7	advmod	_	Auto=head
 9	,	,	PUNCT	punct	_	7	punct	_	Auto=head
-10	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	conj	_	Morph=ema|Auto=deprel+head
+10	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	conj	_	Morph=ema|Auto=deprel+head
 11	rugadu	rugadu	ADV	adv	_	10	advmod	_	Auto=head
 12	!	!	PUNCT	punct	_	10	punct	_	Auto=head
 
@@ -18129,7 +18129,7 @@
 4	rugadure	rugadu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
 5	aije	aije	ADP	posp	Number=Sing|Person=2	4	obl	_	AutoLowConf=Yes
 6	parumode	paru	VERB	v	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr	4	parataxis	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-7	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	6	advmod	_	Morph=ema|Auto=deprel+head
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	6	advmod	_	Morph=ema|Auto=deprel+head
 8	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 212-12
@@ -18141,7 +18141,7 @@
 # auto_tokens = 4/5
 # orig_ids = 1 4 5 6 7
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	reno	reno	AUX	aux	_	1	aux	_	Auto=head
 5	!	!	PUNCT	punct	_	1	punct	_	Auto=head
@@ -18153,7 +18153,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 4/4
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	reno	reno	AUX	aux	_	1	aux	_	Auto=head
 4	!	!	PUNCT	punct	_	1	punct	_	Auto=head
@@ -18931,7 +18931,7 @@
 # auto_fields = head,deprel
 # auto_tokens = 3/3
 # orig_ids = 1 2 6
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -19123,7 +19123,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -19134,7 +19134,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -23579,10 +23579,10 @@
 # auto_tokens = 6/7
 # orig_ids = 1 4 5 6 7 8 9
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
+2	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
 6	rugadu	rugadu	ADV	adv	_	5	advmod	_	Auto=head
 7	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 
@@ -25814,7 +25814,7 @@
 # auto_fields = lemma,head,deprel
 # auto_tokens = 3/3
 1	Boenure	boe	VERB	v	Aspect=Prog|Mood=Ind	0	root	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-2	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
 3	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 327-9
@@ -25899,7 +25899,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -26287,7 +26287,7 @@
 # orig_ids = 1 2 3 4 6 7 8 9 10
 1	Akire	aki	PRON	pron	Mood=Ind|Number=Sing|Person=2	2	nsubj	_	Auto=head
 2	akudawure	akudawu	VERB	v	Mood=Ind|Number=Sing|Person=2	0	root	_	AutoLowConf=Yes
-3	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
+3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 5	Akire	aki	PRON	pron	Mood=Ind|Number=Sing|Person=2	6	nsubj	_	Auto=head
 6	akanagodumode	akanagodu	VERB	v	Mood=Ind|Status=Irr	2	parataxis	_	Auto=lemma+deprel+head|AutoLowConf=Yes
@@ -26741,7 +26741,7 @@
 11	enure	e	VERB	v	Aspect=Prog|Mood=Ind|Number=Plur	2	parataxis	_	Auto=lemma+deprel+head
 12	Cibae	Cibae	PROPN	propn	_	13	nsubj	_	Auto=lemma+upos+xpos+deprel+head
 13	eigado	eiga	VERB	v	Number=Sing|Person=3|Voice=Cau	11	ccomp	_	AutoLowConf=Yes
-14	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	13	advmod	_	Morph=ema|Auto=deprel+head
+14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	13	advmod	_	Morph=ema|Auto=deprel+head
 15	.	.	PUNCT	punct	_	13	punct	_	Auto=head
 
 # sent_id = 340-5
@@ -29381,7 +29381,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -37098,7 +37098,7 @@
 24	kodurogu	kodu	NOUN	n	Degree=Dim	26	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 25	taborerogu	tabore	NOUN	n	Degree=Dim	26	obj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 26	kugudo	kugudo	VERB	vt	Number=Sing|Person=3|Voice=Cau	3	parataxis	_	AutoLowConf=Yes
-27	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	26	advmod	_	Morph=ema|Auto=deprel+head
+27	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	26	advmod	_	Morph=ema|Auto=deprel+head
 28	.	.	PUNCT	punct	_	26	punct	_	Auto=head
 
 # sent_id = 450-8
@@ -37111,7 +37111,7 @@
 1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	Morph=i=re|Auto=head
 2	amirewu	amirewu	NOUN	n	_	3	obj	_	Auto=deprel+head
 3	rogudo	rogu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	AutoLowConf=Yes
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	obl	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	obl	_	Morph=ema|Auto=deprel+head
 5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 450-9
@@ -37124,7 +37124,7 @@
 1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	Morph=i=re|Auto=head
 2	kuiada	kuiada	NOUN	n	_	3	obj	_	Auto=deprel+head
 3	cirarewudo	cirairu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	AutoLowConf=Yes
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	obl	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	obl	_	Morph=ema|Auto=deprel+head
 5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 450-10
@@ -37476,9 +37476,9 @@
 4	go	go	X	x	_	2	conj	_	Auto=lemma+upos+xpos+deprel+head
 5	go	go	X	x	_	2	conj	_	Auto=lemma+upos+xpos+deprel+head
 6	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-7	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	8	nsubj	_	Morph=ema|Auto=deprel+head
-8	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
-9	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	8	advmod	_	Morph=ema|Auto=deprel+head
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	8	nsubj	_	Morph=ema|Auto=deprel+head
+8	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
+9	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	8	advmod	_	Morph=ema|Auto=deprel+head
 10	.	.	PUNCT	punct	_	8	punct	_	Auto=head
 
 # sent_id = 451-16
@@ -38033,13 +38033,13 @@
 # orig_ids = 1 2 5 6 7 8 9 10 11 12 13
 1	Icare	icare	ADV	adv	_	2	advmod	_	Auto=head
 2	inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re|Auto=deprel+head
-3	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
+3	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
 4	rugadu	rugadu	ADV	adv	_	3	advmod	_	Auto=head
 5	,	,	PUNCT	punct	_	2	punct	_	Auto=head
-6	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
+6	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
 7	rugadu	rugadu	ADV	adv	_	6	advmod	_	Auto=head
 8	,	,	PUNCT	punct	_	6	punct	_	Auto=head
-9	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	6	conj	_	Morph=ema|Auto=deprel+head
+9	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	6	conj	_	Morph=ema|Auto=deprel+head
 10	rugadu	rugadu	ADV	adv	_	9	advmod	_	Auto=head
 11	.	.	PUNCT	punct	_	9	punct	_	Auto=head
 
@@ -40793,7 +40793,7 @@
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	ako	ako	VERB	v	Number=Sing|Person=3	1	ccomp	_	_
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
 5	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 470-1
@@ -41209,7 +41209,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 12/12
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 4	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Morph=0-mako=re|Auto=deprel+head
@@ -44962,7 +44962,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	nsubj	_	Morph=ema|Auto=deprel+head
 2	kaawadunure	kaawadu	VERB	v	Aspect=Prog|Mood=Ind	0	root	_	Auto=lemma+deprel+head|AutoLowConf=Yes
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
@@ -45673,10 +45673,10 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 6/6
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	Auto=head
 6	!	!	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -48331,13 +48331,13 @@
 # auto_tokens = 9/10
 # orig_ids = 1 4 5 6 7 8 9 10 11 12
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
+2	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=head
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
 6	rugadu	rugadu	ADV	adv	_	5	advmod	_	Auto=head
 7	,	,	PUNCT	punct	_	5	punct	_	Auto=head
-8	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
+8	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
 9	rugadu	rugadu	ADV	adv	_	8	advmod	_	Auto=head
 10	!	!	PUNCT	punct	_	8	punct	_	Auto=head
 
@@ -48602,7 +48602,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -48834,7 +48834,7 @@
 2	awure	awu	PRON	pron	Deixis=Prox|Mood=Ind|PronType=Dem	4	nsubj	_	Auto=deprel+head
 3	icare	icare	ADV	adv	_	4	advmod	_	Auto=head
 4	pagemode	page	VERB	v	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr	1	ccomp	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	advmod	_	Morph=ema|Auto=deprel+head
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	advmod	_	Morph=ema|Auto=deprel+head
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 514-3
@@ -51092,7 +51092,7 @@
 # auto_tokens = 4/4
 1	Aredu	aredu	NOUN	n	Number=Sing	0	root	_	Auto=deprel+head
 2	rogure	rogure	ADV	adv	Mood=Ind	1	advmod	_	AutoLowConf=Yes
-3	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	nsubj	_	Morph=ema|Auto=deprel+head
+3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	nsubj	_	Morph=ema|Auto=deprel+head
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 530-4
@@ -51716,13 +51716,13 @@
 # auto_tokens = 9/10
 # orig_ids = 1 4 5 6 7 8 9 10 11 12
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
+2	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=head
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
 6	rugadu	rugadu	ADV	adv	_	5	advmod	_	Auto=head
 7	,	,	PUNCT	punct	_	5	punct	_	Auto=head
-8	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
+8	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	conj	_	Morph=ema|Auto=deprel+head
 9	rugadu	rugadu	ADV	adv	_	8	advmod	_	Auto=head
 10	!	!	PUNCT	punct	_	8	punct	_	Auto=head
 
@@ -52782,7 +52782,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -54986,10 +54986,10 @@
 4	Aroe	aroe	NOUN	n	Number=Plur	5	nmod	_	Auto=feats+deprel+head
 5	Etarago	arago	PROPN	propn	Number=Plur|Person=3	6	nsubj	_	_
 6	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	1	parataxis	_	Morph=e=ako=re|Auto=deprel+head
-7	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	8	nsubj	_	Morph=ema|Auto=deprel+head
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	8	nsubj	_	Morph=ema|Auto=deprel+head
 8	rugadu	rugadu	ADV	adv	_	6	advmod	_	Auto=head
 9	,	,	PUNCT	punct	_	8	punct	_	Auto=head
-10	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	6	advmod	_	Morph=ema|Auto=deprel+head
+10	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	6	advmod	_	Morph=ema|Auto=deprel+head
 11	rugadu	rugadu	ADV	adv	_	10	advmod	_	Auto=head
 12	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
@@ -62412,7 +62412,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 7/7
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	dep	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	dep	_	Morph=ema|Auto=deprel+head
 2	rugadure	rugadu	ADV	adv	Mood=Ind	1	advmod	_	AutoLowConf=Yes
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Morph=u=re|Auto=head
 4	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=deprel+head
@@ -67973,7 +67973,7 @@
 # orig_ids = 1 2 5 6 7
 1	Icare	icare	ADV	adv	_	2	advmod	_	Auto=head
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
-3	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	ccomp	_	Morph=ema|Auto=deprel+head
+3	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	ccomp	_	Morph=ema|Auto=deprel+head
 4	pa	pa	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+deprel+head
 5	?	?	PUNCT	punct	_	2	punct	_	Auto=head
 
@@ -72237,7 +72237,7 @@
 8	mi	mi	ADP	posp	Number=Sing|Person=3	7	case	_	AutoLowConf=Yes
 9	.	.	PUNCT	punct	_	7	punct	_	Auto=head
 10	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-ako=re|Auto=deprel+head
-11	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	10	ccomp	_	Morph=ema|Auto=deprel+head
+11	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	10	ccomp	_	Morph=ema|Auto=deprel+head
 12	rugadu	rugadu	ADV	adv	_	10	advmod	_	Auto=head
 13	.	.	PUNCT	punct	_	10	punct	_	Auto=head
 
@@ -72328,7 +72328,7 @@
 # auto_tokens = 4/4
 # orig_ids = 1 4 5 6
 1	Cenagore	ako	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=ako=re|Auto=deprel+head
-2	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
+2	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -72943,7 +72943,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 13/13
 # orig_ids = 1 2 3 5 6 7 8 9 10 11 12 13 14
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	nsubj	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 4	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
@@ -88533,7 +88533,7 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
+2	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
 3	pa	pa	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+deprel+head
 4	?	?	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -91468,10 +91468,10 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 6/6
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	Auto=head
 6	!	!	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -91513,7 +91513,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -92216,7 +92216,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -92309,10 +92309,10 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 6/6
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	parataxis	_	Morph=ema|Auto=deprel+head
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	Auto=head
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -97680,7 +97680,7 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
+2	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -98498,7 +98498,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 9/9
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	nsubj	_	Morph=ema|Auto=deprel+head
 2	rugadure	rugadu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
 3	togedo	togedo	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 4	pobe	pobe	NUM	num	_	3	flat	_	Auto=deprel+head
@@ -103639,10 +103639,10 @@
 8	dukeje	dukeje	ADV	adv	_	3	parataxis	_	Auto=xpos+deprel+head+upos
 9	aroia	aroia	NOUN	n	_	10	nmod	_	Auto=lemma+upos+xpos+deprel+head
 10	kare	karo	NOUN	n	Number=Plur	8	conj	_	Auto=deprel+head
-11	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	10	case	_	Morph=ema|Auto=deprel+head
+11	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	10	case	_	Morph=ema|Auto=deprel+head
 12	,	,	PUNCT	punct	_	10	punct	_	Auto=head
 13	pobonure	pobo	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing	10	parataxis	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-14	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	13	advmod	_	Morph=ema|Auto=deprel+head
+14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	13	advmod	_	Morph=ema|Auto=deprel+head
 15	.	.	PUNCT	punct	_	13	punct	_	Auto=head
 
 # sent_id = 807-20
@@ -106363,7 +106363,7 @@
 1	Kode	kode	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+deprel+head
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=deprel+head
 3	etuwobenure	etuwobe	VERB	v	Aspect=Prog|Mood=Ind	0	root	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-4	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	advmod	_	Morph=ema|Auto=deprel+head
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	advmod	_	Morph=ema|Auto=deprel+head
 5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 827-4
@@ -106388,7 +106388,7 @@
 # auto_tokens = 4/4
 1	Boe	Boe	PROPN	propn	Number=Plur	2	nsubj	_	Auto=deprel+head
 2	etujenure	etuje	VERB	v	Aspect=Prog|Mood=Ind	0	root	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-3	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
+3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 827-6
@@ -109145,7 +109145,7 @@
 2	imi	imi	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nmod	_	Auto=deprel+head
 3	imeduia	imedu	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 4	konoriginure	konorigi	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing	0	root	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	advmod	_	Morph=ema|Auto=deprel+head
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	advmod	_	Morph=ema|Auto=deprel+head
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 845-8
@@ -111335,7 +111335,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -113707,10 +113707,10 @@
 # auto_tokens = 6/7
 # orig_ids = 1 4 5 6 7 8 9
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
+2	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
 3	reo	reo	AUX	aux	_	2	aux	_	Auto=head
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=head
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	parataxis	_	Morph=ema|Auto=deprel+head
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	parataxis	_	Morph=ema|Auto=deprel+head
 6	reo	reo	AUX	aux	_	5	aux	_	Auto=head
 7	!	!	PUNCT	punct	_	5	punct	_	Auto=head
 
@@ -121533,7 +121533,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -121544,7 +121544,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 3/3
-1	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -122163,7 +122163,7 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -123304,7 +123304,7 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	ccomp	_	Morph=ema|Auto=deprel+head
 3	remawureno	rema	AUX	aux	_	2	aux	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -124201,7 +124201,7 @@
 # auto_tokens = 4/4
 1	boere	boe	PROPN	propn	Mood=Ind|Number=Plur	2	nsubj	_	Auto=deprel+head
 2	aroedo	aroe	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	AutoLowConf=Yes
-3	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
+3	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	advmod	_	Morph=ema|Auto=deprel+head
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 927-10
@@ -126454,7 +126454,7 @@
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 4/4
 1	Mare	mare	CCONJ	cconj	_	2	cc	_	Auto=head
-2	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema|Auto=deprel+head
 3	pa	pa	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+deprel+head
 4	?	?	PUNCT	punct	_	2	punct	_	Auto=head
 
@@ -127835,7 +127835,7 @@
 3	pugeje	pugeje	ADV	adv	_	1	advmod	_	Auto=head
 4	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 5	maragodaere	maragodae	NOUN	n	Mood=Ind	1	parataxis	_	AutoLowConf=Yes
-6	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	case	_	Morph=ema|Auto=deprel+head
+6	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	5	case	_	Morph=ema|Auto=deprel+head
 7	rugadu	rugadu	ADV	adv	_	5	advmod	_	Auto=head
 8	pugeje	pugeje	ADV	adv	_	5	advmod	_	Auto=head
 9	.	.	PUNCT	punct	_	5	punct	_	Auto=head
@@ -132294,7 +132294,7 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	1	advmod	_	Morph=ema|Auto=deprel+head
 3	rugadu	rugadu	ADV	adv	_	2	advmod	_	Auto=head
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -137740,7 +137740,7 @@
 15	kodiboe	kodiboe	NOUN	n	_	13	obl	_	_
 16	keje	keje	ADP	posp	Number=Sing|Person=3	15	case	_	Morph=0-keje
 17	,	,	PUNCT	punct	_	13	punct	_	_
-18	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	obl:agent	_	Morph=ema
+18	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	obl:agent	_	Morph=ema
 19	mare	mare	CCONJ	cconj	_	18	flat	_	_
 20	nowu	nowu	DET	dem	Deixis=Med	21	det	_	_
 21	metage	meduia	NOUN	n	Number=Plur	18	parataxis	_	_
@@ -138748,13 +138748,13 @@
 7	,	,	PUNCT	punct	_	5	punct	_	_
 8	nowu	nowu	DET	dem	Deixis=Med	9	det	_	_
 9	iwienure	iwie	VERB	v	Aspect=Prog|Mood=Ind|Number=Plur|Person=3	2	parataxis	_	_
-10	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	9	nsubj	_	Morph=ema
+10	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	9	nsubj	_	Morph=ema
 11	,	,	PUNCT	punct	_	9	punct	_	_
 12	ituienure	ituie	VERB	v	Aspect=Prog|Mood=Ind|Number=Plur|Person=3	9	parataxis	_	_
-13	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	12	nsubj	_	Morph=ema
+13	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	12	nsubj	_	Morph=ema
 14	,	,	PUNCT	punct	_	12	punct	_	_
 15	imuganure	imuga	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	9	parataxis	_	_
-16	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	15	nsubj	_	Morph=ema
+16	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	15	nsubj	_	Morph=ema
 17	.	.	PUNCT	punct	_	15	punct	_	_
 
 # sent_id = NT-OCH-Mc-4.1-tit
@@ -141700,7 +141700,7 @@
 11	imedu	imedu	NOUN	n	Number=Sgtv	12	nmod	_	_
 12	pemegareuie	pemegareuie	NOUN	n	_	13	dep	_	_
 13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	18	nsubj	_	Morph=u=re
-14	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	13	dep	_	Morph=ema
+14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	13	dep	_	Morph=ema
 15	duji	duji	X	x	_	13	dep	_	_
 16	,	,	PUNCT	punct	_	15	punct	_	_
 17	iera	era	NOUN	n	_	18	nsubj	_	_
@@ -142543,7 +142543,7 @@
 7	kuruga	kuruga	NOUN	n	_	6	obl	_	_
 8	oiadoda	oiadoda	ADP	posp	Number=Sing|Person=3	7	case	_	_
 9	,	,	PUNCT	punct	_	6	punct	_	_
-10	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	6	advmod	_	Morph=ema
+10	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	6	advmod	_	Morph=ema
 11	mugure	mugu	VERB	vi	Mood=Ind|Number=Sing|Person=3	10	flat	_	_
 12	tuginoigodu	taregodu	VERB	v	Person=3|Reflex=Yes	11	ccomp	_	_
 13	woje	woje	ADV	adv	_	12	advmod	_	_
@@ -142608,7 +142608,7 @@
 11	ia	ia	DET	det	Definite=Ind|PronType=Art	12	det	_	_
 12	aroeie	aroe	NOUN	n	Number=Plur|Person=3	13	dep	_	_
 13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	10	nsubj	_	Morph=u=re
-14	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	13	dep	_	Morph=ema
+14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	13	dep	_	Morph=ema
 15	duji	duji	X	x	_	13	dep	_	_
 16	,	,	PUNCT	punct	_	10	punct	_	_
 17	icare	icare	ADV	adv	_	18	advmod	_	_
@@ -143557,12 +143557,12 @@
 3	jodeurodo	jodeuro	VERB	vt	Number=Sing|Person=3	0	root	_	_
 4	karega	karega	AUX	aux	Polarity=Neg	3	aux	_	_
 5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Morph=u=re
-6	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	parataxis	_	Morph=ema
+6	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	parataxis	_	Morph=ema
 7	;	;	PUNCT	punct	_	3	punct	_	_
 8	Siro	Siro	PROPN	propn	_	10	nsubj	_	_
 9	Fencia	Fencia	PROPN	propn	_	8	flat	_	_
 10	kejewudonure	kejewudo	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	3	parataxis	_	_
-11	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	10	nsubj	_	Morph=ema
+11	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	10	nsubj	_	Morph=ema
 12	.	.	PUNCT	punct	_	10	punct	_	_
 13	Icare	icare	ADV	adv	_	14	advmod	_	_
 14	okwamagudure	okwamagudu	VERB	v	Mood=Ind|Number=Sing|Person=3	10	parataxis	_	_
@@ -146161,7 +146161,7 @@
 3	paiwu	pai	PROPN	propn	_	2	ccomp	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	pameduianure	pameduia	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	2	parataxis	_	_
-6	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Morph=ema
+6	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	5	nsubj	_	Morph=ema
 7	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = NT-OCH-Mc-9.38
@@ -146291,7 +146291,7 @@
 13	to	to	ADP	posp	Number=Sing|Person=3	11	case	_	Morph=0-to
 14	ma	ma	X	x	_	10	dep	_	_
 15	,	,	PUNCT	punct	_	10	punct	_	_
-16	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	5	advmod	_	Morph=ema
+16	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	5	advmod	_	Morph=ema
 17	remawure	remawu	NOUN	n	Mood=Ind	16	flat	_	_
 18	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	20	nsubj	_	_
 19	bukigu	bukigu	NOUN	n	_	20	obj	_	_
@@ -146323,7 +146323,7 @@
 6	,	,	PUNCT	punct	_	4	punct	_	_
 7	kado	kado	INTJ	intj	_	2	discourse	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
-9	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	11	nsubj	_	Morph=ema
+9	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	11	nsubj	_	Morph=ema
 10	remawure	rema	ADV	adv	Mood=Ind|Nomzr=Rel	9	flat	_	_
 11	atumode	tu	VERB	vi	Mood=Ind|Number=Sing|Person=2|Status=Irr	2	parataxis	_	_
 12	baruto	baru	NOUN	n	_	13	nmod	_	_
@@ -146340,7 +146340,7 @@
 23	akana	kana	NOUN	n	Number=Sing|Person=2	24	nmod	_	_
 24	pemega	pemega	NOUN	n	_	20	obl	_	_
 25	tabodu	tabodu	ADP	posp	Number=Sing|Person=3	24	case	_	_
-26	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	24	nsubj	_	Morph=ema
+26	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	24	nsubj	_	Morph=ema
 27	karega	karega	AUX	aux	Polarity=Neg	24	aux	_	_
 28	.	.	PUNCT	punct	_	24	punct	_	_
 
@@ -146373,7 +146373,7 @@
 8	,	,	PUNCT	punct	_	7	punct	_	_
 9	barigu	barigu	VERB	vt	Number=Sing|Person=3	2	parataxis	_	_
 10	.	.	PUNCT	punct	_	9	punct	_	_
-11	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	14	nsubj	_	Morph=ema
+11	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	14	nsubj	_	Morph=ema
 12	remawure	rema	ADV	adv	Mood=Ind|Nomzr=Rel	11	flat	_	_
 13	amode	a	PRON	bi	Mood=Ind|Number=Sing|Person=2|Status=Irr	14	nsubj	_	_
 14	aremo	aremo	VERB	v	Number=Sing	9	parataxis	_	_
@@ -146398,7 +146398,7 @@
 33	bokwarewu	bokwa	NOUN	n	Mood=Ind|Nomzr=Rel	32	ccomp	_	_
 34	to	to	ADP	posp	Number=Sing|Person=3	33	case	_	Morph=0-to
 35	dure	tu	X	x	_	36	dep	_	_
-36	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	32	advmod	_	Morph=ema
+36	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	32	advmod	_	Morph=ema
 37	karega	karega	AUX	aux	Polarity=Neg	36	aux	_	_
 38	.	.	PUNCT	punct	_	36	punct	_	_
 
@@ -146429,7 +146429,7 @@
 6	,	,	PUNCT	punct	_	4	punct	_	_
 7	tawuje	tawuje	VERB	vt	Number=Sing|Person=3	2	parataxis	_	_
 8	.	.	PUNCT	punct	_	7	punct	_	_
-9	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	10	nsubj	_	Morph=ema
+9	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	10	nsubj	_	Morph=ema
 10	remawure	rema	ADV	adv	Mood=Ind|Nomzr=Rel	12	advmod	_	_
 11	amode	a	PRON	bi	Mood=Ind|Number=Sing|Person=2|Status=Irr	12	nsubj	_	_
 12	aremo	aremo	VERB	v	Number=Sing	2	parataxis	_	_
@@ -146455,7 +146455,7 @@
 32	du	du	X	x	_	31	dep	_	_
 33	rema	rema	AUX	aux	_	29	aux	_	_
 34	,	,	PUNCT	punct	_	29	punct	_	_
-35	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	27	parataxis	_	Morph=ema
+35	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	27	parataxis	_	Morph=ema
 36	karega	karega	AUX	aux	Polarity=Neg	35	aux	_	_
 37	.	.	PUNCT	punct	_	27	punct	_	_
 
@@ -147843,7 +147843,7 @@
 13	,	,	PUNCT	punct	_	9	punct	_	_
 14	nowure	nowu	NOUN	n	Mood=Ind	15	nsubj	_	_
 15	tadugaremode	tadugare	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	parataxis	_	_
-16	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	15	nsubj	_	Morph=ema
+16	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	15	nsubj	_	Morph=ema
 17	.	.	PUNCT	punct	_	15	punct	_	_
 
 # sent_id = NT-OCH-Mc-10.44
@@ -147864,7 +147864,7 @@
 11	eiamedu	jamedu	PRON	pron	Number=Plur|Person=3|PronType=Tot	13	nsubj	_	_
 12	boe	boe	NOUN	n	Number=Sing	13	nsubj	_	_
 13	etugaremode	etugare	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	7	parataxis	_	_
-14	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	13	nsubj	_	Morph=ema
+14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	13	nsubj	_	Morph=ema
 15	.	.	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = NT-OCH-Mc-10.45
@@ -149535,9 +149535,9 @@
 18	nowu	nowu	DET	dem	Deixis=Med	19	det	_	_
 19	torire	tori	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	_
 20	icare	icare	ADV	adv	_	19	advmod	_	_
-21	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	19	nsubj	_	Morph=ema
+21	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	19	nsubj	_	Morph=ema
 22	remawure	rema	ADV	adv	Mood=Ind|Nomzr=Rel	19	mark	_	_
-23	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	19	nsubj	_	Morph=ema
+23	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	19	nsubj	_	Morph=ema
 24	?	?	PUNCT	punct	_	19	punct	_	_
 
 # sent_id = NT-OCH-Mc-12.11
@@ -150076,7 +150076,7 @@
 4	Eimejera	imejera	PROPN	propn	Number=Plur|Person=3	0	root	_	_
 5	karega	karega	AUX	aux	Polarity=Neg	4	aux	_	_
 6	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
-7	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Morph=ema
+7	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	4	nsubj	_	Morph=ema
 8	,	,	PUNCT	punct	_	7	punct	_	_
 9	mare	mare	CCONJ	cconj	_	10	cc	_	_
 10	jerewuge	je	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	4	appos	_	_
@@ -150428,13 +150428,13 @@
 5	Davi	davi	PROPN	propn	_	6	nsubj	_	_
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 7	cimejeraie	cimejera	NOUN	n	_	6	ccomp	_	_
-8	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	7	nsubj	_	Morph=ema
+8	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	7	nsubj	_	Morph=ema
 9	,	,	PUNCT	punct	_	7	punct	_	_
 10	kodiba	kodiba	ADV	adv	_	21	advmod	_	_
 11	icare	icare	ADV	adv	_	12	advmod	_	_
 12	onaregedu	onarege	NOUN	n	Number=Sgtv	13	dep	_	_
 13	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	14	nsubj	_	_
-14	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	16	nsubj	_	Morph=ema
+14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	16	nsubj	_	Morph=ema
 15	?	?	PUNCT	punct	_	14	punct	_	_
 16	Boekimorema	boekimorema	NOUN	n	_	21	nsubj	_	_
 17	,	,	PUNCT	punct	_	16	punct	_	_
@@ -150990,7 +150990,7 @@
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Mare	mare	CCONJ	cconj	_	2	cc	_	_
-2	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	0	root	_	Morph=ema
+2	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 3	remawure	rema	ADV	adv	Mood=Ind|Nomzr=Rel	2	flat	_	_
 4	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	5	nmod	_	_
 5	o	o	NOUN	n	_	6	nmod	_	_
@@ -152204,7 +152204,7 @@
 5	bai	bai	NOUN	n	Number=Sing	6	obj	_	_
 6	mugui	mugu	VERB	v	VerbForm=Ger	7	nsubj	_	_
 7	puaogejedu	puaogeje	VERB	v	Number=Sing	2	parataxis	_	_
-8	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	7	advmod	_	Morph=ema
+8	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	7	advmod	_	Morph=ema
 9	remawu	remawu	ADV	adv	_	7	advmod	_	_
 10	ji	ji	ADP	posp	Number=Sing|Person=3	7	obl	_	Morph=0-ji
 11	ui	u	PRON	bi	Number=Sing|Person=3|VerbForm=Ger	12	nsubj	_	_
@@ -152372,7 +152372,7 @@
 21	makududodumode	makududodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	22	nsubj	_	_
 22	tuwidoduwo	uwidodu	VERB	v	Mood=Sub|Number=Sing|Person=1	13	parataxis	_	_
 23	.	.	PUNCT	punct	_	22	punct	_	_
-24	Ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	26	nsubj	_	Morph=ema
+24	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	26	nsubj	_	Morph=ema
 25	remawuia	remawu	NOUN	n	Nomzr=Loc	26	nsubj	_	_
 26	botumodukare	botu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	13	parataxis	_	_
 27	du	du	X	x	_	26	dep	_	_
@@ -153082,7 +153082,7 @@
 16	inogwabi	okwabi	NOUN	n	Number=Sing|Person=1	13	ccomp	_	_
 17	jiwu	ji	ADP	posp	Nomzr=Rel	16	case	_	_
 18	,	,	PUNCT	punct	_	13	punct	_	_
-19	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	22	nsubj	_	Morph=ema
+19	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	22	nsubj	_	Morph=ema
 20	reno	reno	AUX	aux	_	19	aux	_	_
 21	,	,	PUNCT	punct	_	19	punct	_	_
 22	tageragu	eragu	VERB	v	Number=Sing|Person=2	6	parataxis	_	_
@@ -154145,11 +154145,11 @@
 7	boe	boe	NOUN	n	Number=Sing	8	nsubj	_	_
 8	enogwamaguduwo	nogwamagudu	VERB	v	Mood=Sub|Number=Plur|Person=3	4	parataxis	_	_
 9	Barrabás	Barrabás	PROPN	propn	_	10	nsubj	_	_
-10	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	12	nsubj	_	Morph=ema
+10	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	12	nsubj	_	Morph=ema
 11	remawuie	remawu	NOUN	n	_	12	nsubj	_	_
 12	tawujedumode	tawujedu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	8	parataxis	_	_
 13	dure	tu	ADV	adv	_	12	advmod	_	_
-14	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	12	nsubj	_	Morph=ema
+14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	12	nsubj	_	Morph=ema
 15	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = NT-OCH-Mc-15.12
@@ -154717,7 +154717,7 @@
 2	Israeldoge	Israeldoge	PROPN	propn	_	3	nmod	_	_
 3	eimejera	imejera	NOUN	n	Number=Plur|Person=3	0	root	_	_
 4	kurirewunure	kurirewu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	3	nmod	_	_
-5	ema	ema	PRON	pron	Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Morph=ema
+5	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	nsubj	_	Morph=ema
 6	,	,	PUNCT	punct	_	3	punct	_	_
 7	kode	kode	ADV	adv	_	9	advmod	_	_
 8	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	9	nsubj	_	Morph=u-do
