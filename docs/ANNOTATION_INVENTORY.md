@@ -130,7 +130,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Gender` | `Masc` | UD | masculino (empréstimos?) | 2 |
 | `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 29 |
 | `Mood` | `Imp` | UD | imperativo | 264 |
-| `Mood` | `Ind` | UD | indicativo | 17519 |
+| `Mood` | `Ind` | UD | indicativo | 17518 |
 | `Mood` | `Opt` | UD | optativo | 40 |
 | `Mood` | `Qop` | CorBo | (sem descrição) | 3 |
 | `Mood` | `Quot` | UD | quotativo (a confirmar) | 90 |
@@ -144,10 +144,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number` | `Sing` | UD | singular | 25665 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 17 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 37 |
-| `Person` | `1` | UD | primeira pessoa | 9589 |
+| `Person` | `1` | UD | primeira pessoa | 9464 |
 | `Person` | `2` | UD | segunda pessoa | 2315 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 23522 |
+| `Person` | `3` | UD | terceira pessoa | 23647 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 40 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 32 |
