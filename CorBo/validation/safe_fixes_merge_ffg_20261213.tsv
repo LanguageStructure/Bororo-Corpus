@@ -1,0 +1,18 @@
+line	sent_id	column	before	after	rule
+833	boe_ero_01_30	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+1613	boe_ero_02_10	FEATS	Mood=Ind|Number=Sing|Person=1|Nomzr=Rel|PronType=Prs	Mood=Ind|Nomzr=Rel|Number=Sing|Person=1|PronType=Prs	feats_normalize
+1831	boe_ero_02_20	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+1835	boe_ero_02_20	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+2474	boe_ero_02_41	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+2491	boe_ero_02_41	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+4511	boe_ero_06_02	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+4513	boe_ero_06_02	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+7670	criação-025	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+8281	Jussila-1#3	FEATS	Deixis=|Mood=Ind	Mood=Ind	feats_normalize
+8457	ritual-onca-1-01#2	MISC	onca pintada	Gloss=onca_pintada	misc_normalize
+9984	AdugoBiri-2.10-49	FEATS	Mood=Ind|Number=Sing|Person=3|Nomzr=Rel	Mood=Ind|Nomzr=Rel|Number=Sing|Person=3	feats_normalize
+9988	AdugoBiri-2.10-49	FEATS	Number=Sing|Person=3|Nomzr=Rel	Nomzr=Rel|Number=Sing|Person=3	feats_normalize
+22568	164-19	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+35399	300-4	FEATS	Aspect=Prog|Mood=Ind|Number=|Person=	Aspect=Prog|Mood=Ind	feats_normalize
+99015	669-12	MISC	_|AutoLowConf=Yes	AutoLowConf=Yes	misc_normalize
+118893	764-13	FEATS	Aspect=Prog|Mood=Ind|Number=Sing|Person=	Aspect=Prog|Mood=Ind|Number=Sing	feats_normalize

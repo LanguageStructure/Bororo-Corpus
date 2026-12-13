@@ -1,0 +1,133 @@
+sent_id	token	campo	base_21nov	ffg	versao_atual	aplicado	decisao
+boe_ero_01_30	tokens	10-12	. . .	(células editadas)	...	atual (retokenizada)	
+boe_ero_01_34	tokens	10-9		"ioga "" , oino ji , gu , gu , gu ..."	ioga , oino ji , gu , gu , gu ...	FFG	
+boe_ero_01_37	tokens	28-30	. . .	"... """	...	atual (F automático)	
+boe_ero_01_37	tokens		boe emagore bogai . ica , ie nure nowu tubegagoduredu boe egore du tabo . aredu akore ioga pega , ioga pega , ioga , ioga pega . . . , oino . iwuripega , iwuripega , iwuripega , oino .	"boe emagore bogai . ica , ienure nowu tubegagoduredu boe egore du tabo . aredu akore : "" ioga pega , ioga pega , ioga , ioga pega ... "" , oino . "" iwuripega , iwuripega , iwuripega "" , oino ."	boe emagore bogai . ica , ie nure nowu tubegagoduredu boe egore du tabo . aredu akore ioga pega , ioga pega , ioga , ioga pega ... , oino . iwuripega , iwuripega , iwuripega , oino .	FFG (duplicação evitada)	
+boe_ero_01_40	tokens	3-2		"pao pega aregodu "" , oino . boe egore ioga pega aregodu "" , oino . "" ioga pega , amugudo , amugudo , amugudo ! "" ."	pao pega aregodu , oino . boe egore ioga pega aregodu , oino . ioga pega , amugudo , amugudo , amugudo ! .	FFG	
+boe_ero_01_42	tokens	15-17	. . .	"... """	...	atual (F automático)	
+boe_ero_02_15	tokens	2-2	are	": "" are"		atual (F automático)	
+boe_ero_02_15	tokens	11-11	.	""" ."		FFG	
+boe_ero_02_15	tokens		akore are , atu kaba toro . are , mato .	"akore : "" are , atukaba toro . are , mato "" ."	akore , atu kaba toro . are , mato	FFG (duplicação evitada)	
+boe_ero_02_21	tokens	3-2		"nogwaredu "" , oino ji ."	nogwaredu , oino ji .	FFG	
+boe_ero_02_38	tokens	3-2		"imuga pega "" , oino ji . boe egore ituie pega "" , oino ji . boe egore paje pega "" , oino ji . boe egore pajarugo pega "" , oino j . boe egore parago pega "" , oino ji . "" ituie pega "" , oino . boe egore ji : "" aredu pega "" , oino ."	imuga pega , oino ji . boe egore ituie pega , oino ji . boe egore paje pega , oino ji . boe egore pajarugo pega , oino j . boe egore parago pega , oino ji . ituie pega , oino . boe egore ji aredu pega , oino .	FFG	
+boe_ero_02_42	tokens	3-2		": "" iwigodunure , oino , iwogagodunure , iwoganure tabiji , iwoganure apiji "" . oino tonaregeduji , oino torei ."	iwigodu nure , oino , iwogagodu nure , iwoga nure tabiji , iwoga nure apiji . oino tonaregeduji , oino torei .	FFG	
+boe_ero_03_01	tokens	3-2		"imedu "" , oino . "" imedu , arduwado , aroiwado , akagoiwado "" ."	imedu , oino . imedu , arduwado , aroiwado , akagoiwado .	FFG	
+boe_ero_04_09	tokens	11-10		""" . icare ure oino rugadu . dukeje ere kodo towuje : "" akado , jewu inodu , jewu inodu towuje , kodokora towuje akoredu kudawuce , uce kudawuce ; ure beto to , ure micigu towuje "" . boe egore oino irore , oinore inagore . micigu rogure ire to , kodorabo rogure ire to , baku rogure ire to , parikiboto rogure ire to "" . boe egore cewu pitorirogu ji , du iera kodure ji rugadu , turijodu tabo jii je ."	. icare ure oino rugadu . dukeje ere kodo towuje akado , jewu inodu , jewu inodu towuje , kodokora towuje akoredu kudawuce , uce kudawuce ; ure beto to , ure micigu towuje . boe egore oino irore , oinore inagore . micigu rogure ire to , kodorabo rogure ire to , baku rogure ire to , parikiboto rogure ire to . boe egore cewu pitorirogu ji , du iera kodure ji rugadu , turijodu tabo jii je .	FFG	
+boe_ero_06_15	tokens	2-2	inagoino	inago ino	inago oino	atual (F automático)	
+boe_ero_06_15	tokens	5-5	inagoino	inago ino	inago oino	atual (F automático)	
+boe_ero_06_17	tokens	3-3	inagoino	inago ino	inago oino	atual (F automático)	
+boe_ero_07_28	tokens	21-21	inagoino	inago ino	inago oino	atual (F automático)	
+boe_ero_07_31	tokens	2-2	arokagado	": "" arokagado"		atual (F automático)	
+boe_ero_07_37	tokens	15-15	inagoino	inago ino	inago oino	atual (F automático)	
+boe_ero_07_37	tokens	25-25	inagoino	inago ino	inago oino	atual (F automático)	
+113-2.1	tokens	8-8	inagoino	inago ino	inago oino	atual (F automático)	
+145-9	tokens	4-4	...	..		FFG	
+146-9		#text	# text = 109,akore Inoba boere ?	# text = akore Inoba boere ?	# text = ,akore Inoba boere ?	FFG	
+146-15	tokens	6-6	.	! .. kocare !	.. kocare !	FFG	
+167-7	tokens	5-5	...	..		FFG	
+190-1	tokens		eegarenure ! ... icare ere parudo ta .	eegarenure ! .. icare ere parudo ta ... jii ... oinore egore roiaoji jii .. .	eegarenure ! .. icare ere parudo ta . oinore egore roiaoji jii .. .	FFG (duplicação evitada)	
+196-4	tokens	6-10	. . hu hu .	.. hu hu ! . .	.. hu hu . .	FFG	
+203-12	tokens	4-4	inagoino	inago ino	inago oino	atual (F automático)	
+204-12	tokens	4-4	...	..		atual (F automático)	
+204-12	tokens		inagore e ! ... kaba koiaba umode togududo itabo .	inagore e ! .. kaba koiaba umode togududo itabo ? ... m ! .. oino .	inagore e ! kaba koiaba umode togududo itabo . . oino .	FFG (duplicação evitada)	
+209-1	tokens	9-9	.	,	...	FFG	
+209-7	tokens	5-5	...	(células editadas)	.. .	atual (retokenizada)	
+209-7	tokens		eto toro ae toro ...	etu toro ae toro ...	eto toro ae toro .. .	FFG (duplicação evitada)	
+218-4	tokens	8-8	inagoino	inago ino	inago oino	atual (F automático)	
+225-8	tokens	5-11	. ri . ri . reno .	... ri ... ri ... reno ! .	... ri ... ri ... reno .	atual (F automático)	
+230-1	tokens	12-12	.	... no no no hu ... hu hu ... !	. hu hu . ! ,	FFG	
+240-1	tokens		icare ere tawuje . akore je je je je je je .	icare ere tawuje . akore je je je je je je ... je je je je je je ... nowu ei tawuje dukeje , ei tugera kabi jitu keje , emaragodu butuguuuwo ji , ekera butuguuuwo ji .	icare ere tawuje . akore je je je je je je . nowu ei tawuje dukeje , ei tugera kabi jitu keje , emaragodu butuguuuwo ji , ekera butuguuuwo ji .	FFG (duplicação evitada)	
+241-6	tokens	6-6	.	... hu ... hu hu ... !	. hu hu . ! hu ...	FFG	
+242-2	tokens	4-4	...	.. .		atual (F automático)	
+268-15	tokens		joku karaiwa boko kuwa o ... mu .	joku karaiwa boko kuwa o ... mu ... o ... mu .	joku karaiwa boko kuwa o mu . mu .	FFG (duplicação evitada)	
+269-1	tokens	7-7	.	... wa !! !	... wa .	FFG	
+275-1	tokens	7-7	.	!! !	. .	FFG	
+276-2	tokens	9-8		ro o icai tudui toro ji kodi .	ro . ro o icai tudui toro ji kodi .	FFG	
+285-6	tokens	11-10		! .. io ..	.. io ..	FFG	
+291-1	tokens		icare uture tabo , akore marena .	icare uture tabo , akore marena ... ruie ... e marena ... ruie ei ... goia ... mai ... dodo jetuia ... rega ... akore , ecewu kodo tabo toro bato , kodure bororo ji jii .. .	icare uture tabo , akore marena . , akore , ecewu kodo tabo toro bato , kodure bororo ji jii .. .	FFG (duplicação evitada)	
+291-4	tokens	6-5		.	ha a . .	FFG	
+300-2	tokens		ire ikeragu iaji ta , itaiwore ji tu .	ire ikeragu iaji ta , itaiwore ji tu ... itugugodure ji ... inagore a ! .. cewu boe egore birikigadurewu , birikigadurewu ino jiboe kana ? .. .	ire ikeragu iaji ta , itaiwore ji tu . . cewu boe egore birikigadurewu , birikigadurewu ino jiboe kana .. .	FFG (duplicação evitada)	
+308-6	tokens	10-10	.	... itaiwore rekodaji , inagore wo ! .. icare amode kare erego iwuodo piji !	. . icare amode kare erego iwuodo piji !	FFG	
+318-4	tokens	4-4	...	..		FFG	
+322-3	tokens	10-10	.	! .. ia boe moturewu pugeje , ia boe moturewu pugeje !	.. ia boe moturewu pugeje , ia boe moturewu pugeje !	FFG	
+334-1	tokens	8-8	.	... mere ... arowe , o ! .. mere mere o !	... mere mere o !	FFG	
+357-9	tokens	4-4	...	.. .		atual (F automático)	
+387-3	tokens	13-13	.	! ... etaregodure !	... etaregodure !	FFG	
+397-2	tokens	4-4	...	..		FFG	
+397-4	tokens	1-3	_ paroiwa modukare	- paroiwamodukare	- paroiwa modukare	atual (F automático)	
+398-12	tokens	4-4	...	. .		FFG	
+411-9	tokens	9-9	.	.. , a !	.. a !	FFG	
+433-12	tokens	10-9		, epeguru ta , epeguru bowuje , ewu kowu	... tagaregodu bato , epeguru ta , epeguru bowuje , ewu kowu	FFG	
+435-7	tokens	8-8	.	... care aroe eture pugeje : o !! !	... care aroe eture pugeje o .	FFG	
+438-3	tokens	1-3	_ imedu rogu	- imedurogu	- imedu rogu	atual (F automático)	
+440-2	tokens		pobo ... dori ... cire .	pobo ... dori ... cire ... ruia cireruia ... cireruia pogodawu cireruia oko cireruia tadari cireruia apeo cireruia ca , ema rugadu reno .	pobo ... dori cire . cireruia pogodawu cireruia oko cireruia tadari cireruia apeo cireruia ca , ema rugadu reno .	FFG (duplicação evitada)	
+441-3	tokens	4-4	...	.. .		atual (F automático)	
+451-7	tokens	4-4	...	..		FFG	
+451-7	tokens	7-6		ie ! .. kaiba akago ino ji ? .. .	. kaiba akagoino ji .. .	FFG	
+451-8	tokens	3-3	inagoino	inago ino	inago oino	atual (F automático)	
+451-8	tokens	14-14	inagoino	inago ino	inago oino	atual (F automático)	
+452-5	tokens	4-4	...	..		FFG	
+453-12	tokens	4-4	...	. .		FFG	
+453-15	tokens	7-7	u	u ... je	je	FFG	
+453-15	tokens		kogodure , rore oino u ... u .	kogodure , rore oino u ... u ... je .	kogodure , rore oino u u ... je .	FFG (duplicação evitada)	
+462-9	tokens	4-4	...	. .		FFG	
+463-17	tokens	2-2	inagoino	inago ino	inago oino	atual (F automático)	
+469-7	tokens	12-12	.	! .. ko - go-ri-ga .. !	.. ko - go-ri-ga ..	FFG	
+469-8	tokens	4-4	...	..		FFG	
+502-8	tokens	4-4	...	..		FFG	
+507-32	tokens	1-2	190 _		190 -	FFG	
+516-4	tokens	4-4	...	..		FFG	
+530-16	tokens	4-4	...	..		FFG	
+541-3	tokens	2-2	inagoino	inago ino	inago oino	atual (F automático)	
+551-14	tokens	4-4	...	..		FFG	
+555-7	tokens		egore ra ... ra .	egore ra ... ra ... ra ... ra .. .	egore ra ... ra . ra . ra .	FFG (duplicação evitada)	
+563-3	tokens	16-16	.	! .. ure tugado rugadu !	.. ure tugado rugadu !	FFG	
+579-5	tokens	4-3		.. kare tu je icare cere buke bu .	kare tu je icare cere buke bu .	FFG	
+598-6	tokens	8-8	.	! .. oinore awu akurara cerewu , oecerewuge , kare kigadurewuge , oinore ere pobo aoji !	.. oinore awu akurara cerewu , oecerewuge , kare kigadurewuge , oinore ere pobo aoji !	FFG	
+598-6	tokens		icare cedaore pobo to tu ... uu .	icare cedaore pobo to tu ... uu ! .. oinore awu akurara cerewu , oecerewuge , kare kigadurewuge , oinore ere pobo aoji !	icare cedaore pobo to tu uu .. oinore awu akurara cerewu , oecerewuge , kare kigadurewuge , oinore ere pobo aoji !	FFG (duplicação evitada)	
+598-11	tokens	4-4	...	..		FFG	
+598-14	tokens	4-4	...	..		FFG	
+601-25	tokens	4-4	...	..		FFG	
+601-26	tokens	4-4	...	..		FFG	
+611-2	tokens	5-5	...	.. .		atual (F automático)	
+619-3	tokens	4-4	...	..		FFG	
+627-3	tokens	4-3		.. barogwa kododu kae .	barogwa kododu kae .	FFG	
+628-3	tokens	4-4	...	..		FFG	
+670-9	tokens	11-10		... : korobadure rugadu	... korobadure rugadu	FFG	
+673-16	tokens	4-4	...	..		FFG	
+674-4		#text	# text = 128,Akore uu !	# text = Akore uu !	# text = ,Akore uu !	FFG	
+688-12	tokens	6-6	inagoino	inago ino	inago oino	atual (F automático)	
+703-1	tokens	4-4	...	. .		FFG	
+705-5	tokens	8-8	.	! .. icare iwo aidugirire !	.. icare iwo aidugirire !	FFG	
+717-4	tokens	4-4	inagoino	inago ino	inago oino	atual (F automático)	
+739-9	tokens	4-4	...	. .		FFG	
+744-9	tokens		boekare boe codure tu ... icare barogwa kododure , icare meriri iku bataru aregodure .	boekare : boe codure tu ... icare barogwa kododure , icare meriri iku bataru aregodure .	boekare boe codure tu icare barogwa kododure , icare meriri iku bataru aregodure .	FFG (duplicação evitada)	
+747-8	tokens	4-4	inagoino	inago ino	inago oino	atual (F automático)	
+747-18	tokens	6-6	inagoino	inago ino	inago oino	atual (F automático)	
+750-4		#text	# text = 151,Oinore ire udo !	# text = Oinore ire udo !	# text = ,Oinore ire udo !	FFG	
+751-8	tokens	5-5	...	.. .		FFG	
+762-5	tokens	6-6	inagoino	inago ino	inago oino	atual (F automático)	
+764-13	tokens	5-4		.. inodoguru ronure jooo iogi ike boi koia .	inodoguru ronure jooo iogi ike boi koia .	FFG	
+771-12	tokens	2-2	inagoino	inago ino	inago oino	atual (F automático)	
+779-3	tokens	6-7	... ,	...	,	FFG	
+781-17	tokens	15-15	.	! .. awuge padu rakado !	.. awuge padu rakado !	FFG	
+788-10		#text	# text = 168,Aquiles ure boekugu parudo .	# text = Aquiles ure boekugu parudo .	# text = ,Aquiles ure boekugu parudo .	FFG	
+806-2	tokens	3-3	inagoino	inago ino	inago oino	atual (F automático)	
+837-4	tokens	4-3		.. ka ! . .	ka ! . .	FFG	
+839-14	tokens	9-9	.	! .. tamearudu awadudo tai !	.. tamearudu awadudo tai !	FFG	
+877-8	tokens	4-4	...	..		FFG	
+885-14	tokens	9-8		... kurire !	... kurire	FFG	
+885-23	tokens	5-4		.. rekodaji .	rekodaji .	FFG	
+887-21	tokens	4-4	inagoino	inago ino	inago oino	atual (F automático)	
+902-12	tokens	4-4	inagoino	inago ino	inago oino	atual (F automático)	
+902-12	tokens		akire akagoino kodia inagoino .	akire akago ino kodia inago ino .	akire akagoino kodia inago oino .	FFG (duplicação evitada)	
+902-12		#text	# text = Akire akagoino kodia inagoino .	# text = Akire akago ino kodia inago ino .	# text = Akire akagoino kodia inago oino .	FFG	
+918-5	tokens	7-6		.. tb ... tb .. .	tb . tb .	FFG	
+924-2	tokens	6-6	.	... boe eegarere !	... boe eegarere ! .	FFG	
+925-17	tokens	3-3	inagoino	inago ino	inago oino	atual (F automático)	
+929-17	tokens		icare ure tugerako jodo nowu jorubo kuru bukeje gu .	icare ure tugerako jodo nowu jorubo kuru bukeje gu ... du tonajire akore hm ... ure nowu agulha ta piji , ure tumegido paci toro piji , uture piji rugadu .	icare ure tugerako jodo nowu jorubo kuru bukeje gu . ure nowu agulha ta piji , ure tumegido paci toro piji , uture piji rugadu .	FFG (duplicação evitada)	
+934-7	tokens		ipuredugodukejere icare meriri kudure kuri ... kuri .	ipuredugodukejere icare meriri kudure kuri ... kuri ... kur i .. .	ipuredugodukejere icare meriri kudure kuri kuri . kur i .	FFG (duplicação evitada)	
+934-18	tokens	5-5	inagoino	inago ino	inago oino	atual (F automático)	
+944-2	tokens	8-8	.	... m ... m !! !	. m . m ...	FFG	
+953-1	tokens	4-4	...	. .		FFG	
+964-5	tokens	4-4	...	.. .		atual (F automático)	

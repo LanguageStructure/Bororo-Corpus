@@ -218,3 +218,31 @@ As formas derivadas (*emare*, *emage*, *emagere*, *emarogu*, *emageie*, *emawuge
 Registro: `CorBo/validation/ema_feats_applied_20261209.tsv`. Regra mecânica, sem `Auto=`.
 - Em aberto: relação de *rugadu* (advérbio de modo) quando depende de *ema* (no gold, 35 `advmod`, 8 `flat`, 2 `fixed`);
   `Mood=In` em *emare* na 873-9.
+
+## Revisão manual de FFG mesclada (13/12/2026)
+
+FFG revisou à mão uma cópia do `CorBo.conllu` de 21/11/2026 (commit 40e9b97). Para não desfazer o que entrou depois
+(correções por regra, decisões aplicadas por script, Evangelho de Marcos), `scripts/merge_conllu_ffg.py` faz uma
+mesclagem em três vias (base = 40e9b97; FFG; versão atual), por sentença e, dentro dela, por token e por célula:
+
+- sentença que FFG não mexeu: fica a atual (7.992); só FFG mexeu ou as duas iguais: vale FFG (1.897);
+- as duas mexeram: mescla célula a célula (2.029). FEATS traço a traço e MISC chave a chave; HEAD e DEPREL juntos.
+  Trecho retokenizado só por um lado vem desse lado; retokenizado pelos dois de modo diferente vem de FFG;
+- conflito (as três versões diferentes): vale FFG, salvo quando o token da cópia de FFG ainda traz `Auto=`/`AutoLowConf=`
+  (mudança automática da cópia, não revisão): aí vale a versão atual. Exceções por decisão já tomada: `Morph=<pessoa>=do`
+  da cópia cede a `<pessoa>-do` (25/11); *inago ino* / *ako ino* cedem a *inago oino* / *ako oino* (04/12); traço vazio
+  da base (`Person=`) preenchido por FFG fica;
+- sentenças só da versão atual (Marcos e fragmentos #2) ficam, salvo as que FFG renomeou (53, p. ex. *31-3#2* → *31-3-2*,
+  *AdugoBiri-2.10#n* → *AdugoBiri-2.10-n*) ou reintegrou na sentença de origem (3); FFG apagou 6 (207-7, 209-6, 211-8 e
+  3 fragmentos sem `sent_id`); 7 sentenças novas de FFG. A segunda *210-1* da cópia (divisão de FFG) virou *210-1-2*.
+- Depois da mescla: `scripts/fix_conllu_safe.py` (17 normalizações de FEATS/MISC) e `scripts/apply_ema_feats.py`
+  (3 tokens silver com *ema* `Person=1` vindos da cópia).
+
+Registros em `CorBo/validation/`: `merge_revisao_ffg_20261213.tsv` (ação por sentença), `..._conflitos.tsv` (132 células
+ou trechos em conflito, com coluna `decisao`), `..._gold_alteradas.tsv` (886 sentenças gold da versão anterior que
+mudaram: 802 por revisão de FFG, 47 mescladas, 30 renomeadas, 7 removidas), `safe_fixes_merge_ffg_20261213.tsv`,
+`ema_feats_merge_ffg_20261213.tsv`. Mudanças por regra sem `Auto=`.
+- Erros de validação: 706 → 657. A linha de base foi atualizada; sobem só `upos_missing` (298 → 388: tokens novos da
+  divisão de palavras por FFG, ainda sem anotação) e `root_mismatch` (140 → 141: *84-1#2*, raiz com DEPREL `det`, e
+  *209-1*, *akore* com DEPREL `root` e HEAD 11, as duas como estão na cópia de FFG).
+
