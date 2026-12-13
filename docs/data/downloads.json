@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-13",
  "license": "CC BY 4.0",
  "doi": "10.5281/zenodo.12110451",
  "repository_zip": "https://github.com/LanguageStructure/Bororo-Corpus/archive/refs/heads/main.zip",
@@ -34,11 +34,11 @@
    "path": "CorBo/Corpus_Files/CorBo.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/CorBo.conllu",
    "format": "CoNLL-U",
-   "bytes": 8391611,
+   "bytes": 8424696,
    "pt": "Arquivo canônico de anotação (lemas, classes, traços, dependências), incluindo anotação automática marcada com Auto=.",
    "en": "Canonical annotation file (lemmas, POS, features, dependencies), including automatic annotation marked with Auto=.",
-   "counts_pt": "12.767 sentenças · 95.188 tokens",
-   "counts_en": "12,767 sentences · 95,188 tokens"
+   "counts_pt": "12.769 sentenças · 95.874 tokens",
+   "counts_en": "12,769 sentences · 95,874 tokens"
   },
   {
    "group": "anotacao",
@@ -46,11 +46,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "format": "CoNLL-U",
-   "bytes": 706959,
+   "bytes": 707208,
    "pt": "Camada gold: só anotação manual, sintaxe completa, sem erros estruturais.",
    "en": "Gold layer: manual annotation only, complete syntax, no structural errors.",
-   "counts_pt": "1.900 sentenças · 9.802 tokens",
-   "counts_en": "1,900 sentences · 9,802 tokens"
+   "counts_pt": "1.910 sentenças · 9.862 tokens",
+   "counts_en": "1,910 sentences · 9,862 tokens"
   },
   {
    "group": "anotacao",
@@ -58,11 +58,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "format": "CoNLL-U",
-   "bytes": 6977186,
+   "bytes": 7041785,
    "pt": "Camada silver: estruturalmente válida, com anotação automática.",
    "en": "Silver layer: structurally valid, includes automatic annotation.",
-   "counts_pt": "9.731 sentenças · 76.935 tokens",
-   "counts_en": "9,731 sentences · 76,935 tokens"
+   "counts_pt": "9.786 sentenças · 77.739 tokens",
+   "counts_en": "9,786 sentences · 77,739 tokens"
   },
   {
    "group": "anotacao",
@@ -70,7 +70,7 @@
    "path": "CorBo/Corpus_Files/splits/review_sentences.tsv",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/review_sentences.tsv",
    "format": "TSV",
-   "bytes": 41072,
+   "bytes": 36260,
    "pt": "Sentenças que aguardam revisão, com o motivo.",
    "en": "Sentences awaiting review, with the reason.",
    "counts_pt": "",

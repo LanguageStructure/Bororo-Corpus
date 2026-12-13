@@ -5,6 +5,14 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### CoNLL-U: revisão manual de FFG (13/12/2026)
+- A revisão manual de FFG (cópia de 21/11) entra no `CorBo.conllu` por mesclagem em três vias, sem desfazer as
+  correções por regra, as decisões posteriores e o Evangelho de Marcos (`scripts/merge_conllu_ffg.py`; detalhes no
+  `docs/ANNOTATION_GUIDE.md`). 3.926 sentenças com mudanças de FFG; 132 conflitos listados para conferência.
+- Camada anotada: 12.769 unidades (antes 12.771), 95.874 tokens (antes 95.188), 1.910 sentenças gold (antes 1.900),
+  9.862 tokens gold (antes 9.802). Erros de validação: 706 → 657.
+- Índices, estatísticas, painel lexical, divisões gold/silver e tokenizador v6 regenerados.
+
 ### Aprendizagem: percurso por complexidade (09/12/2026)
 - Nova `percurso.html`: as frases gold em 9 degraus, com leitura paginada, prática de 10 questões (tradução nos
   dois sentidos, montar a frase, lacuna) e liberação do degrau seguinte com 8 acertos; opção de liberar todos.
