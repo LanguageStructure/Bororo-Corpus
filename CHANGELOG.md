@@ -6,11 +6,14 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 ## [Não publicado]
 
 ### Tokenizador: revisão por frequência, 2.º bloco (15/12/2026)
-- 149 decisões de FFG (planilha de revisão) em `tokenizer_revisao_frequencia.tsv`, aplicadas ao inventário v6:
-  188 formas decididas ao todo; cobertura confirmada do corpus documental de 42,7% para 61,9% dos tokens. Nenhuma
+- 150 decisões de FFG (planilha de revisão) em `tokenizer_revisao_frequencia.tsv`, aplicadas ao inventário v6:
+  189 formas decididas ao todo; cobertura confirmada do corpus documental de 42,7% para 62,0% dos tokens. Nenhuma
   diverge do `Morph=` do CoNLL-U. *-do* final de *pemegado*, *pegado*, *eruduwado*, *kurido*, *kado*, *tudo* é sufixo
-  (`pega-do`); *eimejera* = `e=imejera`. Ficaram sem decisão: *pemegawo*, 5 formas sem análise e 7 em consulta
-  (grafia: *nou*, *eimijera*, *eimijerage*, *pemegareu*, *kurireu*, *akoino*; tipo de fronteira de *godu*: *aregodumode*).
+  (`pega-do`); *eimejera* = `e=imejera`, *eimejerage* = `e=imejera-ge`.
+- Grafias a corrigir (FFG): *nou* → *nowu*, *eimijera* → *eimejera*, *eimijerage* → *eimejerage*, *pemegareu* →
+  *pemegarewu*, *kurireu* → *kurirewu*, *akoino* → *ako oino*: `pular` na planilha, com nota. Ocorrências por coleção
+  em `CorBo/validation/grafia_variantes_tokenizador_20261215.tsv` (os textos não foram alterados).
+- Ficaram sem decisão: *pemegawo* (`=we`?), *aregodumode* (fronteira de *godu*) e 5 formas sem análise.
 - **Sufixo *-modu*** (decisão de FFG): no `Morph=`, `kodu=modu=re` → `kodu-modu=re` e `rekodu=modu=re` →
   `rekodu-modu=re` (18 tokens, 4 sentenças gold; `scripts/apply_modu_suffix.py`; registro
   `morph_modu_sufixo_20261215.tsv`); *pemegamode* `pemega-modu=re` confirmada. Erros de validação: 657.
