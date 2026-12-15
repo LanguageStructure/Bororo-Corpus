@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "corbo-tokenizer"
-version = "0.6.0"
+version = "0.7.0"
 description = "Tokenizador e segmentador morfológico do Bororo (CorBo), baseado no inventário v6 do corpus (o mesmo do site)"
 readme = "README.md"
 license = {text = "CC-BY-4.0"}

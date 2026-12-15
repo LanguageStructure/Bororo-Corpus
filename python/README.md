@@ -5,7 +5,9 @@ separa palavras e pontuação e, no modo linguístico, devolve a segmentação m
 registrada no inventário v6 (`docs/data/tokenizer-v6-site.json`), com o estado de revisão
 (`confirmed`, `proposed`, `proposed_low_support`, `unanalysed`) e, quando existe, a análise na notação do `Morph=`
 do CoNLL-U (`Token.morph`: `=` clítico, `-` afixo, `0` expoente zero). A pontuação é separada como no CoNLL-U
-(`...`, `..`, `!!` e `***` são um token).
+(`...`, `..`, `!!` e `***` são um token). Palavras sem análise, inclusive as que não estão no inventário, recebem uma
+proposta por composição quando são uma forma confirmada + sufixos conhecidos (*itaidukare* → `i=aidu-ka=re`,
+`status="proposed"`).
 
 ```bash
 pip install ./python            # a partir da raiz do repositório

@@ -77,6 +77,21 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   sentido quando a planilha é gerada de novo); linhas decididas de formas que saíram do corpus (*aino*) ficam no fim;
   a cobertura acumulada não conta duas vezes as formas já confirmadas.
 
+## Composição e linha de análise (15/12/2026)
+
+- **Propostas por composição** (`python/corbo_tokenizer/compose.py`): uma forma sem análise é dividida em uma
+  forma confirmada (hospedeira) + sufixos/enclíticos conhecidos, e herda a análise da hospedeira. Ex.: *itaidure*
+  `i=aidu=re` dá a hospedeira *itaidu* `i=aidu`; *itaidukare* → `i=aidu-ka=re`; *joruduware* `joruduwa=re` dá
+  *joruduwawo* → `joruduwa=wo`. A alomorfia já registrada na hospedeira passa para a forma nova.
+  - Hospedeiras: formas confirmadas com 3 letras ou mais e, para as que terminam em `=re`, a forma sem *re*.
+  - Sufixos: peças que aparecem depois de uma base (não de um índice pessoal) nas análises confirmadas, com o tipo de
+    fronteira da maioria (80%; senão `+`), menos as posposições (`0-ji`…), mais *-ka* negativo (FFG, 01/12/2026).
+  - Escolha: a hospedeira mais longa, depois a cadeia com menos sufixos. Sempre `proposed`, nunca `confirmed`.
+  - O build grava o modelo em `composition` no v6; site e pacote aplicam a mesma regra também a palavras fora do
+    inventário (`tests/test_compose_parity.py`). As formas `unanalysed` do inventário já recebem a proposta no build.
+- **Linha de análise no site:** cada palavra com análise mostra embaixo a análise na notação do `Morph=`
+  (confirmada em cinza; proposta em itálico âmbar).
+
 ## Variantes gráficas (15/12/2026)
 
 `CorBo/validation/tokenizer_variantes_graficas.tsv` (`variante`, `forma_padrao`, `decisao`): grafias que FFG corrigiu nos

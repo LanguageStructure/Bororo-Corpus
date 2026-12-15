@@ -8,7 +8,7 @@ header{background:white;border-bottom:1px solid var(--line)}.bar{max-width:1100p
 main{max-width:1000px;margin:auto;padding:35px 24px 80px}h1{font:600 clamp(36px,5vw,55px)/1.1 Georgia,serif;margin:8px 0 14px}.muted{color:var(--muted)}
 textarea{width:100%;min-height:160px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:18px;font:19px/1.6 Georgia,serif;background:white;color:var(--ink)}
 .panel{background:white;border:1px solid var(--line);border-radius:10px;padding:20px;margin:20px 0}.render{white-space:pre-wrap;overflow-wrap:anywhere;font:23px/2 Georgia,serif;min-height:75px}
-.token.st-confirmed{text-decoration:underline 2px solid #25613d;text-underline-offset:4px}.token.st-proposed{text-decoration:underline 2px dashed #8a5a00;text-underline-offset:4px}.token.st-unanalysed{text-decoration:none}.tok-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#4b5450;margin:6px 0 0}.tok-legend span{padding:0 2px}.token{display:inline;border:0;margin-right:1px;border-radius:4px;padding:3px 4px;color:#17201d;font:inherit;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone}.token:focus-visible{outline:3px solid #202624;outline-offset:2px}
+.word{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top;margin:0 2px}.word .parts{display:inline-flex;gap:1px}.word .gl{font:12px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:#444;padding:1px 2px}.word .gl.st-proposed{color:#8a5a00;font-style:italic}.token.st-confirmed{text-decoration:underline 2px solid #25613d;text-underline-offset:4px}.token.st-proposed{text-decoration:underline 2px dashed #8a5a00;text-underline-offset:4px}.token.st-unanalysed{text-decoration:none}.tok-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:#4b5450;margin:6px 0 0}.tok-legend span{padding:0 2px}.token{display:inline;border:0;margin-right:1px;border-radius:4px;padding:3px 4px;color:#17201d;font:inherit;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone}.token:focus-visible{outline:3px solid #202624;outline-offset:2px}
 .controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0}.controls button{border:1px solid var(--accent);background:white;color:var(--accent);border-radius:7px;padding:9px 14px;cursor:pointer}
 #info{border-left:3px solid var(--accent);padding:10px 15px;background:#eef3f1;min-height:45px}
 </style><script src="site-header.js" defer></script></head><body>
@@ -185,6 +185,7 @@ function productiveParts(word){
 }
 /* CORBO_V4_SITE_INTEGRATION */
 let corboV4=new Map();
+let corboComposition=null;
 async function loadCorboV4(){
   try{
     // v5: mesmo formato do v4, com review_status, suporte, superfície/subjacente e suspeita de português.
@@ -195,36 +196,61 @@ async function loadCorboV4(){
     const data=await response.json();
     if(!['corbo-tokenizer-v6-site/v1','corbo-tokenizer-v5-site/v1','corbo-tokenizer-v4-site/v1'].includes(data.schema))throw Error('Esquema incompatível');
     corboV4=new Map(Object.entries(data.forms||{}));
+    corboComposition=data.composition||null;
     render();
     console.info('CorBo '+data.schema+': '+corboV4.size+' formas carregadas.');
   }catch(e){console.warn('CorBo v4 indisponível; mantendo tokenizador anterior.',e);}
 }
+/* BEGIN_COMPOSE: mesma regra de python/corbo_tokenizer/compose.py (teste: tests/test_compose_parity.py) */
+function corboCompose(word,model){
+  if(!model||!model.hosts||!model.suffixes)return null;
+  const hosts=model.hosts,suffixes=model.suffixes;
+  const chains=t=>{if(!t)return [[]];const out=[];for(let j=1;j<=t.length;j++){if(Object.prototype.hasOwnProperty.call(suffixes,t.slice(0,j)))for(const c of chains(t.slice(j)))out.push([t.slice(0,j),...c]);}return out;};
+  for(let i=word.length-1;i>=3;i--){
+    const host=word.slice(0,i);
+    if(!Object.prototype.hasOwnProperty.call(hosts,host))continue;
+    const cs=chains(word.slice(i));
+    if(!cs.length)continue;
+    let chain=cs[0];for(const c of cs)if(c.length<chain.length)chain=c;
+    const morph=hosts[host]+chain.map(x=>suffixes[x]+x).join('');
+    return {morph,host,surface_segments:[host,...chain]};
+  }
+  return null;
+}
+/* END_COMPOSE */
+function corboComposeTokens(t){
+  const r=corboCompose(t.form.toLocaleLowerCase('pt-BR'),corboComposition);
+  if(!r)return null;
+  const label=r.morph+' (proposta por composição: forma confirmada '+r.host+' + '+r.surface_segments.slice(1).join(' + ')+'; não verificada)';
+  let at=t.start;
+  return r.surface_segments.map(part=>{const token={form:t.form.slice(at-t.start,at-t.start+part.length),start:at,end:at+part.length,whole:t.form,status:'proposed',analysis:label,morph:r.morph,v4:true};at+=part.length;return token;});
+}
 function corboV4Tokens(t){
   const word=t.form.toLocaleLowerCase('pt-BR');
   const entry=corboV4.get(word);
-  if(!entry)return null; // preserva fallback para palavras fora do inventário
+  if(!entry)return corboComposeTokens(t); // fora do inventário: composição; senão, recuo para o tokenizador anterior
   const alternatives=Array.isArray(entry.analyses)?entry.analyses:[];
   const ptNote=(entry.lang_suspect==='pt'?' · possível palavra portuguesa ou empréstimo ('+entry.lang_evidence+')':'')+(entry.variant_of?' · variante gráfica de '+entry.variant_of:'');
   // v6: análise do Morph= do CoNLL-U (anotação manual), com '=' clítico, '-' afixo e '0' expoente zero.
   const fromMorph=alternatives.find(x=>x.morph&&x.status==='confirmed');
   if(fromMorph&&(!Array.isArray(fromMorph.surface_segments)||fromMorph.surface_segments.length<2))
-    return [{...t,status:'confirmed',whole:t.form,analysis:fromMorph.morph+' ('+(fromMorph.source==='conllu_morph'?'análise do CoNLL-U':'análise confirmada por FFG')+'; '+(fromMorph.surface_segments?'sem fronteira na grafia':'superfície não concatenativa')+')'+ptNote,v4:true}];
+    return [{...t,status:'confirmed',whole:t.form,morph:fromMorph.morph,analysis:fromMorph.morph+' ('+(fromMorph.source==='conllu_morph'?'análise do CoNLL-U':'análise confirmada por FFG')+'; '+(fromMorph.surface_segments?'sem fronteira na grafia':'superfície não concatenativa')+')'+ptNote,v4:true}];
   const candidate=fromMorph||alternatives.find(x=>Array.isArray(x.segments)&&x.segments.length>1&&x.segments.every(s=>typeof s==='string'&&s.length));
-  if(!candidate)return [{...t,status:'unanalysed',analysis:(entry.note?entry.note+'; ':'Forma reconhecida; ')+'sem segmentação registrada'+ptNote}];
+  if(!candidate)return (!entry.variant_of&&!entry.lang_suspect&&corboComposeTokens(t))||[{...t,status:'unanalysed',analysis:(entry.note?entry.note+'; ':'Forma reconhecida; ')+'sem segmentação registrada'+ptNote}];
   // Hipóteses fracas (forma sem análise, só com radical produtivo atestado) não são exibidas como proposta.
   if(entry.review_status==='unanalysed'&&candidate.kind==='hypothesis')
-    return [{...t,status:'unanalysed',analysis:'Forma sem análise; hipótese fraca não verificada: '+candidate.segments.join(' + ')+ptNote}];
+    return (!entry.variant_of&&!entry.lang_suspect&&corboComposeTokens(t))||[{...t,status:'unanalysed',analysis:'Forma sem análise; hipótese fraca não verificada: '+candidate.segments.join(' + ')+ptNote}];
   const parts=candidate.surface_segments||candidate.segments;
   const status=candidate.status==='confirmed'?'confirmed':'proposed';
   const support=candidate.low_support?' · suporte baixo ('+candidate.support+' ocorrência(s) da família lexical)':'';
-  const label=(candidate.morph?candidate.morph+(candidate.source==='conllu_morph'?' (análise do CoNLL-U)':' (análise confirmada por FFG)')+' · superfície ':'')+parts.join(' + ')+support+ptNote;
+  const label=(candidate.morph?candidate.morph+(candidate.source==='conllu_morph'?' (análise do CoNLL-U)':candidate.source==='composition'?' (proposta por composição: forma confirmada '+candidate.host+' + '+parts.slice(1).join(' + ')+'; não verificada)':' (análise confirmada por FFG)')+' · superfície ':'')+parts.join(' + ')+support+ptNote;
   // Representações subjacentes/alomórficas não são fatias da palavra escrita.
   if(parts.join('').toLocaleLowerCase('pt-BR')!==word)
-    return [{...t,status,whole:t.form,analysis:label+' (representação morfológica; superfície não concatenativa)',v4:true}];
+    return [{...t,status,whole:t.form,morph:candidate.morph||'',analysis:label+' (representação morfológica; superfície não concatenativa)',v4:true}];
   let at=t.start;
   return parts.map(part=>{
     const token={form:t.form.slice(at-t.start,at-t.start+part.length),start:at,
-      end:at+part.length,whole:t.form,status,analysis:label,v4:true};
+      end:at+part.length,whole:t.form,status,morph:candidate.morph||'',analysis:label,v4:true};
     at+=part.length;
     return token;
   });
@@ -427,7 +453,7 @@ function trainedEvidence(form){
     (patterns?"; padrões: "+patterns:"")+
     ". Não equivale a validação linguística.";
 }
-function render(){const text=input.value;output.replaceChildren();let last=0;const ts=selectedTokens(text);ts.forEach((m,i)=>{output.append(document.createTextNode(text.slice(last,m.start)));const b=document.createElement('button');b.type='button';b.className='token st-'+(m.status||'unanalysed');b.dataset.status=m.status||'unanalysed';b.style.backgroundColor=colors[i%colors.length];b.textContent=m.form;b.setAttribute('aria-label','Token '+(i+1)+': '+m.form);b.addEventListener('click',()=>{info.textContent='Token '+(i+1)+' · '+m.form+' · caracteres '+m.start+'–'+m.end+' · '+(m.status==='proposed'?'análise proposta':m.status==='confirmed'?'análise confirmada':'sem análise')+'. '+segmentationExplanation(m)+(m.analysis?' Análise morfológica: '+m.analysis+'. ':'')+trainedEvidence(m.whole||m.form)+analysis(m.form)+' '+grammaticalInfo(m.whole||m.form)+' '+corpusInfo(m.form)});output.append(b);last=m.end;});output.append(document.createTextNode(text.slice(last)));count.textContent=ts.length+' token'+(ts.length===1?'':'s');const d=document.getElementById('diagnostic');d.textContent=tokenizationAudit(text).counts.proposed+' palavras com análise proposta · '+tokenizationAudit(text).counts.unanalysed+' palavras sem segmentação';}
+function render(){const text=input.value;output.replaceChildren();let last=0;const ts=selectedTokens(text);let word=null;ts.forEach((m,i)=>{const prev=ts[i-1];const same=prev&&m.whole&&prev.whole===m.whole&&prev.end===m.start&&word;if(!same){output.append(document.createTextNode(text.slice(last,m.start)));word=null;if(m.morph){word=document.createElement('span');word.className='word';const parts=document.createElement('span');parts.className='parts';const gl=document.createElement('small');gl.className='gl st-'+(m.status||'unanalysed');gl.textContent=m.morph;gl.title=m.status==='confirmed'?'análise confirmada':'proposta (não verificada)';word.append(parts,gl);output.append(word);}}const b=document.createElement('button');b.type='button';b.className='token st-'+(m.status||'unanalysed');b.dataset.status=m.status||'unanalysed';b.style.backgroundColor=colors[i%colors.length];b.textContent=m.form;b.setAttribute('aria-label','Token '+(i+1)+': '+m.form);b.addEventListener('click',()=>{info.textContent='Token '+(i+1)+' · '+m.form+' · caracteres '+m.start+'–'+m.end+' · '+(m.status==='proposed'?'análise proposta':m.status==='confirmed'?'análise confirmada':'sem análise')+'. '+segmentationExplanation(m)+(m.analysis?' Análise morfológica: '+m.analysis+'. ':'')+trainedEvidence(m.whole||m.form)+analysis(m.form)+' '+grammaticalInfo(m.whole||m.form)+' '+corpusInfo(m.form)});(word?word.firstChild:output).append(b);last=m.end;});output.append(document.createTextNode(text.slice(last)));count.textContent=ts.length+' token'+(ts.length===1?'':'s');const d=document.getElementById('diagnostic');d.textContent=tokenizationAudit(text).counts.proposed+' palavras com análise proposta · '+tokenizationAudit(text).counts.unanalysed+' palavras sem segmentação';}
 const auditButton=document.createElement("button");
 auditButton.type="button";auditButton.textContent="Auditar texto";
 auditButton.title="Resumo de análises cadastradas, propostas e formas sem segmentação";
