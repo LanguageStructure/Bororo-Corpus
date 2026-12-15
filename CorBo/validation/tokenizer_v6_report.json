@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-15",
  "frequency_review": {
-  "decisions": 191,
-  "applied": 191,
+  "decisions": 196,
+  "applied": 196,
   "not_applied": []
  },
  "conllu_morph": {
@@ -59,10 +59,10 @@
   "proposed_low_support": 148
  },
  "review_status_counts_v6": {
-  "confirmed": 324,
+  "confirmed": 329,
   "proposed": 534,
   "proposed_low_support": 147,
-  "unanalysed": 22057
+  "unanalysed": 22052
  },
  "graphic_variants": [
   {
@@ -97,13 +97,13 @@
   }
  ],
  "documentary_corpus": {
-  "forms_added_unanalysed": 16126,
+  "forms_added_unanalysed": 16123,
   "tokens_by_status": {
-   "confirmed": 352610,
-   "unanalysed": 198314,
+   "confirmed": 355469,
+   "unanalysed": 195455,
    "proposed": 13546,
    "proposed_low_support": 2934
   },
-  "confirmed_token_share": 0.6214
+  "confirmed_token_share": 0.6265
  }
 }

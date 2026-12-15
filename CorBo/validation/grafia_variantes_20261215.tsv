@@ -1046,60 +1046,276 @@ boe-ero/boe_ero_parallel.tsv	BOR-CORBO-BOE-03-020	reviewed	3	“Ah! Cee!, boe jo
 pemo-baraedugume/pemo_baraedugume_editorial.tsv	PB.082	reviewed	3	Page jamedu boe jire ako oino. Pagoroe jamedurogu boe jire ako oino. Pamaragodae jamedurogu jire ako oino. Ure iegi mito
 pemo-coqueiro/pemo_coqueiro_editorial.tsv	PC.214	reviewed	1	Jokugore ako oino boei. Pemore tumearudae, tuiordae pemegarewu maku Jokugo ai.
 pemo-coqueiro/pemo_coqueiro_editorial.tsv	PC.272	reviewed	2	Tugodu kurewu jire ako oino. Akokare. Kure ako oino “Iogobore” .
-enciclopedia-bororo-ii/enciclopedia_ii_editorial.tsv		não tratado	87	
-enciclopedia-bororo-ii/enciclopedia_ii_interlinear.tsv		não tratado	245	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda02_paralelo.txt		não tratado	110	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda03_paralelo.txt		não tratado	3	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda05_paralelo.txt		não tratado	5	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda07_paralelo.txt		não tratado	2	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda11_paralelo.txt		não tratado	2	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda16_paralelo.txt		não tratado	2	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda19_paralelo.txt		não tratado	5	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda20_paralelo.txt		não tratado	8	
-enciclopedia-bororo-ii/enciclopedia_ii_lenda25_paralelo.txt		não tratado	3	
-enciclopedia-bororo-ii/enciclopedia_ii_normalizacao.tsv		não tratado	14	
-enciclopedia-bororo-ii/enciclopedia_ii_notas.tsv		não tratado	33	
-enciclopedia-bororo-ii/enciclopedia_ii_parallel.tsv		não tratado	441	
-enciclopedia-bororo-ii/transcricao/lenda02.txt		não tratado	209	
-enciclopedia-bororo-ii/transcricao/lenda03.txt		não tratado	15	
-enciclopedia-bororo-ii/transcricao/lenda04.txt		não tratado	2	
-enciclopedia-bororo-ii/transcricao/lenda05.txt		não tratado	15	
-enciclopedia-bororo-ii/transcricao/lenda06.txt		não tratado	2	
-enciclopedia-bororo-ii/transcricao/lenda07.txt		não tratado	6	
-enciclopedia-bororo-ii/transcricao/lenda09.txt		não tratado	4	
-enciclopedia-bororo-ii/transcricao/lenda11.txt		não tratado	9	
-enciclopedia-bororo-ii/transcricao/lenda14.txt		não tratado	9	
-enciclopedia-bororo-ii/transcricao/lenda15.txt		não tratado	4	
-enciclopedia-bororo-ii/transcricao/lenda16.txt		não tratado	10	
-enciclopedia-bororo-ii/transcricao/lenda19.txt		não tratado	16	
-enciclopedia-bororo-ii/transcricao/lenda20.txt		não tratado	23	
-enciclopedia-bororo-ii/transcricao/lenda25.txt		não tratado	10	
-enciclopedia-bororo-ii/transcricao/lenda30.txt		não tratado	1	
-enciclopedia-bororo-ii/transcricao/lenda36.txt		não tratado	2	
-coqueiro/coqueiro_parallel.tsv		não tratado	30	
-biblicos/1reis/1reis_unidades_documentais.json		não tratado	25	
-biblicos/1samuel/1samuel_unidades_documentais.json		não tratado	2	
-biblicos/2reis/2reis_unidades_documentais.json		não tratado	4	
-biblicos/daniel/daniel_unidades_documentais.json		não tratado	2	
-biblicos/josue/josue_unidades_documentais.json		não tratado	2	
+archive-additions/archive_additions_editorial.tsv	GBAK.035	reviewed	1	Dukeje icare nowu umana akore nowu tuwieji. Akore:\n-Imedu, imedu, arego pao ae (nowu etuore Aroia Kurirewu rema). Akago
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-006-019	reviewed	1	Taerduware Aroe Pemegarewu makudui tagai Pao iera pijiwu uwaie ure tagiduji. Taerduware taenakai tai pugeje duji.
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-012-HEAD-001	reviewed	1	Aroe Pemegarewu ui toroe awadu maku Pao uwobe etai tu tu jedu.
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-012-001	reviewed	1	Iwiemage, itaidukare taerduwakawo Aroe Pemegarewu emaboeji.
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-012-003	reviewed	1	Kodire inagomode tai: Pao Utaroe koiare umode iaboe emagodo ma, mako pegamodukare Jesus ji. Jamedu iaboe iaboe egomoduka
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-012-004	reviewed	2	Aroe Pemegarewu oe padure makaguragare pumekeje, mare Aroe Pemegarewu remawu ure mito tu je.
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-012-007	reviewed	1	Aroe Pemegarewu makudure tu tu boe etai boe pemegareuwo boe eiamedu jitu bogai.
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-012-008	reviewed	1	Ia ai, Aroe Pemegarewu ure bataru iwareu maku; ia ai, ure joruduwa rakareboe maku.
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-012-013	reviewed	1	Judeudoge, gregodoge, boe etugarege, boe eimejerage, paiamedu boe pagao pegododure Aroe Pemegarewu mitodu tada, duma pai
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-014-002	reviewed	1	Cewu makore ia boe ewadaru tuginoiwu jiwu, mako nure Paoji, mare imei karega. Iaboe iaboe emodukare pawuje; kode, mako n
+bakaru-maiwu/1-corintios/1-corintios.tsv	BOR-CORBO-BM-1CO-014-037	reviewed	1	Iaboe emearudaemode profetaie ure pudumi, iarema tuwugejeie Pao Utaroe Pemegarewu bure jore ma, kode boe edo boe pa Pagi
+bakaru-maiwu/1-joao/1-joao.tsv	BOR-CORBO-BM-1JN-001-020	reviewed	1	Tagirema, Pao Utaroe Pemegarewu makudure tagai, du kodire taerduware boe jamedu boeji.
+bakaru-maiwu/1-joao/1-joao.tsv	BOR-CORBO-BM-1JN-001-027	reviewed	2	Tagirema, makudure tagaiwu Aroe Pemegarewu mugure tagabo, umodukare turugadu boewo taerduwawo ji pugeje, mare Aroe Pemeg
+bakaru-maiwu/1-joao/1-joao.tsv	BOR-CORBO-BM-1JN-005-008	reviewed	1	Aroe Pemegarewu, pobo, boe eku; awuge ere tuiodo keje pureore.
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-001-002	reviewed	1	Paore tugeragu tai tuioruduwai tai du kodi, Aroe Pemegarewu ure tabemegado tameartoruwo Jesus Cristo bataru ji, taedorog
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-001-009	reviewed	1	"Paga karega, taerduwa birigodure tagaroe umode cinorudo tameartorae morice duji.
+Aroe Pemegarewu ro."
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-001-011	reviewed	1	Eemarure Cristo Utaroe Pemegarewu mugure ebowu makore jiwu boemode kejewu bogai. Du kodire emagore Cristo jiwomodeduji, 
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-001-012	reviewed	2	Ewiedure tuie awu bakaru kogado, mare pudai karega, tagai. Oinore icare awu inodu awadodure tawiegai pugeje, ure Bakaru 
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-003-018	reviewed	1	Paga karega, Cristo jamedu, bire mito tu je, paro pegareu koia, jetororeuge, jetorokareuge eigoia, tuwo parego Pao ae. T
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-004-006	reviewed	1	Du kodire Pao o Bakaru Pemegarewu kogadodure bireuge etai jamedu, ekodu pemegawo tudaroe tabo, ewogware tugodu tabo kodi
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-004-014	reviewed	1	Boemode tugera okorido tai Cristo ie koia ma, taiwo aidugirimode. Paga karega, Pao Utaroe Pemegarewu mugure tadoda du ko
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-004-017	reviewed	1	Paga karega, boe aregodure pudae boewo tugogado boei, boei paru tugu Pao uwai piji du tabo. Aro! Boemode boe paru tugu p
+bakaru-maiwu/1-pedro/1-pedro.tsv	BOR-CORBO-BM-1PE-005-004	reviewed	1	"Du tabore Pagimejera Kurirewu umode towadudo du keje, mori akedu bokwareu baru tadawu makudumode tagai.
+Meartorure Pao j"
+bakaru-maiwu/1-tessalonicenses/1-tessalonicenses.tsv	BOR-CORBO-BM-1TH-001-005	reviewed	1	Paga karega, cereadodure Pao o bakaru Pemegareuji tawiegai, mare cewadaru tabo tu je karega, mare cero raka tabo, Aroe P
+bakaru-maiwu/1-tessalonicenses/1-tessalonicenses.tsv	BOR-CORBO-BM-1TH-001-006	reviewed	1	Tagirema tagodure ceregodaji, Pagimejera rekodaji, tai tageragu Pao Bakaruji taegare tabo, Aroe Pemegarewu tabo, tajebae
+bakaru-maiwu/1-tessalonicenses/1-tessalonicenses.tsv	BOR-CORBO-BM-1TH-001-008	reviewed	1	Du reorere cenogudu ceiagudu tagabodu koiare, cedaidure cewo Bakaru Pemegarewu maku tagai, mare tu je karega, cewiwo tu 
+bakaru-maiwu/1-tessalonicenses/1-tessalonicenses.tsv	BOR-CORBO-BM-1TH-001-009	reviewed	1	Tawiabuture cemaragodae keje, cemedugodae keje. Cemaragodui boecoji, meriji, cekawo tamorora amagadudo tai du tabore cer
+bakaru-maiwu/1-tessalonicenses/1-tessalonicenses.tsv	BOR-CORBO-BM-1TH-004-008	reviewed	1	Umode awu inodu redugodudo pudui, mare unure boe redugodudo Paoji, du ure Aroe Pemegarewu maku tagai.
+bakaru-maiwu/1-tessalonicenses/1-tessalonicenses.tsv	BOR-CORBO-BM-1TH-005-019	reviewed	1	Tagaba Aroe Pemegarewu okwado.
+bakaru-maiwu/1-timoteo/1-timoteo.tsv	BOR-CORBO-BM-1TI-001-011	reviewed	1	"Oinore itonagodure jiwu Pao akaru kurirewu o Bakaru Pemegarewu akore.
+Pao o boe pemegarewu."
+bakaru-maiwu/1-timoteo/1-timoteo.tsv	BOR-CORBO-BM-1TI-003-016	reviewed	1	U! Awu bakaru pemegarewu kuricigoreu rugadu reno. Ure towadudo boe ekodu keje, ure tudo turugadu Aroe Pemegarewu koia, u
+bakaru-maiwu/1-timoteo/1-timoteo.tsv	BOR-CORBO-BM-1TI-004-001	reviewed	1	Aroe Pemegarewu mako awadure aregodumode boigoduwu boe kejeie iaboe emode tumeartorae pijido, tuwiapagai ure boe eto pui
+bakaru-maiwu/2-corintios/2-corintios.tsv	BOR-CORBO-BM-2CO-001-022	reviewed	1	Pagire oere pagi. Ure to kruca bu pawugeje. Ure Tudaroe Pemegarewu tugu pawaboto nono turoi paidu jamedu boe koia.
+bakaru-maiwu/2-corintios/2-corintios.tsv	BOR-CORBO-BM-2CO-003-006	reviewed	2	Ema rugadure ure ceroiwa maku cenai cemaragoduwo bakaru maiwuji, mare bapera atugo koia karega, mare Aroe Pemegarewu koi
+bakaru-maiwu/2-corintios/2-corintios.tsv	BOR-CORBO-BM-2CO-003-008	reviewed	1	Kode, inoba nowu maragodure Aroe Pemegarewu tabowu urugu umode?
+bakaru-maiwu/2-corintios/2-corintios.tsv	BOR-CORBO-BM-2CO-003-018	reviewed	1	Pare paiamedu boe pae kedore cewu aroia bogai; boe etaiwo magai meririkuruto du reorere boe etaiwore Pagimejera uruguji 
+bakaru-maiwu/2-corintios/2-corintios.tsv	BOR-CORBO-BM-2CO-005-005	reviewed	1	Ure paonado nowu inodu jiwu, Pao rugadure roino, duwure ure to Aroe Pemegarewu maku pagai du kodie tumode to boe pemegar
+bakaru-maiwu/2-corintios/2-corintios.tsv	BOR-CORBO-BM-2CO-006-006	reviewed	1	Cero pemega tabo, ceeruduwa tabo, cenogudui boe ebo du tabo, cewudugugodu tabo, Aroe Pemegarewu tabo, cemeardu kurii boe
+bakaru-maiwu/2-corintios/2-corintios.tsv	BOR-CORBO-BM-2CO-013-013	reviewed	1	Pagimejera Jesus Cristo o boe pemegarewu, Pao okudu uiagudae, Aroe Pemegarewu ui tado puapodu, muguwo tagabo. Oino godu.
+bakaru-maiwu/2-pedro/2-pedro.tsv	BOR-CORBO-BM-2PE-001-021	reviewed	1	Paga karega, padure bapera atugo pemegarewu kejewu ia bataru todukare ime emearudae koia, mare Pao Utaroe Pemegarewu joi
+bakaru-maiwu/2-pedro/2-pedro.tsv	BOR-CORBO-BM-2PE-002-021	reviewed	1	Ema remawumode ei, eeruduwa kawo awara jetororeuji, mare tuiordui jitu du keje, emode tugirimi tuibagi tui tuiaedo Bakar
+bakaru-maiwu/2-tessalonicenses/2-tessalonicenses.tsv	BOR-CORBO-BM-2TH-002-014	reviewed	1	Du kodire makore tawogai cemagoi tai Bakaru Pemegarewu jitu koia, Pagimejera Jesus Cristo o boe pemegarewu makuduwo taga
+bakaru-maiwu/2-timoteo/2-timoteo.tsv	BOR-CORBO-BM-2TI-002-008	reviewed	1	Awiabutudo Pagimejera Jesus Cristo keje: boture Davi uwobe epiji, jewodure bireuge epiji. Awu inodure ino Bakaru Pemegar
+bakaru-maiwu/2-timoteo/2-timoteo.tsv	BOR-CORBO-BM-2TI-004-005	reviewed	1	Akirema ameardu awadudo ai jii je. Adurudo acebaeji. Ado nono ure Bakaru Pemegarewu kogadowu reore. Amagu amaragodae kai
+bakaru-maiwu/2-timoteo/2-timoteo.tsv	BOR-CORBO-BM-2TI-004-017	reviewed	1	Pao jeture ii, ure idurudo, du kodire Bakaru Pemegarewu kogadodu awadure iiabiji, ao pegokareuge emeardure ji jamedu. Ir
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-001-004	reviewed	1	Joãore awu bakaru maku Pao o Igrejadoge ei ikera awubodure pobe taci ikera awubowutodu mugui Asia kejedu etai. Boe pemeg
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-002-007	reviewed	1	Biapagareu biapagamode Aroe Pemegarewu akoi Pao uwobe ewiegai duji. Ure tumoridowu, imode mugure Pao o moto kejewu, ure 
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-002-011	reviewed	1	Biajareu bipagamode Aroe Pemegarewu akoi Pao uwobe ewiegai duji. Ure tumoridowu, rekodajiwu boe ewi umodukare turo pegad
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-002-017	reviewed	1	Biajareu biapagamode Aroe Pemegarewu akoi Pao uwobe ewiegai duji. Ure tumoridowu, imode aregodure baru pijiwu mugu biare
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-002-029	reviewed	1	Biajareu biapagamode Aroe Pemegarewu akoi Pao uwobe ewiegai duji.
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-003-001	reviewed	1	Bapera atugodo jeture mugure Sardes kejewu Igreja jiwu tupa bogai. Oinore cewu Aroe Pemegarewu mugure apowu, iedure kuie
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-003-006	reviewed	1	"Biajareu biapagamode Aroe Pemegarewu akoi Pao uwobe ewiegai duji.
+Filadélfia kejewu Igreja bogaiwu bakaru."
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-003-013	reviewed	1	"Biajareu biapagamode Aroe Pemegarewu akoi Pao uwobe ewiegai duji.
+Laodicéia kejewu Igreja bogaiwu bakaru."
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-003-022	reviewed	1	Biajareu biapagamode Aroe Pemegarewu akoi Pao uwobe ewiegai duji.
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-004-008	reviewed	3	Duwugere eigodore ikera awubodure mito taci ikera awubowuto tu tu tu je. Eeku makaguragare eigodoboe bukeje, etada jamed
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-014-013	reviewed	1	Imeardure iaboe emagoi baru piji duji, akore ii: - Awu inodu bu bapera keje: Aroe Pemegarewu akore: U! Eiwo aidugiri nur
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-019-016	reviewed	1	Opore apowu aroia keje, upeagajejewu keje, atugododure oino: Boe eimejerage Eimejera, boe eimejerage kurireuge Eimejera 
+bakaru-maiwu/apocalipse/apocalipse.tsv	BOR-CORBO-BM-REV-021-017	reviewed	1	Pao Utaroe Pemegarewu, Oreduje, egore: Mato!  Meardure awu inodu jiwu akomode: - Mato!  jamedu. Pobo boire jiwu, mato! M
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-001-001	reviewed	1	Imeduia Teófilo, nowu boetojiwu ino bapera keje, ire Jesus rore jiboe jamedu boe, ure boe eeruduwado jiboe jamedu boe, b
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-001-005	reviewed	1	Paga karega, João ure boe etaimo pobo tabo, tagirema, tagao pegododumode Aroe Pemegarewu tabo oino maigodu.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-001-008	reviewed	1	Mare ica, Aroe Pemegarewu umode turawuje tawugeje, umode tabewudo, du koiare tamagomode iiboeji Jerusalém tada, Samaria 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-002-HEAD-001	reviewed	1	Aroe Pemegarewu aregodu.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-002-004	reviewed	1	Icare Aroe Pemegarewu ure turemo eto, ure ewabo, etaora korawu pudabo. Du kodi icare emagore ia boe tuginoiwuge ewadaruj
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-002-017	reviewed	1	Pao koiare ure nowu profeta akodo oino: “Ica, meri boiwu kejere imode Itaroe Pemegarewu maedo boe eiamedu joki. Tagore i
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-002-018	reviewed	1	Nowu meriji imode Itaroe Pemegarewu maedo itugare ime eiogi, du kodi icare emagomode iwadaruji.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-002-033	reviewed	1	Paore akaru kurido turo rakareu tabo, ure Aroe Pemegarewu makai, du ure udo tumaedo boe eiogi. Oinodu jire taerdure, tam
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-002-038	reviewed	1	Icare Pedro akore ei: - Tameartorudo, tae jodo taro pegareu piji, tai mito tu tu jedu tagao pegodo Jesus Cristo ie tabo 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-004-008	reviewed	1	Icare Pedro, Aroe Pemegarewu metui tudada du tabore akore: - Boe eimejerage, paopegamage, tawiapagado mato iwadaruji:
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-004-025	reviewed	1	Akire Akaroe Pemegarewu koiare akagore cewu Davi okwabiji: “Kodiba padure pumekejewu boe ekodu kagirire pui? Kodiba boe 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-004-031	reviewed	1	Awu enogwa kurirewu akedu keje kuri je, nowu ere tudo pui kejewu moto amagadure, eiamedure okorobadure Aroe Pemegarewu t
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-005-032	reviewed	1	Awu inodu jire ceerdure, jire cereadodure, cewu Paore maku meartorure jiwuge eiamedu boe etaiwu Aroe Pemegarewu koia.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-006-003	reviewed	1	Du kodi icare, iwiemage, tamode ia ime pemegareuge, joruduwareuge, Aroe Pemegarewu jore kejewuge ei ikera awubodure pobe
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-006-005	reviewed	1	Du kodi, ere tawujewuge reo: Estêvão, ia meartoru kurirewu imedu, Aroe Pemegarewu jore kejewu; Filipe, Prócoro, Nicanor,
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-006-010	reviewed	1	Mare egoiwakare ji, joruduwa rakareure ema kodi, Aroe Pemegarewu jore keje kodi.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-007-051	reviewed	1	Aora rakareu ime, birikadodukareu tawabo tawiaja tabowu ime, tare tadugu tadugu Aroe Pemegarewu ro kuda. Taro tarore non
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-007-052	reviewed	2	Kakoduwu profetadoge eiba taomage ekodu kagirikare ei? Taomagere makore Imedu Pemegarewu aregodumoduiedu jiwuge ewido, t
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-007-055	reviewed	1	Emarema, Aroe Pemegarewu mugure apo, ure tuioku kidudo baruto, Aiwore Pao Aroe Eimejera uruguji.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-015	reviewed	1	Awuge etaregodure toro du kejere icare enogwamagudure Paoji nowu meartorure maiwuge eparu tabo, Aroe Pemegarewu makuduwo
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-016	reviewed	1	Awurema karega, nowu du kodi Aroe Pemegarewu makudukare ia etai ia etai roga, mare etao pegododure Jesus ie tabo tu je.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-017	reviewed	1	Du kodi icare nowu apostolodoge ei pobedu ere tugera bu etaora keje Aroe Pemegarewu makuduwo etai du bogai.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-018	reviewed	1	Icare cewu Simão jordure Aroe Pemegarewu makudui etai Apostolodoge ei tugera bu etaora keje du tabo duji, icare akore tu
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-019	reviewed	1	Awu taro raka maku inai jamedu ma, imode ikera bu aora kejewu jamedu boe Aroe Pemegarewu makuduwo etai.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-029	reviewed	1	Icare Aroe Pemegarewu makore Filipeji, akore: - Apuredu pemegado nowu imaridoreuji.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-039	reviewed	1	Ere tudawuje pobo piji kuri je du kejere icare Pao o Aroe Pemegarewu ure tugeragu Filipeji pi tuku toro eunuco joku piji
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-017	reviewed	1	Du kodi icare Ananias uture, ure turemo nowu baito, ure tugera bu ao keje, akore: - Iwie Saulo, Pagimejera Jesus ure tow
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-008-031	reviewed	1	Nowu du kodi Pao o Igreja butugugodure Judéia o moto jamedu keje, Samaria keje. Ricodure tumeardu kurii Pao jitu tabo. A
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-010-019	reviewed	1	Pedro meardu nure tuiordure jiboe ji du tonajire icare Aroe Pemegarewu akore ji: - Ica, imei pobe ma jewu metuia bokware
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-010-026	reviewed	1	Boekimorema, Pedrore rakojedo taci je, akore ji: - Pao Kurirewu karega ure imi, imedu nure imi jamedu, aragojedo.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-010-038	reviewed	1	Taerduware Paoi Jesus Nazaré kejewu kurido Aroe Pemegarewu tabo, turo raka tabo duji, du koiare ro pemegare, ure Aroe pe
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-010-044	reviewed	1	Boekarema, Pedro akoinodu tonaji, Aroe Pemegarewu ure turawuje meardure bataru pemegarewu jiwuge eiamedu boe ewugeje.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-010-045	reviewed	1	Aregodure Pedro apowu meartorureu judeudoge eebogodu kuricigore tuiordui Aroe Pemegarewu o boe pemegarewu ui turorido bi
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-010-047	reviewed	1	Icare Pedro akore: - Umodukana turugadu awuge etao pegododuwo? Awurema karega, Aroe Pemegarewu makudure etai ui nono mak
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-011-012	reviewed	1	Boekimorema, Aroe Pemegarewu akore ii ikoduwo ebo ipagudu bokwa tabo. Awu cewiemage ei ikera awubodure mito taci jedu ek
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-011-015	reviewed	1	Icare ire iwadaru paru tawuje du tonajire kuri je Aroe Pemegarewu ure turawuje ewugeje ure nono ure turawuje pawugeje ma
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-011-016	reviewed	1	Du tabore icare iwiabuture Pagimejera ako oino du keje: Joãore boe etao pegodo pobo tabo, tagirema tagao pegododumode Ar
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-011-024	reviewed	1	Paga karega, emare imedu pemegarewu rema, meartoru kuricigore, Aroe Pemegarewu mugure apo. Du kodire ia boe makareuge er
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-011-028	reviewed	1	Ia emage ui mito tu jedu iei Agabo cedu, ure turagojedo, icare Aroe Pemegarewu koiare readodure ia boe eke boi moduie bo
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-011-017	reviewed	1	Icare ure tugera onado ei emago kaiagu, icare readodure ei Pao Kurirewu ui tuginorudo baicoreu pijiduji. Icare akore: - 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-013-002	reviewed	1	Ia meri keje, awuge ere todorogado pudui, du kejere ere Pao jora ko, du tabore icare Aroe Pemegarewu makore ei, akore: -
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-013-004	reviewed	1	Du koiare Aroe Pemegarewu koiare ure etudo, du tabore eture ba kurirewu mugui pobo maereu okwai du iere Seléucia cedu ka
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-013-009	reviewed	1	Du kodi icare Saulo, du iere Paulo, Aroe Pemegarewu mugui apo du koia, ure tuioku kidudo ji, akore: -
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-015-008	reviewed	1	Emare joruduware ime ewaboji, du koiare ure turodo nono tumeardu kurii ei du kodiwore, ure Aroe Pemegarewu maku etai, um
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-015-028	reviewed	1	Aroe Pemegarewu apore ceerdu pemegare cekawo tagoredudo iaboe iaboe tabo, mare awu inodu tabo tu je:
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-016-006	reviewed	1	Du kejere ere pagado Frígia moto kajeje, Galácia moto kajeje, mare ekodukare Asia moto kae, Aroe Pemegarewu aidukare kod
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-016-007	reviewed	1	Etaregodui Mísia moto kae du keje, etaidure tugoduwo Bitínia moto kae, mare Pagimejera Jesus Utaroe Pemegarewu aidukare 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-016-017	reviewed	1	Icare uture ceregodaji, Paulo rekodaji, tagoi oino du tabo: - Awu imere Aroe Eimejera Kurirewu utugaregere emage duwuger
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-017-024	reviewed	1	Ure awu moto towuje, ure mugure kejewu boe jamedu boe towujewu Pao Kurirewu rema. Ore awu moto, awu baru rema. Mugukare 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-017-027	reviewed	1	Aidure boe eiamedu boe eemaruwo Pao Kurirewu bogai, etaregoduwo ae, eerduwo ji. Ica, Pao Aroe Eimejera mugu jaekare pai.
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-017-029	reviewed	1	Kode Pao Kurirewu uwobere pagi du keje, pamearudaemodukare Pao Kurireuie nono meriri ekureu, iarema meriri kigadureu, ia
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-017-030	reviewed	1	Mare Pao Kurirewu aiwokare ime eeruduwakai puduidu kodiwoji. Oino mako nure padure boe jamedu boe kejewu ime eiamedu bog
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-019-002	reviewed	1	Nowu tameartorure boetoji du kodiboe keje, Aroe Pemegarewu makudure tagai?
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-019-006	reviewed	1	Icare Paulore tugera bu ewugeje, du kejere Aroe Pemegarewu ure turawuje ewugeje. Icare emagore boe ewadaru tuginoiwuji, 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-020-023	reviewed	1	Iorduware tu jiboe reo: Aroe Pemegarewu ure ido boe pa itu iture kaewu ba kurirewu jamedu kejeie, baicoreu, boe ecebae e
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-020-028	reviewed	1	Taeto tai, taeto Aroe Pemegareure maku tagaiboeji. Aroe Pemegarewu ure boe eimejeragedo tagi taetuwo Pao uwobei, duwuge 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-021-004	reviewed	1	Nonore ceerdure ia Pao uwobei, du kodi icare cere cemugudo ebo merire ikera awubodure pobe taci ikera awubowuto; Aroe Pe
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-021-011	reviewed	1	Aregodure mato cewogai, du kejere icare ure tugeragu Paulo peagajejewu, du tabore ure tugeragogudo tabo, ure tuwure gogu
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-022-003	reviewed	1	Icare akore pugeje: - Judeu nure imi. Cilécia moto kejewu ba kurirewu iei Tarso cedu kejere iwodure, mare irijodure awu 
+bakaru-maiwu/atos/atos.tsv	BOR-CORBO-BM-ACT-028-025	reviewed	1	Eerdu pemegakare pu mearudaere puibagi, du kodi icare eture, du kodire Paulo akore ei: - Boe jokodu Aroe Pemegarewu akor
+bakaru-maiwu/colossenses/colossenses.tsv	BOR-CORBO-BM-COL-001-005	reviewed	1	Tabagare makudumode tagaiboe baru tadaboe bogai du koia. Awu tabagare bogaiboe makudure tagai, boei Pao o Bakaru Pemegar
+bakaru-maiwu/colossenses/colossenses.tsv	BOR-CORBO-BM-COL-001-006	reviewed	1	Awu aregodure tagaewu Bakaru Pemegarewu, du ure taodo moto jamedu boe kao, du tudu kuricigore tu tu jii je. Oinore boere
+bakaru-maiwu/colossenses/colossenses.tsv	BOR-CORBO-BM-COL-001-023	reviewed	2	Mare tagedu rakado tameartoraeji, tadurudo tabagai tameardure jiwu Bakaru Pemegarewu bogai, du kogadodure mugure baru ku
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-001-013	reviewed	1	Tagi jamedu tameardui boe jokoduwu bataru jitu keje, tameartorui umode taginorudowu bakaru pemegarewu jitu keje, makudum
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-001-014	reviewed	1	Awu Aroe Pemegarewu makudumode pagaiboe jokodudo, pabaga kimoi Pao ure tugeragu jiwuge einorudodu kororogodui taci je du
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-002-018	reviewed	1	Mare paga karega, koiare ure pai pobedu arego Pao ae Aroe Pemegarewu mitodu tabo.
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-002-022	reviewed	1	Tagi jamedu, Aroe Pemegarewu ro koia, tare taremo nowu bai ureduto dure ure Pao uwaido pudumi.
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-003-006	reviewed	1	Nowu boe biareu pemegarewu reo: Judeukare emawuge etumanamagere judeudoge remawuge pagi, ere pagabodu paredure mito tu j
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-004-003	reviewed	1	Taemaruwo tawo mitogodo Aroe Pemegarewu tada, tameduiawo, tawobewo tu puje.
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-004-030	reviewed	1	Tagaba Pao o Aroe Pemegarewu kiarigo, du makududodure tagai, ure to kruca bu tagaroe keje jii ure paginorudowu aregodumo
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-005-018	reviewed	1	Tagaba kuru korireboe jetudo tai, duwu tadare boe poguru bokwareboe meture, mare tagogorawu Aroe Pemegarewu tabo.
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-006-004	reviewed	1	Tagirema, boe etore etuomage, tagaba tagore ekorigo, mare eeruduwado tubemegamodewuji, tuioruduwamodewuji, nono Pagimeje
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-006-015	reviewed	1	Tawure tadawu tugu tawureto, tagagemoi tawo Bakaru Pemegarewu kogado boe pemegarewu boe butugureu tabo du bogai.
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-006-017	reviewed	1	Umode taginorudowu tagao tadawu tugu tagaoto, tageragu Aroe Pemegarewu utoriga bigoduji, dure Pao bataru rema.
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-006-018	reviewed	1	Tagogwa kurido tu tu jii je, boe enogwamagudae padui tu tu pumekeje du jamedu tabo Aroe Pemegarewu ie tabo. Boecoji taed
+bakaru-maiwu/efesios/efesios.tsv	BOR-CORBO-BM-EPH-006-019	reviewed	1	Tamagodo iparu tabo, du tabowo ikidare imagoi Bakaru Pemegarewu o boe biareu pemegareuji.
+bakaru-maiwu/filipenses/filipenses.tsv	BOR-CORBO-BM-PHP-001-011	reviewed	1	"Taro jetorowo Jesus Cristo koia, ma, boewo Pao ie kurido, boewo Pao akaru motudo.
+Pao o Bakaru Maiwu Pemegarewu ui towad"
+bakaru-maiwu/filipenses/filipenses.tsv	BOR-CORBO-BM-PHP-001-016	reviewed	1	Awuge emagore ji toiagudu tabo, eeruduware ienai iwo idurudo Pao o Bakaru Pemegarewu jitu koia.
+bakaru-maiwu/filipenses/filipenses.tsv	BOR-CORBO-BM-PHP-001-019	reviewed	1	Iorduware awu jamedu boe pemegare ii iwo ikinorudo, tamago tamagore iparu tabo kodi, Pagimejera Jesus Cristo Utaroe Peme
+bakaru-maiwu/filipenses/filipenses.tsv	BOR-CORBO-BM-PHP-001-027	reviewed	2	Mare umode turugadu tawo tado nono Pagimejera Jesus Cristo o Bakaru Pemegarewu ui taroiagudu reore. Ikodumode tagae, iar
+bakaru-maiwu/filipenses/filipenses.tsv	BOR-CORBO-BM-PHP-002-022	reviewed	1	Taerduware ro jetorogoduji, taerduware uie tumagu itabo Pao o Bakaru Pemegarewu ai duji, tumagai itonaregedu reore.
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-003-002	reviewed	1	Tamagodo ii awu inoduji tu rugadu. Aroe Pemegarewu makudure tagai, tare tageragu ji, tarore nono judeudoge eroiagudu reo
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-003-003	reviewed	1	Kodiba tagaerega bokware? Tare paru tugu kuda Aroe Pemegarewu tabo, macare tare tagoduiagu tagodu rekodaji.
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-003-005	reviewed	1	Paore Aroe Pemegarewu maku tagai, ure taerdudo turo pemegarewu kurireuji, mare tarore judeudoge eroiagudu reore du koia 
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-003-014	reviewed	1	Nowu inodu ure tudowuje Cristoji, duma Pao Aroe Eimejerawo judeukare emawuge eedorodo Cristo koia, umagai Abraão jetorod
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-004-006	reviewed	2	Aró, kode, orei pagi du koia, Pao ure Tonaregedu o Aroe Pemegarewu tugu pawaboto; awu Aroe Pemegarewu koiare ure pagagod
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-005-015	reviewed	1	"Mare tamode tagoedo pui, tamode pu kowuje ma, tameardu awadudo tai takawo pu akedudo.
+Aroe Pemegarewu ro, mare boe emear"
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-005-016	reviewed	1	Kode, inagomode oino: Tarodo nono Aroe Pemegarewu ui tagoduiagudu reore.
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-005-017	reviewed	1	Mare paga karega, awu boe emearudae mare Aroe Pemegarewu mearudae etona nure pui. Du kodire taroiwakare tarowo nono taga
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-005-022	reviewed	1	Mare Aroe Pemegarewu ro reo: Boe enogudae, boe eegareae, boe butugugodae, boe ewudugui puidu, boe epemegaguragaredu, boe
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-005-025	reviewed	2	Aroe Pemegarewu koiare ure paedo ma, pamerumode Aroe Pemegarewu aidu reore jamedu.
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-006-001	reviewed	1	Iwiemage, ia tagi taerdumode ia tuwogwai boeto duji ma, tamagodo ji butugu tabo; tagire Aroe Pemegarewu apowugere tagi. 
+bakaru-maiwu/galatas/galatas.tsv	BOR-CORBO-BM-GAL-006-008	reviewed	2	Cewu ure taidure jiboe tuguwu, umode tugeragu tuwiji. Cewu ure Aroe Pemegarewu aidure jiboe tuguwu, Aroe Pemegarewu koia
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-002-003	reviewed	1	Pagi pamode awu bakaru pemegarewu oinodu barigu ma, inoba boemode pai?. Ica! Awu Bakaru Pemegarewu kogadodure Pao jabiji
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-003-007	reviewed	1	Du kodire Aroe Pemegarewu akore: “Tameardumode Pao akoi tawiegai awuji ma.
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-004-002	reviewed	1	Paga karega, awu Bakaru Maiwu Pemegarewu aregodure pagai, etai jamedu. Mare ukare turugadu ei emeartoru bokwa kodi.
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-004-013	reviewed	1	"Iaboe iaboe okwakare joku kai. Boe jamedu boe biri kedore, awadodure umode tugogado paiwu jekai.
+Pago Pao Burejoia Kurir"
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-006-004	reviewed	1	Mare paga karega, cewu urugudodure mariguduwuge, cewu ure togwa pagado baru tadawu boe pemegarewu jiwuge, Aroe Pemegarew
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-009-008	reviewed	1	Oinodu tabore Pao Utaroe Pemegarewu ure boe edo boe pa, Pao uwai remawu kaewu awara awadukare kimoroga, nowu boetojiwu P
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-009-014	reviewed	1	Boe jokodu remawu, ure tumagu Pao ai tui nono mori pemegarewu, Aroe Pemegarewu bi bokwareu koiawu Cristo ku umode pagaro
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-010-015	reviewed	1	Awu inodu keje, Aroe Pemegarewu jore keje tagoi:
+bakaru-maiwu/hebreus/hebreus.tsv	BOR-CORBO-BM-HEB-010-029	reviewed	1	Aró, kode, inoba umode ure tuwure jodo Pao Onaregedu kejewuji? Inoba umode, umode ure tubemegado tabowu aliança maiwu ji
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-001-033	reviewed	1	Iorduwakare ioguduba ure ema duji, mare cewu ure ido boe etao pegodo pobo tabowu akore ii: Cewu aerdumode Aroei tagurudo
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-003-005	reviewed	1	Jesus akore ji: - Boe jokodu jire inagomode oino ai: cewu butukare pobo pijiwu, cewu butukare Aroe Pemegarewu pijiwu, ro
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-003-008	reviewed	1	Bakuru okwamudumode taidure jaogwai. Ameardure jaruruji, mare aerduwakare kaiba aregodure, kaiba kodure jamedu. Nowu ino
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-003-034	reviewed	1	Paga karega, Cewu Paore rojaiwu mako nure Pao bataru remawuji. Paga karega, Paore Aroe Pemegarewu maku boe etai remagudu
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-007-039	reviewed	2	Makore awu inoduji, tui inodu jeonado Aroe Pemegarewu jitu tabo, du makudumode meartorumode puduiwuge etai, du jire ako 
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-014-014	reviewed	1	"Tagogwamagudumode ii, ikie taboboe jamedu boe, iromode ino tagai.
+Jesus akore tumoduie Aroe Pemegarewu arego."
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-014-016	reviewed	1	Icare inogwamagudumode Paoji, du umode ia Tagimejera Pemegarewu maku tagai muguwo tagabo boe jameduji jii je.
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-014-026	reviewed	1	Mare ure boe ewudugugowu Aroe Pemegarewu, dure Ioga umode rojai ikie tabodu, umode taerduwado boe jamedu boeji, umode ta
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-015-026	reviewed	1	Cewu mako kigodure boe eparu kejewu, imode rojai Ioga ie tabowu, cewu ore boe rikireu Aroe Pemegarewu, ure tudawuje Ioga
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-016-004	reviewed	1	Mare inagore oino tai awu iwadaruji, duma, boe aregodumode pudae du keje, tawia jetuwo inagoi tai marigudu duji. Mare ik
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-016-013	reviewed	1	Mare makomode tawugejewu, cewu boe rikireu Aroe Pemegarewu aregodumode du keje, umode taerduwado boe rikireu jamedu boej
+bakaru-maiwu/joao/joao.tsv	BOR-CORBO-BM-JHN-020-022	reviewed	1	Icare ure togwamu ei, akore ei: - Aroe Pemegarewu makudure tagai.
+bakaru-maiwu/judas/judas.tsv	BOR-CORBO-BM-JUD-001-019	reviewed	1	Ere boe erugo pui jice wojewuge ime, mearudae pegareu ime, duwugere Aroe Pemegarewu mugukare ebo.
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-001-015	reviewed	1	Mare paga karega, kuricigomode Pao jekai. Kudumodukare parera kuruce, kudumodukare pagodureboece. Aroe Pemegarewu metumo
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-001-035	reviewed	1	Tupa akore ji: - Pao Utaroe Pemegarewu umode turawuje awugeje; Pao ro rakareboe urugu rorimode aiogi. Du kodire cewu ona
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-001-041	reviewed	1	Boekarema, Isabel tumeardui Maria imadui kuri je du keje, onaregedu ure tamagadudo kuri tada. Aroe Pemegarewu jore Isabe
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-001-067	reviewed	1	Pao Utaroe Pemegarewu ure turawuje Zacarias keje, du keje icare Zacarias akore: -
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-002-025	reviewed	1	Boekarema, ia imedu iei Simeão cedu, rakojere Jerusalém tada. Nowu imedu pemegare, jetorore turoji, upagare Israeldoge e
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-002-026	reviewed	1	Aroe Pemegarewu ure bie bimodukae tuiordukai Pao umode aregowu Cristo jitu otodai.
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-002-027	reviewed	1	Aroe Pemegarewu koiare ure utudo Pao uwai kae. Nowu negedurogu uomage ei Paodo jordudo ji, uwo nono Pao bataru ui pudumi
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-003-016	reviewed	1	Mare João akore oino eiamedu boei: - Inure tagao pegodo pobo tabo; mare ia ro rakareu ikoriwu aregodumode, duwure ikare 
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-003-022	reviewed	1	Aroe Pemegarewu ure turawuje bukeje, tui tudo nono metugu reore du tabo. Iaboe mako aregodure baru piji jamedu, tagoi oi
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-004-001	reviewed	1	Jesus uture Jordão piji, Pao Utaroe Pemegarewu rakojei pudabo du tabo.
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-004-002	reviewed	1	Aroe Pemegarewu ure reko toro boe mataduto. Nono icare  Aroe pegareuge eimejerare tuiagu turo kogado ji tumode mearudae 
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-004-014	reviewed	1	Du kejere icare Jesus ure tugirimi Galiléia kae. Aroe Pemegarewu rakojere apo. Akaru ure taodo nowu nonowu moto jamedu b
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-004-018	reviewed	1	"""Pagimejera Utaroe Pemegarewu padure iwugeje, du kodire ure tugeragu ii, ure ido bakaru pemegarewu marenarue ewie ji. Ur"
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-010-021	reviewed	1	Nowu inodu keje Jesus jekare kuricigore Aroe Pemegarewu koia, akore: - Ioga, baru moto jeonare jiwu Ioga, are awu inodu 
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-011-013	reviewed	1	Kode icare, tabega inodu tabo, taerduware tawo boe pemegarewu maku tagore etai, kode, Tao baru tadawu umode Aroe Pemegar
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-012-010	reviewed	2	Cewu bataru pegare Imedu Onaregedu jiwuge eiamedu boe, nowu ewadaru pegareu jamedu boe pijimode, Pao butugugodumode ei. 
+bakaru-maiwu/lucas/lucas.tsv	BOR-CORBO-BM-LUK-012-012	reviewed	1	"Paga karega, Aroe Pemegarewu umode tagagomode jiboe mugudo tawabo tada, nowu du kodiwu keje.
+Oroe kuricigoreu aora bokwa"
+bakaru-maiwu/marcos/marcos.tsv	BOR-CORBO-BM-MRK-001-008	reviewed	1	"Ire tagao pegodo pobo tabo, emarema, umode tagao pegodo Aroe Pemegarewu tabo.
+João Batistare Jesus ao pegodo."
+bakaru-maiwu/marcos/marcos.tsv	BOR-CORBO-BM-MRK-001-010	reviewed	1	Icare ui tudawuje pobo piji du tonajire icare jordure barui tuiado, Aroe Pemegarewu ui turawuje tui nono metugu reore du
+bakaru-maiwu/marcos/marcos.tsv	BOR-CORBO-BM-MRK-003-029	reviewed	1	Mare cewu bataru pegare Aroe Pemegarewu jiwuge, butugugodaemodukare ji jii je, mare nowu ero pegareu okwamodukare epiji 
+bakaru-maiwu/marcos/marcos.tsv	BOR-CORBO-BM-MRK-012-036	reviewed	1	Mare paga karega, Aroe Pemegarewu koiare ure Davi akodo oino: Pao akore Ikimejeraji: ”Amugudo ikana pemegarewu jaogwai j
+bakaru-maiwu/marcos/marcos.tsv	BOR-CORBO-BM-MRK-014-061	reviewed	1	Mare Jesus ukare tagodo ia tago. Icare baire eimejera unoragodure ji pugeje: - Akina Cristore aki? Aroe Eimejera Pemegar
+bakaru-maiwu/marcos/marcos.tsv	BOR-CORBO-BM-MRK-015-026	reviewed	1	Nowu padure kejewu i ao keje ere bapera atugo bu, akore: “Judeudoge Eimejera Kurirewu”
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-001-018	reviewed	1	Ica, Jesus butu kodiwu: Uce Maria mare José ei tuienado puidu, emugumode puapodu otodaire, awu inodure tudowuje Mariaji:
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-001-020	reviewed	1	Meardaere oino kimo, du kejere icare Pao Aroe Eimejera ia o Tupare towadudo ji unuiao tada. Akore: - José, Davi onareged
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-003-011	reviewed	1	Ire tagao pegodo pobo tabo uwo nono tagodorogai taidure; mare aregodumode iregodajiwu, emare ro raka remawure ikori, ika
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-004-001	reviewed	1	Du kejere Aroe Pemegarewu ure Jesus reko toro boe mataduto Aroe pegareu wo turokogado jitu bogai.
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-011-031	reviewed	1	Kodire inago oino tai: boe ero pegareu jamedu boe, boe ewadaru pegareu jamedu boe, butugugodae aregodumode etae; mare ro
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-011-032	reviewed	1	Bataru pegare Imedu Onaregdu jiwu, butugugodae aregodumode ae, mare bataru pegare Aroe Pemegarewu jiwu butugugodae umodu
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-022-043	reviewed	1	Jesus makore pugeje, akore: - Kode, kodiba Davi, tumagoi Aroe Pemegarewu koia, akore: 44”Pagimejera akore ikimejeraji: A
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-026-013	reviewed	1	Boe jokodu jire inagomode oino tai: Bakaru Pemegarewu kuodumode kejewu moto jamedu boe, awu roinodu kogadodumode boe ewi
+bakaru-maiwu/mateus/mateus.tsv	BOR-CORBO-BM-MAT-028-019	reviewed	1	Kode tadudo toro moto jamedu boeji tai boe eeruduwado du tabo, tamode etao pegodo Uo, Onaregedu, Aroe Pemegarewu ie tabo
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-002-029	reviewed	1	Paci oino, kruca padure uwabo kejewu judeu remawu rema, Aroe Pemegarewu koia, mare bapera atugo koia karega. Boe ewadaru
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-005-005	reviewed	1	Awu pai pabagadodu umodukare paekuri pagado, paga karega, Paore tumeardu kurii paidu redo pawabo tada, ture maku pagaiwu
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-HEAD-001	reviewed	1	Boe eei Aroe Pemegarewu koiadu.
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-004	reviewed	1	Pao ure awu inodu towuje pameartoruwo boe eroiaguduji, mare paroi nono Aroe Pemegarewu aidu reore, mare pagodu aidu reor
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-005	reviewed	2	Rore nono boe ekodu aidu reoreuge ekodure boe ekodu ro rekodaji. Rore nono Aroe Pemegarewu aidu reoreuge ekodure Aroe Pe
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-006	reviewed	1	Pagodu aidure jiboere pawi rema, mare Aroe Pemegarewu aidure jiboe paewodu rema, boe butugureu rema.
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-009	reviewed	2	Tagirema, tagodukare boe ekodu aidu rekodaji, mare tagodure Aroe Pemegarewu aidu rekodaji, Pao o Aroe Pemegarewu mugui t
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-010	reviewed	1	Kode Cristo mugure tadoda ma, tagodu bire boe ero pegareu koia mare Aroe Pemegarewu koiare ure taedo, taedorogodudodure 
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-011	reviewed	2	Ure Jesus jewodudo bireuge epijiwu o Aroe Pemegarewu mugure tagabo ma, ure Jesus Cristo jewodudo bireuge epijiwu umode t
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-013	reviewed	1	Taromode nono tagodu aidu reore ma, tawimode. Mare Aroe Pemegarewu ro raka koiamode tamode tagodu ro bito ma, taemode.
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-014	reviewed	1	Paga karega, kodure Pao o Aroe Pemegarewu rekodajiwuge, Pao ore nure emage.
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-016	reviewed	1	Aroe Pemegarewu ure pado boe pa Pao oreie ure pagi duji.
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-023	reviewed	1	Mare awu moto kejeboe mito tu je karega, mare pagi jamedu, Aroe Pemegarewu makudure aiwugere pagi jamedu. Mare pagoragud
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-008-026	reviewed	2	Jamedu, Pao o Aroe Pemegarewu aregodumode tuwo tugera braredo paro rakakaji. Paerduwakare kaba bogaiba pagogwamagudumode
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-009-001	reviewed	1	Boe jokodu jire inago oino Cristo tada. Iwadararodu karega ure. Aroe Pemegarewu joi iwadaru kejedu koiare ioruduwado iwa
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-014-017	reviewed	1	Boe eke, boe ekudure ceboe karega ure Pao o boe pemegarewu rema, mare u boe jetororeu, boe butugureu, boe eegareae Aroe 
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-015-013	reviewed	1	Du kodi icare Pao, koiare ure pado pabagadodu, umode taegare kuricigodo, umode boe butugureudo tai tameartorui pudui du 
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-015-016	reviewed	1	Ure maku inaiwu to boe pemegarewu reo: Jesus Cristore tudugaredo imi, imaragoduwo judeukare emawuge etada. Pao burejoia 
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-015-019	reviewed	1	Pao ro rakareu tuginoiwu ro raka tabo, Aroe Pemegarewu ro raka koia. Awu inodu kodire ire Cristo o bataru pemegarewu kog
+bakaru-maiwu/romanos/romanos.tsv	BOR-CORBO-BM-ROM-015-030	reviewed	1	Inogwamagudu nure tai, iwiemage, Pagimejera Jesus Cristo ie tabo, Aroe Pemegarewu ure maku pagaiwu okudu oiagudu koia, t
+bakaru-maiwu/tiago/tiago.tsv	BOR-CORBO-BM-JAS-004-005	reviewed	1	Tamearudaekana Pao o bapera atugo makoie ure paga tu je duji? Bapera atugo akore: - Mugure tadodawu Aroe Pemegarewu mear
+bakaru-maiwu/tito/tito.tsv	BOR-CORBO-BM-TIT-003-005	reviewed	1	Ure paginorudo, ure pawodudo pugeje pagao pego tabo, Aroe Pemegarewu ure boe maiwudodu tabo, tu tumeardu kuri koia pai, 
+bakaru-maiwu/tito/tito.tsv	BOR-CORBO-BM-TIT-003-006	reviewed	1	Paore awu Aroe Pemegarewu maku pagai tuiedori bokwa tabo, ure paginorudowu Jesus Cristo koia.
+bakarudoge/bakarudoge_documentary.tsv	BOR-CORBO-BAK-04	reviewed	1	1.Ia imedu, iere Kogae Cereu cedu,  Ceraedu, Badojeba  Cobugiwu, ure ia kiogorogu towuje, muguwo tumugato, aroei pudumi 
+bakarudoge/bakarudoge_documentary.tsv	BOR-CORBO-BAK-05	reviewed	3	"(cf. também EBI pp. 17-27; EBII PP. 119-125; História Mítica Bororo I pgs  89- 98. 156-167)
+01. Boetojiwu aije akure Oki"
+bakarudoge/bakarudoge_documentary.tsv	BOR-CORBO-BAK-11	reviewed	3	"01.Boe eedure woe. Boe enure aroe enogwage parudo. Du kode Boe eedu pagare.
+Boe eiamedu eedure bai tada, tuwiapaga tabo."
+bakarudoge/bakarudoge_documentary.tsv	BOR-CORBO-BAK-14	reviewed	2	"Boe egore:
+-  “Itaregodu”.
+Mano Kurirewu itaregodu. Ar.
+Tadugo itaregodu. Iw.
+Aroia Kurirewu itaregodu. Iw.
+Okoge Ebowu "
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S15-p012	bororo	1	Egore hm hm hm! Nowu, akerabraredo ii. Itaregodu modukare awu ike jugo apo. Iro rakagirikare. Egore a! Pagare ako oino, 
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S16-p066	bororo	1	Nowu Aroe Maiwu bogaire eroino. Nowu Aroe Maiwu bogaire ere nowu powari akodo, ere nowu parira akodo. Oino. Nowu Aroe Ma
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S16-p076	bororo	1	Akedure, dukeje icare Boe egore ca, akire akonagodure Juredogei. Akire amode kodo cedo marenaruie tabo. Nowu umode kodo 
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S20-p073	bororo	1	"Dukeje icare o boe kugu kodure, nowu jugo kuru, kaguru toboe. Boe egore: - ""Bororae, Bororae"", nowu boe kuguji. Icare or"
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S21-p001	bororo	1	Icare boecodure gu, dukeje icare ia iparedu aregodure kowaru apo. Cewu Piodudo. Akore itaregodu! Aroe kuru boi koiare ir
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S21-p014	bororo	1	Icare iedadure. Iedadure Meriri kuduregodu iedadu keje. Ire iragojedo ta...Iregodure poboto, ia poborogu kodure woe duka
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S27-p019	bororo	1	Icare cedure. Cedure bato. Cegodure meri woe ( 3 hs da tarude) Cegodo jii toro bato. Oinore akore tugodui tura tabo, now
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S28-p004	bororo	1	Ca! Kado! Oinore ure! Finado Kupere ako oino. Emare jorudiware nowu padredoge emagore jiboe ji. Dukodire emare ure togwa
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S30-p038	bororo	3	Icare ikurugodure bakowuto. Icare nowu Pe. Pedro akore amode amedage ekurugo. Eiamedu joku pegare, kodire ako oino ii, i
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S34-p002	bororo	1	Icare nowu Boe egore toroie emugumode. Du kodie etaregodumodukare mato. Emugumoduie oino iawoe woje ia ona ma, etaregodu
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S34-p085	bororo	1	Dukejere icare nowu kodure boetojiwuge ere iogwarido toro ei, egore buke bu! Buke bu! Buke bu! Aro!...Ere turawuje, ere 
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S34-p125	bororo	1	Icare barogwa kododure...Boe eture kuiada kuru kae. Awu Boe erore duru duru itogi kuiada kuru tabo, du tugodui ikori dut
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S34-p130	bororo	1	Dukeje iage emagore itogi, egore uu! Amara tabo mato! Amara tabo mato! Iage egore awiapaga kaba nowuge ewadaru ji. Emago
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S10-p003	bororo	1	Icare iture, ikodure kuri, ire iwuredo tu...ire iemaedo tu...ia imeduiarogu bogai. Mare boe bokware. Ire mito tu je. Duk
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S16-p071	bororo	1	Oinore akore paruji. Bakorokudure ako oino ji. Ica, icare uture jii. Akore o Bakororo kaire kaire (2) O Aturuwa kaire ka
+coqueiro/coqueiro_parallel.tsv	BOR-CORBO-COQ-S21-p015	bororo	1	Makore, uwadodure Pao bataru ji, boe eeruduwo, boe iegarewo tuiamedu tabo baru tada. Itaiwore tu... itaiwore tu... Icare
+biblicos/1samuel/1samuel_unidades_documentais.json	AT_1Samuel_043_s01	text	1	Icare Helire boe pa Pao ako oino negedurogu bogai duji.
+biblicos/2reis/2reis_unidades_documentais.json	AT_2Reis_101_s01	text	2	Toro Pao ae, tagogwa gunorado ji, ikie tabo, boe ekie tabo, Judá kejewuge eiamedu boe ekie tabo, awu boe eerdure jiwu ba
+biblicos/daniel/daniel_unidades_documentais.json	AT_daniel_081_s01	text	1	Icare Daniel akore oino nowu brae eimejera jekai ako mea jamedu boe muguwo akabo, nowu ako akiró maku iaboe etai; Imagom
+biblicos/josue/josue_unidades_documentais.json	AT_josue_046_s01	text	1	Egore cewiapagare pu ako oino duji.
 historia-mitica/archive_parallel_witnesses.tsv		não tratado	30	
 historia-mitica/historia_mitica_collation.tsv		não tratado	8	
 etnobotanica/etnobotanica.tsv		não tratado	2	
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	182	Aroe Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	22	Bakaru Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	13	Utaroe Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	7	Aroia Kurireu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	7	Pao Kurireu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	4	Maiwu Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	3	Akaru Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	3	Eimejera Kurireu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	2	Tudaroe Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	2	Itaroe Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	2	Imedu Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	2	Mano Kurireu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	1	Pagimejera Kurireu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	1	Akaroe Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	1	Burejoia Kurireu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	1	Tagimejera Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	1	Eimejera Pemegareu
-(nomes e títulos)		não tratado: maiúscula depois de maiúscula	1	Bororo Kurireu

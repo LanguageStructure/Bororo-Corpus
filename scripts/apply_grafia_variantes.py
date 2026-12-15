@@ -13,12 +13,13 @@ Onde a correção é feita (como em scripts/apply_grafia_oino.py):
     `python3 scripts/import_pao_kurirewu_bataru.py --apply`.
   * Coleções em TSV com coluna `reviewed` e coluna de texto-fonte (`source` ou `documentary_content`): o texto corrigido
     vai para `reviewed` (o da fonte fica como está), com nota em `editorial_note`.
-Não são tocados, e ficam listados no registro:
-  * *Pemegareu* e *Kurireu* com maiúscula logo depois de outra palavra com maiúscula (nomes e títulos: *Aroia
-    Kurireu*, *Aroe Pemegareu*, *Pao Kurireu*), que pedem decisão à parte;
-  * *Enciclopédia Bororo II* (regra editorial de 01/12/2026 para nomes próprios), coqueiro_parallel.tsv e os JSON de
-    textos bíblicos (alterações locais de FFG, como na correção de *oino*), testemunhos e colações da *História
-    Mítica*, etnobotânica.
+  * coqueiro_parallel.tsv (sem coluna `reviewed`): na coluna `bororo`.
+  * JSON de textos bíblicos (CorBo_vNext/texts/biblicos/): no campo `text` de cada unidade (`source_text_original`
+    fica como está).
+  * Nomes e títulos também (*Aroe Pemegarewu*, *Pao Kurirewu*; FFG, 15/12/2026). Na *Enciclopédia Bororo II* a
+    correção é feita na normalização (scripts/build_enciclopedia_ii.py, WU_IN_NAMES: *Aroia Kurirewu*).
+Não são tocados, e ficam listados no registro: testemunhos e colações da *História Mítica* (fontes de arquivo) e a
+etnobotânica (sem coluna de texto revisado).
 O CoNLL-U não tem nenhuma dessas grafias em FORM nem em `# text`.
 
   python3 scripts/apply_grafia_variantes.py            # simulação
@@ -28,6 +29,7 @@ Registro: CorBo/validation/grafia_variantes_<data>.tsv
 import argparse
 import collections
 import csv
+import json
 import re
 from datetime import date
 from pathlib import Path
@@ -39,22 +41,18 @@ NOTE = ("Grafia: nou → nowu, eimijera(ge) → eimejera(ge), pemegareu → peme
 MAP = {"nou": "nowu", "eimijerage": "eimejerage", "eimijera": "eimejera", "pemegareu": "pemegarewu",
        "kurireu": "kurirewu", "akoino": "ako oino"}
 RX = re.compile(r"(?<![^\W\d_])(" + "|".join(MAP) + r")(?![^\W\d_])", re.IGNORECASE)
-TITLED = {"pemegareu", "kurireu"}   # aparecem em nomes e títulos (Aroe Pemegareu, Pao Kurireu, Aroia Kurireu)
-NAME_BEFORE = re.compile(r"(?<![^\W\d_])[A-ZÀ-Ý][^\W\d_]*\s+$")
-SKIP = ["enciclopedia-bororo-ii/", "coqueiro/coqueiro_parallel.tsv", "biblicos/", "historia-mitica/",
-        "etnobotanica/", "pao-kurirewu-bataru/"]
+SKIP = ["enciclopedia-bororo-ii/", "historia-mitica/", "etnobotanica/", "coqueiro/coqueiro_parallel.tsv",
+        "pao-kurirewu-bataru/"]
+COQ = TEXTS / "coqueiro/coqueiro_parallel.tsv"
 
 
 def fix(s, names):
-    """Corrige s; conta em names as formas deixadas por estarem depois de outra palavra com maiúscula."""
+    """Corrige s e devolve (texto, número de trocas); names fica para compatibilidade e não é usado."""
     n = 0
 
     def rep(m):
         nonlocal n
         w = m.group(1)
-        if w.lower() in TITLED and w[0].isupper() and NAME_BEFORE.search(m.string[:m.start()]):
-            names[m.string[max(0, m.start() - 20):m.end()].split()[-2] + " " + w] += 1
-            return w
         new = MAP[w.lower()]
         n += 1
         return new[0].upper() + new[1:] if w[0].isupper() else new
@@ -101,31 +99,63 @@ def main():
                 w.writeheader()
                 w.writerows(rows)
 
-    # 3. ocorrências não tratadas
-    for s in SKIP[:-1]:
+    # 3. Coqueiro (coluna bororo) e JSON bíblicos (campo text)
+    with COQ.open(encoding="utf-8") as fh:
+        rd = csv.DictReader(fh, delimiter="\t")
+        cols, rows = rd.fieldnames, list(rd)
+    changed = 0
+    for r in rows:
+        new, n = fix(r.get("bororo") or "", names)
+        if n:
+            r["bororo"] = new
+            log.append(["coqueiro/coqueiro_parallel.tsv", r.get("id", ""), "bororo", str(n), new[:120]])
+            changed += 1
+    if a.apply and changed:
+        with COQ.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, cols, delimiter="\t", lineterminator="\n")
+            w.writeheader()
+            w.writerows(rows)
+    for path in sorted((TEXTS / "biblicos").rglob("*.json")):
+        raw = path.read_text(encoding="utf-8")
+        data = json.loads(raw)
+        changed = 0
+        for u in data.get("units", []):
+            new, n = fix(u.get("text") or "", names)
+            if n:
+                u["text"] = new
+                log.append([str(path.relative_to(TEXTS)), u.get("id", ""), "text", str(n), new[:120]])
+                changed += 1
+        if a.apply and changed:
+            path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + ("\n" if raw.endswith("\n") else ""),
+                            encoding="utf-8")
+
+    # 4. ocorrências não tratadas
+    for s in SKIP[1:3]:
         for path in sorted((TEXTS / s).rglob("*") if s.endswith("/") else [TEXTS / s]):
             if path.is_file() and path.suffix in (".tsv", ".txt", ".json"):
                 k = len(RX.findall(path.read_text(encoding="utf-8")))
                 if k:
                     log.append([str(path.relative_to(TEXTS)), "", "não tratado", str(k), ""])
-    for name, k in names.most_common():
-        log.append(["(nomes e títulos)", "", "não tratado: maiúscula depois de maiúscula", str(k), name])
 
     tot = collections.Counter()
     for r in log:
-        key = r[0].split("/")[0] if r[2] in ("texto-fonte", "reviewed") else r[2]
+        key = r[0].split("/")[0] if r[2] in ("texto-fonte", "reviewed", "bororo", "text") else r[2]
         tot[key] += int(r[3] or 0)
     for k, v in sorted(tot.items(), key=lambda x: -x[1]):
         print(f"  {v:5d}  {k}")
-    print("  nomes e títulos deixados:", dict(names.most_common(12)))
     if not a.apply:
         print("Simulação: nada foi gravado (use --apply).")
         return
     p = ROOT / f"CorBo/validation/grafia_variantes_{date.today():%Y%m%d}.tsv"
+    old = []
+    if p.exists():   # segunda passada no mesmo dia: acrescenta ao registro
+        with p.open(encoding="utf-8") as fh:
+            old = [r for r in csv.reader(fh, delimiter="\t")][1:]
+            old = [r for r in old if not r[2].startswith("não tratado")]
     with p.open("w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow(["arquivo", "id", "onde", "ocorrencias", "texto_novo"])
-        w.writerows(log)
+        w.writerows(old + [r for r in log if r[3] != "0"])
     print("registro:", p.relative_to(ROOT))
 
 

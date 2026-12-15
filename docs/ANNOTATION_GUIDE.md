@@ -271,10 +271,11 @@ validação: 657, como antes.
 ## Grafias corrigidas nos textos (decisão de FFG, 15/12/2026)
 
 *nou* → *nowu*, *eimijera* → *eimejera*, *eimijerage* → *eimejerage*, *pemegareu* → *pemegarewu*, *kurireu* →
-*kurirewu*, *akoino* → *ako oino*. `scripts/apply_grafia_variantes.py` corrige o texto-fonte adaptado do *Pao Kurirewu
-Bataru Kurirewu* (3.699; TSV gerados de novo por `import_pao_kurirewu_bataru.py`) e a coluna `reviewed` das coleções em
-TSV (1.150, quase todas no *Bakaru Maiwu*). Ficaram de fora, listados no registro `grafia_variantes_20261215.tsv`:
-*Pemegareu*/*Kurireu* em nomes e títulos (*Aroe Pemegareu*, *Bakaru Pemegareu*, *Pao Kurireu*, *Aroia Kurireu*…; 255),
-a *Enciclopédia Bororo II* (regra de nomes próprios de 01/12), `coqueiro_parallel.tsv` e os JSON bíblicos (alterações
-locais), testemunhos e colações da *História Mítica* e a etnobotânica. O CoNLL-U não tem essas grafias. As grafias antigas
-ficam no tokenizador como variantes (`CorBo/validation/tokenizer_variantes_graficas.tsv`).
+*kurirewu*, *akoino* → *ako oino*, também em nomes e títulos (*Aroe Pemegarewu*, *Pao Kurirewu*, *Aroia Kurirewu*).
+`scripts/apply_grafia_variantes.py` corrige o texto-fonte adaptado do *Pao Kurirewu Bataru Kurirewu* (3.699; TSV gerados
+de novo por `import_pao_kurirewu_bataru.py`), a coluna `reviewed` das coleções em TSV (1.405, quase todas no *Bakaru
+Maiwu*), a coluna `bororo` do Coqueiro (18) e o campo `text` dos JSON bíblicos (5; `source_text_original` fica). Na
+*Enciclopédia Bororo II*, `build_enciclopedia_ii.py` passa a dar *-wu* a *Kurireu* também em nomes próprios
+(`WU_IN_NAMES`; exceção à regra de 26/11/2026). Registro: `grafia_variantes_20261215.tsv`. Ficaram de fora os
+testemunhos e colações da *História Mítica* (fontes de arquivo) e a etnobotânica. O CoNLL-U não tem essas grafias. As
+grafias antigas ficam no tokenizador como variantes (`CorBo/validation/tokenizer_variantes_graficas.tsv`).
