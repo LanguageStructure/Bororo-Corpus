@@ -5,6 +5,14 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Tokenizador: composição e linha de análise (15/12/2026)
+- **Propostas por composição** (`python/corbo_tokenizer/compose.py`): forma confirmada + sufixos/enclíticos das
+  análises confirmadas (*itaidukare* → `i=aidu-ka=re`, *joruduwawo* → `joruduwa=wo`). Valem no inventário (1.207 formas
+  passam de sem análise a proposta; tokens sem análise de 31,1% para 28,4%) e, no site e no pacote, também para palavras
+  fora dele. Sempre `proposed`. Paridade site × pacote: `tests/test_compose_parity.py`.
+- **Site:** a análise na notação do `Morph=` aparece embaixo de cada palavra analisada (confirmada ou proposta).
+- `corbo-tokenizer` 0.7.0.
+
 ### Tokenizador: revisão por frequência, 2.º bloco (15/12/2026)
 - 157 decisões de FFG (planilha de revisão e chat) em `tokenizer_revisao_frequencia.tsv`: as 203 linhas da planilha
   estão decididas. O inventário v6 tem 196 formas decididas; cobertura confirmada do corpus documental de 42,7% para

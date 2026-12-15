@@ -28,12 +28,17 @@ registradas em planilha):
 4. **Variantes gráficas** (CorBo/validation/tokenizer_variantes_graficas.tsv, decididas por FFG): a grafia antiga
    (ex.: *nou*) recebe `variant_of` com a forma padrão (*nowu*) e a mesma análise e o mesmo estado dela; se a forma
    padrão tem duas palavras (*ako oino*), a variante fica `unanalysed`, com a nota.
+5. **Propostas por composição** (python/corbo_tokenizer/compose.py): hospedeira confirmada + sufixos das análises
+   confirmadas (*itaidure* `i=aidu=re` → *itaidukare* `i=aidu-ka=re`). O modelo vai em `composition`, para o site e o
+   pacote analisarem também palavras fora do inventário; formas `unanalysed` do inventário recebem a proposta
+   (`proposed`, `source: composition`). Nunca vira `confirmed`.
 
 Uso: python3 scripts/build_tokenizer_v6.py            (simula)
      python3 scripts/build_tokenizer_v6.py --apply    (grava o v6, o registro e a planilha)
 """
 import argparse
 import collections
+import sys
 import csv
 import json
 import re
@@ -42,6 +47,8 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "python"))
+from corbo_tokenizer.compose import build_model, compose  # noqa: E402
 V5 = ROOT / "docs/data/tokenizer-v5-site.json"
 OUT = ROOT / "docs/data/tokenizer-v6-site.json"
 CONLLU = ROOT / "CorBo/Corpus_Files/CorBo.conllu"
@@ -283,7 +290,6 @@ def main():
                 forms[f] = e
                 added += 1
             forms[f]["doc_frequency"] = n
-            doc_tokens[forms[f].get("review_status")] += n
 
     # 4. variantes gráficas
     variants = []
@@ -302,6 +308,22 @@ def main():
                     e["review_status"] = ref.get("review_status", "unanalysed")
                 variants.append({"variante": v, "forma_padrao": std, "estado": e["review_status"]})
 
+    # 5. propostas por composição
+    model = build_model(forms)
+    composed = 0
+    for f, e in forms.items():
+        if e.get("review_status") != "unanalysed" or e.get("variant_of") or e.get("lang_suspect"):
+            continue
+        r = compose(f, model)
+        if r:
+            e["analyses"] = [r]
+            e["review_status"] = "proposed"
+            composed += 1
+
+    for e in forms.values():
+        if e.get("doc_frequency"):
+            doc_tokens[e.get("review_status")] += e["doc_frequency"]
+
     counts = collections.Counter(e.get("review_status") for e in forms.values())
     out = {k: v for k, v in v5.items() if k != "forms"}
     out.update({
@@ -315,6 +337,7 @@ def main():
         "review_status_counts": dict(sorted(counts.items())),
         "conllu_morph_forms": len(log),
         "documentary_forms_added": added,
+        "composition": model,
         "lang_suspect_pt": sum(1 for e in forms.values() if e.get("lang_suspect") == "pt"),
         "forms": forms,
     })
@@ -331,6 +354,7 @@ def main():
         "review_status_counts_v5": v5.get("review_status_counts"),
         "review_status_counts_v6": dict(sorted(counts.items())),
         "graphic_variants": variants,
+        "composition": {"hosts": len(model["hosts"]), "suffixes": model["suffixes"], "forms_proposed": composed},
         "documentary_corpus": {"forms_added_unanalysed": added,
                                "tokens_by_status": dict(doc_tokens.most_common()),
                                "confirmed_token_share": round(doc_tokens["confirmed"] / max(1, sum(doc_tokens.values())), 4)},

@@ -9,6 +9,8 @@ import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .compose import compose
+
 __all__ = ["Tokenizer", "Token", "pretokenize", "TOKEN_RE"]
 INVENTORY = "docs/data/tokenizer-v6-site.json"
 SITE = "https://languagestructure.github.io/Bororo-Corpus/data/tokenizer-v6-site.json"
@@ -79,6 +81,7 @@ class Tokenizer:
                 data = json.loads(r.read().decode("utf-8"))
         self.forms = data["forms"]
         self.schema = data.get("schema")
+        self.composition = data.get("composition") or {}
 
     def tokenize(self, text: str) -> list[Token]:
         """Separa palavras, números e pontuação, preservando as posições no texto (em NFC)."""
@@ -89,6 +92,7 @@ class Tokenizer:
         word = t.form.casefold()
         e = self.forms.get(word)
         if not e:
+            self._compose(t, word)
             return
         t.known = True
         t.lang_suspect = e.get("lang_suspect")
@@ -97,10 +101,11 @@ class Tokenizer:
         from_morph = next((x for x in alts if x.get("morph") and x.get("status") == "confirmed"), None)
         cand = from_morph or next((x for x in alts if len(x.get("segments") or []) > 1
                                    and all(isinstance(s, str) and s for s in x["segments"])), None)
-        if not cand:
+        if not cand or (e.get("review_status") == "unanalysed" and cand.get("kind") == "hypothesis"):
+            # sem análise (hipóteses fracas não são mostradas): tenta a composição, como o site
+            if not e.get("variant_of") and not e.get("lang_suspect"):
+                self._compose(t, word)
             return
-        if e.get("review_status") == "unanalysed" and cand.get("kind") == "hypothesis":
-            return  # hipótese fraca: o site também não a mostra
         if cand.get("status") == "confirmed":
             t.status = "confirmed"
         else:
@@ -114,6 +119,19 @@ class Tokenizer:
                 segs.append(t.form[at:at + len(s)])
                 at += len(s)
             t.segments = segs
+
+    def _compose(self, t: Token, word: str) -> None:
+        """Proposta por composição (hospedeira confirmada + sufixos); ver compose.py."""
+        r = compose(word, self.composition) if self.composition else None
+        if not r:
+            return
+        t.status, t.morph = "proposed", r["morph"]
+        t.underlying = list(r["underlying_morphemes"])
+        at, segs = 0, []
+        for x in r["surface_segments"]:
+            segs.append(t.form[at:at + len(x)])
+            at += len(x)
+        t.segments = segs
 
     def analyze(self, text: str) -> list[Token]:
         """Como tokenize(), acrescentando segmentação e estado de revisão a cada palavra."""
