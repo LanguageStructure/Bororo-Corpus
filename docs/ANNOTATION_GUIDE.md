@@ -254,3 +254,10 @@ O *du* de *dukeje*, *dukodire* e *dukejere* é afixo, não clítico: no `Morph=`
 (`du=keje=re` → `du-keje=re`) em 153 sentenças, 10 gold (206-4, 208-2, 41-1, 5-1, 58-1, 58-3, 581-5, 6-1, 63-1, 64-1).
 O mesmo script corrige um `Morph=0-kae_` (sublinhado a mais) para `0-kae`. Registro:
 `CorBo/validation/morph_du_prefixo_20261215.tsv`. Regra mecânica, sem `Auto=`. Erros de validação: 657, como antes.
+
+## Sufixo *-modu* (decisão de FFG, 15/12/2026)
+
+*-modu* não é clítico: no `Morph=` a fronteira antes dele é `-` (`kodu-modu=re`, `rekodu-modu=re`, `pemega-modu=re`).
+`scripts/apply_modu_suffix.py` troca `=modu` por `-modu` no `Morph=`: 18 tokens em 16 sentenças, 4 gold (364-2, 364-3,
+63-1, 65-2). Registro: `CorBo/validation/morph_modu_sufixo_20261215.tsv`. Regra mecânica, sem `Auto=`. Erros de
+validação: 657, como antes.

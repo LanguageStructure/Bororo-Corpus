@@ -18201,7 +18201,7 @@
 2	rekodajire	rekodaji	VERB	v	Mood=Ind|Number=Sing|Person=3	5	parataxis	_	Auto=lemma+upos+xpos+feats+head|AutoLowConf=Yes
 3	aroe	aroe	NOUN	n	Number=Plur	4	nmod	_	Auto=deprel+head
 4	ako	ako	NOUN	n	Number=Sing|Person=3	5	nsubj	_	Auto=upos+xpos+deprel+head
-5	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Auto=lemma+feats|AutoLowConf=Yes|Morph=kodu=modu=re
+5	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Auto=lemma+feats|AutoLowConf=Yes|Morph=kodu-modu=re
 6	gu	gu	X	x	_	5	discourse	_	Auto=head
 7	tuku	tuku	X	x	_	5	dep	_	Auto=lemma+upos+xpos+deprel+head
 8	.	.	PUNCT	punct	_	5	punct	_	Auto=head
@@ -55602,7 +55602,7 @@
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	Auto=deprel+head
 3	aredu	aredu	NOUN	n	Number=Sing	4	nsubj	_	Auto=deprel+head
-4	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	ccomp	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes|Morph=kodu=modu=re
+4	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	ccomp	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes|Morph=kodu-modu=re
 5	tagabo	apo	ADP	posp	Number=Plur|Person=2	4	obl	_	_
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -73158,7 +73158,7 @@
 2	inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re|Auto=deprel+head
 3	Awu	awu	DET	dem	Deixis=Prox	4	det	_	Auto=deprel+head
 4	parure	paru	NOUN	n	_	5	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-5	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	ccomp	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes|Morph=kodu=modu=re
+5	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	ccomp	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes|Morph=kodu-modu=re
 6	jao	jao	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+deprel+head
 7	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
@@ -88164,7 +88164,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 9/9
 1	Akudu	kudu	VERB	v	Number=Sing|Person=2	0	root	_	_
-2	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	ccomp	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes|Morph=kodu=modu=re
+2	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	ccomp	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes|Morph=kodu-modu=re
 3	kori	kori	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+deprel+head
 4	remawu	remawu	ADV	adv	Nomzr=Rel	2	advmod	_	_
 5	,	,	PUNCT	punct	_	1	punct	_	Auto=head
@@ -106969,7 +106969,7 @@
 4	epage	e	NOUN	n	Number=Plur	5	nsubj	_	AutoLowConf=Yes
 5	epogurure	epoguru	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	AutoLowConf=Yes
 6	porekudu	porekudu	NOUN	n	_	7	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-7	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	5	parataxis	_	Auto=lemma+deprel+head+feats|Morph=rekodu=modu=re
+7	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	5	parataxis	_	Auto=lemma+deprel+head+feats|Morph=rekodu-modu=re
 8	tubiji	piji	ADP	posp	Person=3|Reflex=Yes	7	obl	_	AutoLowConf=Yes
 9	duji	duji	X	x	_	7	dep	_	Auto=head
 10	.	.	PUNCT	punct	_	7	punct	_	Auto=head
@@ -119646,7 +119646,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 10/10
-1	Rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Auto=lemma+deprel+head|Morph=rekodu=modu=re
+1	Rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Auto=lemma+deprel+head|Morph=rekodu-modu=re
 2	baitowu	baitowu	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 3	kodokorare	kodokora	NOUN	n	Mood=Ind	5	nsubj	_	AutoLowConf=Yes
 4	bi	bi	NOUN	n	_	5	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
@@ -140505,7 +140505,7 @@
 16	jamedu	jamedu	ADV	adv	_	15	advmod	_	_
 17	,	,	PUNCT	punct	_	15	punct	_	_
 18	du	du	X	x	_	19	dep	_	_
-19	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	14	parataxis	_	Morph=kodu=modu=re
+19	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	14	parataxis	_	Morph=kodu-modu=re
 20	gu	gu	X	x	_	19	discourse	_	_
 21	tugori	tugori	PROPN	propn	_	19	obl	_	_
 22	.	.	PUNCT	punct	_	19	punct	_	_
@@ -144403,7 +144403,7 @@
 6	kodi	kodi	ADP	posp	Number=Sing|Person=3	5	case	_	_
 7	,	,	PUNCT	punct	_	4	punct	_	_
 8	mare	mare	CCONJ	cconj	_	9	cc	_	_
-9	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=kodu=modu=re
+9	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=kodu-modu=re
 10	toro	toro	ADV	adv	_	9	advmod	_	_
 11	oiado	oiado	ADP	posp	Number=Sing|Person=3	9	obl	_	_
 12	,	,	PUNCT	punct	_	9	punct	_	_
@@ -153237,7 +153237,7 @@
 18	Nono	nono	ADV	adv	_	4	advmod	_	_
 19	ia	ia	DET	det	Definite=Ind|PronType=Art	20	det	_	_
 20	imedu	imedu	NOUN	n	Number=Sgtv	21	nsubj	_	_
-21	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	parataxis	_	Morph=kodu=modu=re
+21	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	parataxis	_	Morph=kodu-modu=re
 22	tadogi	togi	ADP	posp	Number=Plur|Person=2	21	obl	_	_
 23	pori	pori	NOUN	n	_	21	obl	_	_
 24	tabo	tabo	ADP	posp	Number=Sing|Person=3	23	case	_	Morph=0-tabo
@@ -153437,7 +153437,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Imedu	imedu	NOUN	n	Number=Sgtv	2	nmod	_	_
 2	Onaregedu	onarege	NOUN	n	Number=Sgtv	3	nsubj	_	_
-3	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=kodu=modu=re
+3	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=kodu-modu=re
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	bapera	bapera	NOUN	n	_	6	nmod	_	_
 6	atugoi	tuko	NOUN	n	Number=Sing|Person=2	9	nsubj	_	_

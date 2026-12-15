@@ -6,11 +6,14 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 ## [Não publicado]
 
 ### Tokenizador: revisão por frequência, 2.º bloco (15/12/2026)
-- 142 decisões de FFG (planilha de revisão) em `tokenizer_revisao_frequencia.tsv`, aplicadas ao inventário v6:
-  181 formas decididas ao todo; cobertura confirmada do corpus documental de 42,7% para 61,3% dos tokens. Nenhuma
+- 143 decisões de FFG (planilha de revisão) em `tokenizer_revisao_frequencia.tsv`, aplicadas ao inventário v6:
+  182 formas decididas ao todo; cobertura confirmada do corpus documental de 42,7% para 61,4% dos tokens. Nenhuma
   diverge do `Morph=` do CoNLL-U. Ficaram sem decisão: 7 sugestões com fronteira `+` (*pemegado*, *pemegawo*,
-  *pegado*, *eruduwado*, *kurido*, *kado*, *tudo*), 5 formas sem análise e 8 em consulta (grafia: *nou*, *eimijera*,
-  *eimijerage*, *pemegareu*, *kurireu*, *akoino*; tipo de fronteira de *modu*/*godu*: *pemegamode*, *aregodumode*).
+  *pegado*, *eruduwado*, *kurido*, *kado*, *tudo*), 5 formas sem análise e 7 em consulta (grafia: *nou*, *eimijera*,
+  *eimijerage*, *pemegareu*, *kurireu*, *akoino*; tipo de fronteira de *godu*: *aregodumode*).
+- **Sufixo *-modu*** (decisão de FFG): no `Morph=`, `kodu=modu=re` → `kodu-modu=re` e `rekodu=modu=re` →
+  `rekodu-modu=re` (18 tokens, 4 sentenças gold; `scripts/apply_modu_suffix.py`; registro
+  `morph_modu_sufixo_20261215.tsv`); *pemegamode* `pemega-modu=re` confirmada. Erros de validação: 657.
 
 ### Tokenizador e *du-* (15/12/2026)
 - **Prefixo *du-*** (decisão de FFG): no `Morph=`, `du=keje=re` → `du-keje=re` (153 tokens, 10 sentenças gold) e
