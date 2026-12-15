@@ -1,29 +1,21 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "frequency_review": {
   "decisions": 39,
   "applied": 39,
   "not_applied": []
  },
  "conllu_morph": {
-  "forms_applied": 56,
+  "forms_applied": 57,
   "changes": {
-   "promovida_de_unanalysed": 32,
+   "promovida_de_unanalysed": 33,
    "confirmada_igual": 8,
    "nova": 8,
    "promovida_de_proposed": 5,
    "confirmada_nova_analise": 2,
    "promovida_de_proposed_low_support": 1
   },
-  "conflicting_forms": [
-   {
-    "form": "kae",
-    "analyses": {
-     "0-kae": 633,
-     "0-kae_": 1
-    }
-   }
-  ],
+  "conflicting_forms": [],
   "homographs_not_generalized": [
    {
     "form": "imerure",
@@ -67,9 +59,19 @@
   "proposed_low_support": 148
  },
  "review_status_counts_v6": {
-  "confirmed": 166,
+  "confirmed": 167,
   "proposed": 557,
   "proposed_low_support": 147,
-  "unanalysed": 6057
+  "unanalysed": 22191
+ },
+ "documentary_corpus": {
+  "forms_added_unanalysed": 16135,
+  "tokens_by_status": {
+   "unanalysed": 294781,
+   "confirmed": 242464,
+   "proposed": 27225,
+   "proposed_low_support": 2934
+  },
+  "confirmed_token_share": 0.4273
  }
 }

@@ -10,6 +10,9 @@ on:
       - 'CorBo/Corpus_Files/*.conllu'
       - 'CorBo/Corpus_Files/**/*.conllu'
       - 'scripts/build_corpus_indexes.py'
+      - 'scripts/build_tokenizer_v6.py'
+      - 'CorBo/validation/tokenizer_revisao_frequencia.tsv'
+      - 'CorBo/validation/tokenizer_v6_classe_fechada.tsv'
       - 'scripts/split_gold_silver.py'
       - 'scripts/build_annotation_inventory.py'
       - 'scripts/build_learning_data.py'
@@ -47,6 +50,8 @@ jobs:
       - name: Gerar dados derivados
         run: |
           python scripts/build_corpus_indexes.py
+          # Inventário do tokenizador: lê o CoNLL-U, as planilhas de decisão e o corbo-stats.json recém-gerado.
+          python scripts/build_tokenizer_v6.py --apply
           python scripts/build_annotation_inventory.py
           python scripts/split_gold_silver.py
           # Depois do split: as atividades de aprendizagem usam o gold recém-gerado.

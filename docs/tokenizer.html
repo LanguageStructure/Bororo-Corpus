@@ -24,7 +24,9 @@ textarea{width:100%;min-height:160px;resize:vertical;border:1px solid var(--line
 'use strict';
 const colors=['#ffe0df','#dceaff','#def2df','#fff0c8','#edddf7','#d8f3f1','#ffe4cc','#e7e8ff'];
 const input=document.getElementById('input'),output=document.getElementById('tokens'),count=document.getElementById('count'),info=document.getElementById('info');
-const pattern=/(?:\.(?:\s*\.){2,}|…)|[\p{L}\p{N}\p{M}]+(?:[’'\-][\p{L}\p{N}\p{M}]+)*|[^\s]/gu;
+// Pré-tokenização igual à do CoNLL-U (mesma regra em python/corbo_tokenizer; teste: tests/test_pretokenization.py):
+// números com separador de milhar (2.000), palavras (letras, dígitos, marcas) ligadas por hífen ou apóstrofo internos, sequências do mesmo sinal (..., .., !!, ***) e reticências (…) como um token.
+const pattern=/\p{N}+(?:[.,]\p{N}{3})+(?![\p{L}\p{N}])|[\p{L}\p{N}\p{M}]+(?:[’'\-][\p{L}\p{N}\p{M}]+)*|([.!?*])\1+|…|[^\s]/gu;
 function tokenize(text){return Array.from(text.matchAll(pattern),m=>({form:m[0],start:m.index,end:m.index+m[0].length}));}
 const knownSegments={
   "iwai":["i","wai"],

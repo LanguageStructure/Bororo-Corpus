@@ -10,7 +10,7 @@ Mapa dos arquivos, de onde vêm e quem os usa. Os JSONs em `docs/data/` são **d
 | `docs/data/tokenizer-v3.json` | `scripts/integrar_tokenizador_v3.py` | v4 | v2 + `CorBo_vNext/annotations/tokenizer_confirmed_inventory.tsv` |
 | `docs/data/tokenizer-v4.json`, `tokenizer-v4-site.json` | integração de 2026-11-18 (sem script no repositório) | v5; recuo do site | v3 + confirmações e `-guraga` |
 | `docs/data/tokenizer-v5-site.json` | `scripts/build_tokenizer_v5.py` | v6; recuo do site | v4 + pré-tokenização, `review_status`, suporte, superfície × subjacente, suspeita de português |
-| **`docs/data/tokenizer-v6-site.json`** | **`scripts/build_tokenizer_v6.py`** | **`tokenizer.html`** (recuo para v5 e v4) | **inventário do site**: v5 + análises do `Morph=` do CoNLL-U como confirmadas (`morph`, com `=`, `-` e `0`) + remoção, decidida em planilha, de segmentações de palavras de classe fechada |
+| **`docs/data/tokenizer-v6-site.json`** | **`scripts/build_tokenizer_v6.py`** (CI: `build-corbo-indexes.yml`) | **`tokenizer.html`** (recuo para v5 e v4) e **pacote `corbo-tokenizer`** | **inventário do site**: v5 + análises do `Morph=` do CoNLL-U como confirmadas (`morph`, com `=`, `-` e `0`) + decisões das planilhas + todas as formas do corpus documental (as novas como `unanalysed`) |
 
 Relatório do v5: `CorBo/validation/tokenizer_v5_report.json` (formas suspeitas de português, confirmadas não concatenativas, pontuação removida das bordas, caracteres de uso privado).
 
@@ -44,7 +44,38 @@ sugestão), a análise (`e=ako=re`, `0-tada`, `indivisível`) ou `pular`. O `bui
 (`source: ffg_revisao_frequencia`); fronteiras sem tipo (`+`) não são aplicadas e, se a forma tem `Morph=` no CoNLL-U,
 vale o CoNLL-U. Formas decididas assim são de desenvolvimento: não entram no teste cego.
 
-O fluxo `tokenizer-model.yml` reconstrói `docs/data/tokenizer-v6-site.json` quando o CoNLL-U ou as planilhas mudam.
+O fluxo `build-corbo-indexes.yml` reconstrói `docs/data/tokenizer-v6-site.json` (depois de `build_corpus_indexes.py`)
+quando o CoNLL-U, as coleções, as planilhas `tokenizer_revisao_frequencia.tsv` e `tokenizer_v6_classe_fechada.tsv` ou o
+próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-model.yml` só treina o `tokenizer-model.json`).
+
+## Melhorias de 15/12/2026
+
+- **Pré-tokenização igual à do CoNLL-U, no site e no pacote.** Sequências do mesmo sinal (`...`, `..`, `!!`, `***`)
+  e `…` são um token; números com separador de milhar (`2.000`) também; palavras com hífen ou apóstrofo internos
+  (`ko-go-ri-ga`) ficam inteiras; os caracteres de uso privado do *Boe Ero* ficam à parte, como na maior parte do
+  CoNLL-U. A regra está em `docs/tokenizer.html` (`const pattern`) e em `python/corbo_tokenizer` (`TOKEN_RE`).
+  `tests/test_pretokenization.py` confere as duas contra os FORM do CoNLL-U (de 92,3% para 97,8% das sentenças
+  idênticas) e uma contra a outra (Node). As 270 sentenças que ainda divergem são de dados (`# text` × FORM: *ba to* ×
+  *bato*, *ewiapagamodukare* × *ewiapaga modukare*, travessão colado em *-Cio*): lista para decisão em
+  `CorBo/validation/pretokenizacao_texto_tokens_20261215.tsv` (`scripts/report_pretokenization_diffs.py`).
+- **Pacote no v6.** `corbo-tokenizer` 0.6.0 lê o mesmo inventário do site e escolhe a análise como a página
+  (`corboV4Tokens`): análise do `Morph=` quando existe (`Token.morph`, `SegMorph=` na saída CoNLL-U), hipóteses fracas
+  não aparecem. Diferença que fica: para formas **fora** do inventário, a página ainda tenta as heurísticas antigas
+  (`grammaticalParts`, `productiveParts`); o pacote devolve `unanalysed` com `known=False`.
+- **Inventário com todo o corpus documental.** O v6 herdava a lista de formas do v5; as 16.135 formas das coleções
+  posteriores (16,6% dos tokens) ficavam fora. Agora entram como `unanalysed` (`category: documentary_corpus`), e
+  toda forma tem `doc_frequency`. Na página, essas formas aparecem como "forma reconhecida, sem segmentação" em vez
+  das heurísticas antigas.
+- **Gerador de sugestões** (`scripts/suggest_tokenizer_segmentations.py`): [prefixo] base [sufixo…], com peças e
+  tipos de fronteira aprendidos só das análises confirmadas, bases dos lemas do CoNLL-U, índices pessoais sempre
+  proclíticos; fronteira de tipo incerto sai como `+` (ex.: `pemega+do`, porque *-do* causativo e *=do* imperativo
+  existem). Não sugere `0-` nem alomorfia. `--eval` deixa cada forma confirmada de fora: das 27 análises
+  concatenativas com mais de uma peça, 17 exatas, 7 com as fronteiras certas e o tipo a decidir (`+`), 2 erradas,
+  1 sem sugestão. Alimenta a planilha de frequência (colunas `fonte_sugestao` = `gerador` e `alternativas`) quando a
+  heurística da planilha não sugere nada; é heurística e precisa de decisão.
+- `prepare_tokenizer_frequency_review.py`: decisões tomadas mantêm a sugestão a que se referem (o `ok` não muda de
+  sentido quando a planilha é gerada de novo); linhas decididas de formas que saíram do corpus (*aino*) ficam no fim;
+  a cobertura acumulada não conta duas vezes as formas já confirmadas.
 
 ## Estados de revisão (v5)
 

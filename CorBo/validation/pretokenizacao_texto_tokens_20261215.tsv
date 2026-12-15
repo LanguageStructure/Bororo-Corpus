@@ -1,0 +1,271 @@
+sent_id	diferencas_tokens_para_texto	text	tokens	ja_listada	decisao	observacao
+boe_ero_01_42	"[]→[""]"	"Ah! Akore: ""Uuum, uuum, uuum... ikerogu, ikerogu..."" Ure tugeragu, tugeragu ji tu, ure ko tumugui tu je."	"Ah ! Akore : "" Uuum , uuum , uuum ... ikerogu , ikerogu ... Ure tugeragu , tugeragu ji tu , ure ko tumugui tu je ."			
+boe_ero_02_35	[Koare]→[Ko  are]	"Koare Boe egore Imuga"", oino. Boe egore Paje"", oino. Boe egore Imuga"", oino. Boe egore Paje"". Oino, Boe egore."	"Koare Boe egore Imuga "" , oino . Boe egore Paje "" , oino . Boe egore Imuga "" , oino . Boe egore Paje "" . Oino , Boe egore ."			
+boe_ero_03_04	[Awadararodu kaba]→[Awadararodukaba] ; [okwarigudu kaba]→[okwarigudukaba] ; [akiwogu kaba]→[akiwogukaba] ; [akarodu kaba]→[akarodukaba] ; [akogwarigudu kaba]→[akogwarigudukaba]	Awadararodukaba, awadaru okwarigudukaba, akiwogukaba, akarodukaba, akogwarigudukaba.	Awadararodu kaba , awadaru okwarigudu kaba , akiwogu kaba , akarodu kaba , akogwarigudu kaba .			
+boe_ero_03_22	[aedori kaba]→[aedorikaba]	Du kodire ardiwawo rugadu, apemegawo rugadu, imeduwo aki rugadu akoreduje pemegawo, akonaregedu pemegawo rugadu, aro pemegawo, aedorikaba.	Du kodire ardiwawo rugadu , apemegawo rugadu , imeduwo aki rugadu akoreduje pemegawo , akonaregedu pemegawo rugadu , aro pemegawo , aedori kaba .			
+boe_ero_07_31	"[]→[: "" Arokagado]"	"Inagore: ""Arokagado. Awiremode. Mare kajao, akodo mai."""	"Inagore . Awiremode . Mare kajao , akodo mai . """	sim		
+boe_ero_07_59	[meririji]→[meriri ji] ; [aroiaji]→[aroia ji]	Boe eekudure tu nowu meriri ji, aroia ji etogi pugeje .	Boe eekudure tu nowu meririji , aroiaji etogi pugeje .			
+boe_ero_08_03	[boeco to]→[boecoto]	Awiapagado tu boecoto , meri to .	Awiapagado tu boeco to , meri to .			
+boe_ero_08_22	[atu kaba]→[atukaba]	Iiui, atukaba toro, nowu rugodumode ai.	Iiui , atu kaba toro , nowu rugodumode ai .			
+boe_ero_08_33	[Du keje]→[Dukeje]	Dukeje akaiwomode barae eroji pugeje.	Du keje akaiwomode barae eroji pugeje .			
+criação-004	[kuiejedoge]→[kuieje doge]	Deu ure meri joku to , ure ari joku to , ure kuieje doge eioku to .	Deu ure meri joku to , ure ari joku to , ure kuiejedoge eioku to .			
+criação-007	[jameduboe]→[jamedu boe]	Deu ure arigao to , ure kuwaru to , ure tapira to , ure pobogo to , ure adugo to , jamedu boe ure to .	Deu ure arigao to , ure kuwaru to , ure tapira to , ure pobogo to , ure adugo to , jameduboe ure to .			
+criação-014	[bopedoge]→[bope doge]	Ia meri keje Satanae aregodure aredu ae , Satanae ure bope doge eiamedu Boe eimejera ema , ema koiare ure erojae , egojae .	Ia meri keje Satanae aregodure aredu ae , Satanae ure bopedoge eiamedu Boe eimejera ema , ema koiare ure erojae , egojae .			
+criação-021	[bataruji]→[bataru ji]	Jowu aredu  mearutorure Satanae bataru ji kocare jowu kurodureboe ko, ure ia maku toreduje ae ure ko.	Jowu aredu mearutorure Satanae bataruji kocare jowu kurodureboe ko , ure ia maku toreduje ae ure ko .			
+criação-026	[padukare]→[padu kare]	Pamearutorukare Deuji dukodi padu kare baru to , joru to padure .	Pamearutorukare Deuji dukodi padukare baru to , joru to padure .			
+FWFFG-8565-1	[pareru tabo]→[parerutabo]	Atudo mato pawo moto urugududo parerutabo awo akera bararedo ii .	Atudo mato pawo moto urugududo pareru tabo awo akera bararedo ii .			
+AdugoBiri-2.10#10	[nono huuu]→[no , no] ; []→[hu ,]	Ca , ure batarudodu akedudo, dukeje icare otowure tugeragu nowu adugo biri ji : no , no , huuu , hu , huuu !	Ca , ure batarudodu akedudo , dukeje icare otowure tugeragu nowu adugo biri ji : nono huuu , huuu , huuu !			
+AdugoBiri-2.10-24	[...]→[.. .]	Ure ca , dukeje icare eregodure ae , marenaruie keje pugeje : marenaruie , marenaruie , eigoia .. .	Ure ca , dukeje icare eregodure ae , marenaruie keje pugeje : marenaruie , marenaruie , eigoia ...			
+AdugoBiri-2.10-25	[...]→[.. .]	Eregodure toro ae , egore waaa , waaa , waaa .. .	Eregodure toro ae , egore waaa , waaa , waaa ...			
+AdugoBiri-2.10#38	[]→[tamodukare kagado , tamodukare pemegado .]	Baraedu tuwadaru jire eeruduware , baraedu tumago jire eeruduware , kode eragodumoduka , egomodukare. tamodukare kagado, tamodukare pemegado .	Baraedu tuwadaru jire eeruduware , baraedu tumago jire eeruduware , kode eragodumoduka , egomodukare .			
+AdugoBiri-2.10#47	[ure]→[ere]	Ca , nono Boe egore , care ere biri porodo .	Ca , nono Boe egore , care ure biri porodo .			
+AdugoBiri-2.10#49	[uragodurewu]→[uragodureu]	Ca , ca , nowu biri porododu akedure dukeje , care nowu uragodureu akore barogo porododu kejewu reo .	Ca , ca , nowu biri porododu akedure dukeje , care nowu uragodurewu akore barogo porododu kejewu reo .			
+AdugoBiri-2.10#54	[Boe]→[egore]	Awu Boe etaregodui apodu , bitoduredu , biri porododuredu oto pa reo , oinore Boe egore , oinore Boe erore .	Awu Boe etaregodui apodu , bitoduredu , biri porododuredu oto pa reo , oinore Boe Boe , oinore Boe erore .			
+6-1	[bato]→[ba to]	Adugo Jari tada, itura kurirewu, ere ba to .	Adugo Jari tada , itura kurirewu , ere bato .			
+41-3	[kiarikaia]→[kiari kaia]	kiari kaia tu je !	kiarikaia tu je !			
+98-8	[otoji]→[oto ji]	Ikudu oto ji dutabore iorudure Meruri ji .	Ikudu otoji dutabore iorudure Meruri ji .			
+106-2	[parina rogu]→[parinarogu] ; [litro rogu]→[litrorogu] ; [kodu rogu]→[kodurogu]	Aregodure padurarogu tabo, parinarogu, aroerogu um litrorogu, tapira kodurogu.,akore Imedu, ca, akerogu reo .	Aregodure padurarogu tabo , parina rogu , aroerogu um litro rogu , tapira kodu rogu . , akore Imedu , ca , akerogu reo .			
+119-1	[aerito]→[aeri to]	Egore akera to aeri to .	Egore akera to aerito .			
+119-2	[ierito]→[ieri to]	Icare ire ikera to ieri to .	Icare ire ikera to ierito .			
+126-3	[ituguruto]→[ituguru to]	Woje awu ituguru to .	Woje awu ituguruto .			
+126-8	[cegidoru rogu]→[cegidorurogu] ; [ceganaora rogu]→[ceganaorarogu]	Dukodi cegidorurogu, ceganaorarogu, cegerarogu tabore cere cenoerogu reko, cemaragodaerogu reko .	Dukodi cegidoru rogu , ceganaora rogu , cegerarogu tabore cere cenoerogu reko , cemaragodaerogu reko .			
+131-5	[ierabararere]→[ieraba rarere]	Awu Pao Aroe Eimejera ieraba rarere ii .	Awu Pao Aroe Eimejera ierabararere ii .			
+141-7	[ituguruto]→[ituguru to]	Inagore Woe awu ituguru to .	Inagore Woe awu ituguruto .			
+148-7	[iia rogudo]→[iiarogudo]	Du kode inure iiarogudo tuku nowu kuiada kuru joki .	Du kode inure iia rogudo tuku nowu kuiada kuru joki .			
+150-6	[akoe rogure]→[akoerogure]	Awu akoerogure remodu pemegare ito .	Awu akoe rogure remodu pemegare ito .			
+150-7	[akoe rogure]→[akoerogure]	Awu akoerogure iegare ii kowuje duji .	Awu akoe rogure iegare ii kowuje duji .			
+150-8	[Akoe rogure]→[Akoerogure]	Akoerogure remodu pemegare ito .	Akoe rogure remodu pemegare ito .			
+153-1***	[bu keje]→[bukeje]	Egore macare atumode toro , awo cewu boe ewi kejeboe awo bukeje cenai .	Egore macare atumode toro , awo cewu boe ewi kejeboe awo bu keje cenai .			
+163-4	[roiaji]→[roia ji]	Oinore egore tura tabo ia roia ji .	Oinore egore tura tabo ia roiaji .			
+163-12	[pemega modukare]→[pemegamodukare]	Inagore Jetumode pui ma, pemegamodukare .	Inagore Jetumode pui ma , pemega modukare .			
+164-6	[Amearudu modukare]→[Amearudumodukare]	Amearudumodukare ai karo kodu kowuje duji .	Amearudu modukare ai karo kodu kowuje duji .			
+164-7	[Amearudu modukare]→[Amearudumodukare]	Amearudumodukare ai bororae kowuje duji .	Amearudu modukare ai bororae kowuje duji .			
+164-12	[ewiapaga modukare]→[ewiapagamodukare]	Boe ewiapagamodukare nabure akogodu bogai .	Boe ewiapaga modukare nabure akogodu bogai .			
+164-13	[ewiapaga modukare]→[ewiapagamodukare]	Boe ewiapagamodukare kuido akogodu bogai .	Boe ewiapaga modukare kuido akogodu bogai .			
+164-14	[ewiapaga modukare]→[ewiapagamodukare]	Boe ewiapagamodukare aroeceba akogodu bogai .	Boe ewiapaga modukare aroeceba akogodu bogai .			
+164-15	[ewiapaga modukare]→[ewiapagamodukare]	Boe ewiapagamodukare kuruguga akogodu bogai .	Boe ewiapaga modukare kuruguga akogodu bogai .			
+164-16	[ewiapaga modukare]→[ewiapagamodukare]	Boe ewiapagamodukare apodo akogodu bogai .	Boe ewiapaga modukare apodo akogodu bogai .			
+164-17	[ewiapaga modukare]→[ewiapagamodukare]	Boe ewiapagamodukare cugui akogodu bogai .	Boe ewiapaga modukare cugui akogodu bogai .			
+164-18	[ewiapaga modukare]→[ewiapagamodukare]	Boe ewiapagamodukare eregejeje akogodu bogai .	Boe ewiapaga modukare eregejeje akogodu bogai .			
+172-2	[bato]→[ba to]	Icare cedure ba to .	Icare cedure bato .			
+172-3	[bato]→[ba to]	Cedaregodure ba to .	Cedaregodure bato .			
+174-6	[kuruga roguto]→[kurugaroguto]	Egore akado, emareo: nowu pobo reia jore nowu kurugaroguto jice .	Egore akado , emareo : nowu pobo reia jore nowu kuruga roguto jice .			
+178-3	[]→[...]	Iedure nowu aroiaji oino tu...,akore Cewu akudawurogu reo .	Iedure nowu aroiaji oino tu , akore Cewu akudawurogu reo .			
+181-6	[kuru roguce]→[kururoguce]	Ikudure kuiada kururoguce .	Ikudure kuiada kuru roguce .			
+181-7	[kuru roguce]→[kururoguce]	Nowu meri jetui oinono dutabore ikudure Pao omea kuiada kururoguce, iegare tabo .	Nowu meri jetui oinono dutabore ikudure Pao omea kuiada kuru roguce , iegare tabo .			
+185-7	[bato]→[ba to]	Icare iture tabo jii ...toro ba to .	Icare iture tabo jii ... toro bato .			
+186-2	[dukae]→[du kae]	Icare cedure toro , kudawu aroiarogu tabo , awu pogorajiwu tabo , jii , toro Kieria paru kae, finado Tiago mugure keje du kae .	Icare cedure toro , kudawu aroiarogu tabo , awu pogorajiwu tabo , jii , toro Kieria paru kae , finado Tiago mugure keje dukae .			
+188-5	[enoroe]→[eno roe]	Boe eno roe karo kodu .	Boe enoroe karo kodu .			
+199-1	[ba]→[Ba]	Icare etaregodure ba to .Areme ekudugodure Ba!! !	Icare etaregodure ba to . Areme ekudugodure ba !! !	sim		
+200-3	[bato]→[ba to]	Eteregodure ebo ba to .	Eteregodure ebo bato .			
+205-1	[page roguieo]→[pageroguieo]	Aregodure tabo tumuga kae, akore toreduji Nowu, akado, pageroguieo .	Aregodure tabo tumuga kae , akore toreduji Nowu , akado , page roguieo .			
+207-6	[!!]→[!]	Icare aroe ekudugodure , egore kae !	Icare aroe ekudugodure , egore kae !!			
+209-7	[Etu]→[Eto]	Eto toro ae toro ...	Etu toro ae toro ...			
+210-1	[jokukurirewu]→[joku kurirewu] ; [joku kurirewu]→[jokukurirewu]	Ere nowu oecerewu aora , nowu joku kurirewu aora , nowu oecerewu oia, nowu jokukurirewu oia , orari kodorabo okora maku bai to .	Ere nowu oecerewu aora , nowu jokukurirewu aora , nowu oecerewu oia , nowu joku kurirewu oia , orari kodorabo okora maku bai to .			
+211-2	[icare]→[Icare]	Icare boe egore Icare pamaragodumode .	Icare boe egore icare pamaragodumode .			
+225-8	[]→[!]	Ekurewuge eceba akore Me...ri...ri...reno! .	Ekurewuge eceba akore Me ... ri ... ri ... reno .			
+242-2	[]→[.. .]	Egore orowaribo piji.. .	Egore orowaribo piji			
+249-2	[]→[...]	Jo...ho...O	Jo ... ho O			
+264-3	[]→[...]	Ere togwa tugu to jii ...je .	Ere togwa tugu to jii je .			
+267-1	[Hu]→[hu]	Ca, nowu akedukeje icare egore oinoHu hu u.. .	Ca , nowu akedukeje icare egore oinoHu Hu u .. .	sim		
+268-10	[]→[...]	Uwie akore Iba...i !	Uwie akore Iba i !			
+269-4	[]→[...]	Ia akore U...akaiwodo ii ka !	Ia akore U akaiwodo ii ka !			
+282-1	[Tuguo ji]→[Tuguoji]	Dukeje Tuguo epa ure tumugudo Tuguoji pugeje .	Dukeje Tuguo epa ure tumugudo Tuguo ji pugeje .			
+284-2	[BakoroKudure]→[Bakoro Kudure]	Bakoro Kudure ako oino ji .	BakoroKudure ako oino ji .	sim		
+300-4	[]→[...]	Ire ikeno pagado ji tu...ha ha...ro perigodunure ikenoto .	Ire ikeno pagado ji tu ha ha ... ro perigodunure ikenoto .			
+323-1	[page rogu]→[pagerogu]	Icare nowu finado Vito oreduje akore Etorudo, pagerogu, pamodukare emorido .	Icare nowu finado Vito oreduje akore Etorudo , page rogu , pamodukare emorido .			
+331-9#2	[.]→[]	Icare Ire maku mato pugeje , jorubore Ire barigu toro cebegi , Wo .	Icare Ire maku mato pugeje , jorubore Ire barigu toro cebegi , Wo . .			
+332-3	[bato]→[ba to]	Icare ure reko toro ba to .	Icare ure reko toro bato .			
+335-6	[Jokuji]→[Joku ji]	Joku ji .	Jokuji .			
+336-1	[...]→[?? ?]	?? ?	...			
+339-4	[amagadu modukare]→[amagadumodukare]	Nowu dukodire, akera amagadumodukare ji .	Nowu dukodire , akera amagadu modukare ji .			
+345-1	[...]→[?? ?]	?? ?	...			
+357-9	[]→[.. .]	HO...o.. .	HO ... o			
+374-13	[kuru ce]→[kuruce]	Ikudure toro kuruce toro maragodui oino jitudu tabo .	Ikudure toro kuru ce toro maragodui oino jitudu tabo .			
+377-5	[ekuruto]→[ekuru to]	Irerogu tugu tu apogo ekuru to .	Irerogu tugu tu apogo ekuruto .			
+377-6	[Du rogure]→[Durogure]	Durogure ire ko tu tu...imaragodu tabo, nowu boepa jitu tabo .	Du rogure ire ko tu tu ... imaragodu tabo , nowu boepa jitu tabo .			
+381-10	[]→[...]	Iedaga, toro!...Iedaga reko, arududo, arududo !	Iedaga , toro ! Iedaga reko , arududo , arududo !			
+382-13	[]→[...]	Emode inogwa boro akodo pi...awuge ekugure ewogai !	Emode inogwa boro akodo pi awuge ekugure ewogai !			
+394-1	[aroia roguto]→[aroiaroguto]	Icare ire eigodo birirogu ta, ire etoiaga birirogu ta, icare ire eworogu ra pugeje, ire tugu, tugu, tugu imijigu aroiaroguto .	Icare ire eigodo birirogu ta , ire etoiaga birirogu ta , icare ire eworogu ra pugeje , ire tugu , tugu , tugu imijigu aroia roguto .			
+394-2	[etoiaga rogu]→[etoiagarogu]	Icare ire cewu etoiagarogu, eigodorogu ire bu toro bukigu keje, nowu eigodo birirogu kiduwo .	Icare ire cewu etoiaga rogu , eigodorogu ire bu toro bukigu keje , nowu eigodo birirogu kiduwo .			
+394-9	[Imedugodumode]→[Imedugodu mode]	Imedugodu mode meri to dukeje iwadumode bai oino, ia okwarurogu bogai, iwo ia okwarurogu bito itao kudawuce .	Imedugodumode meri to dukeje iwadumode bai oino , ia okwarurogu bogai , iwo ia okwarurogu bito itao kudawuce .			
+397-4	[Paroiwa modukare]→[Paroiwamodukare]	- Paroiwamodukare pawo boe pado iporu gajeje .	- Paroiwa modukare pawo boe pado iporu gajeje .			
+399-9	[aroia roguto]→[aroiaroguto]	Ire to micigu aroiaroguto .	Ire to micigu aroia roguto .			
+401-5	[kodobo rogudo]→[kodoborogudo]	Ire kodoborogudo tu nowu ike otoe jace .	Ire kodobo rogudo tu nowu ike otoe jace .			
+402-11	[otoe roguce]→[otoeroguce]	Taregodumode ipiji ma, imodukare taguno awu ike otoeroguce .	Taregodumode ipiji ma , imodukare taguno awu ike otoe roguce .			
+418-9	[Paroiwa modukare]→[Paroiwamodukare]	Ia akore Paroiwamodukare, iroiwakare, ikedure iaji jamedu .	Ia akore Paroiwa modukare , iroiwakare , ikedure iaji jamedu .			
+426-5	[akarito]→[akari to]	Egore iage etaregodu kigodure woe awu kadoguru akari to .	Egore iage etaregodu kigodure woe awu kadoguru akarito .			
+433-2	[bato]→[ba to]	Du eedure woe, eragojere woe. Akore pawo awu jugodoge ewu awu kowarudode ewugeje, eregoduwo ebo pabiji toro ba to .	Du eedure woe , eragojere woe . Akore pawo awu jugodoge ewu awu kowarudode ewugeje , eregoduwo ebo pabiji toro bato .			
+433-4	[amagadu modukare]→[amagadumodukare]	Dukodire pamorora amagadumodukare pai .	Dukodire pamorora amagadu modukare pai .			
+434-6	[]→[to]	Egore woere boere kaiamodoge eno aroe etugu woe moto to .	Egore woere boere kaiamodoge eno aroe etugu woe moto .	sim		
+437-4	[-Imedu rogu]→[- Imedurogu]	-Imedurogu, akerogu reo !	-Imedu rogu , akerogu reo !			
+437-6	[-Iedaga]→[- Iedaga]	-Iedaga, akerogu reo !	-Iedaga , akerogu reo !			
+438-3	[Imedu rogu]→[Imedurogu]	- Imedurogu, akerogu reo !	- Imedu rogu , akerogu reo !			
+441-3	[]→[.. .]	M...m.. .	M ... m			
+443-1	[kuodaga)]→[kuodaga )]	Boe ekare kabiwu boe enoroe, boe ekare kabiwu boe etadu,.iere akodaga, metuia boe ekare kabiwu boe etadu iere apeodaga, metuia boe ekare kabiwu boe etadu iere nodaga, boe ekare kabiwu boe etadu iere kuodaga), boe ekare kabiwu boe etadu iere oce boroga .	Boe ekare kabiwu boe enoroe , boe ekare kabiwu boe etadu , . iere akodaga , metuia boe ekare kabiwu boe etadu iere apeodaga , metuia boe ekare kabiwu boe etadu iere nodaga , boe ekare kabiwu boe etadu iere kuodaga) , boe ekare kabiwu boe etadu iere oce boroga .			
+450-8	[amirewu rogudo]→[amirewurogudo]	Ire amirewurogudo ema .	Ire amirewu rogudo ema .			
+450-11	[ju roguto]→[juroguto]	Icare ire ikera tugu ino juroguto pugeje .	Icare ire ikera tugu ino ju roguto pugeje .			
+451-32	[bato]→[ba to]	Ikodo apo jii toro ba to .	Ikodo apo jii toro bato .			
+458-14	[boeto]→[boe to] ; [boeto]→[boe to]	Itaore boe to tu , boe to tu .	Itaore boeto tu , boeto tu .			
+466-2	[irmãs)]→[irmãs )]	Icare imedugodure.Akore imedu, woere unudure woe a mulher ficou dormindo com as irmãs) .	Icare imedugodure . Akore imedu , woere unudure woe a mulher ficou dormindo com as irmãs) .			
+472-3	[amago modukare]→[amagomodukare] ; [amugu modukare]→[amugumodukare]	Akore amagomodukare kuri je, amode barigu, amugumodukare apo, amode akera ra piji .	Akore amago modukare kuri je , amode barigu , amugu modukare apo , amode akera ra piji .			
+476-3	[du kae]→[dukae]	Ire iragojedo ta , iregodure pobo to, ia poborogu kodure woe dukae .	Ire iragojedo ta , iregodure pobo to , ia poborogu kodure woe du kae .			
+479-5	[aroiwa modukare]→[aroiwamodukare]	Itodumode ma, aroiwamodukare ji awo biegado, awo akedudo .	Itodumode ma , aroiwa modukare ji awo biegado , awo akedudo .			
+482-1	[Iguru to]→[Iguruto]	Icare iture toro , woje awu Cio-Cio Iguruto toro .	Icare iture toro , woje awu Cio-Cio Iguru to toro .			
+482-14	[-Cio]→[- Cio]	Nowu boe etawara padui Rokoeiao kajeje toro, nowu Cio -Cio todu bukeje, ca .	Nowu boe etawara padui Rokoeiao kajeje toro , nowu Cio -Cio todu bukeje , ca .			
+485-1	[-Cio]→[- Cio]	Ikodo ki toro, nowu Cio -Cio Iguruto .	Ikodo ki toro , nowu Cio -Cio Iguruto .			
+486-8	[]→[to]	Unure baigatu udo nono nono borore tugajeje: Iceba baiga atu cidugoduwo ii. Akore ioguduba ure joru tugu awu moto to ?	Unure baigatu udo nono nono borore tugajeje : Iceba baiga atu cidugoduwo ii . Akore ioguduba ure joru tugu awu moto ?	sim		
+487-5	[-Cio]→[- Cio]	Cegodure jii ...cere baado Cio -Cio Iguru tada .	Cegodure jii ... cere baado Cio -Cio Iguru tada .			
+488-18	[bato]→[ba to]	Icare iture toro ba to .	Icare iture toro bato .			
+489-6	[bato]→[ba to]	Icare cedure ba to . Akore atudo mato barogwa to pugeje .	Icare cedure bato . Akore atudo mato barogwa to pugeje .	sim		
+497-21	[]→[...]	Icare cere jorugo toro tu...Icare barogwa kododure ja tuku .	Icare cere jorugo toro tu Icare barogwa kododure ja tuku .			
+498-20	[kudu rogu]→[kudurogu]	Cege armoçorogu tu parina kudurogu .	Cege armoçorogu tu parina kudu rogu .			
+498-21	[du rogure]→[durogure]	Cere açucarogu tugu to, durogure cere kowuje .	Cere açucarogu tugu to , du rogure cere kowuje .			
+499-13	[-Woere]→[- Woere]	-Woere tare buke bu woe !	-Woere tare buke bu woe !			
+500-5	[]→[...]	Ere buke okwa to pui...pao !	Ere buke okwa to pui pao !			
+500-7	[-Ca]→[- Ca]	-Ca !	-Ca !			
+505-16	[koraoji]→[korao ji]	Cenogwarinure nowu korao ji .	Cenogwarinure nowu koraoji .			
+507-9	[kuru roguce]→[kururoguce]	Inagore Ikuduwo awu aora kururoguce .	Inagore Ikuduwo awu aora kuru roguce .			
+507-11	[kuru roguce]→[kururoguce]	Ire aora kado piji ikeje, ikuduwo aora kururoguce .	Ire aora kado piji ikeje , ikuduwo aora kuru roguce .			
+508-14	[ewororoji]→[ewororo ji]	Iture toro , barae ewororo ji .	Iture toro , barae ewororoji .			
+509-9	[]→[...]	Ire buke jado oino tu...Dukeje icare jore iwugeto Krai .	Ire buke jado oino tu Dukeje icare jore iwugeto Krai .			
+512-3	[pawugeruru modukare]→[pawugerurumodukare]	Egore pawugerurumodukare pugeje .	Egore pawugeruru modukare pugeje .			
+513-12	[awu roguce]→[awuroguce]	Pawo biado, pagewo awuroguce .	Pawo biado , pagewo awu roguce .			
+516-10	[-Kaito]→[- Kaito]	Pagaregodu mariguwo Kai -Kaito .	Pagaregodu mariguwo Kai -Kaito .			
+518-15	[ai rogu]→[airogu]	Apido airogu .	Apido ai rogu .			
+519-6	[]→[...]	Kodo mato Boe etae jii ...mato .	Kodo mato Boe etae jii mato .			
+526-4	[]→[...]	Cere nowu boeburireboe kado ta...cere jado .	Cere nowu boeburireboe kado ta cere jado .			
+526-15	[bato]→[ba to]	Dukeje icare cedure, cegodo jii toro ba to .	Dukeje icare cedure , cegodo jii toro bato .			
+526-16	[kuru roguce]→[kururoguce]	Cegudure akogo kururoguce .	Cegudure akogo kuru roguce .			
+530-3	[Aredu rogure]→[Aredurogure]	Aredurogure ema .	Aredu rogure ema .			
+530-11	[Kuri rogure]→[Kurirogure]	Inagore Kurirogure pegare .	Inagore Kuri rogure pegare .			
+534-3	[-Kaito]→[- Kaito]	Itaregodure Kai -Kaito .	Itaregodure Kai -Kaito .			
+534-4	[]→[...]	Icare cere pagado kajeje ta...dukejere icare ure togwagirido .	Icare cere pagado kajeje ta dukejere icare ure togwagirido .			
+551-3	[bato]→[ba to]	Cedaregodure ebo ba to .Oinore boe erore cedae !	Cedaregodure ebo bato . Oinore boe erore cedae !			
+554-8	[kejeboe roguboe]→[kejeboeroguboe]	Icare cere cegeragu cegerogu ji, cemode kowuje awara kejeboeroguboe, cere barigu meriri rerewuto .	Icare cere cegeragu cegerogu ji , cemode kowuje awara kejeboe roguboe , cere barigu meriri rerewuto .			
+558-10	[]→[...]	Icare inudure rugadu Krai jii ...je .	Icare inudure rugadu Krai jii je .			
+563-2	[ko rogure]→[korogure]	Nowure icare kokare rabodu.Oinore korogure tu je .	Nowure icare kokare rabodu . Oinore ko rogure tu je .			
+564-5	[]→[...]	Cere nowu ika bu tu...cere cedawuje piji .	Cere nowu ika bu tu cere cedawuje piji .			
+573-2	[]→[...]	Cere cedaredo nowu ikato jo...Icare cedure .	Cere cedaredo nowu ikato jo Icare cedure .			
+574-1	[]→[...]	Cegodo jii, cedaore kuri...cedododai, nowu kugaru kurirewu kae .	Cegodo jii , cedaore kuri cedododai , nowu kugaru kurirewu kae .			
+585-5	[]→[...]	Eka kurire kode egonure juh...joruto .	Eka kurire kode egonure juh joruto .			
+590-7	[bakaruji]→[bakaru ji]	Icare readodure bakaru ji .	Icare readodure bakaruji .			
+592-1	[...]→[?? ?]	?? ?	...			
+593-12	[bato]→[ba to]	Icare, boeco paru jire cedaregodure ba to .	Icare , boeco paru jire cedaregodure bato .			
+599-14	[bato]→[ba to]	Cedaregodure ba to .	Cedaregodure bato .			
+601-1	[...]→[?? ?]	?? ?	...			
+603-12	[bato]→[ba to]	Icare cedure ba to .	Icare cedure bato .			
+606-2	[bato]→[ba to]	Cegodo jii toro ba to .	Cegodo jii toro bato .			
+611-2	[]→[.. .]	Inagore,Atugo aregoduio.. .	Inagore , Atugo aregoduio			
+615-1	[...]→[?? ?]	?? ?	...			
+617-2	[bato]→[ba to]	Cedure ba to .	Cedure bato .			
+617-3	[bato]→[ba to]	Cegodure meri woe Cegodo jii toro ba to .Oinore akore tugodui tura tabo, nowu tumedage emearuduwo turaji rade ako ino .	Cegodure meri woe Cegodo jii toro bato . Oinore akore tugodui tura tabo , nowu tumedage emearuduwo turaji rade ako ino .			
+618-15	[bato]→[ba to]	Cegodure jii ...toro ba to .	Cegodure jii ... toro bato .			
+619-7	[paroiwa modukare]→[paroiwamodukare]	Mare paroiwamodukare .	Mare paroiwa modukare .			
+619-21	[ituguruto]→[ituguru to]	Icare cedure toro ituguru to .	Icare cedure toro ituguruto .			
+631-9	[bato]→[ba to]	Cegodo jii toro ba to .	Cegodo jii toro bato .			
+632-10	[bato]→[ba to]	Icare cedure ba to .	Icare cedure bato .			
+637-7	[tamaragodu modukare]→[tamaragodumodukare]	Akore tamaragodumodukare boeco ji .	Akore tamaragodu modukare boeco ji .			
+637-12	[cedamu modukare]→[cedamumodukare]	Mare cedamumodukare .	Mare cedamu modukare .			
+645-2	[farofa’]→[farofa ’]	Nowu barae egore farofa’, nowu cenogwagere .	Nowu barae egore farofa’ , nowu cenogwagere .			
+652-1	[areduji]→[aredu ji]	Icare akore nowu aredu ji, akore Akogere?,Akore ikoge bokwa .	Icare akore nowu areduji , akore Akogere ? , Akore ikoge bokwa .	sim		
+653-6	[iragojeradumode]→[iragoje radumode]	Kodi iragoje radumode woje boe mae tada !	Kodi iragojeradumode woje boe mae tada !			
+658-8	[ereruji]→[ereru ji]	Cedaiwore ei pugeje , ereru ji pugeje .	Cedaiwore ei pugeje , ereruji pugeje .			
+677-22	[Amirewu rogure]→[Amirewurogure]	Ioga o Amirewurogure imode kowuje jao .	Ioga o Amirewu rogure imode kowuje jao .			
+683-14	[ira rogu]→[irarogu]	Icare cewoadure ia ewoadaerogu ji: irarogu, damarogu jire cewoadure, ceegare tabo .	Icare cewoadure ia ewoadaerogu ji : ira rogu , damarogu jire cewoadure , ceegare tabo .			
+684-7	[iwoadu keje]→[iwoadukeje]	Inagore woe iwoadukeje tu ...	Inagore woe iwoadu keje tu ...			
+686-5	[Igreja roguto]→[Igrejaroguto]	Icare cere ceremo toro ceno Igrejaroguto .	Icare cere ceremo toro ceno Igreja roguto .			
+697-8	[kigadu rogure]→[kigadurogure]	Aroe kugu kigadurogure ure mugudo tu keje .	Aroe kugu kigadu rogure ure mugudo tu keje .			
+700-11	[baito]→[bai to]	Rekodo toro taci toro bai to ao kae .	Rekodo toro taci toro baito ao kae .			
+704-11	[pega rogu]→[pegarogu]	Nowu uwai pega pegarogu, mugure awara okwai .	Nowu uwai pega pega rogu , mugure awara okwai .			
+709-14	[...]→[.. .]	Iture epiji nowu imedage ewogai.. .	Iture epiji nowu imedage ewogai ...	sim		
+713-8	[du rogu]→[durogu]	Dukeje icare itaore tu...Bobora kugurogu meture tu ia ruwobo meriri tada du ure nono upe ewore tu je durogu .	Dukeje icare itaore tu ... Bobora kugurogu meture tu ia ruwobo meriri tada du ure nono upe ewore tu je du rogu .			
+713-12	[towu rogure]→[towurogure]	Aroe kugu pobo towurogure mugure tu je .	Aroe kugu pobo towu rogure mugure tu je .			
+716-2	[imago ji]→[imagoji]	Tawiapagado imagoji .	Tawiapagado imago ji .			
+732-12	[baito]→[bai to]	Iwiapagare toro bai to tu je .	Iwiapagare toro baito tu je .			
+738-19	[ike rogure]→[ikerogure]	Kode ia ikerogure ire amudo, iarema ikare amudo, ire iwu remo grai grai grai, ike boi koia .	Kode ia ike rogure ire amudo , iarema ikare amudo , ire iwu remo grai grai grai , ike boi koia .			
+751-2	[]→[...]	Ire nowu buke bu tu...ire jado .	Ire nowu buke bu tu ire jado .			
+752-19	[bato]→[ba to]	Itaidure iwo towuje ba to .	Itaidure iwo towuje bato .			
+758-9	[boe kuru]→[boekuru]	Boe ekudure boekuru ce tuiegare tabo , ere tugu kuru to , ere kicarudo .	Boe ekudure boe kuru ce tuiegare tabo , ere tugu kuru to , ere kicarudo .			
+761-1	[‘caminhão]→[‘ caminhão]	Icare boe eture toro ‘caminhão tabo pugeje .	Icare boe eture toro ‘caminhão tabo pugeje .			
+762-7	[piga’]→[piga ’]	Ieripo tabo tagudure piga’ kuruce, taroiwawo karei .	Ieripo tabo tagudure piga’ kuruce , taroiwawo karei .			
+767-3	[kodu modukare]→[kodumodukare]	Icare nowu barae egore Coqueiro kodumodukare .	Icare nowu barae egore Coqueiro kodu modukare .			
+767-4	[kodu modukare]→[kodumodukare]	Frederico kodumodukare .	Frederico kodu modukare .			
+767-5	[kodu modukare]→[kodumodukare]	Piodudo kodumodukare .	Piodudo kodu modukare .			
+770-3	[epa rogudo]→[eparogudo]	Inure nowu eparogudo ereore tu tu tu, dutabore epa cama padure .	Inure nowu epa rogudo ereore tu tu tu , dutabore epa cama padure .			
+774-6	[kudawu rogudo]→[kudawurogudo]	Icare ure bairogu bu: ure itao kudawurogudo .	Icare ure bairogu bu : ure itao kudawu rogudo .			
+775-1	[...]→[?? ?]	?? ?	...			
+775-15	[Ake rogu]→[Akerogu]	Akerogu .	Ake rogu .			
+778-1	[...]→[?? ?]	?? ?	...			
+779-13	[bato]→[ba to]	Cegodure mato jii, cedaregodure ba to .	Cegodure mato jii , cedaregodure bato .			
+782-1	[...]→[?? ?]	?? ?	...			
+782-4	[ikato]→[ika to]	Icare cere ewarigu ika to .	Icare cere ewarigu ikato .			
+787-4	[akuriji]→[akuri ji]	Inagore Ipo to akuri ji .	Inagore Ipo to akuriji .			
+787-11	[bato]→[ba to]	Icare cedaregodure woe ba to .	Icare cedaregodure woe bato .			
+793-6	[paga modukare]→[pagamodukare]	Emugu puredu tu oino pudui, epega remawu iure Tuiorudure jiwu boe enoerogu boe, boe enoroe, boe ekerogu, etao pagamodukare ji .	Emugu puredu tu oino pudui , epega remawu iure Tuiorudure jiwu boe enoerogu boe , boe enoroe , boe ekerogu , etao paga modukare ji .			
+802-1	[baito]→[bai to]	Nowu padre ure turemo woe awu bai to woe, nowu kaiamo apo .	Nowu padre ure turemo woe awu baito woe , nowu kaiamo apo .			
+807-11	[]→[...]	Jore toro bai up oto...coku .	Jore toro bai up oto coku .			
+808-4	[-Cio]→[- Cio]	Icare ure Boe etudo nowa kae, nabure etae, kuide etae woje Cio -Cio Iiguruto .	Icare ure Boe etudo nowa kae , nabure etae , kuide etae woje Cio -Cio Iiguruto .			
+811-1	[baito]→[bai to]	Kocare ia Padre, kuredogedu rema, ricore, du icare aidure tuwo tugera bararedo woe awu Meruri ji, joru cekawo bai to pugeje .	Kocare ia Padre , kuredogedu rema , ricore , du icare aidure tuwo tugera bararedo woe awu Meruri ji , joru cekawo baito pugeje .			
+817-2	[roiaji]→[roia ji]	Ia baraedu roiwakare awu roia ji .	Ia baraedu roiwakare awu roiaji .			
+819-3	[bato]→[ba to]	Icare cedure toro ba to .	Icare cedure toro bato .			
+828-6	[inodu rogure]→[inodurogure]	Nowu inodurogure cemearudu awadudo cei .	Nowu inodu rogure cemearudu awadudo cei .			
+828-9	[bato]→[ba to]	Akore tamode tagodo korobadukeje, tamode reko reko toro ba to .	Akore tamode tagodo korobadukeje , tamode reko reko toro bato .			
+829-4	[bato]→[ba to]	Icare cegodo korobadure, icare cere reko mato ba to .	Icare cegodo korobadure , icare cere reko mato bato .			
+842-7	[ia rogu]→[iarogu]	Ure kogodurewuge, iera kiarirewuge ure emaragodudo rugadu, tugewo iarogu, tuwo iarogu ko du bogai .	Ure kogodurewuge , iera kiarirewuge ure emaragodudo rugadu , tugewo ia rogu , tuwo iarogu ko du bogai .			
+843-5	[o rogu]→[orogu]	Akore awu Pao Aroe Eimejera orogu .	Akore awu Pao Aroe Eimejera o rogu .			
+847-7	[]→[...]	Ia akore He...Tawadaru keadukaba .	Ia akore He Tawadaru keadukaba .			
+856-3	[betu roguce]→[beturoguce]	Tadukaba roga, teguduwo ia pobo beturoguce jao .	Tadukaba roga , teguduwo ia pobo betu roguce jao .			
+860-18	[cewugeto]→[cewuge to]	Boe butukare cewuge to .	Boe butukare cewugeto .			
+872-5	[iregodaji]→[iregoda ji]	Icare makore iregoda ji .	Icare makore iregodaji .			
+873-8	[ema reo]→[emareo]	Akore emareo .	Akore ema reo .			
+881-9	[Ceba rogure]→[Cebarogure] ; [ceba rogudo]→[cebarogudo] ; [pobo rogudo]→[poborogudo]	Cebarogure nono jamedu: Paigrature cebarogudo, ure cege poborogudo, nowu tori mo keje rugadu .	Ceba rogure nono jamedu : Paigrature ceba rogudo , ure cege pobo rogudo , nowu tori mo keje rugadu .			
+883-12	[bato]→[ba to]	Cedaregodure ba to .	Cedaregodure bato .			
+883-30	[bato]→[ba to]	Cedaregodure ba to .	Cedaregodure bato .			
+894-3	[Mariamode]→[Maria mode] ; [Ma]→[ma]	Pawo cruz bu pawugeje , Ave Maria mode pobe ma awu metuia bokware .	Pawo cruz bu pawugeje , Ave Mariamode pobe Ma awu metuia bokware .	sim		
+894-8	[ceeri to]→[ceerito]	Icare cere cegera to ceerito .	Icare cere cegera to ceeri to .			
+898-1	[uru roguce]→[ururoguce]	Padre akore Taguduwo ia pobo ururoguce jao .	Padre akore Taguduwo ia pobo uru roguce jao .			
+899-2	[bato]→[ba to]	Boe eture ba to .	Boe eture bato .			
+899-8	[baitowu]→[bai towu]	Rekodumode bai towu kodokorare bi egare, karo kodu tabo .	Rekodumode baitowu kodokorare bi egare , karo kodu tabo .			
+899-11	[baitowu]→[bai towu]	Icare Boere makudumode bai towu bu cewu kodokora biegarewu keje .	Icare Boere makudumode baitowu bu cewu kodokora biegarewu keje .			
+903-13	[]→[...]	Nowu aroe ure turagojedo ta...Ure tugera bu oino, ime etao keje oino woe .	Nowu aroe ure turagojedo ta Ure tugera bu oino , ime etao keje oino woe .			
+910-7	[itoboguru rogure]→[itobogururogure]	Mare cewu marido itobogururogure tu tu oino du itogwakire barigudure pobo to Ire ito bu pumeji .	Mare cewu marido itoboguru rogure tu tu oino du itogwakire barigudure pobo to Ire ito bu pumeji .			
+916-3	[oecerewu rogure]→[oecerewurogure]	Ino oecerewurogure mito tu je .	Ino oecerewu rogure mito tu je .			
+928-11	[taemaru modukare]→[taemarumodukare]	Egore taemarumodukare sal bogai pugeje, nowu sal pemega karaduie, rakaie, mare nowu sal bokware duie rakakaie, barigoduie, nonoie icare boe togwamearuduie boe roji, boe ro remawuji, tuiamedu tabo .	Egore taemaru modukare sal bogai pugeje , nowu sal pemega karaduie , rakaie , mare nowu sal bokware duie rakakaie , barigoduie , nonoie icare boe togwamearuduie boe roji , boe ro remawuji , tuiamedu tabo .			
+929-6	[]→[...]	Akore gripe rakudu...Ia ikogodae .	Akore gripe rakudu Ia ikogodae .			
+934-6	[bato]→[ba to]	Ikodo tabo jii ...toro ba to .	Ikodo tabo jii ... toro bato .			
+940-3	[Kodu rogu]→[Kodurogu] ; [ra rogu]→[rarogu]	Kodurogu, rarogu, birirogu bukejere aragodumode, Boe egoiaji .	Kodu rogu , ra rogu , birirogu bukejere aragodumode , Boe egoiaji .			
+940-17	[ikujeto]→[ikuje to]	Metage emagare ikuje to .	Metage emagare ikujeto .			
+941-14	[]→[...]	Inagore Kodire inogoinooo...itore iwage tawogai torooo... !	Inagore Kodire inogoinooo itore iwage tawogai torooo ... !			
+947-4	[roiaji]→[roia ji]	Ure finado Tiago udo tuioruduiwado boe ewadaru ji, roia ji pugeje .	Ure finado Tiago udo tuioruduiwado boe ewadaru ji , roiaji pugeje .			
+947-7	[Akore kaba]→[Akorekaba]	Akorekaba jiba Boe ego ino ?	Akore kaba jiba Boe ego ino ?			
+948-8	[roiaji]→[roia ji]	Pagire icare pamode awu botugodudoge eerudiwado pugeje tuwadaru ji, roia ji .	Pagire icare pamode awu botugodudoge eerudiwado pugeje tuwadaru ji , roiaji .			
+957-1	[...]→[?? ?]	?? ?	...			
+957-2	[Akore kaba]→[Akorekaba]	Akorekaba bogaiba ekiarigodumode ?	Akore kaba bogaiba ekiarigodumode ?			
+957-3	[piga roguce]→[pigaroguce]	Inagore amode ekududo tu tu pigaroguce, mito tu, mito tu je dukeje etaidumode turagojewo woe .	Inagore amode ekududo tu tu piga roguce , mito tu , mito tu je dukeje etaidumode turagojewo woe .			
+964-5	[]→[.. .]	Imagokare Itaiwore tu.. .	Imagokare Itaiwore tu			
+967-12	[po rogu]→[porogu]	Cegodo jii ia paga porogu to .	Cegodo jii ia paga po rogu to .			
+969-4	[café roguce]→[caféroguce]	Cere cenoroe tawujedu akedudo, dukeje ekudure caféroguce, dukejere eture pugeje .	Cere cenoroe tawujedu akedudo , dukeje ekudure café roguce , dukejere eture pugeje .			
+971-2	[awara roguto]→[awararoguto]	Boe ekiarigodure nowu awararoguto rugadu .	Boe ekiarigodure nowu awara roguto rugadu .			
+978-3	[café roguce]→[caféroguce]	Ure ikududo caféroguce .	Ure ikududo café roguce .			
+978-9	[baitowuge]→[bai towuge]	Ukare turemo bai towuge ewiapagare mako jiwu radio jeture bai poro keje duji .	Ukare turemo baitowuge ewiapagare mako jiwu radio jeture bai poro keje duji .			
+983-8	[onaregedu ji]→[onaregeduji]	Icare ire itaiwodo bogai , iorudure ia baraedu onaregeduji , kurire oino , ure oino tu je .	Icare ire itaiwodo bogai , iorudure ia baraedu onaregedu ji , kurire oino , ure oino tu je .			
+984-10	[2]→[2.500] ; [500 .]→[]	Inagore Nowu jamedu boe morire 2.500 .	Inagore Nowu jamedu boe morire 2 . 500 .			
+dic_0267	[imedu kabagururewu]→[imedukabagururewu]	iorudure ia imedukabagururewu ji tuwai paru .	iorudure ia imedu kabagururewu ji tuwai paru .			
+dic_0426	[pa?]→[pa ?]	ceebuda pa? .	ceebuda pa? .			
+dic_0540	[paerigi ce]→[paerigice]	jerigi reko ba to paerigice .	jerigi reko ba to paerigi ce .			
+dic_0817	[eimo ji]→[eimoji]	iokudunure boe eimoji .	iokudunure boe eimo ji .			
+dic_0838	[riruroguto]→[rirurogu to]	ure tugera kagu to rirurogu to .	ure tugera kagu to riruroguto .			
+dic_1023	[iaboeji]→[iaboe ji]	ure pado pageragu iaboe ji .	ure pado pageragu iaboeji .			
+dic_1196	[boeji]→[boe ji]	akore taie tageragu boe ji .	akore taie tageragu boeji .			
+dic_1200	[tage:ragu]→[tage : ragu]	tamode tage:ragu boe ji .	tamode tage:ragu boe ji .			
+dic_1202	[inago:re]→[inago : re]	inago:re tamodukae boe maku .	inago:re tamodukae boe maku .			
+dic_1266	[itugira, atugira, utugira, cedugira, padugira, tadugira, etugira,]→[itugira , atugira , utugira , cedugira , padugira , tadugira , etugira ,]	itugira, atugira, utugira, cedugira, padugira, tadugira, etugira, tudugira .	itugira, atugira, utugira, cedugira, padugira, tadugira, etugira, tudugira .			
+dic_1274	[(falou]→[( falou]	akore tuiagu boe maku (falou que .	akore tuiagu boe maku (falou que .			
+dic_1275	[(falou]→[( falou]	akore tuiagu maragodudo (falou que .	akore tuiagu maragodudo (falou que .			
+dic_1287	[ji tuji]→[jituji]	jorudure tumode tugeragu boe jituji .	jorudure tumode tugeragu boe ji tuji .			
+dic_0487	[]→[jeke] ; [keje]→[]	aria jeke je .	aria je keje .			
+dic_0563	[jetudo?]→[jetudo ?]	kaiba imode kuiada jetudo ? .	kaiba imode kuiada jetudo? .			
+dic_1120	[boepa tore]→[boepatore]	boepatore Pedro uture .	boepa tore Pedro uture .			
+NT-OCH-Mc-1.14-15	[bai corewu]→[baicorewu]	Icare baraere João tugu baicorewu to , du rekodajire icare Jesus uture Galiléia kae , ure Pao o bakaru maiwu pemegarewu kuo , tagoi icare boe aregodure pudae , Pao o boe pemegarewu aregodunure , icare tagodorogado tai , tamearutorudo Pao o bakaru maiwu pemegarewu ji .	Icare baraere João tugu bai corewu to , du rekodajire icare Jesus uture Galiléia kae , ure Pao o bakaru maiwu pemegarewu kuo , tagoi icare boe aregodure pudae , Pao o boe pemegarewu aregodunure , icare tagodorogado tai , tamearutorudo Pao o bakaru maiwu pemegarewu ji .			
+NT-OCH-Mc-1.44	[koia boe]→[koiaboe]	Amagokaba boe ewiegai , mare toro , sacerdote jorududo ai , ia akomearogu maku apemegagodu mori ce , Moisés bataru reore , apemegagodu koiaboe reore .	Amagokaba boe ewiegai , mare toro , sacerdote jorududo ai , ia akomearogu maku apemegagodu mori ce , Moisés bataru reore , apemegagodu koia boe reore .			

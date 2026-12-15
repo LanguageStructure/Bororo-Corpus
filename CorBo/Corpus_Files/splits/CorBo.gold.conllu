@@ -1820,7 +1820,7 @@
 # text = Dukejere Boe ere tugirimi mato pugeje , etaidukare toro pugeje kodi .
 # text_por = Depois os Bororo voltaram, não gostaram mais de lá.
 # text_eng =
-1	Dukejere	dukeje	ADV	adv	Mood=Ind	4	advmod	_	Morph=du=keje=re
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	4	advmod	_	Morph=du-keje=re
 2	Boe	Boe	PROPN	propn	Number=Plur	3	dep	_	_
 3	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	4	nsubj	_	Morph=e=re
 4	tugirimi	kirimi	VERB	v	Person=3|Reflex=Yes	0	root	_	_
@@ -1906,7 +1906,7 @@
 # text = Dukejere eture mato pugeje .
 # text_por = Depois vieram embora de novo.
 # text_eng =
-1	Dukejere	dukeje	ADV	adv	Mood=Ind	2	advmod	_	Morph=du=keje=re
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	2	advmod	_	Morph=du-keje=re
 2	eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=tu=re
 3	mato	mato	ADV	adv	_	2	advmod	_	_
 4	pugeje	pugeje	ADV	adv	_	2	advmod	_	_
@@ -3053,7 +3053,7 @@
 # text = Dukejere icare ia baraedu aregodure toro Meruri piji, imarido tabo .
 # text_por = Depois chegou um branco procedente de Meruri, com carro de boi., Olhei...
 # text_eng =
-1	Dukejere	dukeje	ADV	adv	Mood=Ind	5	advmod	_	Morph=du=keje=re
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	5	advmod	_	Morph=du-keje=re
 2	icare	icare	ADV	adv	_	5	advmod	_	_
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
 4	baraedu	barae	NOUN	n	Number=Sgtv	5	punct	_	_
@@ -3642,7 +3642,7 @@
 # text = Dukejere nowu baraedu jetadure .
 # text_por = Depois o branco acordou.
 # text_eng =
-1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du=keje=re
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du-keje=re
 2	nowu	nowu	DET	dem	Number=Plur	3	det	_	_
 3	baraedu	baraedu	NOUN	n	Number=Sgtv	4	nsubj	_	_
 4	jetadure	jetadu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
@@ -3654,7 +3654,7 @@
 # text_eng =
 1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Morph=u=re
 2	akedudo	akedu	VERB	vt	Number=Sing|Person=3|Voice=Cau	4	nsubj	_	_
-3	dukejere	dukeje	ADV	adv	Mood=Ind	2	mark	_	Morph=du=keje=re
+3	dukejere	dukeje	ADV	adv	Mood=Ind	2	mark	_	Morph=du-keje=re
 4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 5	taregodumode	aregodu	VERB	v	Mood=Ind|Number=Plur|Person=2|Status=Irr	4	ccomp	_	_
 6	boidoge	boi	NOUN	n	Number=Plur	5	obl	_	_
@@ -3782,7 +3782,7 @@
 1	Ikudure	kudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	tu	tu	ADV	adv	_	1	ccomp	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	dukejere	dukeje	ADV	adv	Mood=Ind	8	advmod	_	Morph=du=keje=re
+4	dukejere	dukeje	ADV	adv	Mood=Ind	8	advmod	_	Morph=du-keje=re
 5	icare	icare	ADV	adv	_	8	advmod	_	_
 6	nowu	nowu	DET	dem	Mood=Ind|Number=Sing|Person=1	7	det	_	_
 7	baraedu	barae	NOUN	n	Number=Sgtv	8	nsubj	_	_
@@ -3801,7 +3801,7 @@
 # text = Dukejere icare egore iorubodare !
 # text_por = Depois disseram Cunhado! Eu respondi Hm?!
 # text_eng =
-1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du=keje=re
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du-keje=re
 2	icare	icare	ADV	adv	_	3	advmod	_	_
 3	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 4	iorubodare	jorubodare	NOUN	n	Number=Sing|Person=1	3	ccomp	_	_
@@ -6198,7 +6198,7 @@
 5	nowa	nowa	NOUN	n	_	6	nsubj	_	_
 6	padure	tu	VERB	vi	Clusivity=In|Mood=Ind|Number=Plur|Person=1	2	advcl	_	_
 7	tadawu	tada	ADP	posp	Nomzr=Rel|Number=Sing|Person=3	6	obl	_	_
-8	kae	kae	ADP	posp	Number=Sing|Person=3	7	case	_	Morph=0-kae_
+8	kae	kae	ADP	posp	Number=Sing|Person=3	7	case	_	Morph=0-kae
 9	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 207-1
@@ -6248,7 +6248,7 @@
 2	toragudu	oragudu	NOUN	n	Person=3|Reflex=Yes	3	obj	_	_
 3	akedudo	akedu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	dukejere	dukeje	ADV	adv	Mood=Ind	9	advmod	_	Morph=du=keje=re
+5	dukejere	dukeje	ADV	adv	Mood=Ind	9	advmod	_	Morph=du-keje=re
 6	icare	icare	ADV	adv	_	9	advmod	_	_
 7	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	9	nsubj	_	Morph=e=re
 8	aria	aria	NOUN	n	_	9	obj	_	_
@@ -9253,7 +9253,7 @@
 # text = Dukejere ere birigodure iwuge jagi jururu jururu jururu .
 # text_por = Aí que os peixes se enfileiraram pela boca da minha rede `jururu, jururu, jururu’.
 # text_eng =
-1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du=keje=re
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du-keje=re
 2	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	Morph=e=re
 3	birigodure	biri	VERB	v	Aspect=Inc|Mood=Ind|Number=Sing|Person=3	0	root	_	_
 4	iwuge	buke	NOUN	n	Number=Sing|Person=1	3	obl	_	_
