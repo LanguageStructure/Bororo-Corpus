@@ -6,14 +6,19 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 ## [Não publicado]
 
 ### Tokenizador: revisão por frequência, 2.º bloco (15/12/2026)
-- 150 decisões de FFG (planilha de revisão) em `tokenizer_revisao_frequencia.tsv`, aplicadas ao inventário v6:
-  189 formas decididas ao todo; cobertura confirmada do corpus documental de 42,7% para 62,0% dos tokens. Nenhuma
+- 152 decisões de FFG (planilha de revisão e chat) em `tokenizer_revisao_frequencia.tsv`, aplicadas ao inventário v6:
+  191 formas decididas ao todo; cobertura confirmada do corpus documental de 42,7% para 62,1% dos tokens. Nenhuma
   diverge do `Morph=` do CoNLL-U. *-do* final de *pemegado*, *pegado*, *eruduwado*, *kurido*, *kado*, *tudo* é sufixo
-  (`pega-do`); *eimejera* = `e=imejera`, *eimejerage* = `e=imejera-ge`.
-- Grafias a corrigir (FFG): *nou* → *nowu*, *eimijera* → *eimejera*, *eimijerage* → *eimejerage*, *pemegareu* →
-  *pemegarewu*, *kurireu* → *kurirewu*, *akoino* → *ako oino*: `pular` na planilha, com nota. Ocorrências por coleção
-  em `CorBo/validation/grafia_variantes_tokenizador_20261215.tsv` (os textos não foram alterados).
-- Ficaram sem decisão: *pemegawo* (`=we`?), *aregodumode* (fronteira de *godu*) e 5 formas sem análise.
+  (`pega-do`); *eimejera* = `e=imejera`, *eimejerage* = `e=imejera-ge`, *pemegawo* = `pemega=wo`, *aregodumode* =
+  `0=are-godu-modu=re`. Ficam sem análise *cristo*, *pegareu*, *pegamode*, *uwari*, *cei*.
+- **Sufixo *-godu*** (decisão de FFG): `0=are=godu=re` → `0=are-godu=re` e `ce=are=godu=re` → `ce=are-godu=re`
+  (335 tokens, 46 sentenças gold; `scripts/apply_godu_suffix.py`; registro `morph_godu_sufixo_20261215.tsv`).
+- **Grafias corrigidas nos textos** (decisão de FFG): *nou* → *nowu*, *eimijera(ge)* → *eimejera(ge)*, *pemegareu* →
+  *pemegarewu*, *kurireu* → *kurirewu*, *akoino* → *ako oino*, no *Pao Kurirewu Bataru Kurirewu* (3.699, texto-fonte
+  adaptado) e na coluna `reviewed` dos TSV (1.150, quase todas no *Bakaru Maiwu*) (`scripts/apply_grafia_variantes.py`;
+  registro `grafia_variantes_20261215.tsv`). Ficaram de fora nomes e títulos (*Aroe Pemegareu*, *Pao Kurireu*,
+  *Aroia Kurireu*…; 255), a *Enciclopédia II*, o Coqueiro e os JSON bíblicos. As grafias antigas ficam no tokenizador
+  como variantes gráficas (`tokenizer_variantes_graficas.tsv`; `variant_of` no v6, no site e no pacote).
 - **Sufixo *-modu*** (decisão de FFG): no `Morph=`, `kodu=modu=re` → `kodu-modu=re` e `rekodu=modu=re` →
   `rekodu-modu=re` (18 tokens, 4 sentenças gold; `scripts/apply_modu_suffix.py`; registro
   `morph_modu_sufixo_20261215.tsv`); *pemegamode* `pemega-modu=re` confirmada. Erros de validação: 657.

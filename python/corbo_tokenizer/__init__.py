@@ -40,6 +40,7 @@ class Token:
     status: str = "unanalysed"         # confirmed | proposed | proposed_low_support | unanalysed
     known: bool = False                # a forma está no inventário
     lang_suspect: str | None = None
+    variant_of: str | None = None      # forma padrão, quando a grafia é uma variante registrada (nou → nowu)
 
 
 def pretokenize(text: str) -> list[tuple[str, int, int]]:
@@ -91,6 +92,7 @@ class Tokenizer:
             return
         t.known = True
         t.lang_suspect = e.get("lang_suspect")
+        t.variant_of = e.get("variant_of")
         alts = e.get("analyses") or []
         from_morph = next((x for x in alts if x.get("morph") and x.get("status") == "confirmed"), None)
         cand = from_morph or next((x for x in alts if len(x.get("segments") or []) > 1

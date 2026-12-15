@@ -261,3 +261,20 @@ O mesmo script corrige um `Morph=0-kae_` (sublinhado a mais) para `0-kae`. Regis
 `scripts/apply_modu_suffix.py` troca `=modu` por `-modu` no `Morph=`: 18 tokens em 16 sentenças, 4 gold (364-2, 364-3,
 63-1, 65-2). Registro: `CorBo/validation/morph_modu_sufixo_20261215.tsv`. Regra mecânica, sem `Auto=`. Erros de
 validação: 657, como antes.
+
+## Sufixo *-godu* (decisão de FFG, 15/12/2026)
+
+*-godu* não é clítico: `0=are=godu=re` → `0=are-godu=re`, `ce=are=godu=re` → `ce=are-godu=re` (cf. *aregodumode*
+`0=are-godu-modu=re`). `scripts/apply_godu_suffix.py`: 335 tokens em 324 sentenças, 46 gold (lista no registro
+`CorBo/validation/morph_godu_sufixo_20261215.tsv`, coluna `gold`). Regra mecânica, sem `Auto=`. Erros de validação: 657.
+
+## Grafias corrigidas nos textos (decisão de FFG, 15/12/2026)
+
+*nou* → *nowu*, *eimijera* → *eimejera*, *eimijerage* → *eimejerage*, *pemegareu* → *pemegarewu*, *kurireu* →
+*kurirewu*, *akoino* → *ako oino*. `scripts/apply_grafia_variantes.py` corrige o texto-fonte adaptado do *Pao Kurirewu
+Bataru Kurirewu* (3.699; TSV gerados de novo por `import_pao_kurirewu_bataru.py`) e a coluna `reviewed` das coleções em
+TSV (1.150, quase todas no *Bakaru Maiwu*). Ficaram de fora, listados no registro `grafia_variantes_20261215.tsv`:
+*Pemegareu*/*Kurireu* em nomes e títulos (*Aroe Pemegareu*, *Bakaru Pemegareu*, *Pao Kurireu*, *Aroia Kurireu*…; 255),
+a *Enciclopédia Bororo II* (regra de nomes próprios de 01/12), `coqueiro_parallel.tsv` e os JSON bíblicos (alterações
+locais), testemunhos e colações da *História Mítica* e a etnobotânica. O CoNLL-U não tem essas grafias. As grafias antigas
+ficam no tokenizador como variantes (`CorBo/validation/tokenizer_variantes_graficas.tsv`).

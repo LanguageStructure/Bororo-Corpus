@@ -77,6 +77,13 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   sentido quando a planilha é gerada de novo); linhas decididas de formas que saíram do corpus (*aino*) ficam no fim;
   a cobertura acumulada não conta duas vezes as formas já confirmadas.
 
+## Variantes gráficas (15/12/2026)
+
+`CorBo/validation/tokenizer_variantes_graficas.tsv` (`variante`, `forma_padrao`, `decisao`): grafias que FFG corrigiu nos
+textos (*nou* → *nowu*…). O `build_tokenizer_v6.py` dá à variante a análise e o estado da forma padrão, com
+`variant_of`; o site mostra "variante gráfica de …" e o pacote preenche `Token.variant_of`. Forma padrão com duas
+palavras (*akoino* → *ako oino*) deixa a variante sem análise.
+
 ## Estados de revisão (v5)
 
 | `review_status` | Significado |
