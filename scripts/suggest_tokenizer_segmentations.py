@@ -31,6 +31,7 @@ CONLLU = ROOT / "CorBo/Corpus_Files/CorBo.conllu"
 STEM_UPOS = {"VERB", "NOUN", "ADJ", "ADV", "PROPN", "ADP", "PRON"}
 PERSON = {"i", "a", "u", "e", "pa", "ce", "ta", "tu"}   # índices pessoais: proclíticos (=)
 MIN_STEM = 2
+VOWELS = set("aeiouáéíóú")
 
 
 def nfc(s):
@@ -94,7 +95,8 @@ class Model:
         for x in PERSON:
             self.pre[x] = collections.Counter({"=": 1})   # índice pessoal: sempre proclítico
         cand = {l for l, n in lemmas.items() if n >= 2 and len(l) >= MIN_STEM and l != exclude}
-        self.stems = {x for x in stems | cand if len(x) >= MIN_STEM}
+        # sílabas do Bororo são abertas: base de lema terminada em consoante (tuw, tag, paw) é ruído de anotação
+        self.stems = {x for x in stems | cand if len(x) >= MIN_STEM and (x in stems or x[-1] in VOWELS)}
         # lemas flexionados: decompõem-se em peças conhecidas com outra base
         for l in sorted(cand - stems):
             if any(l.startswith(p) and l[len(p):] in self.stems for p in self.pre) or \

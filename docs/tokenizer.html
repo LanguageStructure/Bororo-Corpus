@@ -204,7 +204,7 @@ function corboV4Tokens(t){
   const entry=corboV4.get(word);
   if(!entry)return null; // preserva fallback para palavras fora do inventário
   const alternatives=Array.isArray(entry.analyses)?entry.analyses:[];
-  const ptNote=entry.lang_suspect==='pt'?' · possível palavra portuguesa ou empréstimo ('+entry.lang_evidence+')':'';
+  const ptNote=(entry.lang_suspect==='pt'?' · possível palavra portuguesa ou empréstimo ('+entry.lang_evidence+')':'')+(entry.variant_of?' · variante gráfica de '+entry.variant_of:'');
   // v6: análise do Morph= do CoNLL-U (anotação manual), com '=' clítico, '-' afixo e '0' expoente zero.
   const fromMorph=alternatives.find(x=>x.morph&&x.status==='confirmed');
   if(fromMorph&&(!Array.isArray(fromMorph.surface_segments)||fromMorph.surface_segments.length<2))

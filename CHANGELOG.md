@@ -6,11 +6,27 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 ## [Não publicado]
 
 ### Tokenizador: revisão por frequência, 2.º bloco (15/12/2026)
-- 149 decisões de FFG (planilha de revisão) em `tokenizer_revisao_frequencia.tsv`, aplicadas ao inventário v6:
-  188 formas decididas ao todo; cobertura confirmada do corpus documental de 42,7% para 61,9% dos tokens. Nenhuma
-  diverge do `Morph=` do CoNLL-U. *-do* final de *pemegado*, *pegado*, *eruduwado*, *kurido*, *kado*, *tudo* é sufixo
-  (`pega-do`); *eimejera* = `e=imejera`. Ficaram sem decisão: *pemegawo*, 5 formas sem análise e 7 em consulta
-  (grafia: *nou*, *eimijera*, *eimijerage*, *pemegareu*, *kurireu*, *akoino*; tipo de fronteira de *godu*: *aregodumode*).
+- 157 decisões de FFG (planilha de revisão e chat) em `tokenizer_revisao_frequencia.tsv`: as 203 linhas da planilha
+  estão decididas. O inventário v6 tem 196 formas decididas; cobertura confirmada do corpus documental de 42,7% para
+  62,7% dos tokens. Nenhuma diverge do `Morph=` do CoNLL-U. *-do* final de *pemegado*, *pegado*, *eruduwado*, *kurido*,
+  *kado*, *tudo* é sufixo (`pega-do`); *eimejera* = `e=imejera`, *eimejerage* = `e=imejera-ge`, *pemegawo* =
+  `pemega=wo`, *aregodumode* = `0=are-godu-modu=re`, *pegareu* = `pega=re-wu`, *pegamode* = `pega-modu=re`, *uwari* =
+  `u=bari`, *cei* = `ce=ji`, *cristo* indivisível.
+- Bloco 3 da planilha (as 53 formas seguintes): 50 decisões de FFG (ex.: *judeudoge* `judeu-doge`, *tumugudo*
+  `tu=mugu-do`, *pagimejera* e *pagimijera* `pa=imejera`, *itaidure* `i=aidu=re`, *ewagai* `e=bagai`). Cobertura
+  confirmada: 65,3% dos tokens. *ui* fica sem análise.
+- ***boeji* → *boe ji*, *ewiagai* → *ewiaga ji*, *pagimijera* → *pagimejera*** (FFG): 1.026 trocas nos textos pela
+  planilha de variantes, que `apply_grafia_variantes.py` passou a ler; `boe-ji` > `boe ji` na *Enciclopédia II*; no
+  CoNLL-U, 16 tokens *boeji* divididos em *boe* + *ji* (15 sentenças, nenhuma gold; `scripts/apply_boeji_split.py`).
+- **Sufixo *-godu*** (decisão de FFG): `0=are=godu=re` → `0=are-godu=re` e `ce=are=godu=re` → `ce=are-godu=re`
+  (335 tokens, 46 sentenças gold; `scripts/apply_godu_suffix.py`; registro `morph_godu_sufixo_20261215.tsv`).
+- **Grafias corrigidas nos textos** (decisão de FFG): *nou* → *nowu*, *eimijera(ge)* → *eimejera(ge)*, *pemegareu* →
+  *pemegarewu*, *kurireu* → *kurirewu*, *akoino* → *ako oino*, também em nomes e títulos (*Aroe Pemegarewu*, *Pao
+  Kurirewu*, *Aroia Kurirewu*): *Pao Kurirewu Bataru Kurirewu* (3.699, texto-fonte adaptado), coluna `reviewed` dos TSV
+  (1.405, quase todas no *Bakaru Maiwu*), Coqueiro (18), JSON bíblicos (5) e *Enciclopédia II* (normalização,
+  `WU_IN_NAMES`) (`scripts/apply_grafia_variantes.py`; registro `grafia_variantes_20261215.tsv`). As grafias antigas
+  ficam no tokenizador como variantes gráficas (`tokenizer_variantes_graficas.tsv`; `variant_of` no v6, no site e no
+  pacote).
 - **Sufixo *-modu*** (decisão de FFG): no `Morph=`, `kodu=modu=re` → `kodu-modu=re` e `rekodu=modu=re` →
   `rekodu-modu=re` (18 tokens, 4 sentenças gold; `scripts/apply_modu_suffix.py`; registro
   `morph_modu_sufixo_20261215.tsv`); *pemegamode* `pemega-modu=re` confirmada. Erros de validação: 657.

@@ -46,16 +46,21 @@ NOTE = re.compile(r'\s*\((\d+)\)?')          # "(12)"; aceita "(12" sem fechar, 
 VOWEL_U = re.compile(r'([aeo])u$', re.I)
 # Ideofones e onomatopeias ficam como impressos (não recebem -wu).
 NO_WU = {'peu', 'cou', 'pou', 'kau'}   # ideofones (f. nas notas da Enciclopédia)
+# Segmentos que recebem -wu também em nomes próprios (FFG, 15/12/2026: kurireu > kurirewu em todo o corpus).
+WU_IN_NAMES = {'kurireu'}
 WORD = re.compile(r"[A-Za-z][A-Za-z'\-]*[A-Za-z]|[A-Za-z]")
 
 
 def norm_word(w: str, proper: bool = False) -> str:
     """-u depois de vogal vira -wu em cada segmento, também antes de sufixo
     (kurireu > kurirewu; kurireu-re > kurirewure); depois saem hífens e apóstrofos.
-    Nomes próprios ficam como impressos, sem -wu (decisão de FFG, 26/11/2026: Aroia Kurireu-re > Aroia Kurireure)."""
+    Nomes próprios ficam como impressos, sem -wu (decisão de FFG, 26/11/2026), salvo os segmentos de WU_IN_NAMES
+    (FFG, 15/12/2026: Aroia Kurireu > Aroia Kurirewu, Kurireu-re > Kurirewure)."""
     segs = [seg.replace("'", '') for seg in w.split('-')]
     if not proper:
         segs = [x if x.lower() in NO_WU else VOWEL_U.sub(r'\1wu', x) for x in segs]
+    else:
+        segs = [VOWEL_U.sub(r'\1wu', x) if x.lower() in WU_IN_NAMES else x for x in segs]
     return ''.join(segs)
 
 
@@ -162,6 +167,7 @@ SPLIT = {
     "ime'bo": "ime e'bo", "im'e'bo": "ime e'bo",          # (os) homens êles com
     "ipare'bo": "ipare e'bo", "ipar'e'bo": "ipare e'bo",   # (os) moços êles com
     "mano-to": "mano to",                                  # caeté em
+    "boe-ji": "boe ji",                                    # FFG, 15/12/2026: boeji > boe ji
 }
 SPLIT_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*[A-Za-z]")
 # Posposição -to escrita separada (FFG, 01/12/2026): pobo-to > pobo to; rogu-to > rogu to (rogu ligado à

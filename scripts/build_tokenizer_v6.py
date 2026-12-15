@@ -25,6 +25,9 @@ registradas em planilha):
    tokenizador reconheça o vocabulário das coleções novas; toda forma recebe `doc_frequency` (ocorrências no
    corpus documental). Nenhuma segmentação é criada aqui: sugestões vão para as planilhas
    (scripts/suggest_tokenizer_segmentations.py).
+4. **Variantes gráficas** (CorBo/validation/tokenizer_variantes_graficas.tsv, decididas por FFG): a grafia antiga
+   (ex.: *nou*) recebe `variant_of` com a forma padrão (*nowu*) e a mesma análise e o mesmo estado dela; se a forma
+   padrão tem duas palavras (*ako oino*), a variante fica `unanalysed`, com a nota.
 
 Uso: python3 scripts/build_tokenizer_v6.py            (simula)
      python3 scripts/build_tokenizer_v6.py --apply    (grava o v6, o registro e a planilha)
@@ -46,6 +49,7 @@ STATS = ROOT / "docs/data/corbo-stats.json"
 VAL = ROOT / "CorBo/validation"
 CLOSED_TSV = VAL / "tokenizer_v6_classe_fechada.tsv"
 FREQ_TSV = VAL / "tokenizer_revisao_frequencia.tsv"
+VARIANTS_TSV = VAL / "tokenizer_variantes_graficas.tsv"
 REPORT = VAL / "tokenizer_v6_report.json"
 CLOSED = {"ADP", "ADV", "PRON", "DET", "SCONJ", "CCONJ", "PART", "INTJ", "AUX", "NUM"}
 CLOSED_SHARE = 0.8
@@ -281,6 +285,23 @@ def main():
             forms[f]["doc_frequency"] = n
             doc_tokens[forms[f].get("review_status")] += n
 
+    # 4. variantes gráficas
+    variants = []
+    if VARIANTS_TSV.exists():
+        with VARIANTS_TSV.open(encoding="utf-8") as fh:
+            for r in csv.DictReader(fh, delimiter="\t"):
+                v, std = nfc(r["variante"]).casefold().strip(), nfc(r["forma_padrao"]).casefold().strip()
+                e = forms.setdefault(v, {"category": "graphic_variant"})
+                e["variant_of"] = std
+                ref = forms.get(std)
+                if " " in std or not ref:
+                    e["analyses"], e["review_status"] = [], "unanalysed"
+                    e["note"] = f"variante gráfica de {std}"
+                else:
+                    e["analyses"] = json.loads(json.dumps(ref.get("analyses") or []))
+                    e["review_status"] = ref.get("review_status", "unanalysed")
+                variants.append({"variante": v, "forma_padrao": std, "estado": e["review_status"]})
+
     counts = collections.Counter(e.get("review_status") for e in forms.values())
     out = {k: v for k, v in v5.items() if k != "forms"}
     out.update({
@@ -309,6 +330,7 @@ def main():
                          "decided_remove": len(removed)},
         "review_status_counts_v5": v5.get("review_status_counts"),
         "review_status_counts_v6": dict(sorted(counts.items())),
+        "graphic_variants": variants,
         "documentary_corpus": {"forms_added_unanalysed": added,
                                "tokens_by_status": dict(doc_tokens.most_common()),
                                "confirmed_token_share": round(doc_tokens["confirmed"] / max(1, sum(doc_tokens.values())), 4)},
