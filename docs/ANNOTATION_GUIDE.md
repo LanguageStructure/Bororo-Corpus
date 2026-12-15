@@ -246,3 +246,11 @@ mudaram: 802 por revisão de FFG, 47 mescladas, 30 renomeadas, 7 removidas), `sa
   divisão de palavras por FFG, ainda sem anotação) e `root_mismatch` (140 → 141: *84-1#2*, raiz com DEPREL `det`, e
   *209-1*, *akore* com DEPREL `root` e HEAD 11, as duas como estão na cópia de FFG).
 
+
+## Prefixo *du-* (decisão de FFG, 15/12/2026)
+
+O *du* de *dukeje*, *dukodire* e *dukejere* é afixo, não clítico: no `Morph=` a fronteira é `-` (`du-keje=re`,
+`du-kodi=re`, `du-keje`). `scripts/apply_du_prefix.py` troca `du=` por `du-` no `Morph=`: 153 tokens de *dukejere*
+(`du=keje=re` → `du-keje=re`) em 153 sentenças, 10 gold (206-4, 208-2, 41-1, 5-1, 58-1, 58-3, 581-5, 6-1, 63-1, 64-1).
+O mesmo script corrige um `Morph=0-kae_` (sublinhado a mais) para `0-kae`. Registro:
+`CorBo/validation/morph_du_prefixo_20261215.tsv`. Regra mecânica, sem `Auto=`. Erros de validação: 657, como antes.

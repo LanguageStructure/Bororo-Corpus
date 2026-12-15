@@ -5,6 +5,21 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Tokenizador e *du-* (15/12/2026)
+- **Prefixo *du-*** (decisão de FFG): no `Morph=`, `du=keje=re` → `du-keje=re` (153 tokens, 10 sentenças gold) e
+  `0-kae_` → `0-kae` (`scripts/apply_du_prefix.py`; registro `morph_du_prefixo_20261215.tsv`). Erros de validação: 657.
+- **Pré-tokenização igual à do CoNLL-U** no site e no pacote (`...`, `..`, `!!`, `***`, `2.000` como um token):
+  sentenças com tokens idênticos ao CoNLL-U de 92,3% para 97,8% (`tests/test_pretokenization.py`, que também confere
+  site × pacote). As 270 restantes são divergências de dados `# text` × FORM, listadas em
+  `pretokenizacao_texto_tokens_20261215.tsv` (`scripts/report_pretokenization_diffs.py`).
+- **Pacote `corbo-tokenizer` 0.6.0:** inventário v6 (antes v5) e a mesma escolha de análise do site; `Token.morph`;
+  licença CC BY 4.0 no `pyproject.toml` (estava CC BY-NC-SA 4.0).
+- **Inventário v6 com todas as formas do corpus documental:** +16.135 formas como `unanalysed` (antes fora do
+  inventário: 16,6% dos tokens) e `doc_frequency` em todas. O v6 passa a ser reconstruído pelo `build-corbo-indexes.yml`
+  (nenhum fluxo o reconstruía).
+- **Gerador de sugestões de segmentação** (`scripts/suggest_tokenizer_segmentations.py`), com avaliação deixando cada
+  forma confirmada de fora (`--eval`); preenche 35 sugestões novas na planilha de frequência (`fonte_sugestao`).
+
 ### CoNLL-U: revisão manual de FFG (13/12/2026)
 - A revisão manual de FFG (cópia de 21/11) entra no `CorBo.conllu` por mesclagem em três vias, sem desfazer as
   correções por regra, as decisões posteriores e o Evangelho de Marcos (`scripts/merge_conllu_ffg.py`; detalhes no

@@ -20,6 +20,11 @@ registradas em planilha):
    `CorBo/validation/tokenizer_v6_classe_fechada.tsv` (colunas `sugestao` e `decisao`). Só as linhas com
    `decisao=remover` são aplicadas: a forma fica sem segmentação (`unanalysed`). Decisões já preenchidas
    são preservadas quando a planilha é gerada de novo.
+3. **Todas as formas do corpus documental** (docs/data/corbo-stats.json, gerado por build_corpus_indexes.py).
+   Formas que não estão no v5 entram como `unanalysed` (`category: documentary_corpus`), para que o
+   tokenizador reconheça o vocabulário das coleções novas; toda forma recebe `doc_frequency` (ocorrências no
+   corpus documental). Nenhuma segmentação é criada aqui: sugestões vão para as planilhas
+   (scripts/suggest_tokenizer_segmentations.py).
 
 Uso: python3 scripts/build_tokenizer_v6.py            (simula)
      python3 scripts/build_tokenizer_v6.py --apply    (grava o v6, o registro e a planilha)
@@ -37,6 +42,7 @@ ROOT = Path(__file__).resolve().parents[1]
 V5 = ROOT / "docs/data/tokenizer-v5-site.json"
 OUT = ROOT / "docs/data/tokenizer-v6-site.json"
 CONLLU = ROOT / "CorBo/Corpus_Files/CorBo.conllu"
+STATS = ROOT / "docs/data/corbo-stats.json"
 VAL = ROOT / "CorBo/validation"
 CLOSED_TSV = VAL / "tokenizer_v6_classe_fechada.tsv"
 FREQ_TSV = VAL / "tokenizer_revisao_frequencia.tsv"
@@ -46,6 +52,20 @@ CLOSED_SHARE = 0.8
 # Índices pessoais (clíticos): uma hipótese que começa por um deles pode ser uma análise legítima
 # (ex.: e=tae), então não é sugerida para remoção.
 PERSON = {"i", "a", "u", "e", "pa", "ce", "ta", "tu"}
+PT_CHARS = set("ãõáéíóúâêôàçü")
+PT_PATTERNS = [(re.compile(r"(lh|nh|qu|ss|rr)"), "dígrafo"), (re.compile(r"(ção|ções|mente)$"), "sufixo")]
+
+
+def pt_evidence(form):
+    """Mesma suspeita gráfica de português do v5 (build_tokenizer_v5.pt_evidence)."""
+    ev = sorted({c for c in form if c in PT_CHARS})
+    if ev:
+        return "diacrítico " + "".join(ev)
+    for rx, label in PT_PATTERNS:
+        m = rx.search(form)
+        if m:
+            return f"{label} '{m.group(1)}'"
+    return None
 
 
 def nfc(s):
@@ -242,17 +262,39 @@ def main():
             entry["note"] = f"segmentação removida em {today}: palavra de classe fechada ({top}); ver {CLOSED_TSV.name}"
             removed.append(form)
 
+    # 3. formas do corpus documental
+    added, doc_tokens = 0, collections.Counter()
+    if STATS.exists():
+        doc = collections.Counter()
+        for x in json.loads(STATS.read_text(encoding="utf-8")).get("top_forms", []):
+            f = nfc(x["form"]).casefold()
+            if any(ch.isalpha() for ch in f):
+                doc[f] += int(x.get("frequency") or 0)
+        for f, n in doc.items():
+            if f not in forms:
+                e = {"category": "documentary_corpus", "review_status": "unanalysed"}
+                ev = pt_evidence(f)
+                if ev:
+                    e["lang_suspect"], e["lang_evidence"] = "pt", ev
+                forms[f] = e
+                added += 1
+            forms[f]["doc_frequency"] = n
+            doc_tokens[forms[f].get("review_status")] += n
+
     counts = collections.Counter(e.get("review_status") for e in forms.values())
     out = {k: v for k, v in v5.items() if k != "forms"}
     out.update({
         "schema": "corbo-tokenizer-v6-site/v1",
         "generated": today,
         "derived_from": ["docs/data/tokenizer-v5-site.json", "CorBo/Corpus_Files/CorBo.conllu (MISC Morph=)",
-                         "CorBo/validation/tokenizer_revisao_frequencia.tsv (decisões de FFG)"],
+                         "CorBo/validation/tokenizer_revisao_frequencia.tsv (decisões de FFG)",
+                         "docs/data/corbo-stats.json (formas do corpus documental)"],
         "policy": v5.get("policy", "") + " Análises com 'morph' vêm do Morph= do CoNLL-U, anotado à mão "
                   "('=' clítico, '-' afixo, '0' expoente zero).",
         "review_status_counts": dict(sorted(counts.items())),
         "conllu_morph_forms": len(log),
+        "documentary_forms_added": added,
+        "lang_suspect_pt": sum(1 for e in forms.values() if e.get("lang_suspect") == "pt"),
         "forms": forms,
     })
     report = {
@@ -267,6 +309,9 @@ def main():
                          "decided_remove": len(removed)},
         "review_status_counts_v5": v5.get("review_status_counts"),
         "review_status_counts_v6": dict(sorted(counts.items())),
+        "documentary_corpus": {"forms_added_unanalysed": added,
+                               "tokens_by_status": dict(doc_tokens.most_common()),
+                               "confirmed_token_share": round(doc_tokens["confirmed"] / max(1, sum(doc_tokens.values())), 4)},
     }
     print(json.dumps(report, ensure_ascii=False, indent=1))
     if not args.apply:

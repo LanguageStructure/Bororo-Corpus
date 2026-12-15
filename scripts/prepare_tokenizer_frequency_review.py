@@ -17,22 +17,29 @@ Formas decididas aqui passam a confirmadas no inventário (scripts/build_tokeniz
 avaliação cega (entram como formas de desenvolvimento).
 
 Uso: python3 scripts/prepare_tokenizer_frequency_review.py [--n 200] [--apply]
-Quando a planilha já existe, as decisões preenchidas são preservadas e só formas novas entram no fim.
+Quando a planilha já existe, as decisões preenchidas são preservadas (com a sugestão a que se referem) e só formas
+novas entram no fim. Quando a heurística da planilha não sugere nada, a coluna `sugestao` recebe a sugestão de
+scripts/suggest_tokenizer_segmentations.py (`fonte_sugestao = gerador`); `alternativas` lista as outras análises
+possíveis do gerador. Fronteira `+` = tipo a decidir.
 """
 import argparse
 import collections
 import csv
 import json
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import suggest_tokenizer_segmentations as gen  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 INV = ROOT / "docs/data/tokenizer-v6-site.json"
 STATS = ROOT / "docs/data/corbo-stats.json"
 CONLLU = ROOT / "CorBo/Corpus_Files/CorBo.conllu"
 OUT = ROOT / "CorBo/validation/tokenizer_revisao_frequencia.tsv"
-COLS = ["rank", "form", "frequency", "pct_acumulado", "conllu_lema_upos", "inventario", "sugestao", "exemplo",
-        "exemplo_por", "decisao", "nota"]
+COLS = ["rank", "form", "frequency", "pct_acumulado", "conllu_lema_upos", "inventario", "sugestao", "fonte_sugestao",
+        "alternativas", "exemplo", "exemplo_por", "decisao", "nota"]
 PERSON = ["pa", "ce", "ta", "i", "a", "e", "u"]
 NOINFL = {"ADV", "CCONJ", "SCONJ", "PART", "INTJ", "DET", "NUM", "PROPN", "X"}
 
@@ -102,6 +109,7 @@ def main():
     acc = sum(x["frequency"] for x in top if (forms.get(x["form"]) or {}).get("review_status") == "confirmed")
     base = acc
     readings, example, lemmas = conllu_info()
+    model = gen.Model(gen.confirmed_analyses(forms), gen.conllu_lemmas())
     prev = {}
     if OUT.exists():
         with OUT.open(encoding="utf-8") as fh:
@@ -114,23 +122,46 @@ def main():
             continue
         if len(rows) >= a.n and f not in prev:
             continue
-        acc += x["frequency"]
+        if (e or {}).get("review_status") != "confirmed":   # as confirmadas já estão na cobertura de base
+            acc += x["frequency"]
         a0 = ((e or {}).get("analyses") or [{}])[0] if e else {}
         ex = example.get(f, ("", "", ""))
+        p = prev.get(f, {})
+        if (p.get("decisao") or "").strip():
+            # decisão já tomada: a sugestão fica como estava ("ok" se refere a ela)
+            sug, fonte, alts = (p.get("sugestao") or "").strip(), (p.get("fonte_sugestao") or "planilha").strip(), \
+                (p.get("alternativas") or "").strip()
+        else:
+            sug, fonte, alts = suggest(f, readings, lemmas, e), "planilha", ""
+            g, galts = ("", []) if (e or {}).get("lang_suspect") else model.suggest(f)
+            if not sug and g:
+                sug, fonte = g, "gerador"
+            elif not sug and galts:
+                fonte = "gerador (ambígua)"
+            alts = " | ".join(x for x in ([g] if g and g != sug else []) + galts if x != sug)
         rows.append({"rank": len(rows) + 1, "form": f, "frequency": x["frequency"],
                      "pct_acumulado": f"{100 * acc / total:.1f}",
                      "conllu_lema_upos": " ".join(f"{l}/{u}:{n}" for (l, u), n in readings.get(f, collections.Counter()).most_common(3)),
                      "inventario": ((e or {}).get("review_status") or "fora do inventário") + (
                          " " + "+".join(a0.get("surface_segments") or a0.get("segments") or []) if a0 else ""),
-                     "sugestao": suggest(f, readings, lemmas, e),
+                     "sugestao": sug, "fonte_sugestao": fonte if sug or alts else "", "alternativas": alts,
                      "exemplo": f"{ex[0]}: {ex[1]}"[:220] if ex[0] else "", "exemplo_por": ex[2][:220],
                      "decisao": (prev.get(f, {}).get("decisao") or "").strip(),
                      "nota": (prev.get(f, {}).get("nota") or "").strip()})
+    # linhas decididas cuja forma saiu do corpus (ex.: *aino*, hoje *oino*) ficam no fim, para não perder a decisão
+    seen = {r["form"] for r in rows}
+    for f, p in prev.items():
+        if f not in seen and (p.get("decisao") or "").strip():
+            r = {c: (p.get(c) or "") for c in COLS}
+            r.update({"rank": len(rows) + 1, "frequency": 0, "pct_acumulado": "",
+                      "inventario": "fora do corpus documental"})
+            rows.append(r)
     print(f"Cobertura confirmada hoje: {100 * base / total:.1f}% dos tokens; com as {len(rows)} formas da planilha: "
           f"{rows[-1]['pct_acumulado'] if rows else '-'}%")
     print("Sugestões:", dict(collections.Counter(
         "indivisível" if r["sugestao"] == "indivisível" else "0-posp" if r["sugestao"].startswith("0-")
-        else "P=S=re/S=re" if r["sugestao"].endswith("=re") else "proposta do inventário" if r["sugestao"] else "sem sugestão"
+        else "gerador" if r["fonte_sugestao"] == "gerador" else "P=S=re/S=re" if r["sugestao"].endswith("=re")
+        else "proposta do inventário" if r["sugestao"] else "sem sugestão"
         for r in rows)))
     if not a.apply:
         print("Simulação: nada foi gravado (use --apply).")
