@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-15",
  "frequency_review": {
-  "decisions": 331,
-  "applied": 331,
+  "decisions": 343,
+  "applied": 343,
   "not_applied": []
  },
  "conllu_morph": {
@@ -59,8 +59,8 @@
   "proposed_low_support": 148
  },
  "review_status_counts_v6": {
-  "confirmed": 464,
-  "proposed": 1612,
+  "confirmed": 477,
+  "proposed": 1599,
   "proposed_low_support": 146,
   "unanalysed": 20841
  },
@@ -114,10 +114,20 @@
    "variante": "boebo",
    "forma_padrao": "boe bo",
    "estado": "unanalysed"
+  },
+  {
+   "variante": "pegareu",
+   "forma_padrao": "pegarewu",
+   "estado": "confirmed"
+  },
+  {
+   "variante": "pegareuge",
+   "forma_padrao": "pegarewuge",
+   "estado": "confirmed"
   }
  ],
  "composition": {
-  "hosts": 393,
+  "hosts": 407,
   "suffixes": {
    "aku": "=",
    "do": "-",
@@ -133,16 +143,16 @@
    "wo": "=",
    "wu": "-"
   },
-  "forms_proposed": 1082
+  "forms_proposed": 1069
  },
  "documentary_corpus": {
-  "forms_added_unanalysed": 16085,
+  "forms_added_unanalysed": 16083,
   "tokens_by_status": {
-   "confirmed": 384683,
-   "unanalysed": 162179,
-   "proposed": 18945,
+   "confirmed": 385699,
+   "unanalysed": 162056,
+   "proposed": 18052,
    "proposed_low_support": 2663
   },
-  "confirmed_token_share": 0.6767
+  "confirmed_token_share": 0.6785
  }
 }

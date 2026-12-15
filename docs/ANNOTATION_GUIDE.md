@@ -294,5 +294,11 @@ Erros de validação: 657.
 ## *boebo* → *boe bo* (decisão de FFG, 15/12/2026)
 
 "Não existe um sufixo *-bo*": *boebo* é *boe bo* ('penas'), duas palavras. Corrigido nos textos pela planilha de variantes
-(`apply_grafia_variantes.py`, 106 trocas). No CoNLL-U, os 6 tokens *boebo* (4 como PROPN, 2 como NOUN) aguardam a
-decisão de como anotar a divisão.
+(`apply_grafia_variantes.py`, 106 trocas). No CoNLL-U, `scripts/apply_boebo_split.py` divide os 6 tokens *boebo* em *boe*
+(NOUN, `nmod` de *bo*) + *bo* (NOUN, herda HEAD, DEPREL e dependentes), como a sequência *boe bo* já anotada; 4 estavam
+como PROPN (835-1, 838-5, 927-2, 970-17), nenhum gold. Registro: `CorBo/validation/boebo_divisao_20261215.tsv`.
+
+## Base *aidu* e *pegarewu* (decisões de FFG, 15/12/2026)
+
+*itaidure* `i=aidu=re` e *etaidure* `e=aidu=re` (o *t* é da superfície; antes *etaidure* estava `e=taidu=re`).
+*pegareu* → *pegarewu* e *pegareuge* → *pegarewuge* nos textos (planilha de variantes).
