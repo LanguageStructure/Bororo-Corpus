@@ -296,6 +296,8 @@ def main():
     if VARIANTS_TSV.exists():
         with VARIANTS_TSV.open(encoding="utf-8") as fh:
             for r in csv.DictReader(fh, delimiter="\t"):
+                if (r.get("tipo") or "palavra") != "palavra":
+                    continue   # "início": regra de correção de textos, não forma do inventário
                 v, std = nfc(r["variante"]).casefold().strip(), nfc(r["forma_padrao"]).casefold().strip()
                 e = forms.setdefault(v, {"category": "graphic_variant"})
                 e["variant_of"] = std

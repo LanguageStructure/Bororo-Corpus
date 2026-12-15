@@ -5,6 +5,13 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Grafias corrigidas também em palavras derivadas (15/12/2026)
+- Decisão de FFG: o início de palavras derivadas segue a grafia corrigida (*pemegareuji* → *pemegarewuji*, *kurireuge* →
+  *kurirewuge*, *pegareuto* → *pegarewuto*, *eimijeranure* → *eimejeranure*, *pagimijeraji* → *pagimejeraji*). Regras de
+  tipo `início` em `tokenizer_variantes_graficas.tsv`; `apply_grafia_variantes.py` passa a tratar também o CoNLL-U
+  (FORM, LEMMA e `# text`). 913 trocas nos textos (555 no *Bakaru Maiwu*, 258 no *Pao Kurirewu*, 78 nos JSON bíblicos) e
+  3 tokens no CoNLL-U (*pemegarewuie*, *Pemegarewure*, *kurirewure*, lema *kurirewu*; nenhum gold). Erros de validação: 657.
+
 ### Tokenizador: revisão das propostas por composição (15/12/2026)
 - 85 das 100 propostas por composição mais frequentes confirmadas por FFG (aba Composição), 2 delas corrigidas
   (*ikarerewu* `i=kare=re-wu`, *taiwowo* `ta=aiwo=wo`); *kare* passa a indivisível (antes `ka=re`).

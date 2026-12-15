@@ -1,13 +1,18 @@
-variante	forma_padrao	decisao
-nou	nowu	FFG 15/12/2026
-eimijera	eimejera	FFG 15/12/2026
-eimijerage	eimejerage	FFG 15/12/2026
-pemegareu	pemegarewu	FFG 15/12/2026
-kurireu	kurirewu	FFG 15/12/2026
-akoino	ako oino	FFG 15/12/2026 (duas palavras)
-boeji	boe ji	FFG 15/12/2026 (duas palavras)
-ewiagai	ewiaga ji	FFG 15/12/2026 (duas palavras)
-pagimijera	pagimejera	FFG 15/12/2026
-boebo	boe bo	FFG 15/12/2026 (duas palavras: penas)
-pegareu	pegarewu	FFG 15/12/2026
-pegareuge	pegarewuge	FFG 15/12/2026
+variante	forma_padrao	decisao	tipo
+nou	nowu	FFG 15/12/2026	palavra
+eimijera	eimejera	FFG 15/12/2026	palavra
+eimijerage	eimejerage	FFG 15/12/2026	palavra
+pemegareu	pemegarewu	FFG 15/12/2026	palavra
+kurireu	kurirewu	FFG 15/12/2026	palavra
+akoino	ako oino	FFG 15/12/2026 (duas palavras)	palavra
+boeji	boe ji	FFG 15/12/2026 (duas palavras)	palavra
+ewiagai	ewiaga ji	FFG 15/12/2026 (duas palavras)	palavra
+pagimijera	pagimejera	FFG 15/12/2026	palavra
+boebo	boe bo	FFG 15/12/2026 (duas palavras: penas)	palavra
+pegareu	pegarewu	FFG 15/12/2026	palavra
+pegareuge	pegarewuge	FFG 15/12/2026	palavra
+pemegareu	pemegarewu	FFG 15/12/2026 (início de palavras derivadas)	início
+kurireu	kurirewu	FFG 15/12/2026 (início de palavras derivadas)	início
+pegareu	pegarewu	FFG 15/12/2026 (início de palavras derivadas)	início
+eimijera	eimejera	FFG 15/12/2026 (início de palavras derivadas)	início
+pagimijera	pagimejera	FFG 15/12/2026 (início de palavras derivadas)	início
