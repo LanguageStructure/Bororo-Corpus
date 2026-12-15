@@ -142792,7 +142792,8 @@
 13	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = NT-OCH-Mc-6.20
-# text = Paga karega, Herodes mearutorure João ji kodi, jorudure imedu pemegareuie ure ema duji, iera brarere ji, mearudui mako jitu keje uredugodure pudui, mare du inodu tabo biapagare ji taidu tabo.
+# text = Paga karega, Herodes mearutorure João ji kodi, jorudure imedu pemegarewuie ure ema duji, iera brarere ji, mearudui mako jitu keje uredugodure pudui, mare du inodu tabo biapagare ji taidu tabo.
+# text_source = Paga karega, Herodes mearutorure João ji kodi, jorudure imedu pemegareuie ure ema duji, iera brarere ji, mearudui mako jitu keje uredugodure pudui, mare du inodu tabo biapagare ji taidu tabo.
 # auto_tokens = 36/36
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
@@ -142807,7 +142808,7 @@
 9	,	,	PUNCT	punct	_	5	punct	_	_
 10	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 11	imedu	imedu	NOUN	n	Number=Sgtv	12	nmod	_	_
-12	pemegareuie	pemegareuie	NOUN	n	_	13	dep	_	_
+12	pemegarewuie	pemegarewuie	NOUN	n	_	13	dep	_	_
 13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	18	nsubj	_	Morph=u=re
 14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	13	dep	_	Morph=ema
 15	duji	duji	X	x	_	13	dep	_	_
@@ -152136,7 +152137,8 @@
 17	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = NT-OCH-Mc-13.11
-# text = Tajedodumode tajebage etae dukeje, tameardaekaba tamagomode jiboe bogai, mare tamagomode padure cai tagajejewu tawadaru ji. Mare paga karega, tagi karega tagagomode oinono, mare Aroe Pemegareure makomode taiabiji.
+# text = Tajedodumode tajebage etae dukeje, tameardaekaba tamagomode jiboe bogai, mare tamagomode padure cai tagajejewu tawadaru ji. Mare paga karega, tagi karega tagagomode oinono, mare Aroe Pemegarewure makomode taiabiji.
+# text_source = Tajedodumode tajebage etae dukeje, tameardaekaba tamagomode jiboe bogai, mare tamagomode padure cai tagajejewu tawadaru ji. Mare paga karega, tagi karega tagagomode oinono, mare Aroe Pemegareure makomode taiabiji.
 # auto_tokens = 33/33
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
@@ -152169,7 +152171,7 @@
 27	,	,	PUNCT	punct	_	25	punct	_	_
 28	mare	mare	CCONJ	cconj	_	31	cc	_	_
 29	Aroe	aroe	NOUN	n	Number=Plur	31	nsubj	_	_
-30	Pemegareure	Pemegareure	PROPN	propn	_	31	nsubj	_	_
+30	Pemegarewure	Pemegarewure	PROPN	propn	_	31	nsubj	_	_
 31	makomode	mako	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	25	parataxis	_	_
 32	taiabiji	piji	ADP	posp	Clusivity=Ex|Number=Plur|Person=2	31	obl	_	_
 33	.	.	PUNCT	punct	_	31	punct	_	_
@@ -155073,7 +155075,8 @@
 31	.	.	PUNCT	punct	_	27	punct	_	_
 
 # sent_id = NT-OCH-Mc-15.2
-# text = Icare Pilato unorare ji: - Akina judeudoge eimejera kurireure aki? Akore U!
+# text = Icare Pilato unorare ji: - Akina judeudoge eimejera kurirewure aki? Akore U!
+# text_source = Icare Pilato unorare ji: - Akina judeudoge eimejera kurireure aki? Akore U!
 # auto_tokens = 15/15
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
@@ -155086,7 +155089,7 @@
 7	Akina	Akina	PROPN	propn	_	8	nsubj	_	_
 8	judeudoge	judeu	NOUN	n	Number=Plur	9	nmod	_	_
 9	eimejera	imejera	NOUN	n	Number=Plur|Person=3	10	nsubj	_	_
-10	kurireure	kurireu	VERB	v	Mood=Ind|Person=3	13	nsubj	_	_
+10	kurirewure	kurirewu	VERB	v	Mood=Ind|Person=3	13	nsubj	_	_
 11	aki	aki	PRON	pron	Number=Sing|Person=2|PronType=Prs	10	obl	_	_
 12	?	?	PUNCT	punct	_	10	punct	_	_
 13	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re

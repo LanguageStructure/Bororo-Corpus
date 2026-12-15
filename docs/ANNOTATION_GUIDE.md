@@ -302,3 +302,10 @@ como PROPN (835-1, 838-5, 927-2, 970-17), nenhum gold. Registro: `CorBo/validati
 
 *itaidure* `i=aidu=re` e *etaidure* `e=aidu=re` (o *t* é da superfície; antes *etaidure* estava `e=taidu=re`).
 *pegareu* → *pegarewu* e *pegareuge* → *pegarewuge* nos textos (planilha de variantes).
+
+## Grafias corrigidas em palavras derivadas (decisão de FFG, 15/12/2026)
+
+As grafias corrigidas valem também no início de palavras derivadas: *pemegareu-*, *kurireu-*, *pegareu-* → *…rewu-*;
+*eimijera-* → *eimejera-*; *pagimijera-* → *pagimejera-* (linhas de tipo `início` em `tokenizer_variantes_graficas.tsv`).
+`apply_grafia_variantes.py` corrigiu 913 ocorrências nos textos e 3 tokens no CoNLL-U (FORM, LEMMA e `# text`, com o texto
+anterior em `# text_source`).
