@@ -5,6 +5,18 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Tokenizador: revisão das propostas por composição (15/12/2026)
+- 85 das 100 propostas por composição mais frequentes confirmadas por FFG (aba Composição), 2 delas corrigidas
+  (*ikarerewu* `i=kare=re-wu`, *taiwowo* `ta=aiwo=wo`); *kare* passa a indivisível (antes `ka=re`).
+- **Base *aidu*** (FFG): *etaidure* `e=aidu=re` (antes `e=taidu=re`); *itaidukare* `i=aidu-ka=re`, *tagaidure* e
+  *taidure* `ta=aidu=re`, *taidu* e *tagaidu* `ta=aidu`, *etaidu* `e=aidu`, *tagaidukare* `ta=aidu-ka=re`,
+  *etaidumodukare* `e=aidu-modu-ka=re`. Também *tagaiwodo* `ta=aiwo-do`, *jorubo* indivisível, *pagabo* `pa=kabo`,
+  *eregodure* `e=rekodu=re` ("pode ser"). Cobertura confirmada: 67,8% dos tokens. Sem análise: *joruduwadowugebo*.
+- **Não existe sufixo *-bo*** (FFG): a composição deixa de usar *bo* como sufixo (`NOT_SUFFIX` em `compose.py`);
+  *boebo* → *boe bo* ('penas') nos textos (106 trocas) e no CoNLL-U (6 tokens divididos em *boe* `nmod` + *bo*, como a
+  sequência já anotada; `scripts/apply_boebo_split.py`; 4 estavam como PROPN: 835-1, 838-5, 927-2, 970-17).
+- ***pegareu* → *pegarewu*** e *pegareuge* → *pegarewuge* nos textos (867 trocas, pela planilha de variantes).
+
 ### Tokenizador: composição e linha de análise (15/12/2026)
 - **Propostas por composição** (`python/corbo_tokenizer/compose.py`): forma confirmada + sufixos/enclíticos das
   análises confirmadas (*itaidukare* → `i=aidu-ka=re`, *joruduwawo* → `joruduwa=wo`). Valem no inventário (1.207 formas
