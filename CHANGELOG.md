@@ -12,6 +12,9 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
   *kado*, *tudo* é sufixo (`pega-do`); *eimejera* = `e=imejera`, *eimejerage* = `e=imejera-ge`, *pemegawo* =
   `pemega=wo`, *aregodumode* = `0=are-godu-modu=re`, *pegareu* = `pega=re-wu`, *pegamode* = `pega-modu=re`, *uwari* =
   `u=bari`, *cei* = `ce=ji`, *cristo* indivisível.
+- Bloco 3 da planilha (as 53 formas seguintes): 50 decisões de FFG (ex.: *judeudoge* `judeu-doge`, *tumugudo*
+  `tu=mugu-do`, *pagimejera* e *pagimijera* `pa=imejera`, *itaidure* `i=aidu=re`, *ewagai* `e=bagai`). Cobertura
+  confirmada: 65,3% dos tokens. Em consulta: *boeji* (*boe ji*?), *ewiagai* (`e=biaga ji`?), *ui*.
 - **Sufixo *-godu*** (decisão de FFG): `0=are=godu=re` → `0=are-godu=re` e `ce=are=godu=re` → `ce=are-godu=re`
   (335 tokens, 46 sentenças gold; `scripts/apply_godu_suffix.py`; registro `morph_godu_sufixo_20261215.tsv`).
 - **Grafias corrigidas nos textos** (decisão de FFG): *nou* → *nowu*, *eimijera(ge)* → *eimejera(ge)*, *pemegareu* →
