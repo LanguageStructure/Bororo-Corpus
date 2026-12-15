@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-15",
  "frequency_review": {
-  "decisions": 39,
-  "applied": 39,
+  "decisions": 181,
+  "applied": 181,
   "not_applied": []
  },
  "conllu_morph": {
@@ -43,11 +43,11 @@
   "tokens_with_auto_morph_ignored": 160
  },
  "closed_class": {
-  "rows": 251,
+  "rows": 230,
   "suggestions": {
-   "revisar: índice pessoal + base": 139,
-   "revisar: base + =re": 74,
-   "remover": 19,
+   "revisar: índice pessoal + base": 128,
+   "revisar: base + =re": 65,
+   "remover": 18,
    "revisar": 19
   },
   "decided_remove": 0
@@ -59,19 +59,19 @@
   "proposed_low_support": 148
  },
  "review_status_counts_v6": {
-  "confirmed": 167,
-  "proposed": 557,
+  "confirmed": 309,
+  "proposed": 535,
   "proposed_low_support": 147,
-  "unanalysed": 22191
+  "unanalysed": 22071
  },
  "documentary_corpus": {
-  "forms_added_unanalysed": 16135,
+  "forms_added_unanalysed": 16127,
   "tokens_by_status": {
-   "unanalysed": 294781,
-   "confirmed": 242464,
-   "proposed": 27225,
+   "confirmed": 347923,
+   "unanalysed": 202310,
+   "proposed": 14237,
    "proposed_low_support": 2934
   },
-  "confirmed_token_share": 0.4273
+  "confirmed_token_share": 0.6132
  }
 }
