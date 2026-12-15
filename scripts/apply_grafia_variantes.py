@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Grafias corrigidas nos textos (decisão de FFG, 15/12/2026).
 
-  nou → nowu · eimijera → eimejera · eimijerage → eimejerage · pemegareu → pemegarewu · kurireu → kurirewu
-  akoino → ako oino
+  As grafias vêm de CorBo/validation/tokenizer_variantes_graficas.tsv (variante → forma padrão), a mesma planilha que o
+  tokenizador usa: nou → nowu, eimijera(ge) → eimejera(ge), pemegareu → pemegarewu, kurireu → kurirewu,
+  akoino → ako oino, boeji → boe ji, ewiagai → ewiaga ji, pagimijera → pagimejera. O script pode rodar de novo:
+  só troca o que ainda está na grafia antiga.
 
 A primeira letra mantém a caixa (Nou → Nowu). As grafias antigas ficam registradas no tokenizador como variantes
 gráficas (CorBo/validation/tokenizer_variantes_graficas.tsv), para textos novos que ainda as usem.
@@ -36,18 +38,20 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TEXTS = ROOT / "CorBo_vNext/texts"
-NOTE = ("Grafia: nou → nowu, eimijera(ge) → eimejera(ge), pemegareu → pemegarewu, kurireu → kurirewu, "
-        "akoino → ako oino (FFG, 15/12/2026).")
-MAP = {"nou": "nowu", "eimijerage": "eimejerage", "eimijera": "eimejera", "pemegareu": "pemegarewu",
-       "kurireu": "kurirewu", "akoino": "ako oino"}
-RX = re.compile(r"(?<![^\W\d_])(" + "|".join(MAP) + r")(?![^\W\d_])", re.IGNORECASE)
+VARIANTS = ROOT / "CorBo/validation/tokenizer_variantes_graficas.tsv"
+# As grafias a corrigir vêm da planilha de variantes gráficas (a mesma que o tokenizador usa).
+with VARIANTS.open(encoding="utf-8") as _fh:
+    MAP = {r["variante"].strip().lower(): r["forma_padrao"].strip() for r in csv.DictReader(_fh, delimiter="\t")}
+# formas mais longas primeiro (eimijerage antes de eimijera)
+RX = re.compile(r"(?<![^\W\d_])(" + "|".join(sorted(MAP, key=len, reverse=True)) + r")(?![^\W\d_])",
+                re.IGNORECASE)
 SKIP = ["enciclopedia-bororo-ii/", "historia-mitica/", "etnobotanica/", "coqueiro/coqueiro_parallel.tsv",
         "pao-kurirewu-bataru/"]
 COQ = TEXTS / "coqueiro/coqueiro_parallel.tsv"
 
 
 def fix(s, names):
-    """Corrige s e devolve (texto, número de trocas); names fica para compatibilidade e não é usado."""
+    """Corrige s e devolve (texto, número de trocas); conta em names cada troca feita (para a nota editorial)."""
     n = 0
 
     def rep(m):
@@ -55,6 +59,7 @@ def fix(s, names):
         w = m.group(1)
         new = MAP[w.lower()]
         n += 1
+        names[f"{w.lower()} → {new}"] += 1
         return new[0].upper() + new[1:] if w[0].isupper() else new
     return RX.sub(rep, s), n
 
@@ -86,11 +91,14 @@ def main():
         changed = 0
         for r in rows:
             cur = (r.get("reviewed") or "").strip() or (r.get(base) or "")
-            new, n = fix(cur, names)
+            row_changes = collections.Counter()
+            new, n = fix(cur, row_changes)
+            names.update(row_changes)
             if n:
                 r["reviewed"] = new
-                if "editorial_note" in cols and NOTE not in (r.get("editorial_note") or ""):
-                    r["editorial_note"] = ((r.get("editorial_note") or "") + " " + NOTE).strip()
+                note = "Grafia: " + ", ".join(row_changes) + " (FFG, 15/12/2026)."
+                if "editorial_note" in cols and note not in (r.get("editorial_note") or ""):
+                    r["editorial_note"] = ((r.get("editorial_note") or "") + " " + note).strip()
                 log.append([rel, r.get("id", ""), "reviewed", str(n), new[:120]])
                 changed += 1
         if a.apply and changed:
@@ -143,6 +151,7 @@ def main():
         tot[key] += int(r[3] or 0)
     for k, v in sorted(tot.items(), key=lambda x: -x[1]):
         print(f"  {v:5d}  {k}")
+    print("  trocas:", dict(names.most_common()))
     if not a.apply:
         print("Simulação: nada foi gravado (use --apply).")
         return

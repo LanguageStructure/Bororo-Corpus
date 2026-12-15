@@ -14,7 +14,10 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
   `u=bari`, *cei* = `ce=ji`, *cristo* indivisível.
 - Bloco 3 da planilha (as 53 formas seguintes): 50 decisões de FFG (ex.: *judeudoge* `judeu-doge`, *tumugudo*
   `tu=mugu-do`, *pagimejera* e *pagimijera* `pa=imejera`, *itaidure* `i=aidu=re`, *ewagai* `e=bagai`). Cobertura
-  confirmada: 65,3% dos tokens. Em consulta: *boeji* (*boe ji*?), *ewiagai* (`e=biaga ji`?), *ui*.
+  confirmada: 65,3% dos tokens. *ui* fica sem análise.
+- ***boeji* → *boe ji*, *ewiagai* → *ewiaga ji*, *pagimijera* → *pagimejera*** (FFG): 1.026 trocas nos textos pela
+  planilha de variantes, que `apply_grafia_variantes.py` passou a ler; `boe-ji` > `boe ji` na *Enciclopédia II*; no
+  CoNLL-U, 16 tokens *boeji* divididos em *boe* + *ji* (15 sentenças, nenhuma gold; `scripts/apply_boeji_split.py`).
 - **Sufixo *-godu*** (decisão de FFG): `0=are=godu=re` → `0=are-godu=re` e `ce=are=godu=re` → `ce=are-godu=re`
   (335 tokens, 46 sentenças gold; `scripts/apply_godu_suffix.py`; registro `morph_godu_sufixo_20261215.tsv`).
 - **Grafias corrigidas nos textos** (decisão de FFG): *nou* → *nowu*, *eimijera(ge)* → *eimejera(ge)*, *pemegareu* →

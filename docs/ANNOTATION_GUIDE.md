@@ -279,3 +279,14 @@ Maiwu*), a coluna `bororo` do Coqueiro (18) e o campo `text` dos JSON bíblicos 
 (`WU_IN_NAMES`; exceção à regra de 26/11/2026). Registro: `grafia_variantes_20261215.tsv`. Ficaram de fora os
 testemunhos e colações da *História Mítica* (fontes de arquivo) e a etnobotânica. O CoNLL-U não tem essas grafias. As
 grafias antigas ficam no tokenizador como variantes (`CorBo/validation/tokenizer_variantes_graficas.tsv`).
+
+## *boeji*, *ewiagai*, *pagimijera* (decisão de FFG, 15/12/2026)
+
+*boeji* → *boe ji* e *ewiagai* → *ewiaga ji* (duas palavras), *pagimijera* → *pagimejera*. Entraram na planilha de
+variantes (`tokenizer_variantes_graficas.tsv`), que `scripts/apply_grafia_variantes.py` passou a ler: 1.026 trocas nos
+textos (*Pao Kurirewu*, *Bakaru Maiwu*, JSON bíblicos e outros TSV); na *Enciclopédia II*, `boe-ji` > `boe ji` na
+normalização (`SPLIT` de `build_enciclopedia_ii.py`). No CoNLL-U, `scripts/apply_boeji_split.py` divide os 16 tokens
+*boeji* (15 sentenças, nenhuma gold) em *boe* (NOUN, herda HEAD e DEPREL; `case` vira `nmod`) + *ji* (ADP, `case`,
+`Morph=0-ji`), como a maioria das sequências *boe ji* do corpus, e põe o espaço no `# text`. Conferir as três que
+estavam como ADP: dic_1196, NT-OCH-Mc-2.23, NT-OCH-Mc-8.15. Registro: `CorBo/validation/boeji_divisao_20261215.tsv`.
+Erros de validação: 657.

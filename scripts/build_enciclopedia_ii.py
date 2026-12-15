@@ -167,6 +167,7 @@ SPLIT = {
     "ime'bo": "ime e'bo", "im'e'bo": "ime e'bo",          # (os) homens êles com
     "ipare'bo": "ipare e'bo", "ipar'e'bo": "ipare e'bo",   # (os) moços êles com
     "mano-to": "mano to",                                  # caeté em
+    "boe-ji": "boe ji",                                    # FFG, 15/12/2026: boeji > boe ji
 }
 SPLIT_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*[A-Za-z]")
 # Posposição -to escrita separada (FFG, 01/12/2026): pobo-to > pobo to; rogu-to > rogu to (rogu ligado à
