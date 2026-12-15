@@ -10,11 +10,11 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 21450 |
 | `VERB` | verbo | 18179 |
-| `NOUN` | substantivo | 17217 |
+| `NOUN` | substantivo | 17227 |
 | `ADV` | advérbio | 11993 |
 | `ADP` | posposição | 9087 |
 | `PRON` | pronome | 6525 |
-| `PROPN` | nome próprio | 3644 |
+| `PROPN` | nome próprio | 3640 |
 | `DET` | determinante/artigo/demonstrativo | 3171 |
 | `X` | outro / não classificado | 1726 |
 | `AUX` | auxiliar | 661 |
@@ -32,12 +32,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (21450) |
-| `n` | `NOUN` (17144), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (17154), `VERB` (18), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (14100), `NOUN` (51), `ADV` (6) |
 | `adv` | `ADV` (11943), `NOUN` (1), `PRON` (1) |
 | `posp` | `ADP` (9079), `ADV` (3), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5466), `PROPN` (1) |
-| `propn` | `PROPN` (3593) |
+| `propn` | `PROPN` (3589) |
 | `dem` | `DET` (2409) |
 | `vt` | `VERB` (2332) |
 | `x` | `X` (1717), `AUX` (9), `SCONJ` (2), `ADV` (1) |
@@ -78,8 +78,8 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `nsubj` | 10873 |
 | `obl` | 8370 |
 | `parataxis` | 5403 |
+| `nmod` | 4836 |
 | `case` | 4836 |
-| `nmod` | 4830 |
 | `_` | 3404 |
 | `ccomp` | 3124 |
 | `det` | 2686 |
@@ -142,7 +142,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
 | `Number` | `Plur` | UD | plural | 13330 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 406 |
-| `Number` | `Sing` | UD | singular | 25911 |
+| `Number` | `Sing` | UD | singular | 25917 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 59 |
 | `Person` | `1` | UD | primeira pessoa | 9490 |
