@@ -3790,7 +3790,7 @@
 9	tamagodo	mako	VERB	v	Mood=Imp|Number=Plur|Person=2	8	ccomp	_	_
 10	ji	ji	ADP	posp	Number=Sing|Person=3	9	obl	_	Morph=0-ji
 11	,	,	PUNCT	punct	_	9	punct	_	_
-12	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	9	xcomp	_	Morph=rekodu=modu=re
+12	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	9	xcomp	_	Morph=rekodu-modu=re
 13	tapiradoge	tapira	NOUN	n	Number=Plur	12	obl	_	_
 14	ewogai	bogai	ADP	posp	Number=Plur|Person=3	13	case	_	_
 15	du	du	X	x	_	12	dep	_	_
@@ -3861,7 +3861,7 @@
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 4	tamagodo	mako	VERB	v	Number=Plur|Person=2|Voice=Cau	3	ccomp	_	_
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	Morph=0-ji
-6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	ccomp	_	Morph=rekodu=modu=re
+6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	ccomp	_	Morph=rekodu-modu=re
 7	rugadu	rugadu	ADV	adv	Mood=Ind|Number=Sing|Person=3	6	advmod	_	_
 8	du	du	X	x	_	6	dep	_	_
 9	bogai	bogai	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-bogai
@@ -7111,7 +7111,7 @@
 4	awu	awu	DET	dem	Deixis=Prox	6	det	_	_
 5	inagu	aku	NOUN	n	Number=Sing|Person=1	6	nmod	_	Morph=ai=aku
 6	caciwororogu	caciworo	NOUN	n	Degree=Dim	7	nsubj	_	_
-7	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	parataxis	_	Morph=rekodu=modu=re
+7	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	parataxis	_	Morph=rekodu-modu=re
 8	barogo	barogo	NOUN	n	_	7	obl	_	_
 9	ji	ji	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-ji
 10	.	.	PUNCT	punct	_	7	punct	_	_
@@ -7122,10 +7122,10 @@
 # text_eng =
 1	Buke	buke	NOUN	n	_	3	nsubj	_	_
 2	jamedu	jamedu	ADV	adv	_	3	advmod	_	_
-3	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=rekodu=modu=re
+3	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=rekodu-modu=re
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	nono	nono	ADV	adv	_	6	advmod	_	_
-6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	parataxis	_	Morph=rekodu=modu=re
+6	rekodumode	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	parataxis	_	Morph=rekodu-modu=re
 7	ji	ji	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-ji
 8	.	.	PUNCT	punct	_	6	punct	_	_
 
