@@ -85,7 +85,8 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   *joruduwawo* → `joruduwa=wo`. A alomorfia já registrada na hospedeira passa para a forma nova.
   - Hospedeiras: formas confirmadas com 3 letras ou mais e, para as que terminam em `=re`, a forma sem *re*.
   - Sufixos: peças que aparecem depois de uma base (não de um índice pessoal) nas análises confirmadas, com o tipo de
-    fronteira da maioria (80%; senão `+`), menos as posposições (`0-ji`…), mais *-ka* negativo (FFG, 01/12/2026).
+    fronteira da maioria (80%; senão `+`), menos as posposições (`0-ji`…) e o que FFG disse não ser sufixo (`NOT_SUFFIX`: *bo*, 15/12/2026), mais *-ka*
+    negativo (FFG, 01/12/2026).
   - Escolha: a hospedeira mais longa, depois a cadeia com menos sufixos. Sempre `proposed`, nunca `confirmed`.
   - O build grava o modelo em `composition` no v6; site e pacote aplicam a mesma regra também a palavras fora do
     inventário (`tests/test_compose_parity.py`). As formas `unanalysed` do inventário já recebem a proposta no build.

@@ -16,6 +16,9 @@ import re
 PERSON = {"i", "a", "u", "e", "pa", "ce", "ta", "tu"}
 # Sufixos decididos por FFG que ainda não aparecem em análises confirmadas.
 DOCUMENTED = {"ka": "-"}        # -ka negativo (FFG, 01/12/2026: "ka-re negativo é sufixo")
+# Peças que aparecem depois de outra nas análises, mas não são sufixos (FFG, 15/12/2026: "não existe um sufixo -bo";
+# boebo = boe bo 'penas').
+NOT_SUFFIX = {"bo"}
 MIN_HOST = 3
 MAJORITY = 0.8
 
@@ -62,7 +65,7 @@ def build_model(forms: dict) -> dict:
             hosts.setdefault(f[:-2], m[:-3])
     suffixes = {}
     for mor, c in bd.items():
-        if mor not in after_stem:
+        if mor not in after_stem or mor in NOT_SUFFIX:
             continue
         kind, n = c.most_common(1)[0]
         suffixes[mor] = kind if n / sum(c.values()) >= MAJORITY else "+"

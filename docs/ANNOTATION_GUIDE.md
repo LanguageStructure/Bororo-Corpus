@@ -290,3 +290,9 @@ normalização (`SPLIT` de `build_enciclopedia_ii.py`). No CoNLL-U, `scripts/app
 `Morph=0-ji`), como a maioria das sequências *boe ji* do corpus, e põe o espaço no `# text`. Conferir as três que
 estavam como ADP: dic_1196, NT-OCH-Mc-2.23, NT-OCH-Mc-8.15. Registro: `CorBo/validation/boeji_divisao_20261215.tsv`.
 Erros de validação: 657.
+
+## *boebo* → *boe bo* (decisão de FFG, 15/12/2026)
+
+"Não existe um sufixo *-bo*": *boebo* é *boe bo* ('penas'), duas palavras. Corrigido nos textos pela planilha de variantes
+(`apply_grafia_variantes.py`, 106 trocas). No CoNLL-U, os 6 tokens *boebo* (4 como PROPN, 2 como NOUN) aguardam a
+decisão de como anotar a divisão.

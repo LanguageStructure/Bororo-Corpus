@@ -5,6 +5,15 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Tokenizador: revisão das propostas por composição (15/12/2026)
+- 85 das 100 propostas por composição mais frequentes confirmadas por FFG (aba Composição), 2 delas corrigidas
+  (*ikarerewu* `i=kare=re-wu`, *taiwowo* `ta=aiwo=wo`); *kare* passa a indivisível (antes `ka=re`). Cobertura confirmada:
+  67,7% dos tokens. Em espera: as formas com *aidu*/*taidu* (pergunta em aberto), *eregodure*, *pegareuge*, *tagaiwodo*,
+  *jorubo*, *pagabo*, *joruduwadowugebo*.
+- **Não existe sufixo *-bo*** (FFG): a composição deixa de usar *bo* como sufixo (`NOT_SUFFIX` em `compose.py`);
+  *boebo* → *boe bo* ('penas') nos textos (106 trocas, pela planilha de variantes). Os 6 tokens *boebo* do CoNLL-U
+  ainda não foram divididos.
+
 ### Tokenizador: composição e linha de análise (15/12/2026)
 - **Propostas por composição** (`python/corbo_tokenizer/compose.py`): forma confirmada + sufixos/enclíticos das
   análises confirmadas (*itaidukare* → `i=aidu-ka=re`, *joruduwawo* → `joruduwa=wo`). Valem no inventário (1.207 formas
