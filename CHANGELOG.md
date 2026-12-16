@@ -5,6 +5,14 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Enciclopédia Bororo II: lendas 37–43 (15/12/2026)
+- Lendas 37–43 (pp. 739–851, arquivo *cut-8.pdf*) transcritas das imagens: *A raia Meru*, *O menino guloso*, *A pedra
+  Tori e a taquara Kado*, *Interpretação popular do nome de alguns animais*, *A mulher Aturuarodo e o monstro Butoriku*
+  (116 frases e 65 notas, com duas variantes interlineares), *A mulher Cibairago e seu marido Jure* e *A mulher Merirodo
+  e seu marido Kuieje Kuri* (até a frase 59; o resto está depois da p. 851). 305 frases novas; a coleção passa a 43
+  lendas e 2.452 frases. Faltam as pp. 736–738 (fim da lenda 36); as pp. 741, 754, 760, 766, 774–776, 781 e 830 não
+  vieram no PDF (em branco ou só com imagens, FFG). Divergências do impresso no README da coleção.
+
 ### Grafias corrigidas também em palavras derivadas (15/12/2026)
 - Decisão de FFG: o início de palavras derivadas segue a grafia corrigida (*pemegareuji* → *pemegarewuji*, *kurireuge* →
   *kurirewuge*, *pegareuto* → *pegarewuto*, *eimijeranure* → *eimejeranure*, *pagimijeraji* → *pagimejeraji*). Regras de

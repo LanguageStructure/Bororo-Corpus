@@ -38,7 +38,7 @@ Não as edite à mão: corrija a transcrição e gere de novo.
 - *nure* e *rogu* se escrevem ligados à palavra anterior (*Boe nure* → *Boenure*; *nogedu rogu* → *nogedurogu*). No interlinear, a célula ligada tem `ligada=1`; no leitor, as glosas aparecem juntas ("menino + (com) pequenez"). Também *rogu* com sufixo (FFG, 01/12/2026): *nogedu rogu-re* → *nogedurogure*; mas *ce* e *ji* ficam separados: *iwabo rogu-ce* → *iwaborogu ce*, *nogedu rogu-ji* → *nogedurogu ji* (FFG, 01/12/2026: "-rogu ce, -rogu ji, -rogure"). *rogu-do* (lenda 14) e *rogu-boe* (lenda 25) ficam ligados (a conferir).
 - *ka-re* negativo (*ka* 'não' + *re* indicativo) é sufixo e se liga à palavra anterior (FFG, 01/12/2026): *etaregodu ka-re* → *etaregodukare* (lenda 22), *Boe ka-re!* → *Boekare!*, *modu ka-re* → *modukare*. O script só liga quando a glosa traz "não"; *kare* 'peixes' (plural de *karo*) e *ka-re* "sua moqueação" (lenda 30, frase 129, a conferir) ficam separados. Depois de vírgula *ka-re* fica separado e vai para o relatório (lenda 16, frase 9; lenda 36, frase 36). *karega*, *karegao*, *kareganu* (palavras próprias) e *ka-iagu*, *ka-e*, *ka-do*, *ka-rade* não mudam (a conferir).
 - Posposição *-to* escrita separada (FFG, 01/12/2026): *pobo-to* → *pobo to*, *baa-to* → *baa to*; *uwai rogu-to* → *uwairogu to*. Não se separam *e-to* "sua ida" (com o prefixo pessoal *e-*), *a-wajiku-to* (lenda 8, a conferir) nem *-to* seguido de *-re* (*du-to-re* → *dutore*, *paru-to-re* → *parutore*; FFG, 01/12/2026). *-to-wu* separa-se: *baru-to-wu* → *baru towu* (lenda 24; FFG, 01/12/2026: "re é diferente de wu"). *Du-to-wo* (lenda 30, frase 94) fica *Dutowo* (a conferir).
-- Nomes bororo dentro do português sem diacríticos (Meriri Poro). Português na ortografia atual (FFG, 01/12/2026; `scripts/ortografia_pt.py`): títulos, traduções, notas, glosas e textos editoriais saem sem o circunflexo diferencial e sem o acento grave de 1943 (*êle* → *ele*, *fêz* → *fez*, *sôbre* → *sobre*, *ESTRÊLAS* → *ESTRELAS*, *sòmente* → *somente*), sem trema (*tranqüilo* → *tranquilo*) e com as mudanças de 1990 (*idéia* → *ideia*, *vôo* → *voo*). Ficam *pôde*, *pôr*, *têm*, *vêm*, a crase e os acentos exigidos hoje (*gêmeos*, *gênio*, *você*). A transcrição guarda a grafia impressa; a lista das 216 formas atualizadas está em `enciclopedia_ii_ortografia.tsv`. Compostos do português (*gaita-colar*, *marmelada-de-cachorro*, *porta-voz*) mantêm o hífen. Os exemplos de erro impresso citados abaixo (sic) estão na grafia original.
+- Nomes bororo dentro do português sem diacríticos (Meriri Poro). Português na ortografia atual (FFG, 01/12/2026; `scripts/ortografia_pt.py`): títulos, traduções, notas, glosas e textos editoriais saem sem o circunflexo diferencial e sem o acento grave de 1943 (*êle* → *ele*, *fêz* → *fez*, *sôbre* → *sobre*, *ESTRÊLAS* → *ESTRELAS*, *sòmente* → *somente*), sem trema (*tranqüilo* → *tranquilo*) e com as mudanças de 1990 (*idéia* → *ideia*, *vôo* → *voo*). Ficam *pôde*, *pôr*, *têm*, *vêm*, a crase e os acentos exigidos hoje (*gêmeos*, *gênio*, *você*). A transcrição guarda a grafia impressa; a lista das 225 formas atualizadas está em `enciclopedia_ii_ortografia.tsv`. Compostos do português (*gaita-colar*, *marmelada-de-cachorro*, *porta-voz*) mantêm o hífen. Os exemplos de erro impresso citados abaixo (sic) estão na grafia original.
 - Erros de impressão mantidos (ex.: "aldeia cm"), salvo o hífen entre nome e sobrenome em *Aroia-Kurireu-ji* (lenda 2, frase 45), transcrito *Aroia Kurireu-ji* para não juntar os nomes.
 - As notas citam as formas bororo como impressas (com hífens, sem diacríticos).
 
@@ -95,7 +95,7 @@ Não as edite à mão: corrija a transcrição e gere de novo.
   A nota 3 é chamada quatro vezes (frases 2, 4 e 5) e a nota 25 duas vezes (frases 31 e 35), como no original. Na
   frase 44, a glosa de *e-meru* é "palavra fêz:" (sic); glosa "Sua chagada" (frase 5) e nota 31 "folíodo" (sic).
   *Aroroed'ae* (frase 50) fica *Aroroedae*, sem regra de contração (a conferir por FFG).
-- Páginas em branco ou só com imagens, não incluídas nos PDFs (FFG, 01/12/2026): 300–302, 360–362, 365, 380, 382, 385, 497, 512, 518, 520–521, 532, 576, 579, 597, 614, 619, 662, 664, 667, 676, 684, 690, 696, 698 e 708. Pela numeração, faltam páginas com texto: 493 (lenda 22, traduções 57–60 e notas 32–33), 598 (lenda 29, frases 1–5 e começo da 6), 605 (lenda 29, traduções 31–42 e notas 19–24), 611 (lenda 29, traduções 67–72 e notas 35–38), 700 (lenda 35, título do texto bororo e frases 1–6) e 736 em diante (resto da lenda 36 e lendas seguintes; o último PDF termina na p. 735).
+- Páginas em branco ou só com imagens, não incluídas nos PDFs (FFG, 01/12/2026): 300–302, 360–362, 365, 380, 382, 385, 497, 512, 518, 520–521, 532, 576, 579, 597, 614, 619, 662, 664, 667, 676, 684, 690, 696, 698 e 708. Pela numeração, faltam páginas com texto: 493 (lenda 22, traduções 57–60 e notas 32–33), 598 (lenda 29, frases 1–5 e começo da 6), 605 (lenda 29, traduções 31–42 e notas 19–24), 611 (lenda 29, traduções 67–72 e notas 35–38), 700 (lenda 35, título do texto bororo e frases 1–6) e 736–738 (resto da lenda 36, frases 105 em diante). O arquivo *cut-8.pdf* (15/12/2026) vai da p. 739 à 851; não traz as pp. 741, 754, 760, 766, 774–776, 781 e 830, em branco ou só com imagens (FFG, 15/12/2026); a p. 815 está em branco. Depois da p. 851 faltam o resto da lenda 43 e as lendas seguintes.
 - Lenda 16, *Encontro dos dois chefes Uwaboreu-doge* (pp. 381–399; p. 381 com o título da lenda, introdução e
   narrativa pp. 383–384, texto bororo pp. 386–399): completa, 43 frases e 25 notas. A nota 22 (*u-ke-ji*) não tem
   chamada própria: a frase 38 traz (23) em *u-ke-je*, e a frase 42 traz (23) outra vez.
@@ -140,5 +140,26 @@ Não as edite à mão: corrija a transcrição e gere de novo.
   até a frase 104 (notas 1–50); o resto está depois da p. 735, fora dos PDFs enviados. Chamadas numeradas errado
   no original e mantidas: frase 11 *aiwo-re* (18), por (12); frase 67 *tu-ragoja-to* (39), por (36). Tradução 2
   "guru guru" para *goro goro* e nota 10 "Mugurereu" (sic).
+- Lenda 37, *A raia Meru* (pp. 739–753): completa, 42 frases e 22 notas. A tradução 10 está corrompida no original
+  e a célula *kowuj (20)* sai como impressa.
+- Lenda 38, *O menino guloso* (pp. 755–759): completa, 17 frases e 11 notas.
+- Lenda 39, *A pedra Tori e a taquara Kado* (pp. 761–765): completa, 13 frases e 11 notas.
+- Lenda 40, *Interpretação popular do nome de alguns animais* (pp. 767–773): completa, 18 frases e 9 notas.
+- Lenda 41, *A mulher Aturuarodo e o monstro Butoriku* (pp. 777–811): completa, 116 frases e 65 notas. Narrativa
+  com as variantes 1 e 2 em prosa; o texto bororo *Butoriku* tem as seções a–c (frases 1–100) e duas variantes
+  interlineares: *Variante 1* (frases 101–114, "[Substitui os N.os 4 a 36, inclusive]") e *Variante 2* (frases
+  115–116, "[Substitui o N.o 100]"), registradas como seções. Como no original: a frase 4 traz (17) por (7); a frase
+  65 traz (16) por (46); a nota 29 não tem chamada; a frase 29 traz (28) duas vezes; a frase 114 chama a nota (66),
+  que não está impressa. Na frase 104, *Tu-puredu-/godu-i*, partido na linha, fica *Tu-puredugodu-i* (como
+  *puredugodu* no CorBo). Na frase 114 a glosa ",ao) monstro" foi lida "(ao) monstro"; a palavra da nota 55,
+  manchada no impresso, foi completada pela frase 99 (*mori-ce*). Sic: tradução 93 "novamentente".
+- Lenda 42, *A mulher Cibairago e seu marido Jure* (pp. 813–829; p. 815 em branco): completa, 40 frases e 31 notas.
+  *Cobugiwuge* (sub-clã de Cibairago) e *Cebegiwuge* como impressos; a introdução escreve *Butao doge* e a narrativa
+  *Butao-doge*. A nota 15 é chamada de novo na frase 12 e a nota 18 nas frases 16–18, como no original.
+- Lenda 43, *A mulher Merirodo e seu marido Kuieje Kuri* (pp. 831–851): introdução, narrativa completa e texto bororo
+  até a frase 59 (notas 1–35); a frase 59 continua na p. 852, fora do PDF. Como no original: a nota 6 cita
+  *tu-gogu iagi*, e o texto traz *j'agi*; a nota 29 é chamada de novo na frase 51 e a nota 32 nas frases 41 e 56; o
+  texto da nota 34 termina em "ensinamentos", sem ponto. Sic: nota 9 "é fecundade"; glosa "(d)êles causa semelhante"
+  (frase 31); tradução 59 "êle etendeu".
 - Contração *awug'e'bo* (lenda 17, frase 9) → *awuge ebo*, como *im'e'bo* → *ime ebo*.
 - Transcrição provisória, a conferir por FFG.
