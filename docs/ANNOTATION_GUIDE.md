@@ -309,3 +309,26 @@ As grafias corrigidas valem também no início de palavras derivadas: *pemegareu
 *eimijera-* → *eimejera-*; *pagimijera-* → *pagimejera-* (linhas de tipo `início` em `tokenizer_variantes_graficas.tsv`).
 `apply_grafia_variantes.py` corrigiu 913 ocorrências nos textos e 3 tokens no CoNLL-U (FORM, LEMMA e `# text`, com o texto
 anterior em `# text_source`).
+
+## Nonato (2008): frases elicitadas e narrativas em CoNLL-U silver (17/12/2026)
+
+Fonte: Nonato, *Ainore Boe egore* (dissertação de mestrado, IEL-UNICAMP, 2008), Apêndice 2 (frases elicitadas) e
+Apêndice 3 (narrativas). `scripts/build_nonato_2008.py` lê o texto Toolbox extraído do PDF
+(`CorBo_vNext/texts/nonato-2008/fonte/`) e `scripts/annotate_nonato_2008.py` gera
+`CorBo_vNext/annotations/nonato-2008/nonato2008.conllu`: 1.458 sentenças (1.303 do Apêndice 2, 155 do Apêndice 3),
+5.476 tokens, 0 erros de validação. **Ainda não está no `CorBo.conllu`.**
+
+- FORM = texto de Nonato sem os sinais de análise (`_`, hífens; `*` de palavra não analisada no Apêndice 3); a linha
+  original fica em `# text_source` quando difere. Grafia de Nonato mantida (*aino*, *bagai*, *adugoji*, ü/ö de 2007).
+- Itens com julgamento `*`, `?`, `??` (137) ficam fora: `CorBo/validation/nonato2008_fora.tsv`.
+- Anotação: UDPipe 1 treinado no CorBo (gold + silver com árvore completa; `scripts/train_udpipe_corbo.py`; heldout gold:
+  UAS 86,0%, LAS 80,7%), com a forma de consulta *aino* > *oino*, *bagai* > *bogai*, ü > u, ö > o (`LookupForm=` no
+  MISC; o FORM não muda). Formas com uma só análise no gold (≥ 2 ocorrências) recebem essa análise (990 tokens);
+  `Morph=` vem da análise manual única do mesmo (forma, lema, UPOS) no `CorBo.conllu` (695 tokens), como na integração
+  do Marcos. Tokens fora do vocabulário do CorBo: `AutoLowConf=Yes` (1.116).
+- Todos os tokens têm `Auto=` e todas as sentenças `# auto_annotation`: entram como silver. As linhas `\mb \gp \ps` de
+  Nonato ficam em `# mb_nonato`, `# gp_nonato`, `# ps_nonato`; as notas `\nt` em `# note`; o Apêndice 3 tem
+  `# source_unit` com o ID da unidade no corpus paralelo.
+- Para FFG decidir antes da integração: `CorBo/validation/nonato2008_grafia_propostas.tsv` (75 formas, 180 ocorrências:
+  *bagai* > *bogai*, *aino* > *oino*, posposição separada como em *boeji* > *boe ji*, ü/ö de 2007). As propostas de
+  posposição são mecânicas e incluem falsos casos (ex. *mototo* em *tugu mototo* 'enterrar').

@@ -5,6 +5,17 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Nonato (2008): narrativas no corpus paralelo e frases elicitadas em CoNLL-U (17/12/2026)
+- Nova coleção *Nonato 2008* (`CorBo_vNext/texts/nonato-2008/`, leitor `docs/nonato-2008.html`): as quatro narrativas
+  do Apêndice 3 da dissertação de Rafael Bezerra Nonato (*Ainore Boe egore*, IEL-UNICAMP, 2008; orientadora Maria
+  Filomena Spatti Sandalo; FAPESP), *História da Pescaria* (Dário Brame) e *História da Agricultura*, *da Anta* e *dos
+  Pesquisadores* (Zé Upe): 155 frases Bororo–Português, com as linhas `\mb \gp \ps` de Nonato. Gerada por
+  `scripts/build_nonato_2008.py`.
+- CoNLL-U silver dos Apêndices 2 e 3 (`CorBo_vNext/annotations/nonato-2008/nonato2008.conllu`): 1.458 sentenças,
+  5.476 tokens, anotadas com UDPipe treinado no CorBo (`scripts/train_udpipe_corbo.py`, `scripts/annotate_nonato_2008.py`);
+  0 erros de validação. Ainda fora do `CorBo.conllu`, à espera da decisão de FFG sobre a grafia
+  (`CorBo/validation/nonato2008_grafia_propostas.tsv`).
+
 ### Enciclopédia Bororo II: lendas 37–43 (15/12/2026)
 - Lendas 37–43 (pp. 739–851, arquivo *cut-8.pdf*) transcritas das imagens: *A raia Meru*, *O menino guloso*, *A pedra
   Tori e a taquara Kado*, *Interpretação popular do nome de alguns animais*, *A mulher Aturuarodo e o monstro Butoriku*
