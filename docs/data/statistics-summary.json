@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-17",
- "units": 23232,
- "tokens": 572763,
- "types": 22463,
+ "units": 23292,
+ "tokens": 573156,
+ "types": 22489,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
@@ -150,6 +150,11 @@
    803
   ],
   [
+   "Textos escritos",
+   81,
+   664
+  ],
+  [
    "Esdras",
    20,
    631
@@ -178,11 +183,6 @@
    "Ageu",
    5,
    359
-  ],
-  [
-   "Textos escritos",
-   21,
-   271
   ],
   [
    "Cântico dos Cânticos",
@@ -248,18 +248,18 @@
   ],
   [
    "Textos escritos",
-   21,
-   271
+   81,
+   664
   ]
  ],
  "conllu": {
-  "sentences": 12510,
-  "tokens": 95896,
+  "sentences": 13968,
+  "tokens": 101374,
   "gold_sentences": 1910,
-  "silver_sentences": 9786,
+  "silver_sentences": 11244,
   "review_sentences": 814,
   "pending_tokenization": 259,
-  "pct_tokens_automatic": 74.1
+  "pct_tokens_automatic": 75.5
  },
  "upos": [
   [

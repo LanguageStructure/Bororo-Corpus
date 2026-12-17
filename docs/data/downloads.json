@@ -10,11 +10,11 @@
    "path": "docs/downloads/corbo-parallel.tsv",
    "url": "downloads/corbo-parallel.tsv",
    "format": "TSV (UTF-8)",
-   "bytes": 3615571,
+   "bytes": 3621056,
    "pt": "Todas as unidades documentais publicadas, com coleção, estado editorial, texto Bororo e tradução portuguesa quando existe.",
    "en": "All published documentary units, with collection, editorial status, Bororo text and Portuguese translation when available.",
-   "counts_pt": "14.951 unidades · 5.954 com tradução",
-   "counts_en": "14,951 units · 5,954 with translation"
+   "counts_pt": "15.011 unidades · 5.954 com tradução",
+   "counts_en": "15,011 units · 5,954 with translation"
   },
   {
    "group": "textos",
@@ -58,11 +58,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "format": "CoNLL-U",
-   "bytes": 7046082,
+   "bytes": 8393164,
    "pt": "Camada silver: estruturalmente válida, com anotação automática.",
    "en": "Silver layer: structurally valid, includes automatic annotation.",
-   "counts_pt": "9.786 sentenças · 77.761 tokens",
-   "counts_en": "9,786 sentences · 77,761 tokens"
+   "counts_pt": "11.244 sentenças · 83.239 tokens",
+   "counts_en": "11,244 sentences · 83,239 tokens"
   },
   {
    "group": "anotacao",
@@ -106,7 +106,7 @@
    "path": "docs/data/statistics-summary.json",
    "url": "data/statistics-summary.json",
    "format": "JSON",
-   "bytes": 2952,
+   "bytes": 2954,
    "pt": "Resumo estatístico: tokens por coleção, classes gramaticais, totais.",
    "en": "Statistical summary: tokens per collection, parts of speech, totals.",
    "counts_pt": "",
