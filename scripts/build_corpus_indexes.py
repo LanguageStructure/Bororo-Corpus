@@ -11,6 +11,7 @@ BIBOR=ROOT/'CorBo_vNext/texts/biblia-oral/biblia_oral_interlinear.tsv'
 ENC2=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-ii'
 ENC3=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-iii'
 NON08=ROOT/'CorBo_vNext/texts/nonato-2008'
+SIE=ROOT/'CorBo_vNext/texts/saberes-indigenas-2019'
 TOKEN_RE=re.compile(r"[A-Za-zÀ-ÿ]+(?:['’][A-Za-zÀ-ÿ]+)?",re.UNICODE)
 def normalize_bororo_y(s):
  return str(s or '').replace('Y','U').replace('y','u')
@@ -707,6 +708,24 @@ def nonato_2008_texts():
   t['units'].append({'id':u['id'],'n':u['number'],'ref':u['source_ref'],'b':u['b'],'source':u['source'],'p':u['p'],'note':u['editorial_note'],'conllu':u['conllu_sent_id'],'lines':inter.get(u['id'],[])})
  return {'collection':'Nonato 2008','source':'Nonato, Rafael Bezerra. Ainore Boe egore: um estudo descritivo da língua bororo e consequências para a teoria de caso e concordância. Dissertação (Mestrado em Linguística), IEL-UNICAMP, Campinas, 2008. Orientadora: Maria Filomena Spatti Sandalo. Apêndice 3, Narrativas analisadas.','texts':[texts[k] for k in sorted(texts)]}
 
+def saberes_indigenas_units():
+ """Saberes Indígenas na Escola, vol. 1 (Adugoenau org., EdUFMT 2019): cantos (um verso por unidade e metade), verbetes e
+ parágrafos, com a versão em português do próprio livro quando há (scripts/build_saberes_indigenas.py)."""
+ p=SIE/'saberes_indigenas_parallel.tsv'
+ if not p.exists():return []
+ rows=tsv(p);require(rows,['id','secao','texto','titulo_texto','tipo','numero','bororo','portuguese'],p)
+ return [{'id':r['id'].strip(),'b':(r.get('reviewed') or r['bororo']).strip(),'source':r['bororo'].strip(),'p':(r.get('portuguese') or '').strip(),'collection':'Saberes Indígenas na Escola','group':'Documentary texts','section':r['secao'].strip(),'text':r['texto'].strip(),'title':r['titulo_texto'].strip(),'kind':r['tipo'].strip(),'number':r['numero'].strip(),'column':(r.get('coluna') or '').strip(),'entry':(r.get('titulo') or '').strip(),'author':(r.get('autor') or '').strip(),'page':(r.get('pagina') or '').strip(),'title_pt':(r.get('titulo_pt') or '').strip(),'page_pt':(r.get('pagina_pt') or '').strip(),'editorial_note':(r.get('editorial_note') or '').strip(),'reviewed':bool((r.get('reviewed') or '').strip()),'status':'reviewed' if (r.get('reviewed') or '').strip() else 'provisional'} for r in rows]
+def saberes_indigenas_texts():
+ """Textos, metadados, tradução de Juko Ro e notas editoriais, por seção (docs/saberes-indigenas.html)."""
+ p=SIE/'saberes_indigenas_textos.tsv'
+ if not p.exists():return {'texts':[]}
+ units={}
+ for u in saberes_indigenas_units():units.setdefault(u['text'],[]).append({k:u[k] for k in ('id','b','source','p','number','column','entry','author','page','title_pt','page_pt','editorial_note')})
+ ed={}
+ for r in tsv(SIE/'saberes_indigenas_editorial.tsv'):ed.setdefault(r['texto'] or r['secao'],[]).append({'type':r['tipo'],'page':r['pagina'],'text':r['texto_editorial']})
+ ts=[{'text':r['texto'],'section':r['secao'],'title':r['titulo'],'kind':r['tipo'],'pages':r['paginas'],'columns':[x for x in r['colunas'].split(' | ') if x],'meta':[x for x in r['metadados'].split(' ¶ ') if x],'translation':[x for x in r['traducao'].split(' ¶ ') if x],'translation_pages':r['traducao_paginas'],'editorial':ed.get(r['texto'],[]),'units':units.get(r['texto'],[])} for r in tsv(p)]
+ return {'collection':'Saberes Indígenas na Escola','source':'Adugoenau, Félix Rondon (org.). Boe Erudu Iware Jiboe, Iage, “Boe Erudu Iwadu Eda Bai” Kaedu Bapera: Ação Saberes Indígenas na Escola - ASIE, Ó Maragodae Keje Bapera Reo. Cuiabá: EdUFMT, 2019 (Coleção Saberes Indígenas na Escola, vol. 1).','section_notes':ed.get('Meruri Bororo',[]),'texts':ts}
+
 def main():
  if not CORBO_CONLLU.is_file():
   raise SystemExit(f'CoNLL-U principal ausente: {CORBO_CONLLU}. Publique o arquivo antes de reconstruir os indices.')
@@ -729,12 +748,13 @@ def main():
    source=(r.get('source') or '').strip()
    reviewed=(r.get('reviewed') or '').strip()
    biboral.append({'id':r['id'].strip(),'b':reviewed or source,'source':source,'p':(r.get('portuguese_reviewed') or r.get('portuguese') or '').strip(),'collection':'Marigudu','group':'Documentary texts','title':'Marigudu','subtitle':'Criação segundo a Bíblia','reviewed':False,'status':'provisional','editorial_note':(r.get('editorial_note') or '').strip()})
- enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();non08=nonato_2008_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+non08+bib+biboral+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
+ enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();non08=nonato_2008_units();sie=saberes_indigenas_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+non08+sie+bib+biboral+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
  bakdocs=bakarudoge_documents();(OUT/'bakarudoge-documents.json').write_text(json.dumps(bakdocs,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
- outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'nonato-2008-units.json':non08,'biblia-units.json':bib,'marigudu-units.json':biboral,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
+ outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'nonato-2008-units.json':non08,'saberes-indigenas-units.json':sie,'biblia-units.json':bib,'marigudu-units.json':biboral,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
  for name,data in outputs.items():(OUT/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  write_nt_parallel(bm,pkb)
  (OUT/'enciclopedia-bororo-iii-texts.json').write_text(json.dumps(enciclopedia_iii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+ (OUT/'saberes-indigenas-texts.json').write_text(json.dumps(saberes_indigenas_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'nonato-2008-texts.json').write_text(json.dumps(nonato_2008_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'enciclopedia-bororo-ii-texts.json').write_text(json.dumps(enciclopedia_ii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  fs=forms(allu)
