@@ -10,6 +10,7 @@ BIBLES={'jonas':('Jonas','CorBo/Corpus_Files/bíblia/jonas_2-orthophon.txt','Cor
 BIBOR=ROOT/'CorBo_vNext/texts/biblia-oral/biblia_oral_interlinear.tsv'
 ENC2=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-ii'
 ENC3=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-iii'
+NON08=ROOT/'CorBo_vNext/texts/nonato-2008'
 TOKEN_RE=re.compile(r"[A-Za-zÀ-ÿ]+(?:['’][A-Za-zÀ-ÿ]+)?",re.UNICODE)
 def normalize_bororo_y(s):
  return str(s or '').replace('Y','U').replace('y','u')
@@ -687,6 +688,25 @@ def enciclopedia_iii_texts():
  cs=[{'canto':int(r['canto']),'title':r['titulo'],'subtitle':r.get('subtitulo',''),'coverage':r.get('cobertura_fonte',''),'pages':r.get('paginas',''),'verses':int(r['versos']),'stanzas':int(r['estrofes']),'check':r.get('confere',''),'meta_label':r.get('metadados_rotulo',''),'meta':[x.strip() for x in (r.get('metadados') or '').split(' ¶ ') if x.strip()]} for r in tsv(p)]
  return {'collection':'Enciclopédia Bororo III','source':'Albisetti, César; Venturelli, Ângelo Jayme. Enciclopédia Bororo, vol. III, parte I. Campo Grande: Museu Regional Dom Bosco, 1976','cantos':sorted(cs,key=lambda c:c['canto'])}
 
+def nonato_2008_units():
+ """Nonato (2008), Apêndice 3: narrativas de Dário Brame e Zé Upe, uma unidade por frase (scripts/build_nonato_2008.py).
+ `b` = texto normalizado (sem "_" nem hífens de Nonato), `source` = linha \\tx da dissertação, `p` = tradução de Nonato."""
+ p=NON08/'nonato2008_parallel.tsv'
+ if not p.exists():return []
+ rows=tsv(p);require(rows,['id','texto','titulo','narrador','numero','ref','source','bororo','portuguese'],p)
+ return [{'id':r['id'].strip(),'b':r['bororo'].strip(),'source':r['source'].strip(),'p':(r.get('portuguese') or '').strip(),'collection':'Nonato 2008','group':'Documentary texts','text':int(r['texto']),'title':r['titulo'].strip(),'speaker':r['narrador'].strip(),'number':int(r['numero']),'source_ref':r['ref'].strip(),'conllu_sent_id':(r.get('conllu_sent_id') or '').strip(),'editorial_note':(r.get('editorial_note') or '').strip(),'reviewed':False,'status':'provisional'} for r in rows]
+def nonato_2008_texts():
+ """Narrativas do Apêndice 3 com as linhas \\mb/\\gp/\\ps de Nonato por frase (docs/nonato-2008.html)."""
+ p=NON08/'nonato2008_parallel.tsv'
+ if not p.exists():return {'texts':[]}
+ inter={}
+ for r in tsv(NON08/'nonato2008_interlinear.tsv'):inter.setdefault(r['unit_id'],[]).append([r['tx'],r['mb'],r['gp'],r['ps']])
+ texts={}
+ for u in nonato_2008_units():
+  t=texts.setdefault(u['text'],{'text':u['text'],'title':u['title'],'speaker':u['speaker'],'units':[]})
+  t['units'].append({'id':u['id'],'n':u['number'],'ref':u['source_ref'],'b':u['b'],'source':u['source'],'p':u['p'],'note':u['editorial_note'],'conllu':u['conllu_sent_id'],'lines':inter.get(u['id'],[])})
+ return {'collection':'Nonato 2008','source':'Nonato, Rafael Bezerra. Ainore Boe egore: um estudo descritivo da língua bororo e consequências para a teoria de caso e concordância. Dissertação (Mestrado em Linguística), IEL-UNICAMP, Campinas, 2008. Orientadora: Maria Filomena Spatti Sandalo. Apêndice 3, Narrativas analisadas.','texts':[texts[k] for k in sorted(texts)]}
+
 def main():
  if not CORBO_CONLLU.is_file():
   raise SystemExit(f'CoNLL-U principal ausente: {CORBO_CONLLU}. Publique o arquivo antes de reconstruir os indices.')
@@ -709,12 +729,13 @@ def main():
    source=(r.get('source') or '').strip()
    reviewed=(r.get('reviewed') or '').strip()
    biboral.append({'id':r['id'].strip(),'b':reviewed or source,'source':source,'p':(r.get('portuguese_reviewed') or r.get('portuguese') or '').strip(),'collection':'Marigudu','group':'Documentary texts','title':'Marigudu','subtitle':'Criação segundo a Bíblia','reviewed':False,'status':'provisional','editorial_note':(r.get('editorial_note') or '').strip()})
- enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+bib+biboral+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
+ enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();non08=nonato_2008_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+non08+bib+biboral+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
  bakdocs=bakarudoge_documents();(OUT/'bakarudoge-documents.json').write_text(json.dumps(bakdocs,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
- outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'biblia-units.json':bib,'marigudu-units.json':biboral,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
+ outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'nonato-2008-units.json':non08,'biblia-units.json':bib,'marigudu-units.json':biboral,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
  for name,data in outputs.items():(OUT/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  write_nt_parallel(bm,pkb)
  (OUT/'enciclopedia-bororo-iii-texts.json').write_text(json.dumps(enciclopedia_iii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+ (OUT/'nonato-2008-texts.json').write_text(json.dumps(nonato_2008_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'enciclopedia-bororo-ii-texts.json').write_text(json.dumps(enciclopedia_ii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  fs=forms(allu)
  by_collection=Counter(u.get('collection') or '(sem coleção)' for u in allu)
