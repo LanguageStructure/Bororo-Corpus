@@ -316,7 +316,7 @@ Fonte: Nonato, *Ainore Boe egore* (dissertação de mestrado, IEL-UNICAMP, 2008)
 Apêndice 3 (narrativas). `scripts/build_nonato_2008.py` lê o texto Toolbox extraído do PDF
 (`CorBo_vNext/texts/nonato-2008/fonte/`) e `scripts/annotate_nonato_2008.py` gera
 `CorBo_vNext/annotations/nonato-2008/nonato2008.conllu`: 1.458 sentenças (1.303 do Apêndice 2, 155 do Apêndice 3),
-5.476 tokens, 0 erros de validação. **Ainda não está no `CorBo.conllu`.**
+5.476 tokens, 0 erros de validação. Integrado ao `CorBo.conllu` em 17/12/2026 (seção seguinte).
 
 - FORM = texto de Nonato sem os sinais de análise (`_`, hífens; `*` de palavra não analisada no Apêndice 3); a linha
   original fica em `# text_source` quando difere. Grafia de Nonato mantida (*aino*, *bagai*, *adugoji*, ü/ö de 2007).
@@ -332,3 +332,27 @@ Apêndice 3 (narrativas). `scripts/build_nonato_2008.py` lê o texto Toolbox ext
 - Para FFG decidir antes da integração: `CorBo/validation/nonato2008_grafia_propostas.tsv` (75 formas, 180 ocorrências:
   *bagai* > *bogai*, *aino* > *oino*, posposição separada como em *boeji* > *boe ji*, ü/ö de 2007). As propostas de
   posposição são mecânicas e incluem falsos casos (ex. *mototo* em *tugu mototo* 'enterrar').
+
+## Nonato (2008) integrado ao CorBo.conllu (17/12/2026)
+
+Decisão de FFG: as frases entram já, como silver, e a revisão manual continua no `CorBo.conllu`.
+`scripts/integrate_nonato_2008.py` toma o arquivo com as primeiras correções de FFG
+(`CorBo_vNext/annotations/nonato-2008/nonato2008_anotado.conllu`, saído do editor sem metadados e sem `Auto=`) e
+acrescenta as 1.458 sentenças (5.478 tokens) ao fim do `CorBo.conllu`:
+
+- colunas 1–9 de FFG; metadados de volta do arquivo automático (`# source`, `# text_source`, `# source_unit`,
+  `# mb/gp/ps_nonato`, `# note`); toda sentença com `# auto_annotation`, então todas vão para o silver;
+- `Auto=` só nos campos que FFG não mudou (12 tokens editados; 2 sentenças retokenizadas, com 3 tokens novos sem
+  `Auto=`: *tawogu .* e *ikuri ji*, antes *ikuriji*);
+- **XPOS `vt` → `vc`** quando FEATS = `Number=Sing|Person=1|Voice=Cau` (decisão de FFG, só nestas frases): 9 tokens
+  (*itudo* ×6, *itudo* < *itüdö*, *itamudo*, *ekinogido*); o resto do corpus (76 tokens, 45 no gold, ex. *imaragodudo*)
+  não foi tocado;
+- **ü → u, ö → o** (e *û* → *u*) em FORM, LEMMA e `# text` (decisão de FFG): 57 tokens das sessões de 2007, com o
+  texto anterior em `# text_source`; as linhas `# mb_nonato` ficam como na fonte. A mesma regra vale na normalização de
+  `build_nonato_2008.py`;
+- traço colado sem `|` separado (*Person=1PronType=Prs*, 1 token); `Morph=` pela análise manual única do mesmo
+  (forma, lema, UPOS) no CoNLL-U (708 tokens).
+
+Gold inalterado (1.915 sentenças); silver +1.458. Erros de validação: 657 (sem mudança). Registro:
+`CorBo/validation/nonato2008_integracao_20261217.tsv`. As outras propostas de grafia (*aino*, *bagai*, posposição
+colada) continuam em `nonato2008_grafia_propostas.tsv`, à espera de decisão.

@@ -11,8 +11,7 @@ de caso e concordância*. Dissertação (Mestrado em Linguística), Instituto de
   Agricultura*, *História da Anta* e *História dos Pesquisadores* (Zé Upe).
 
 O Apêndice 3 entra no corpus paralelo (coleção *Nonato 2008*, leitor `docs/nonato-2008.html`). Os dois apêndices entram
-na camada anotada como CoNLL-U silver (`CorBo_vNext/annotations/nonato-2008/nonato2008.conllu`), ainda fora do
-`CorBo.conllu` (ver “Integração” abaixo).
+na camada anotada: estão no `CorBo.conllu` como silver desde 17/12/2026 (ver “Integração” abaixo).
 
 ## Arquivos
 
@@ -40,10 +39,11 @@ Tudo é gerado por `python3 scripts/build_nonato_2008.py` (`--check` só confere
 
 ## Normalização (só mecânica)
 
-A grafia de Nonato fica como está (*iorudure*, *ioguduba*, *aino*, *bagai*, *adugoji*, ü/ö das sessões de 2007).
-Só saem os sinais de análise do texto:
+A grafia de Nonato fica como está (*iorudure*, *ioguduba*, *aino*, *bagai*, *adugoji*). Saem os sinais de análise
+do texto e muda o trema:
 
 - `_` (índice zero de 3ª pessoa): *_bito* → *bito*, *iwai_ka* → *iwaika* (60 itens);
+- ü → u, ö → o, û → u nas sessões de 2007 (decisão de FFG, 17/12/2026);
 - hífens e espaços em volta deles: *i- re* → *ire*, *u-wai* → *uwai*, *it-agedu* → *itagedu*;
 - Apêndice 2: itens que começam com `*`, `?` ou `??` (julgamento de Nonato/consultor) ficam fora do texto e do
   CoNLL-U (137 itens, lista em `CorBo/validation/nonato2008_fora.tsv`); palavras com `*` no meio de uma lista saem do
@@ -51,15 +51,16 @@ Só saem os sinais de análise do texto:
 - Apêndice 3: `*` marca palavra não analisada por Nonato (glosa `***`) e só o asterisco sai (*\*taratowo* 'trator',
   *\*toce*, *\*aiado*, *\*tu*, *\*kiorore*).
 
-Diferenças de grafia em relação ao CorBo (*aino* × *oino*, *bagai* × *bogai*, posposição colada *adugoji* × *adugo ji*,
-ü/ö) **não foram aplicadas**: estão em `CorBo/validation/nonato2008_grafia_propostas.tsv`, coluna `decisao`, para FFG.
+Diferenças de grafia em relação ao CorBo (*aino* × *oino*, *bagai* × *bogai*, posposição colada *adugoji* × *adugo ji*)
+**não foram aplicadas**: estão em `CorBo/validation/nonato2008_grafia_propostas.tsv`, coluna `decisao`, para FFG.
 
 ## Integração
 
-Para levar o CoNLL-U ao `CorBo.conllu` (depois da decisão sobre a grafia): acrescentar as sentenças de
-`CorBo_vNext/annotations/nonato-2008/nonato2008.conllu` ao fim do arquivo, rodar `scripts/validate_conllu.py` e
-`scripts/split_gold_silver.py`. Todas as sentenças têm `# auto_annotation` e todos os tokens `Auto=`, então vão para o
-silver.
+- `CorBo_vNext/annotations/nonato-2008/nonato2008.conllu`: saída automática de `scripts/annotate_nonato_2008.py`.
+- `CorBo_vNext/annotations/nonato-2008/nonato2008_anotado.conllu`: o mesmo com as primeiras correções de FFG.
+- `scripts/integrate_nonato_2008.py` acrescentou este último ao `CorBo.conllu` (17/12/2026), como silver, com os
+  metadados e as marcas `Auto=` restaurados, XPOS `vt` → `vc` nos causativos de 1sg e ü/ö → u/o. A revisão continua
+  no `CorBo.conllu`; os dois arquivos desta pasta não são mais editados.
 
 ## A conferir
 
