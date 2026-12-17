@@ -5,6 +5,17 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Saberes Indígenas na Escola, vol. 1 (17/12/2026)
+- Nova coleção *Saberes Indígenas na Escola* (`CorBo_vNext/texts/saberes-indigenas-2019/`, leitor
+  `docs/saberes-indigenas.html`): os textos em bororo do livro organizado por Félix Rondon Adugoenau (*Boe Erudu Iware
+  Jiboe…*, EdUFMT, 2019), de professoras, professores e alunos de Meruri, Córrego Grande, Piebaga, Tadarimana e Pobore.
+  14 textos e 318 unidades: as duas versões do canto *Kuiada Paru* (verso a verso, por metade), frutas do cerrado,
+  aves, peixes e animais dos clãs, *Juko Ro* (do *Boe Eno Bakaru*) e o mito narrado por Maria José dos Anjos; 66
+  verbetes com a versão em português do próprio livro e a tradução de *Juko Ro*. O alfabeto ilustrado não entrou (FFG).
+  Gerada por `scripts/build_saberes_indigenas.py` a partir de uma transcrição marcada, conferida letra a letra com o PDF.
+- O mito de Maria José dos Anjos sai de *Textos escritos* (ANJ001, IDs `BOR-CORBO-TE-ANJ001-*`) e passa para esta
+  coleção, por parágrafo (`BOR-CORBO-SIE-ANJ-*`).
+
 ### Textos escritos: mito narrado por Maria José dos Anjos (17/12/2026)
 - *Adugo Rugodui Aredu Maria José Dos Anjos Uwo Pegaji* ("Boe Readodae", mito narrado pela anciã Maria José dos
   Anjos), do livro *Ipie Baga Bororo*, pp. 98–100, entra na coleção *Textos escritos* (ANJ001): 60 frases como
