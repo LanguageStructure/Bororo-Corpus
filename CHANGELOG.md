@@ -5,6 +5,12 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Textos escritos: mito narrado por Maria José dos Anjos (17/12/2026)
+- *Adugo Rugodui Aredu Maria José Dos Anjos Uwo Pegaji* ("Boe Readodae", mito narrado pela anciã Maria José dos
+  Anjos), do livro *Ipie Baga Bororo*, pp. 98–100, entra na coleção *Textos escritos* (ANJ001): 60 frases como
+  impressas, sem tradução e com a ortografia ainda não revisada. Os trechos em português do comentário final da
+  narradora ficam (FFG) e estão marcados nas notas editoriais.
+
 ### Nonato (2008) integrado ao CorBo.conllu (17/12/2026)
 - As 1.458 sentenças de Nonato (2008), com as primeiras correções de FFG, entram no `CorBo.conllu` como silver
   (`scripts/integrate_nonato_2008.py`): 5.478 tokens; XPOS `vt` → `vc` nos causativos de 1sg (9 tokens) e ü/ö → u/o
