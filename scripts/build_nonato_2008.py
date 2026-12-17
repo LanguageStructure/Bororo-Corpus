@@ -24,7 +24,8 @@ Normalização (só mecânica; a forma da fonte fica sempre na coluna `source`):
     palavras marcadas com * no meio de uma lista (juko, jukoe, *jukodoge) saem do texto e vão para `excluido`;
   * Apêndice 3: o * marca palavra não analisada por Nonato (glosa ***) e só o asterisco sai (*taratowo > taratowo);
   * parênteses de material opcional ficam como na fonte.
-Nada mais é mudado: a ortografia de Nonato (iorudure, ioguduba, ü/ö de 2007) fica como está.
+  * ü > u, ö > o (e û > u) nas sessões de 2007 (decisão de FFG, 17/12/2026).
+Nada mais é mudado: a ortografia de Nonato (iorudure, ioguduba, aino, bagai) fica como está.
 
 Uso: python scripts/build_nonato_2008.py [--check]
 """
@@ -128,6 +129,7 @@ def parse(lines):
     return sessions
 
 
+TREMA = str.maketrans({'ü': 'u', 'Ü': 'U', 'ö': 'o', 'Ö': 'O', 'û': 'u'})
 STAR_WORD = re.compile(r'\(\*[^)]*\)|\*\s?\S+')
 
 
@@ -151,6 +153,9 @@ def normalize(text: str, appendix: int = 2):
     t2 = t.replace('_', '')
     if t2 != t:
         changes.append(('underscore', t, t2)); t = t2
+    t2 = t.translate(TREMA)
+    if t2 != t:
+        changes.append(('trema (ü > u, ö > o; FFG, 17/12/2026)', t, t2)); t = t2
     t2 = re.sub(r'(\w)\s*-\s*(\w)', r'\1\2', t)
     if t2 != t:
         changes.append(('hifen', t, t2)); t = t2

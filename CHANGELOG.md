@@ -5,6 +5,11 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Nonato (2008) integrado ao CorBo.conllu (17/12/2026)
+- As 1.458 sentenças de Nonato (2008), com as primeiras correções de FFG, entram no `CorBo.conllu` como silver
+  (`scripts/integrate_nonato_2008.py`): 5.478 tokens; XPOS `vt` → `vc` nos causativos de 1sg (9 tokens) e ü/ö → u/o
+  (57 tokens), por decisão de FFG. Gold inalterado (1.915 sentenças), silver +1.458; erros de validação: 657.
+
 ### Nonato (2008): narrativas no corpus paralelo e frases elicitadas em CoNLL-U (17/12/2026)
 - Nova coleção *Nonato 2008* (`CorBo_vNext/texts/nonato-2008/`, leitor `docs/nonato-2008.html`): as quatro narrativas
   do Apêndice 3 da dissertação de Rafael Bezerra Nonato (*Ainore Boe egore*, IEL-UNICAMP, 2008; orientadora Maria

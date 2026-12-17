@@ -1,0 +1,85 @@
+sent_id	token	form	mudanca	antes	depois
+nonato2008-a2-02-09-04.3	1	uwogu	edição de FFG: lemma,feats	"u	NOUN	n	Number=Sing|Person=1	0	root"	"wogu	NOUN	n	Number=Sing|Person=3	0	root"
+nonato2008-a2-02-09-04.4	1	cewogu	edição de FFG: lemma,feats	"ce	NOUN	n	Number=Sing|Person=1	0	root"	"wogu	NOUN	n	Clusivity=Ex|Number=Plur|Person=1	0	root"
+nonato2008-a2-02-09-04.5	1	pawogu	edição de FFG: lemma,feats	"pa	NOUN	n	Person=2	0	root"	"wogu	NOUN	n	Clusivity=In|Number=Plur|Person=1	0	root"
+nonato2008-a2-02-09-04.6			retokenização de FFG	tawogu	tawogu .
+nonato2008-a2-02-09-04.6	1	tawogu	edição de FFG: lemma,feats	"ta	NOUN	n	Person=2	0	root"	"wogu	NOUN	n	Number=Plur|Person=2	0	root"
+nonato2008-a2-02-09-04.6	2	.	token novo (manual)		".	PUNCT	punct	_	1	punct"
+nonato2008-a2-02-09-04.7	1	ewogu	edição de FFG: lemma,feats	"e	NOUN	n	Number=Sing|Person=1	0	root"	"wogu	NOUN	n	Number=Plur|Person=3	0	root"
+nonato2008-a2-02-09-04.8	1	iwogumoduka	edição de FFG: lemma,feats	"iwogumoduka	NOUN	n	_	0	root"	"wogu	NOUN	n	Mood=Ind|Number=Sing|Person=1|Polarity=Neg|Status=Irr	0	root"
+nonato2008-a2-02-09-04.10	1	iwogure	edição de FFG: lemma	"iwogu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root"	"wogu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root"
+nonato2008-a2-02-09-04.11	1	iwogukare	edição de FFG: lemma	"iwogu	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	0	root"	"wogu	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	0	root"
+nonato2008-a2-02-09-04.28	1	imire	FEATS: | faltando / ordem	Mood=Ind|Number=Sing|Person=1PronType=Prs	Mood=Ind|Number=Sing|Person=1|PronType=Prs
+nonato2008-a2-02-09-04.28	1	imire	edição de FFG: feats	"imi	PRON	pron	Mood=Ind|Number=Sing|Person=1	3	nsubj"	"imi	PRON	pron	Mood=Ind|Number=Sing|Person=1|PronType=Prs	3	nsubj"
+nonato2008-a2-02-09-04.29	1	emagere	edição de FFG: feats	"ema	PRON	pron	Mood=Ind|Number=Plur|Person=3	3	nsubj"	"ema	PRON	pron	Mood=Ind|Number=Plur|Person=3|PronType=Prs	3	nsubj"
+nonato2008-a2-02-09-04.31	2	anudure	edição de FFG: feats	"anudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root"	"anudu	VERB	v	Mood=Ind|Number=Sing|Person=2	0	root"
+nonato2008-a2-02-09-04.48	4	Enawureudo	edição de FFG: feats	"Enawureu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root"	"Enawureu	VERB	v	Gender=Fem|Number=Sing|Person=3|Voice=Cau	0	root"
+nonato2008-a2-05-09-04m.1	2	itudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-05-09-04m.2	3	itudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-05-09-04m.3	3	itudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-05-09-04m.4	3	itudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-05-09-04m.10	3	itudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-06-12-04.11	3	itudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-20-08-05m.80	2	itamudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-20-08-05t.1.56	2	ekinogido	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-04-12-07m.s3	2	kügüre	ü/ö > u/o (regra de FFG)	kügüre kugu	kugure kugu
+nonato2008-a2-04-12-07m.s3	5	kügüre	ü/ö > u/o (regra de FFG)	kügüre kugu	kugure kugu
+nonato2008-a2-04-12-07m.s5	1	ikidörü	ü/ö > u/o (regra de FFG)	ikidörü iki	ikidoru iki
+nonato2008-a2-04-12-07m.s5	3	itörü	ü/ö > u/o (regra de FFG)	itörü itoru	itoru itoru
+nonato2008-a2-04-12-07m.s9	2	kügüre	ü/ö > u/o (regra de FFG)	kügüre kugu	kugure kugu
+nonato2008-a2-04-12-07m.s10	2	kügüre	ü/ö > u/o (regra de FFG)	kügüre kugu	kugure kugu
+nonato2008-a2-04-12-07m.s11	2	makü	ü/ö > u/o (regra de FFG)	makü maku	maku maku
+nonato2008-a2-04-12-07t.s1	1	mügüre	ü/ö > u/o (regra de FFG)	mügüre mugu	mugure mugu
+nonato2008-a2-04-12-07t.s2	1	mügüre	ü/ö > u/o (regra de FFG)	mügüre mugu	mugure mugu
+nonato2008-a2-04-12-07t.s3	3	bü	ü/ö > u/o (regra de FFG)	bü bu	bu bu
+nonato2008-a2-04-12-07t.s4	3	bü	ü/ö > u/o (regra de FFG)	bü bu	bu bu
+nonato2008-a2-04-12-07t.s6	2	modükare	ü/ö > u/o (regra de FFG)	modükare modu	modukare modu
+nonato2008-a2-04-12-07t.s7	2	modükare	ü/ö > u/o (regra de FFG)	modükare modu	modukare modu
+nonato2008-a2-04-12-07t.s8	2	modükare	ü/ö > u/o (regra de FFG)	modükare modu	modukare modu
+nonato2008-a2-04-12-07t.s11	3	iwögü	ü/ö > u/o (regra de FFG)	iwögü i	iwogu i
+nonato2008-a2-05-12-07.s1	3	düdö	ü/ö > u/o (regra de FFG)	düdö du	dudo du
+nonato2008-a2-05-12-07.s3	2	idö	ü/ö > u/o (regra de FFG)	idö i	ido i
+nonato2008-a2-05-12-07.s5	2	ikadö	ü/ö > u/o (regra de FFG)	ikadö ika	ikado ika
+nonato2008-a2-05-12-07.s8	5	makü	ü/ö > u/o (regra de FFG)	makü maku	maku maku
+nonato2008-a2-05-12-07.s10	3	iemarüre	ü/ö > u/o (regra de FFG)	iemarüre iemaru	iemarure iemaru
+nonato2008-a2-05-12-07.s11	3	ipagüdüre	ü/ö > u/o (regra de FFG)	ipagüdüre pagudu	ipagudure pagudu
+nonato2008-a2-05-12-07.s12	2	pudüie	ü/ö > u/o (regra de FFG)	pudüie pudu	puduie pudu
+nonato2008-a2-05-12-07.s12	3	iiörüdüre	ü/ö > u/o (regra de FFG)	iiörüdüre iorudu	iiorudure iorudu
+nonato2008-a2-05-12-07.s13	4	bü	ü/ö > u/o (regra de FFG)	bü bu	bu bu
+nonato2008-a2-05-12-07.s14	4	imugüdö	ü/ö > u/o (regra de FFG)	imugüdö mugu	imugudo mugu
+nonato2008-a2-05-12-07.s15	2	tüigoiaiie	ü/ö > u/o (regra de FFG)	tüigoiaiie tuigoiai	tuigoiaiie tuigoiai
+nonato2008-a2-05-12-07.s15	3	türe	ü/ö > u/o (regra de FFG)	türe tu	ture tu
+nonato2008-a2-05-12-07.s15	4	itüdö	ü/ö > u/o (regra de FFG)	itüdö tu	itudo tu
+nonato2008-a2-05-12-07.s15	4	itudo	XPOS vt > vc (regra de FFG)	vt	vc
+nonato2008-a2-05-12-07.s18	3	kodüie	ü/ö > u/o (regra de FFG)	kodüie koduie	koduie koduie
+nonato2008-a2-05-12-07.s19	4	kodüre	ü/ö > u/o (regra de FFG)	kodüre kodu	kodure kodu
+nonato2008-a2-05-12-07.s20	4	ikinorudö	ü/ö > u/o (regra de FFG)	ikinorudö ikinoru	ikinorudo ikinoru
+nonato2008-a2-05-12-07.s24	3	pudüie	ü/ö > u/o (regra de FFG)	pudüie pudu	puduie pudu
+nonato2008-a2-05-12-07.s24	4	iiörüdüre	ü/ö > u/o (regra de FFG)	iiörüdüre iorudu	iiorudure iorudu
+nonato2008-a2-05-12-07.s25	3	itüre	ü/ö > u/o (regra de FFG)	itüre tu	iture tu
+nonato2008-a2-05-12-07.s27	1	ikadükigodükare	ü/ö > u/o (regra de FFG)	ikadükigodükare ikadukigodu	ikadukigodukare ikadukigodu
+nonato2008-a2-05-12-07.s29	1	aredü	ü/ö > u/o (regra de FFG)	aredü are	aredu are
+nonato2008-a2-05-12-07.s29	3	ikigodüdö	ü/ö > u/o (regra de FFG)	ikigodüdö ikigodu	ikigodudo ikigodu
+nonato2008-a2-07-12-07.s2	2	rorewü	ü/ö > u/o (regra de FFG)	rorewü rorewu	rorewu rorewu
+nonato2008-a2-07-12-07.s2	4	ewidö	ü/ö > u/o (regra de FFG)	ewidö bito	ewido bito
+nonato2008-a2-07-12-07.s3	2	rorewüge	ü/ö > u/o (regra de FFG)	rorewüge rore	rorewuge rore
+nonato2008-a2-07-12-07.s3	4	ewidö	ü/ö > u/o (regra de FFG)	ewidö bito	ewido bito
+nonato2008-a2-07-12-07.s4	3	rorewüge	ü/ö > u/o (regra de FFG)	rorewüge rore	rorewuge rore
+nonato2008-a2-07-12-07.s4	4	ewidö	ü/ö > u/o (regra de FFG)	ewidö bito	ewido bito
+nonato2008-a2-07-12-07.s13	2	aroredü	ü/ö > u/o (regra de FFG)	aroredü arore	aroredu arore
+nonato2008-a2-07-12-07.s14	1	erüdüre	ü/ö > u/o (regra de FFG)	erüdüre jorudu	erudure jorudu
+nonato2008-a2-07-12-07.s14	2	iwogukaidüji	ü/ö > u/o (regra de FFG)	iwogukaidüji iwogukaiduji	iwogukaiduji iwogukaiduji
+nonato2008-a2-07-12-07.s15	5	uwadodüie	ü/ö > u/o (regra de FFG)	uwadodüie uwadodu	uwadoduie uwadodu
+nonato2008-a2-07-12-07.s16	2	mügüdö	ü/ö > u/o (regra de FFG)	mügüdö mugu	mugudo mugu
+nonato2008-a2-07-12-07.s17	2	mügüdö	ü/ö > u/o (regra de FFG)	mügüdö mugu	mugudo mugu
+nonato2008-a2-07-12-07.s18	5	mügüdö	ü/ö > u/o (regra de FFG)	mügüdö mugu	mugudo mugu
+nonato2008-a2-07-12-07.s19	5	mügüdö	ü/ö > u/o (regra de FFG)	mügüdö mugu	mugudo mugu
+nonato2008-a2-07-12-07.s20	5	mügüdö	ü/ö > u/o (regra de FFG)	mügüdö mugu	mugudo mugu
+nonato2008-a2-07-12-07.s21	1	makü	ü/ö > u/o (regra de FFG)	makü maku	maku maku
+nonato2008-a2-07-12-07.s22	1	bü	ü/ö > u/o (regra de FFG)	bü bu	bu bu
+nonato2008-a2-07-12-07.s33	3	dogidü	ü/ö > u/o (regra de FFG)	dogidü dogidu	dogidu dogidu
+nonato2008-a2-07-12-07.s34	3	dogidü	ü/ö > u/o (regra de FFG)	dogidü dogidu	dogidu dogidu
+nonato2008-a2-07-12-07.s34	5	pudogidü	ü/ö > u/o (regra de FFG)	pudogidü pudogidu	pudogidu pudogidu
+nonato2008-a3-pesq-ZePesq.40			retokenização de FFG	iwo rogu kuru rogu urudo tu ikuriji	iwo rogu kuru rogu urudo tu ikuri ji
+nonato2008-a3-pesq-ZePesq.40	7	ikuri	token novo (manual)		"kuri	NOUN	n	Number=Sing|Person=1	5	obl"
+nonato2008-a3-pesq-ZePesq.40	8	ji	token novo (manual)		"ji	ADP	posp	Number=Sing|Person=1	7	case"
