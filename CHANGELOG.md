@@ -5,6 +5,16 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+## [0.12.0] — 2026-12-18
+
+Resumo: coleções novas *Saberes Indígenas na Escola*, *Nonato 2008* e *Noções de Catecismo* (1919); lendas 37–43 da
+*Enciclopédia Bororo II*; grafias corrigidas (*pegarewu*, *pemegarewu*, *kurirewu*, *eimejera*, *boe ji*…); revisão
+manual de FFG e Nonato (2008) no CoNLL-U; *du-*, *-godu* e *-modu* no `Morph=`; tokenizador com inventário completo e
+propostas por composição; módulo de aprendizagem; linguagem ritual no dicionário. Corpus documental: 24.034 unidades,
+583.187 tokens, 23.232 formas, 42 coleções (sem os textos bíblicos: 6.920 unidades, 127.501 tokens). Camada anotada:
+14.227 unidades, 101.374 tokens; gold 1.910 sentenças (9.862 tokens), silver 11.244, a revisar 814; 657 erros de
+validação. Notas: `docs/RELEASE_NOTES_v0.12.0.md`.
+
 ### Noções de Catecismo em lingua Boróro, 1919 (18/12/2026)
 - Nova coleção *Noções de Catecismo* (`CorBo_vNext/texts/catecismo-1919/`, leitor `docs/catecismo-1919.html`): o
   catecismo da Missão Salesiana (Colônia Sagrado Coração; Cuiabá: Calhão & Filho, 1919), bororo nas páginas pares e
