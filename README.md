@@ -1,4 +1,4 @@
-# CorBo — Corpus da Língua Bororo (v0.11.0)
+# CorBo — Corpus da Língua Bororo (v0.12.0)
 
 > **Interface digital:** https://languagestructure.github.io/Bororo-Corpus/  
 > **DOI (todas as versões, resolve para a mais recente):** https://doi.org/10.5281/zenodo.12110451  
@@ -13,7 +13,7 @@ A arquitetura atual distingue explicitamente **fonte documental**, **revisão ed
 | Documento | Conteúdo |
 |---|---|
 | [Guia de anotação](docs/ANNOTATION_GUIDE.md) | convenções do CoNLL-U, decisões de anotação, marcas de anotação automática |
-| [Notas da v0.11.0](docs/RELEASE_NOTES_v0.11.0.md) · [v0.10.2](docs/RELEASE_NOTES_v0.10.2.md) · [v0.10.1](docs/RELEASE_NOTES_v0.10.1.md) · [v0.10.0](docs/RELEASE_NOTES_v0.10.0.md) · [Critérios para a 1.0](docs/ROADMAP_1.0.md) | o que mudou nesta versão e o que falta para a 1.0 |
+| [Notas da v0.12.0](docs/RELEASE_NOTES_v0.12.0.md) · [v0.11.0](docs/RELEASE_NOTES_v0.11.0.md) · [v0.10.2](docs/RELEASE_NOTES_v0.10.2.md) · [v0.10.1](docs/RELEASE_NOTES_v0.10.1.md) · [v0.10.0](docs/RELEASE_NOTES_v0.10.0.md) · [Critérios para a 1.0](docs/ROADMAP_1.0.md) | o que mudou nesta versão e o que falta para a 1.0 |
 | [Ortografia e normalização](docs/ORTOGRAFIA.md) | grafia das fontes, diacríticos, caixa, pontuação, camada normalizada (rascunho) |
 | [Inventário de rótulos](docs/ANNOTATION_INVENTORY.md) | UPOS, XPOS, DEPREL e FEATS em uso, com contagens (gerado automaticamente) |
 | [Anotação morfológica](docs/MORPHOLOGY_ANNOTATION.md) | segmentação explícita no MISC (`Morph=`) |
@@ -128,7 +128,7 @@ O CoNLL-U canônico é verificado por `scripts/validate_conllu.py` (estrutura, r
 - `CorBo/Corpus_Files/splits/review_sentences.tsv` — sentenças a revisar;
 - `docs/data/annotation-coverage.json` — números exibidos na página **Cobertura** do site.
 
-Estado na v0.11.0 (5 de dezembro de 2026): 12.771 unidades no CoNLL-U, das quais 12.511 tokenizadas (95.188 tokens, com o Evangelho de Marcos); **1.900 sentenças gold** (9.802 tokens), **9.731 silver** e 880 a revisar; 260 unidades aguardam tokenização; 706 erros de validação restantes. Cerca de 74% dos tokens têm ao menos um campo preenchido automaticamente (`Auto=`, `AutoLowConf=` ou `PosMorphAnnot=AI:…`).
+Estado na v0.12.0 (18 de dezembro de 2026): 14.227 unidades no CoNLL-U, das quais 13.968 tokenizadas (101.374 tokens, com o Evangelho de Marcos e as frases de Nonato 2008); **1.910 sentenças gold** (9.862 tokens), **11.244 silver** e 814 a revisar; 259 unidades aguardam tokenização; 657 erros de validação restantes. Cerca de 75% dos tokens têm ao menos um campo preenchido automaticamente (`Auto=`, `AutoLowConf=` ou `PosMorphAnnot=AI:…`).
 
 Para impedir regressões, a linha de base `CorBo/validation/baseline.json` registra o número de erros por categoria; a validação em CI falha se alguma categoria aumentar. Ao corrigir erros, atualize-a com `cp CorBo/validation/summary.json CorBo/validation/baseline.json`.
 
@@ -343,7 +343,7 @@ Exceção: o Novo Testamento *Pao Kurirewu Bataru Kurirewu* (© 2019 Wycliffe Bi
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12110451.svg)](https://doi.org/10.5281/zenodo.12110451)
 
-DOI de todas as versões: [10.5281/zenodo.12110451](https://doi.org/10.5281/zenodo.12110451). Esta versão (v0.11.0, 5 de dezembro de 2026): [10.5281/zenodo.24878967](https://doi.org/10.5281/zenodo.24878967). Versões anteriores: v0.10.2 [10.5281/zenodo.24539905](https://doi.org/10.5281/zenodo.24539905), v0.10.1 [10.5281/zenodo.24530404](https://doi.org/10.5281/zenodo.24530404), v0.10.0 [10.5281/zenodo.24441715](https://doi.org/10.5281/zenodo.24441715), v0.9.0 [10.5281/zenodo.23441622](https://doi.org/10.5281/zenodo.23441622), v0.8.0 [10.5281/zenodo.23187959](https://doi.org/10.5281/zenodo.23187959). Até a v0.9.0 o registro do Zenodo indicava CC BY 4.0, enquanto este README indicava CC BY-NC-SA 4.0; a partir da v0.10.0 a licença é CC BY 4.0 em todos os lugares.
+DOI de todas as versões: [10.5281/zenodo.12110451](https://doi.org/10.5281/zenodo.12110451). Esta versão (v0.12.0, 18 de dezembro de 2026): DOI a registrar após a publicação. Versões anteriores: v0.11.0 [10.5281/zenodo.24878967](https://doi.org/10.5281/zenodo.24878967), v0.10.2 [10.5281/zenodo.24539905](https://doi.org/10.5281/zenodo.24539905), v0.10.1 [10.5281/zenodo.24530404](https://doi.org/10.5281/zenodo.24530404), v0.10.0 [10.5281/zenodo.24441715](https://doi.org/10.5281/zenodo.24441715), v0.9.0 [10.5281/zenodo.23441622](https://doi.org/10.5281/zenodo.23441622), v0.8.0 [10.5281/zenodo.23187959](https://doi.org/10.5281/zenodo.23187959). Até a v0.9.0 o registro do Zenodo indicava CC BY 4.0, enquanto este README indicava CC BY-NC-SA 4.0; a partir da v0.10.0 a licença é CC BY 4.0 em todos os lugares.
 Ao utilizar o corpus, cite a versão específica consultada no Zenodo. As versões arquivadas fornecem registros estáveis; o repositório e a interface pública podem continuar recebendo atualizações.
 
 ## Autoria, parcerias e comunidades
