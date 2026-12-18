@@ -5,6 +5,17 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Noções de Catecismo em lingua Boróro, 1919 (18/12/2026)
+- Nova coleção *Noções de Catecismo* (`CorBo_vNext/texts/catecismo-1919/`, leitor `docs/catecismo-1919.html`): o
+  catecismo da Missão Salesiana (Colônia Sagrado Coração; Cuiabá: Calhão & Filho, 1919), bororo nas páginas pares e
+  português nas ímpares. 484 unidades em 14 seções: 232 perguntas, 232 respostas, 15 mandamentos e preceitos numerados
+  e 5 parágrafos das orações finais. Transcrição lida das imagens do exemplar digitalizado (pp. 1–137); o apêndice
+  datilografado (pp. 138–160, orações só em bororo) não entrou.
+- Duas camadas por unidade: o texto impresso (`source`, `portuguese_source`) e a revisão de FFG (`bororo`, com a
+  ortografia revista, em andamento; `portuguese`, com a grafia parcialmente atualizada). O site mostra a revisão e,
+  como opção, o impresso. Gerada por `scripts/build_catecismo_1919.py`; maiúsculas e minúsculas da revisão que
+  voltaram às do impresso ficam em `catecismo_1919_caixa.tsv`.
+
 ### Saberes Indígenas na Escola, vol. 1 (17/12/2026)
 - Nova coleção *Saberes Indígenas na Escola* (`CorBo_vNext/texts/saberes-indigenas-2019/`, leitor
   `docs/saberes-indigenas.html`): os textos em bororo do livro organizado por Félix Rondon Adugoenau (*Boe Erudu Iware
