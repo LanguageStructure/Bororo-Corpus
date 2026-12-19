@@ -70,19 +70,19 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 21901 |
-| `root` | 13602 |
-| `nsubj` | 11793 |
-| `advmod` | 11351 |
-| `obl` | 8948 |
-| `parataxis` | 5534 |
-| `nmod` | 5330 |
-| `case` | 5121 |
+| `root` | 13612 |
+| `nsubj` | 11790 |
+| `advmod` | 11342 |
+| `obl` | 8950 |
+| `parataxis` | 5536 |
+| `nmod` | 5329 |
+| `case` | 5119 |
 | `_` | 3347 |
 | `ccomp` | 3241 |
 | `det` | 2763 |
 | `obj` | 2712 |
 | `dep` | 1407 |
-| `flat` | 1261 |
+| `flat` | 1262 |
 | `conj` | 910 |
 | `aux` | 630 |
 | `cc` | 466 |
@@ -144,7 +144,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 67 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
-| `Polarity` | `Neg` | UD | negativo | 1534 |
+| `Polarity` | `Neg` | UD | negativo | 1535 |
 | `PronType` | `Art` | UD | artigo | 777 |
 | `PronType` | `Dem` | UD | demonstrativo | 96 |
 | `PronType` | `Ind` | UD | indefinido | 79 |
