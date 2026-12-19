@@ -5,6 +5,13 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+- Metadados por texto: `CorBo_vNext/metadata/texts.tsv`, uma linha por texto (207 textos: 153 só no corpus
+  documental, 14 nos dois, 39 só na camada anotada, 1 preparado e ainda fora do site), gerada por
+  `scripts/build_text_inventory.py`. O script recalcula as contagens e mantém os campos preenchidos à mão
+  (narrador ou autor, comunidade, data, coletor, transcritor, tradutor, modalidade, gênero, referência, licença,
+  consentimento, restrições). Primeiro preenchimento por FFG; muitos campos ainda em rascunho.
+- Revisão de Nonato (2008), segunda rodada de FFG: 51 sentenças (PR #53).
+
 ## [0.12.0] — 2026-12-18
 
 Resumo: coleções novas *Saberes Indígenas na Escola*, *Nonato 2008* e *Noções de Catecismo* (1919); lendas 37–43 da
