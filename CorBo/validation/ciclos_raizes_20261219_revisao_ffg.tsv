@@ -1,0 +1,47 @@
+sent_id	decisao	linha_antes	linha_depois
+boe_ero_08_10	FFG	"1	Akado	ado	VERB	v	Number=Sing|Person=2	0	root	_	_"	"1	Akado	ado	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_"
+19-3	FFG	"4	ai	ji	ADP	posp	Number=Sing|Person=3	3	obl	_	_"	"4	ai	ji	ADP	posp	Number=Sing|Person=2	3	obl	_	_"
+19-3	FFG	"6	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Morph=u=re"	"6	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	8	nsubj	_	Morph=u=re"
+19-3	FFG	"7	togwa	okwa	NOUN	n	Person=3|Reflex=Yes	3	parataxis	_	_"	"7	togwa	okwa	NOUN	n	Person=3|Reflex=Yes	8	obj	_	_"
+19-3	FFG	"8	to	to	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-to"	"8	to	to	VERB	vt	Number=Sing|Person=3	3	parataxis	_	Morph=0-to"
+19-3	FFG	"9	ji	ji	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-ji"	"9	ji	ji	ADP	posp	Number=Sing|Person=3	8	obl	_	Morph=0-ji"
+19-3	FFG	"10	mito	mito	NUM	n	_	6	advmod	_	_"	"10	mito	mito	NUM	n	_	8	advmod	_	_"
+19-3	FFG	"11	tu	tu	ADV	adv	_	9	dep	_	_"	"11	tu	tu	ADV	adv	_	10	flat	_	_"
+19-3	FFG	"12	,	,	PUNCT	punct	_	3	punct	_	_"	"12	,	,	PUNCT	punct	_	8	punct	_	_"
+19-3	FFG	"13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Morph=u=re"	"13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	14	nsubj	_	Morph=u=re"
+19-3	FFG	"14	bu	bu	VERB	v	Number=Sing|Person=3	3	parataxis	_	Morph=0-bu"	"14	bu	bu	VERB	vt	Number=Sing|Person=3	3	parataxis	_	Morph=0-bu"
+19-3	FFG	"15	,	,	PUNCT	punct	_	13	punct	_	_"	"15	,	,	PUNCT	punct	_	14	punct	_	_"
+19-3	FFG	"16	bu	bu	VERB	v	Number=Sing|Person=3	13	conj	_	Morph=0-bu"	"16	bu	bu	VERB	v	Number=Sing|Person=3	14	parataxis	_	Morph=0-bu"
+19-3	FFG	"17	baku	baku	NOUN	n	_	15	obl	_	_"	"17	baku	baku	NOUN	n	_	16	obl	_	_"
+19-3	FFG	"18	keje	keje	ADP	posp	Number=Sing|Person=3	16	case	_	Morph=0-keje"	"18	keje	keje	ADP	posp	Number=Sing|Person=3	17	case	_	Morph=0-keje"
+19-3	FFG	"19	.	.	PUNCT	punct	_	15	punct	_	_"	"19	.	.	PUNCT	punct	_	16	punct	_	_"
+53-2	FFG	"2	nowu	nowu	DET	dem	Deixis=Med	1	det	_	_"	"2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_"
+53-2	FFG	"4	to	to	ADP	posp	Number=Sing|Person=3	3	obl	_	Morph=0-to"	"4	to	to	ADP	posp	Number=Sing|Person=3	3	cases	_	Morph=0-to"
+90-9	FFG	"2	gorido	gori	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_"	"2	gorido	gori	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_"
+111-4	FFG	# text = Dukeje icare  meriri kudugodure .	# text = Dukeje icare meriri kudugodure .
+111-4	FFG	# text_por = Estava eu sozinho.	# text_por = Depois começou a bater o sino.
+370-5	FFG	# text_por = Pode ir na frente que eu vou deixar aqui o que nos incomoda.	# text_por = Chegamos depois à ponta de uma mata.
+464-15	FFG	# text = Icare inagore Uu !	# text = Icare inagore Uuu !
+464-15	FFG	"3	Uu	uu	PART	prcl	_	2	ccomp	_	_"	"3	uu	uu	PART	prcl	_	2	ccomp	_	_"
+580-9	FFG	# text = Icare boecodure pugeje .	# text = Icare boe codure pugeje .
+580-9	FFG	# text_por = Chegou de novo a noite.	# text_por = anoiteceu de novo.
+580-9	FFG	"2	boecodure	boeco	VERB	v	Number=Sing|Person=3|Voice=Pass	0	root	_	_"	"2	boe	bo	NOUN	n	Number=Sing	3	nsubj	_	_"
+580-9	FFG	"3	pugeje	pugeje	ADV	adv	_	1	advmod	_	_"	"3	codure	co	VERB	v	Number=Sing|Person=3|Voice=Pass	0	root	_	_"
+580-9	FFG	"4	.	.	PUNCT	punct	_	1	punct	_	_"	"4	pugeje	pugeje	ADV	adv	_	3	advmod	_	_"
+580-9	FFG		"5	.	.	PUNCT	punct	_	3	punct	_	_"
+581-4	FFG	"4	ta	ta	X	x	_	3	dep	_	_"	"4	ta	ta	X	x	_	3	discourse	_	_"
+581-4	FFG	"11	jururu	jururu	X	x	_	10	conj	_	_"	"11	jururu	jururu	X	x	_	10	flat	_	_"
+701-6	FFG	# text_por = Eu estou orientando vocês.	# text_por = Eu estou avisando vocês, orientando vocês.
+701-6	FFG	"5	taerudiwado	aerudiwa	VERB	vt	Number=Plur|Person=2|Voice=Cau	2	parataxis	_	_"	"5	taeruduiwado	aeruduiwa	VERB	vt	Number=Plur|Person=2|Voice=Cau	2	parataxis	_	_"
+758-9	FFG	"15	kicarudo	kicaru	VERB	v	Number=Sing|Person=3|Voice=Cau	10	parataxis	_	_"	"15	kicarudo	kicaru	VERB	vt	Number=Sing|Person=3|Voice=Cau	10	parataxis	_	_"
+862-3	FFG	# text_por = Entre eles tinha uma espécie de dourados pequenos.	# text_por = Entre eles tinha uma espécie de dourado pequeno.
+865-6	FFG	# text_por = Não tinha curimbatá nem voadeira. Aí nós fomos.	# text_por = Não tinha curimbatá nem voadeira.
+866-11	FFG	# text_por = Depois paramos de matar.	# text_por = Depois paramos de matá-los.
+872-4	FFG	# text_por = O tatu era grande e estava dentro desse buraco.Aí ele me chamou dizendo Meu genro, meu genro!	# text_por = O tatu era grande e estava dentro desse buraco.
+873-13	FFG	# text_por =	# text_por = De repente o vi.
+873-13	FFG	"4	ta	ta	X	x	_	2	dep	_	_"	"4	ta	ta	X	x	_	2	disocurse	_	_"
+dic_0352	FFG	"1	ceiagu	ce	PRON	bi	Clusivity=Ex|Number=Plur|Person=1|Speech=Quo	2	nsubj	_	_"	"1	ceiagu	ce	PRON	bi	Clusivity=Ex|Mood=Quot|Number=Plur|Person=1	2	nsubj	_	_"
+dic_0548	FFG	"3	.	.	PUNCT	punct	_	2	punct	_	_"	"3	.	.	PUNCT	punct	_	1	punct	_	_"
+dic_0555	FFG	"3	mare	mare	CCONJ	cconj	_	1	cc	_	_"	"3	mare	mare	CCONJ	cconj	_	4	cc	_	_"
+dic_0578	FFG	# text_por = nosso alimento é saboroso, está gostoso.	# text_por = nosso alimento é saboroso/está gostoso.
+dic_0590	FFG	"1	igwarinure	gwari	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	0	root	_	_"	"1	igwarinure	kwari	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	0	root	_	_"
