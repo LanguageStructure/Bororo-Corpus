@@ -356,3 +356,22 @@ acrescenta as 1.458 sentenças (5.478 tokens) ao fim do `CorBo.conllu`:
 Gold inalterado (1.915 sentenças); silver +1.458. Erros de validação: 657 (sem mudança). Registro:
 `CorBo/validation/nonato2008_integracao_20261217.tsv`. As outras propostas de grafia (*aino*, *bagai*, posposição
 colada) continuam em `nonato2008_grafia_propostas.tsv`, à espera de decisão.
+
+## Nonato (2008): segunda rodada de revisão de FFG (19/12/2026)
+
+FFG continua a revisão das frases de Nonato no editor, sobre `nonato2008_anotado.conllu`. Como o `CorBo.conllu`
+recebeu regras depois da integração e guarda `Auto=`, `Morph=` e os metadados de Nonato, a versão nova entra por
+mescla em três vias (`scripts/merge_nonato_2008_ffg.py`): a base é a versão anterior de FFG (no repositório); vale o
+que FFG mudou e, no resto, o estado atual do `CorBo.conllu`. Os campos que FFG mudou saem do `Auto=` do token
+(contam como manuais); tokens novos da retokenização ficam sem `Auto=`. Depois da mescla, a versão nova de FFG passa a
+ser a base da rodada seguinte.
+
+- 51 sentenças alteradas: retokenização (*rogu* ligado: *ewadarurogu*, *kururogu*; *ji* separado: *boe ji*;
+  *kare* ligado: *inogwakiarikare*), *aino* > *oino*, pontuação final, `# text` e 13 lemas, 37 DEPREL, 63 HEAD.
+  Registro: `CorBo/validation/nonato2008_revisao_ffg_20261219.tsv`.
+- `scripts/fix_nonato_2008_20261219.py` corrige cinco frases em que o arquivo de FFG tinha `# text` e tokens
+  divergentes ou árvore incompleta (só no `CorBo.conllu`; a base fica como FFG a exportou):
+  ZePesq.22 *iraroguji* > *irarogu*, ZePesq.28 *imuga* > *imugarogu*, ZePesq.38 UPOS `NUN` > `NOUN` e ponto final no
+  `# text` (confirmados por FFG); ZeAnta.34 *ko* sem HEAD > raiz e ZePesq.26 *kiarire* `root` > `parataxis`
+  (suposições, a conferir por FFG). Registro: `CorBo/validation/nonato2008_correcoes_20261219.tsv`.
+- As sentenças continuam silver (`# auto_annotation`). Erros de validação: 657, sem mudança.
