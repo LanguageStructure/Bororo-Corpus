@@ -29,7 +29,7 @@
           "origin": "UD"
         },
         "In": {
-          "count": 1124,
+          "count": 1125,
           "description": "inclusivo",
           "origin": "UD"
         },
@@ -122,7 +122,7 @@
     "Int": {
       "values": {
         "Yes": {
-          "count": 31,
+          "count": 30,
           "description": "interrogativo (a confirmar; considerar PronType=Int ou Mood=Int)",
           "origin": "CorBo"
         }
@@ -136,7 +136,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 18849,
+          "count": 18850,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -189,7 +189,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 13958,
+          "count": 14011,
           "description": "plural",
           "origin": "UD"
         },
@@ -199,7 +199,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28295,
+          "count": 28247,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,12 +222,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10265,
+          "count": 10266,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 2542,
+          "count": 2543,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -237,7 +237,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25732,
+          "count": 25734,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -265,7 +265,7 @@
     "Polarity": {
       "values": {
         "Neg": {
-          "count": 1532,
+          "count": 1533,
           "description": "negativo",
           "origin": "UD"
         }
@@ -289,7 +289,7 @@
           "origin": "UD"
         },
         "Int": {
-          "count": 188,
+          "count": 231,
           "description": "interrogativo",
           "origin": "UD"
         },
@@ -313,7 +313,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 1856,
+          "count": 1858,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }
@@ -341,7 +341,7 @@
     "Status": {
       "values": {
         "Irr": {
-          "count": 1470,
+          "count": 1471,
           "description": "irrealis (a confirmar)",
           "origin": "CorBo"
         }

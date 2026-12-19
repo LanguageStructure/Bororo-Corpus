@@ -12,7 +12,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `VERB` | verbo | 19517 |
 | `NOUN` | substantivo | 18935 |
 | `ADV` | advérbio | 12293 |
-| `ADP` | posposição | 9619 |
+| `ADP` | posposição | 9621 |
 | `PRON` | pronome | 7163 |
 | `PROPN` | nome próprio | 3758 |
 | `DET` | determinante/artigo/demonstrativo | 3252 |
@@ -33,7 +33,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `n` | `NOUN` (18857), `VERB` (19), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15097), `NOUN` (56), `ADV` (8) |
 | `adv` | `ADV` (12238), `NOUN` (1), `PRON` (1) |
-| `posp` | `ADP` (9611), `ADV` (4), `VERB` (1), `NOUN` (1) |
+| `posp` | `ADP` (9613), `ADV` (4), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5981), `PROPN` (1) |
 | `propn` | `PROPN` (3707) |
 | `vt` | `VERB` (2591) |
@@ -76,7 +76,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `obl` | 8944 |
 | `parataxis` | 5524 |
 | `nmod` | 5327 |
-| `case` | 5117 |
+| `case` | 5119 |
 | `_` | 3353 |
 | `ccomp` | 3235 |
 | `det` | 2763 |
@@ -108,7 +108,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Aspect` | `IncProg` | CorBo | incoativo-progressivo (-godu- + -nu-) | 7 |
 | `Aspect` | `Prog` | UD | progressivo | 521 |
 | `Clusivity` | `Ex` | UD | exclusivo | 2764 |
-| `Clusivity` | `In` | UD | inclusivo | 1124 |
+| `Clusivity` | `In` | UD | inclusivo | 1125 |
 | `Clusivity` | `Ind` | CorBo | (sem descrição) | 3 |
 | `Definite` | `Ind` | UD | indefinido | 779 |
 | `Degree` | `Aug` | UD | aumentativo | 3 |
@@ -121,9 +121,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Emph` | `Yes` | UD | enfático (a confirmar) | 41 |
 | `Gender` | `Fem` | UD | feminino (empréstimos?) | 6 |
 | `Gender` | `Masc` | UD | masculino (empréstimos?) | 2 |
-| `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 31 |
+| `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 30 |
 | `Mood` | `Imp` | UD | imperativo | 279 |
-| `Mood` | `Ind` | UD | indicativo | 18849 |
+| `Mood` | `Ind` | UD | indicativo | 18850 |
 | `Mood` | `Opt` | UD | optativo | 40 |
 | `Mood` | `Qop` | CorBo | (sem descrição) | 3 |
 | `Mood` | `Quot` | UD | quotativo (a confirmar) | 91 |
@@ -132,31 +132,31 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1345 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 13958 |
+| `Number` | `Plur` | UD | plural | 14011 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 434 |
-| `Number` | `Sing` | UD | singular | 28295 |
+| `Number` | `Sing` | UD | singular | 28247 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 64 |
-| `Person` | `1` | UD | primeira pessoa | 10265 |
-| `Person` | `2` | UD | segunda pessoa | 2542 |
+| `Person` | `1` | UD | primeira pessoa | 10266 |
+| `Person` | `2` | UD | segunda pessoa | 2543 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 25732 |
+| `Person` | `3` | UD | terceira pessoa | 25734 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 67 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
-| `Polarity` | `Neg` | UD | negativo | 1532 |
+| `Polarity` | `Neg` | UD | negativo | 1533 |
 | `PronType` | `Art` | UD | artigo | 777 |
 | `PronType` | `Dem` | UD | demonstrativo | 95 |
 | `PronType` | `Ind` | UD | indefinido | 79 |
-| `PronType` | `Int` | UD | interrogativo | 188 |
+| `PronType` | `Int` | UD | interrogativo | 231 |
 | `PronType` | `Prs` | UD | pessoal | 493 |
 | `PronType` | `Rcp` | UD | recíproco | 105 |
 | `PronType` | `Tot` | UD | total/coletivo | 91 |
-| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 1856 |
+| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 1858 |
 | `Speech` | `Ind` | CorBo | discurso indireto (a confirmar) | 149 |
 | `Speech` | `IndTrans` | CorBo | (a definir) | 7 |
 | `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 38 |
-| `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1470 |
+| `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1471 |
 | `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 355 |
 | `Voice` | `CPass` | CorBo | (sem descrição) | 7 |
 | `Voice` | `Cau` | UD | causativo | 2323 |
@@ -168,7 +168,6 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | Traço | Valor | Tokens |
 |---|---|---:|
-| `` | `Sing` | 1 |
 | `Aspect` | `CauInc` | 2 |
 | `Clusivity[psor]` | `Ex` | 1 |
 | `Foreign` | `Yes` | 1 |
@@ -178,7 +177,6 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Mood` | `Imd` | 1 |
 | `Mood` | `In` | 1 |
 | `Mood` | `Qot` | 2 |
-| `Number` | `≈` | 1 |
 | `Person` | `S` | 1 |
 | `Plur` | `3` | 1 |
 | `PronType` | `Adv` | 1 |
