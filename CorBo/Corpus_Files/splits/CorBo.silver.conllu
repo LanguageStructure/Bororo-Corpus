@@ -162415,7 +162415,7 @@
 3	tumodure	tumodu	VERB	v	Mood=Ind	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-05-12-04t.20
-# text = iadukejere romodukare aino
+# text = iadukejere romodukare oino
 # text_por = talvez ele não fará assim
 # source = Nonato (2008), Apêndice 2, 2004.12.05 (tarde) - Dário e Rafael, ref. 05-12-04t.20; falante: Dário
 # mb_nonato = iadukeje -re ro -modu -ka -re aino
@@ -162423,10 +162423,10 @@
 # ps_nonato = adv -C v -tns -adv -C part.
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 3/3
+# auto_tokens = 2/3
 1	iadukejere	adukeje	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	romodukare	romodu	VERB	v	Mood=Ind|Polarity=Neg	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	aino	ako	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+3	oino	ako	ADV	adv	_	2	advmod	_	_
 
 # sent_id = nonato2008-a2-05-12-04t.21
 # text = iadukejeie ire arigao bito
@@ -171291,19 +171291,17 @@
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ji
 
 # sent_id = nonato2008-a2-19-08-05t.88
-# text = aino
+# text = oino
 # text_por = agora
 # source = Nonato (2008), Apêndice 2, 2005.08.19 (tarde) - Dario e Rafael, ref. 19-08-05t.88; falante: Dario
 # mb_nonato = aino
 # gp_nonato = agora
 # ps_nonato = adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 1/1
-1	aino	oino	ADV	adv	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+1	oino	oino	ADV	adv	_	0	root	_	_
 
 # sent_id = nonato2008-a2-19-08-05t.89
-# text = erokare aino marigudu
+# text = erokare oino marigudu
 # text_por = eles não faziam assim antigamente
 # source = Nonato (2008), Apêndice 2, 2005.08.19 (tarde) - Dario e Rafael, ref. 19-08-05t.89; falante: Dario
 # mb_nonato = e- ro - ka- re aino marigudu
@@ -171311,9 +171309,9 @@
 # ps_nonato = agr- v - tns- C adv adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 3/3
+# auto_tokens = 2/3
 1	erokare	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	aino	oino	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+2	oino	oino	ADV	adv	_	1	advmod	_	_
 3	marigudu	marigudu	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-19-08-05t.90
@@ -172181,42 +172179,40 @@
 4	kuda	kuda	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-20-08-05m.50
-# text = akorodaino
+# text = akorodoino
 # text_por = dai daí
 # source = Nonato (2008), Apêndice 2, 2005.08.20 (manhã) - Dario e Rafael, ref. 20-08-05m.50; falante: Dario
 # mb_nonato = a- orodaino
 # gp_nonato = 2s- sair
 # ps_nonato = agr- vt (t)
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 1/1
-1	akorodaino	akorodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	akorodoino	akorodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.51
-# text = ire itorodaino
+# text = ire itorodoino
 # text_por = eu já saí daí
 # source = Nonato (2008), Apêndice 2, 2005.08.20 (manhã) - Dario e Rafael, ref. 20-08-05m.51; falante: Dario
 # mb_nonato = i- re i- orodaino
 # gp_nonato = 1s- asp. neutro 1s- sair
 # ps_nonato = agr- C agr- vt (t)
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 2/2
-1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
-2	itorodaino	itorodao	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_fields = lemma,upos,xpos,feats,deprel
+# auto_tokens = 1/2
+1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=i=re
+2	itorodoino	itorodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.52
-# text = ure torodaino
+# text = ure torodoino
 # text_por = ele saiu daí
 # source = Nonato (2008), Apêndice 2, 2005.08.20 (manhã) - Dario e Rafael, ref. 20-08-05m.52; falante: Dario
 # mb_nonato = u- re tu- orodaino
 # gp_nonato = 3s- asp. neutro 3refl.- sair
 # ps_nonato = agr- C agr- vt (t)
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 2/2
-1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
-2	torodaino	torodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_fields = lemma,upos,xpos,feats,deprel
+# auto_tokens = 1/2
+1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=u=re
+2	torodoino	torodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.53
 # text = ure toro jice
@@ -172233,7 +172229,7 @@
 3	jice	jice	ADV	adv	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-20-08-05m.54
-# text = ure torodaino nowu boe piji
+# text = ure torodoino nowu boe piji
 # text_por = ele saiu de lá
 # source = Nonato (2008), Apêndice 2, 2005.08.20 (manhã) - Dario e Rafael, ref. 20-08-05m.54; falante: Dario
 # mb_nonato = u- re tu- orodaino nowu boe piji
@@ -172241,45 +172237,45 @@
 # ps_nonato = agr- C agr- vt (t) D n pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
-1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
-2	torodaino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_tokens = 4/5
+1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=u=re
+2	torodoino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	boe	boe	NOUN	n	Number=Sing	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	boe	boe	NOUN	n	Number=Sing	2	obl	_	Auto=lemma+upos+xpos+feats+deprel
 5	piji	piji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-piji
 
 # sent_id = nonato2008-a2-20-08-05m.55
-# text = ure torodaino jice piji
+# text = ure torodoino jice piji
 # text_por = ele saiu de longe dele
 # source = Nonato (2008), Apêndice 2, 2005.08.20 (manhã) - Dario e Rafael, ref. 20-08-05m.55; falante: Dario
 # mb_nonato = u- re tu- orodaino jice piji
 # gp_nonato = 3s- asp. neutro 3refl.- sair lá de
 # ps_nonato = agr- C agr- vt (t) adv pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
-1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
-2	torodaino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	jice	jice	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	piji	piji	ADP	posp	Number=Sing|Person=3	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-piji
+# auto_fields = lemma,upos,xpos,feats,deprel
+# auto_tokens = 3/4
+1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=u=re
+2	torodoino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
+3	jice	jice	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+deprel
+4	piji	piji	ADP	posp	Number=Sing|Person=3	2	obl	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=0-piji
 
 # sent_id = nonato2008-a2-20-08-05m.56
-# text = ire torodaino jice piji
+# text = ire torodoino jice piji
 # text_por = eu saí de junto dele pra lá
 # source = Nonato (2008), Apêndice 2, 2005.08.20 (manhã) - Dario e Rafael, ref. 20-08-05m.56; falante: Dario
 # mb_nonato = i- re tu- orodaino jice piji
 # gp_nonato = 1s- asp. neutro 3refl.- sair lá de
 # ps_nonato = agr- C agr- vt (t) adv pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
-1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
-2	torodaino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	jice	jice	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	piji	piji	ADP	posp	Number=Sing|Person=3	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-piji
+# auto_fields = lemma,upos,xpos,feats,deprel
+# auto_tokens = 3/4
+1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=i=re
+2	torodoino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
+3	jice	jice	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+deprel
+4	piji	piji	ADP	posp	Number=Sing|Person=3	2	obl	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=0-piji
 
 # sent_id = nonato2008-a2-20-08-05m.57
-# text = ire torodaino awu boe piji
+# text = ire torodoino awu boe piji
 # text_por = eu saí daqui
 # source = Nonato (2008), Apêndice 2, 2005.08.20 (manhã) - Dario e Rafael, ref. 20-08-05m.57; falante: Dario
 # mb_nonato = i- re tu- orodaino awu boe piji
@@ -172287,11 +172283,11 @@
 # ps_nonato = agr- C agr- vt (t) idiom
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
-1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
-2	torodaino	torodaino	ADV	adv	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_tokens = 4/5
+1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=i=re
+2	torodoino	torodoino	ADV	adv	_	0	root	_	_
 3	awu	awu	DET	dem	Deixis=Prox	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	boe	boe	NOUN	n	Number=Sing	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	boe	boe	NOUN	n	Number=Sing	2	obl	_	Auto=lemma+upos+xpos+feats+deprel
 5	piji	piji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-piji
 
 # sent_id = nonato2008-a2-20-08-05m.58
@@ -175073,29 +175069,29 @@
 5	tudada	tudada	NOUN	n	_	2	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-05-12-07.s23
-# text = akore pumumiie tudure poboto
+# text = akore pudumiie tudure poboto
 # text_por = ele disse que ele mesmo foi na água
 # source = Nonato (2008), Apêndice 2, 2007.12.05 - Dario e Rafael; falante: Dario
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
+# auto_tokens = 3/4
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	pumumiie	pumumi	PRON	bi	Number=Sing|Person=1|Speech=Ind	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+2	pudumiie	pudumiie	PRON	bi	Number=Sing|Person=1|Speech=Ind	3	nsubj	_	_
 3	tudure	tudu	VERB	v	Mood=Ind|Number=Sing|Person=3	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	poboto	poboto	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-05-12-07.s24
-# text = akore pumudi puduie iiorudure
+# text = akore pudumi puduie iorudure
 # text_por = ele falou que eu o vi
 # text_source = akore pumudi pudüie iiörüdüre
 # source = Nonato (2008), Apêndice 2, 2007.12.05 - Dario e Rafael; falante: Dario
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
+# auto_tokens = 2/4
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	pumudi	pumudi	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	puduie	pudu	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	iiorudure	iorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+2	pudumi	pudumi	ADV	adv	_	1	advmod	_	_
+3	puduie	pudu	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+deprel
+4	iorudure	iorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s25
 # text = akore pudaboie iture
@@ -175208,14 +175204,14 @@
 3	?	?	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-07-12-07.s9
-# text = rore aino
+# text = rore oino
 # text_por = ele fez assim
 # source = Nonato (2008), Apêndice 2, 2007.12.07 - Dario e Rafael; falante: Dario
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 2/2
+# auto_tokens = 1/2
 1	rore	ro	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	aino	oino	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+2	oino	oino	ADV	adv	_	1	advmod	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s10
 # text = rore ino
@@ -176077,7 +176073,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Ainore	aino	ADV	adv	Mood=Ind	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Ainore	oino	ADV	adv	Mood=Ind	3	advmod	_	Auto=upos+xpos+feats+head+deprel
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	erore	ro	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -176201,7 +176197,7 @@
 10	kodire	kodi	ADV	adv	Mood=Ind	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a3-agri-ZeAgr.7
-# text = cere boe erokare aino pugeje
+# text = cere boe erokare oino pugeje
 # text_por = nós, os bororo não fazem mais assim.
 # source = Nonato (2008), Apêndice 3, Historia da Agricultura, ref. ZeAgr.7; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-02-007
@@ -176210,11 +176206,11 @@
 # ps_nonato = agr- asp n agr- v - tns- asp adv idiom
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
+# auto_tokens = 4/5
 1	cere	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=ce=re
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	erokare	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	aino	oino	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+4	oino	oino	ADV	adv	_	3	advmod	_	_
 5	pugeje	pugeje	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a3-agri-ZeAgr.8
@@ -176240,7 +176236,7 @@
 9	boeji	boeji	ADP	posp	Number=Sing|Person=3	8	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
 # sent_id = nonato2008-a3-agri-ZeAgr.9
-# text = kodire boe erokare aino
+# text = kodire boe erokare oino
 # text_por = por isso as pessoas não fazem desse jeito.
 # source = Nonato (2008), Apêndice 3, Historia da Agricultura, ref. ZeAgr.9; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-02-009
@@ -176249,14 +176245,14 @@
 # ps_nonato = pp - asp n agr- v - tns- asp adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
+# auto_tokens = 3/4
 1	kodire	kodi	ADV	adv	Mood=Ind	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	erokare	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	aino	oino	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+4	oino	oino	ADV	adv	_	3	advmod	_	_
 
 # sent_id = nonato2008-a3-agri-ZeAgr.10
-# text = kodire boe edu pagare aino tuje boe epagare tu toro
+# text = kodire boe edu pagare oino tuje boe epagare tu toro
 # text_por = por isso as pessoas ficam deitadas assim, esperando para lá.
 # text_source = kodire boe edu pagare aino tuje boe epagare *tu toro
 # source = Nonato (2008), Apêndice 3, Historia da Agricultura, ref. ZeAgr.10; falante: Zé Upe
@@ -176266,12 +176262,12 @@
 # ps_nonato = pp - asp n agr- vi vi (u) - asp adv adv n | agr- vi (u) - asp *** part.
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 10/10
+# auto_tokens = 9/10
 1	kodire	kodi	ADV	adv	Mood=Ind	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	edu	e	VERB	v	Number=Sing	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	pagare	pa	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	aino	oino	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+4	pagare	pa	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	5	nsubj	_	Auto=lemma+upos+xpos+feats+deprel
+5	oino	oino	ADV	adv	_	3	advmod	_	_
 6	tuje	tuje	X	x	_	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	boe	boe	NOUN	n	Number=Sing	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 8	epagare	paga	VERB	v	Mood=Ind|Number=Plur|Person=3	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -176416,7 +176412,7 @@
 14	tabo	tabo	ADP	posp	Number=Sing|Person=3	11	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo
 
 # sent_id = nonato2008-a3-agri-ZeAgr.18
-# text = aino boe eno kuiada bokware pugeje
+# text = oino boe eno kuiada bokware pugeje
 # text_por = agora as pessoas nem sempre tem milho.
 # source = Nonato (2008), Apêndice 3, Historia da Agricultura, ref. ZeAgr.18; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-02-018
@@ -176425,8 +176421,8 @@
 # ps_nonato = adv n agr- n inal (n) n tns - asp idiom
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 6/6
-1	aino	oino	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+# auto_tokens = 5/6
+1	oino	oino	ADV	adv	_	4	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	eno	o	NOUN	n	Number=Plur|Person=3	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	kuiada	kuiada	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -176486,7 +176482,7 @@
 6	tugu	tugu	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tugu
 
 # sent_id = nonato2008-a3-agri-ZeAgr.22
-# text = kodire boe ero kare aino
+# text = kodire boe ero kare oino
 # text_por = por isso não fazem mais desse jeito.
 # source = Nonato (2008), Apêndice 3, Historia da Agricultura, ref. ZeAgr.22; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-02-022
@@ -176495,15 +176491,15 @@
 # ps_nonato = pp - asp n agr- v tns- asp adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
+# auto_tokens = 4/5
 1	kodire	kodi	ADV	adv	Mood=Ind	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ero	ro	VERB	v	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	kare	karo	NOUN	n	Number=Plur	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	aino	ako	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+5	oino	ako	ADV	adv	_	3	advmod	_	_
 
 # sent_id = nonato2008-a3-agri-ZeAgr.23
-# text = pugeje aino pugeje boe ero kare aino
+# text = pugeje oino pugeje boe ero kare oino
 # text_por = as pessoas não fazem mais assim.
 # source = Nonato (2008), Apêndice 3, Historia da Agricultura, ref. ZeAgr.23; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-02-023
@@ -176512,14 +176508,14 @@
 # ps_nonato = idiom adv idiom n agr- v tns- asp adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 7/7
+# auto_tokens = 5/7
 1	pugeje	pugeje	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	aino	oino	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+2	oino	oino	ADV	adv	_	1	advmod	_	_
 3	pugeje	pugeje	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	boe	boe	NOUN	n	Number=Sing	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	ero	ro	VERB	v	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	kare	karo	NOUN	n	Number=Plur	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	aino	ako	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+7	oino	ako	ADV	adv	_	5	advmod	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.1
 # text = boe enure aroe nogwadu parudo
@@ -176840,7 +176836,7 @@
 7	pugeje	pugeje	ADV	adv	_	6	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a3-anta-ZeAnta.20
-# text = boe eromode aino pugeje
+# text = boe eromode oino pugeje
 # text_por = assim os bororo vão continuar fazendo.
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.20; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-020
@@ -176849,10 +176845,10 @@
 # ps_nonato = n agr- v - tns- asp adv idiom
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
+# auto_tokens = 3/4
 1	boe	boe	NOUN	n	Number=Sing	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	eromode	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	aino	oino	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+3	oino	oino	ADV	adv	_	2	advmod	_	_
 4	pugeje	pugeje	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a3-anta-ZeAnta.21
@@ -176930,7 +176926,7 @@
 5	ei	ji	ADP	posp	Number=Plur|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=ji
 
 # sent_id = nonato2008-a3-anta-ZeAnta.25
-# text = mare aino boe eidogodu pemegare ei jiwu re bimode etai
+# text = mare oino boe eidogodu pemegare ei jiwu re bimode etai
 # text_por = mas, assim, para aqueles que atiram bem nelas (nas antas), elas morrem para eles
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.25; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-025
@@ -176939,9 +176935,9 @@
 # ps_nonato = C adv n vi vi - asp agr- pp pp - part. asp | vi - tns- asp agr- pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 10/10
-1	mare	mare	CCONJ	cconj	_	2	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	aino	oino	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+# auto_tokens = 9/10
+1	mare	mare	CCONJ	cconj	_	2	cc	_	Auto=lemma+upos+xpos+feats+deprel
+2	oino	oino	ADV	adv	_	4	advmod	_	_
 3	boe	boe	NOUN	n	Number=Sing	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	eidogodu	eidogodu	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 5	pemegare	pemega	NOUN	n	Mood=Ind	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -177097,7 +177093,7 @@
 8	bitoduji	bitoduji	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
 # sent_id = nonato2008-a3-anta-ZeAnta.33
-# text = mare aino boere bito aino pegakare
+# text = mare oino boere bito oino pegakare .
 # text_por = mas do jeito que esse pessoal matou não é ruim.
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.33; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-033
@@ -177106,16 +177102,17 @@
 # ps_nonato = C adv n - asp vt adv v - tns- asp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 6/6
+# auto_tokens = 4/7
 1	mare	mare	CCONJ	cconj	_	4	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	aino	oino	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+2	oino	oino	ADV	adv	_	4	advmod	_	_
 3	boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	aino	oino	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
-6	pegakare	pega	NOUN	n	Mood=Ind|Polarity=Neg	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	oino	oino	ADV	adv	_	4	advmod	_	_
+6	pegakare	pega	NOUN	n	Mood=Ind|Polarity=Neg	4	advmod	_	Auto=lemma+upos+xpos+feats+head
+7	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.34
-# text = boe eiamedu boe mode ko barimode togwakurido tabo
+# text = boe eiamedu boemode ko barimode togwakurido tabo .
 # text_por = todos os bororo vão comer com o pajé tendo benzido.
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.34; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-034
@@ -177124,18 +177121,18 @@
 # ps_nonato = n agr- adv n tns- asp vt n - tns- asp agr- vi | pp (t)
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 8/8
-1	boe	boe	NOUN	n	Number=Sing	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	eiamedu	jamedu	PRON	pron	Number=Plur|Person=3|PronType=Tot	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	boe	boe	NOUN	n	Number=Sing	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	mode	mode	VERB	vi	Mood=Ind|Number=Sing|Person=3|Status=Irr	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	ko	ko	VERB	v	Number=Sing|Person=3	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	barimode	bari	NOUN	n	Mood=Ind|Status=Irr	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	togwakurido	togwakuri	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	tabo	tabo	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo
+# auto_tokens = 6/8
+1	boe	boe	NOUN	n	Number=Sing	4	discourse	_	Auto=lemma+upos+xpos+feats
+2	eiamedu	jamedu	PRON	pron	Number=Plur|Person=3|PronType=Tot	3	nmod	_	Auto=lemma+upos+xpos+feats
+3	boemode	boe	NOUN	n	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	nsubj	_	_
+4	ko	ko	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats
+5	barimode	bari	NOUN	n	Mood=Ind|Status=Irr	6	nmod	_	Auto=lemma+upos+xpos+feats+head
+6	togwakurido	okwakuri	VERB	v	Number=Sing|Person=3|Voice=Cau	4	obl	_	Auto=upos+xpos+feats
+7	tabo	tabo	ADP	posp	Number=Sing|Person=3	6	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo
+8	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.35
-# text = nono ure turugado
+# text = nono ure turugado .
 # text_por = assim vai ficar muito bom.
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.35; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-035
@@ -177144,10 +177141,11 @@
 # ps_nonato = adv agr- asp agr- vi (iner)
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 3/3
+# auto_tokens = 3/4
 1	nono	nono	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	turugado	turuga	VERB	v	Person=3|Reflex=Yes|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.36
 # text = nowu (du) kejere boe ewikigodure kodi
@@ -177234,7 +177232,7 @@
 11	dukeje	dukeje	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a3-anta-ZeAnta.40
-# text = mare bari rakojere dukeje boere bito
+# text = mare bari rakojere dukeje boere bito .
 # text_por = mas quando o pajé está junto as pessoas matam.
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.40; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-040
@@ -177243,16 +177241,17 @@
 # ps_nonato = C n vi - asp C - pp n - asp vt
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 6/6
+# auto_tokens = 6/7
 1	mare	mare	CCONJ	cconj	_	3	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	bari	bari	NOUN	n	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	rakojere	rakoje	VERB	v	Mood=Ind	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	dukeje	dukeje	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	rakojere	rakoje	VERB	v	Mood=Ind	6	advcl	_	Auto=lemma+upos+xpos+feats+head
+4	dukeje	dukeje	ADV	adv	_	3	mark	_	Auto=lemma+upos+xpos+feats+head
 5	boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.41
-# text = aino boe enogwagere jiwu re apurema
+# text = oino boe enogwagere jiwure apu rema .
 # text_por = assim o que as pessoas comem é a paca...
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.41; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-041
@@ -177261,17 +177260,18 @@
 # ps_nonato = adv n agr- vi (n) - asp pp - part. asp n - asp pron
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 6/6
-1	aino	oino	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+# auto_tokens = 2/7
+1	oino	oino	ADV	adv	_	3	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	enogwagere	okwage	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	jiwu	ji	ADP	posp	Nomzr=Rel	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	re	re	X	x	_	3	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	apurema	apurema	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+4	jiwure	ji	ADP	posp	Mood=Ind|Nomzr=Rel	3	obl	_	_
+5	apu	apu	NOUN	n	_	3	obl	_	_
+6	rema	rema	AUX	aux	_	3	aux	_	_
+7	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.42
-# text = aa akiwa jamedu. akiwa bope uke rema jamedu
-# text_por = ah, a capivara também. a capivara é comida de alma ruim também.
+# text = aa akiwa jamedu , akiwa bope uke rema jamedu .
+# text_por = ah, a capivara também, a capivara é comida de alma ruim também.
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.42; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-042
 # mb_nonato = aa akiwa jamedu akiwa bope u- ke re ema jamedu
@@ -177279,16 +177279,17 @@
 # ps_nonato = interj. n adv n n impo agr- n inal (u) asp pron adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 9/9
-1	aa	aa	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-2	akiwa	akiwa	NOUN	n	_	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_tokens = 8/10
+1	aa	aa	INTJ	intj	_	2	discourse	_	Auto=lemma+feats+head
+2	akiwa	akiwa	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats
 3	jamedu	jamedu	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	akiwa	akiwa	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	akiwa	akiwa	VERB	v	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Auto=lemma+upos+xpos+feats
 6	bope	bope	NOUN	n	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	uke	ke	NOUN	n	Number=Sing|Person=3	5	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	uke	ke	NOUN	n	Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+deprel
 8	rema	rema	AUX	aux	_	7	aux	_	Auto=lemma+upos+xpos+feats+head+deprel
 9	jamedu	jamedu	ADV	adv	_	7	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+10	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.43
 # text = mare boe ekere emawu re apurema
@@ -177629,7 +177630,7 @@
 4	tuje	tuje	X	x	_	3	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a3-anta-ZeAnta.61
-# text = u ainore boe erore
+# text = u oinore boe erore
 # text_por = assim fazem os bororo.
 # source = Nonato (2008), Apêndice 3, Historia da Anta, ref. ZeAnta.61; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-03-061
@@ -177638,9 +177639,9 @@
 # ps_nonato = *** adv - asp n agr- v - asp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
+# auto_tokens = 3/4
 1	u	u	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	ainore	aino	ADV	adv	Mood=Ind	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	oinore	oino	ADV	adv	Mood=Ind	1	advmod	_	_
 3	boe	boe	NOUN	n	Number=Sing	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	erore	ro	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -178026,7 +178027,7 @@
 9	tawiagai	tawia	ADP	posp	Number=Plur|Person=2	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
 # sent_id = nonato2008-a3-pesq-ZePesq.21
-# text = mare imire takigodure meriri aiwo aiwodo iagi ikurito
+# text = mare imire takigodure meriri aiwo aiwodo iagi ikuri to .
 # text_por = mas de mim vocês tiram fotografia, dentro da minha boca, dentro da minha barriga
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.21; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-021
@@ -178035,18 +178036,20 @@
 # ps_nonato = C pron - asp agr- vi - asp n impo vi vi -tns ? | agr- n - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 8/8
+# auto_tokens = 7/10
 1	mare	mare	CCONJ	cconj	_	3	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	takigodure	taki	VERB	v	Mood=Ind	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	meriri	meriri	NOUN	n	_	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	aiwo	ai	VERB	v	Mood=Sub|Number=Sing|Person=3	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	aiwodo	aiwo	VERB	v	Number=Sing	8	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	takigodure	aki	VERB	v	Mood=Ind	0	root	_	Auto=upos+xpos+feats+head+deprel
+4	meriri	meriri	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head
+5	aiwo	aiwo	VERB	v	Mood=Sub|Number=Sing|Person=3	6	nsubj	_	Auto=upos+xpos+feats+head+deprel
+6	aiwodo	aiwo	VERB	v	Number=Sing	3	parataxis	_	Auto=lemma+upos+xpos+feats+deprel
 7	iagi	iagi	ADP	posp	Number=Sing|Person=1	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-8	ikurito	ikurito	VERB	v	Number=Sing|Person=2	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+8	ikuri	kuri	VERB	v	Number=Sing|Person=1	6	obl	_	_
+9	to	to	ADP	posp	Number=Sing|Person=3	8	case	_	_
+10	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.22
-# text = iraroguji
+# text = irarogu ji .
 # text_por = do meu cantozinho.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.22; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-022
@@ -178054,12 +178057,14 @@
 # gp_nonato = 1s- canto - dimin. - tema
 # ps_nonato = agr- n inal - suf. - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 1/1
-1	iraroguji	iraroguji	ADP	posp	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_fields = upos,xpos,feats,head,deprel
+# auto_tokens = 1/3
+1	irarogu	ra	ADP	posp	Number=Sing|Person=1	0	root	_	Auto=upos+xpos+feats+head+deprel
+2	ji	ji	ADP	posp	Number=Sing|Person=3	1	obl	_	_
+3	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.23
-# text = mare ikare mori morido imago imagokare mori rogu bagai
+# text = mare ikare mori morido imago imagokare morirogu bagai .
 # text_por = mas eu nunca cobrei, nunca pedi pagamento.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.23; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-023
@@ -178068,20 +178073,20 @@
 # ps_nonato = C agr- tns- asp vi vt agr- vi agr- vi - tns- asp vi suf. | pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 9/9
+# auto_tokens = 7/9
 1	mare	mare	CCONJ	cconj	_	4	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	ikare	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	mori	meri	NOUN	n	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	morido	mori	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	mori	mori	NOUN	n	_	4	obj	_	Auto=upos+xpos+feats+head+deprel
+4	morido	mori	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+feats+head+deprel
 5	imago	mako	NOUN	n	Number=Sing|Person=1	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	imagokare	mako	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	4	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	mori	meri	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	rogu	rogu	NOUN	n	Degree=Dim	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	bagai	bogai	ADP	posp	Number=Sing|Person=3	8	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai
+7	morirogu	mori	NOUN	n	Degree=Dim	6	obl	_	_
+8	bagai	bogai	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+deprel|LookupForm=bogai
+9	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.24
-# text = awu barae ekudae codu rogure ire tugu tugu i
-# text_por = eu visto essas roupas usados dos brancos.
+# text = awu barae ekudae codurogure ire tugu tugu ii .
+# text_por = eu visto essas roupas usadas dos brancos.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.24; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-024
 # mb_nonato = awu barae e- kudawu co - du rogu - re i- re tugu tugu i- ji
@@ -178089,19 +178094,19 @@
 # ps_nonato = D n agr- n alie vi - C suf. - asp agr- asp vt vt agr- pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 9/9
+# auto_tokens = 6/9
 1	awu	awu	DET	dem	Deixis=Prox	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	barae	barae	NOUN	n	Number=Plur	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	ekudae	kudae	NOUN	n	Number=Plur|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	codu	co	VERB	v	Mood=Ind|Number=Sing|Person=3|Voice=Pass	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-5	rogure	rogure	ADV	adv	Mood=Ind	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
-7	tugu	tugu	VERB	v	Number=Sing|Person=3	8	obj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tugu
-8	tugu	tugu	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tugu
-9	i	i	NOUN	n	_	8	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	ekudae	kudae	NOUN	n	Number=Plur|Person=3	6	obj	_	Auto=lemma+upos+xpos+feats
+4	codurogure	codu	VERB	v	Degree=Dim|Mood=Ind	3	nmod	_	_
+5	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
+6	tugu	tugu	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+morph|Morph=0-tugu
+7	tugu	tugu	VERB	v	Number=Sing|Person=3	6	discourse	_	Auto=lemma+upos+xpos+feats+morph|Morph=0-tugu
+8	ii	ji	ADP	posp	Number=Sing|Person=1	6	obl	_	_
+9	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.25
-# text = inogwakiare kare iragoduji
+# text = inogwakiarikare iragodu ji .
 # text_por = eu não tenho preguiça de cantar
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.25; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-025
@@ -178109,14 +178114,13 @@
 # gp_nonato = 1s- boca - ficar enjoado não- afirmativo 1s- cantar - tema
 # ps_nonato = agr- n inal (n) - vi tns- asp agr- vi - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 3/3
-1	inogwakiare	inogwakia	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-2	kare	karo	NOUN	n	Number=Plur	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	iragoduji	iragoduji	ADP	posp	Number=Sing|Person=1	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	inogwakiarikare	inogwakia	VERB	v	Mod=Ind|Number=Sing|Person=1|Polarity=Neg	0	root	_	_
+2	iragodu	rakodu	VERB	v	Number=Sing|Person=1	1	obl	_	_
+3	ji	ji	ADP	posp	Number=Sing|Person=3	2	case	_	_
+4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.26
-# text = inogwakiare kare imagojire inogwa kiarire
+# text = inogwakiarikare imago jire inogwa kiarire .
 # text_por = eu não tenho preguiça, eu tenho preguiça é de falar.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.26; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-026
@@ -178125,15 +178129,16 @@
 # ps_nonato = agr- n inal (n) - vi tns- asp agr- vi - pp - asp agr- n inal (n) | vi - asp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
-1	inogwakiare	inogwakia	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-2	kare	karo	NOUN	n	Number=Plur	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imagojire	imagoji	ADP	posp	Mood=Ind|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_tokens = 2/6
+1	inogwakiarikare	okwakiari	NOUN	n	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	0	root	_	_
+2	imago	mako	VERB	v	Number=Sing|Person=1	1	obl	_	_
+3	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	_
 4	inogwa	okwa	NOUN	n	Number=Sing|Person=1	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	kiarire	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	kiarire	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats
+6	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.27
-# text = inogwa kiarire mare iragodu jire inogwa kiarikare
+# text = inogwa kiarire mare iragodu jire inogwa kiarikare .
 # text_por = eu tenho preguiça, mas para cantar eu não tenho preguiça.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.27; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-027
@@ -178142,17 +178147,18 @@
 # ps_nonato = agr- n inal (n) vi - asp C agr- vi pp - asp agr- n inal (n) | vi - tns- asp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 7/7
+# auto_tokens = 7/8
 1	inogwa	okwa	NOUN	n	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	kiarire	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	mare	mare	CCONJ	cconj	_	4	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	iragodu	ra	VERB	v	Aspect=Inc|Number=Sing|Person=1	2	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+3	mare	mare	CCONJ	cconj	_	7	cc	_	Auto=lemma+upos+xpos+feats+deprel
+4	iragodu	rakodu	VERB	v	Aspect=Inc|Number=Sing|Person=1	7	xcomp	_	Auto=upos+xpos+feats
 5	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=1	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	inogwa	okwa	NOUN	n	Number=Sing|Person=1	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	kiarikare	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	4	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	inogwa	okwa	NOUN	n	Number=Sing|Person=1	7	nsubj	_	Auto=lemma+upos+xpos+feats
+7	kiarikare	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	2	conj	_	Auto=lemma+upos+xpos+feats
+8	.	.	PUNCT	punct	_	7	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.28
-# text = ma care ikogodu ierikare kodicare imugu kiorore aino woetuje imuga rogu keje
+# text = ma care ikogodu ierikare kodicare imugu kiorore oino woetuje imugarogu keje .
 # text_por = mas, assim, eu estou muito enfermiço, eu fico sempre sentado aqui quietinho no meu lugarzinho.
 # text_source = ma care ikogodu ierikare kodicare imugu *kiorore aino woetuje imuga rogu keje
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.28; falante: Zé Upe
@@ -178161,23 +178167,23 @@
 # gp_nonato = mas então - afirmativo 1s- envelhecer *** porque - então - afirmativo 1s- sentar *** assim | aqui - assim 1s- lugar dimin. sobre
 # ps_nonato = C part. - asp agr- vi *** pp - part. - asp agr- vi *** adv | adv - adv agr- n impo suf. pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 12/12
-1	ma	ma	X	x	_	7	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	care	care	ADV	adv	_	7	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	ikogodu	ko	VERB	v	Aspect=Inc|Number=Sing|Person=1	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	ierikare	ieri	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-5	kodicare	kodicare	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-6	imugu	mugu	NOUN	n	Number=Sing|Person=1	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	kiorore	kioro	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-8	aino	oino	ADV	adv	_	7	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
-9	woetuje	woetuje	NOUN	n	_	10	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-10	imuga	muga	NOUN	n	Number=Sing|Person=1	11	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-11	rogu	rogu	NOUN	n	_	7	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-12	keje	keje	ADP	posp	Number=Sing|Person=3	11	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-keje
+# auto_fields = lemma,upos,xpos,feats,deprel
+# auto_tokens = 10/12
+1	ma	ma	CCONJ	cconj	_	3	cc	_	Auto=lemma+feats
+2	care	care	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+deprel
+3	ikogodu	ko	VERB	v	Aspect=Inc|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats
+4	ierikare	ieri	ADV	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	3	advmod	_	Auto=lemma+xpos+feats
+5	kodicare	kodicare	ADV	adv	_	6	advmod	_	Auto=lemma+upos+xpos+feats+deprel
+6	imugu	mugu	NOUN	n	Number=Sing|Person=1	3	parataxis	_	Auto=lemma+upos+xpos+feats
+7	kiorore	kioro	ADV	v	Mood=Ind|Number=Sing|Person=3	6	advmod	_	Auto=lemma+xpos+feats
+8	oino	oino	ADV	adv	_	6	advmod	_	_
+9	woetuje	woetuje	ADV	adv	_	6	advmod	_	Auto=lemma+feats
+10	imugarogu	muga	NOUN	n	Number=Sing|Person=1	6	obl	_	Auto=lemma+upos+xpos+feats
+11	keje	keje	ADP	posp	Number=Sing|Person=3	10	case	_	Auto=lemma+upos+xpos+feats+deprel+morph|Morph=0-keje
+12	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.29
-# text = ikiaregodure boe ewadaru boe ereadodae bagai dukeje
+# text = ikiaregodure boe ewadaru boe ereadodae bagai dukeje .
 # text_por = quando estou com saudade da língua bororo, das coisas contadas pelos bororo
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.29; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-029
@@ -178186,7 +178192,7 @@
 # ps_nonato = agr- vi - asp - asp n agr- n alie n agr- vi pp C - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 7/7
+# auto_tokens = 7/8
 1	ikiaregodure	ikiare	VERB	v	Mood=Ind	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	boe	boe	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ewadaru	bataru	NOUN	n	Number=Plur|Person=3	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -178194,9 +178200,10 @@
 5	ereadodae	readodae	NOUN	n	Number=Plur|Person=3	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 6	bagai	bogai	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai
 7	dukeje	dukeje	SCONJ	sconj	_	1	mark	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.30
-# text = ikodu kuri toro awu boe etoiado
+# text = ikodu kuri toro awu boe etoiado .
 # text_por = eu vou para lá para o meio do pessoal.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.30; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-030
@@ -178205,16 +178212,17 @@
 # ps_nonato = agr- vi vi part. D n agr- idiom
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 6/6
-1	ikodu	kodu	NOUN	n	Number=Sing|Person=1	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+# auto_tokens = 6/7
+1	ikodu	kodu	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats
 2	kuri	kuri	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	toro	toro	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	awu	awu	DET	dem	Deixis=Prox	5	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	boe	boe	NOUN	n	Number=Sing	6	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	etoiado	etoia	VERB	v	Number=Plur|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	boe	boe	NOUN	n	Number=Sing	1	obj	_	Auto=lemma+upos+xpos+feats+deprel
+6	etoiado	etoia	VERB	v	Number=Plur|Person=3|Voice=Cau	5	case	_	Auto=lemma+upos+xpos+feats
+7	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.31
-# text = dure imearudure tu ia boe ewadaru rogu boeji
+# text = dure imearudure tu ia boe ewadarurogu boe ji .
 # text_por = assim eu escuto algumas coisas contadas.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.31; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-031
@@ -178223,18 +178231,19 @@
 # ps_nonato = pron - asp agr- vi - asp adv D n agr- n alie suf. n - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 8/8
+# auto_tokens = 5/9
 1	dure	tu	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	imearudure	mearudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	tu	tu	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	ia	ia	DET	det	Definite=Ind|PronType=Art	5	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	boe	boe	NOUN	n	Number=Sing	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	ewadaru	bataru	NOUN	n	Number=Plur|Person=3	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	rogu	rogu	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	boeji	boeji	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+5	boe	boe	NOUN	n	Number=Sing	6	nmod	_	Auto=lemma+upos+xpos+feats+deprel
+6	ewadarurogu	bataru	NOUN	n	Degree=Dim|Number=Plur|Person=3	7	nmod	_	_
+7	boe	boe	NOUN	n	Number=Sing	3	obl	_	_
+8	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	_
+9	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.32
-# text = boe emagore jiboe rogu boeji
+# text = boe emagore jiboerogu boe ji .
 # text_por = as coisinhas que os bororo falam.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.32; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-032
@@ -178243,15 +178252,16 @@
 # ps_nonato = n agr- vi - asp pp - n suf. n - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
+# auto_tokens = 2/6
 1	boe	boe	NOUN	n	Number=Sing	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	emagore	mako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	jiboe	jiboe	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	rogu	rogu	NOUN	n	Degree=Dim	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	boeji	boeji	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+3	jiboerogu	jiboe	NOUN	n	Degree=Dim	2	obl	_	_
+4	boe	boe	NOUN	n	Number=Sing	3	obl	_	_
+5	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	_
+6	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.33
-# text = imire iradodae bokware pugeje
+# text = imire iradodae bokware pugeje .
 # text_por = eu próprio não tenho mais nada mesmo pra contar.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.33; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-033
@@ -178260,14 +178270,15 @@
 # ps_nonato = pron - asp agr- vi tns - asp idiom
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
+# auto_tokens = 4/5
 1	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	iradodae	radodae	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	bokware	bokwa	AUX	aux	Polarity=Neg	2	aux	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	pugeje	pugeje	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.34
-# text = ikare nono ireore kodi imerukare kodi iwogukare kodi
+# text = ikare nono ireore kodi imerukare kodi iwogukare kodi .
 # text_por = porque eu não sou mais aquele pessoal, porque eu não caço, porque eu não pesco.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.34; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-034
@@ -178276,18 +178287,19 @@
 # ps_nonato = agr- tns- asp adv agr- vt pp agr- n impo - tns- asp pp | agr- vi - tns- asp pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 8/8
+# auto_tokens = 8/9
 1	ikare	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	nono	nono	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	ireore	ireo	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+3	ireore	ireo	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+head+deprel
 4	kodi	kodi	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	imerukare	imeru	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+5	imerukare	imeru	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	parataxis	_	Auto=lemma+upos+xpos
 6	kodi	kodi	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	iwogukare	iwogu	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+7	iwogukare	iwogu	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	parataxis	_	Auto=lemma+upos+xpos+head+deprel
 8	kodi	kodi	ADV	adv	_	7	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+9	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.35
-# text = itagedu nure iwigodunure ipegagodunure
+# text = itagedunure iwigodunure ipegagodunure .
 # text_por = estou acabado, estou morrendo, estou envelhecendo.
 # text_source = it-agedu nure iwigodunure ipegagodunure
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.35; falante: Zé Upe
@@ -178296,15 +178308,15 @@
 # gp_nonato = 1s- acabar iterativo- afirmativo 1s- morrer - incoativo - iterativo- afirmativo 1s- apodrecer, envelhecer - iterativoafirmativo
 # ps_nonato = agr- vt tns- asp agr- vi - asp - tns- asp agr- vi - tns- asp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
-1	itagedu	itage	NOUN	n	Number=Sgtv	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	nure	nure	PROPN	propn	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	iwigodunure	iwigodu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	ipegagodunure	ipegagodu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_fields = upos,xpos
+# auto_tokens = 2/4
+1	itagedunure	akedu	VERB	n	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	0	root	_	_
+2	iwigodunure	bi	VERB	v	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	1	parataxis	_	Auto=upos+xpos
+3	ipegagodunure	pega	VERB	v	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	1	parataxis	_	Auto=upos+xpos
+4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.36
-# text = irokare nono irore pugeje
+# text = irokare nono irore pugeje .
 # text_por = não faço mais como eu fazia.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.36; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-036
@@ -178313,14 +178325,15 @@
 # ps_nonato = agr- v - tns- asp adv agr- v - asp idiom
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
-1	irokare	iro	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_tokens = 4/5
+1	irokare	ro	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	0	root	_	Auto=upos+xpos
 2	nono	nono	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	irore	ro	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	irore	ro	VERB	v	Mood=Ind|Number=Sing|Person=1	1	parataxis	_	Auto=lemma+upos+xpos+feats
 4	pugeje	pugeje	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.37
-# text = ca imago rugado jao
+# text = ca imago rugado jao .
 # text_por = sim, vou parar de falar um pouquinho.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.37; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-037
@@ -178329,14 +178342,15 @@
 # ps_nonato = part. agr- vi vi (iner) adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 4/4
+# auto_tokens = 4/5
 1	ca	ca	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	imago	mako	NOUN	n	Number=Sing|Person=1	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	rugado	ruga	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	jao	jao	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	imago	mako	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats
+3	rugado	ruga	ADV	adv	_	2	advmod	_	Auto=lemma
+4	jao	jao	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+deprel
+5	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.38
-# text = imode ikerabararedo boe jice jewu kiji
+# text = imode ikera bararedo boe jice jewu ki ji .
 # text_por = eu vou ajudar as pessoas lá com aquela anta.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.38; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-038
@@ -178344,17 +178358,20 @@
 # gp_nonato = 1s- fut- afirmativo 1s- mão - pendurar gente lá aquele anta - tema
 # ps_nonato = agr- tns- asp agr- n inal (k) - vt n adv D n impo - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 6/6
-1	imode	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Status=Irr	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	ikerabararedo	ikerabarare	VERB	v	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	boe	boe	NOUN	n	Number=Sing	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	jice	jice	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	jewu	je	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	kiji	kiji	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+# auto_fields = lemma,upos,xpos,feats,deprel
+# auto_tokens = 4/9
+1	imode	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Status=Irr	3	nsubj	_	Auto=lemma+upos+xpos+feats+deprel
+2	ikera	era	NOUN	n	Number=Plur|Person=1	3	obj	_	_
+3	bararedo	barare	VERB	v	Number=Plur|Person=3|Voice=Cau	0	root	_	_
+4	boe	boe	NOUN	n	Number=Sing	3	obl	_	Auto=lemma+upos+xpos+feats+deprel
+5	jice	jice	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+deprel
+6	jewu	jewu	DET	dem	Deixis=Dist	3	obl	_	Auto=deprel
+7	ki	ki	NOUN	n	_	6	obl	_	_
+8	ji	ji	ADP	posp	Number=Sing|Person=3	7	case	_	_
+9	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.39
-# text = itaiwowo ia kodu rogu bagai ikeje
+# text = itaiwowo ia kodurogu bagai ikeje
 # text_por = para eu ver alguns pedacinhos de carne para mim.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.39; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-039
@@ -178363,16 +178380,15 @@
 # ps_nonato = agr- vi - mod D n suf. pp agr- pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 6/6
+# auto_tokens = 4/5
 1	itaiwowo	aiwo	VERB	v	Mood=Sub|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	kodu	kodu	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	rogu	rogu	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	bagai	bogai	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai
-6	ikeje	keje	ADP	posp	Number=Sing|Person=1	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	Auto=lemma+upos+xpos+feats+deprel
+3	kodurogu	kodu	NOUN	n	_	1	obl	_	_
+4	bagai	bogai	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+deprel|LookupForm=bogai
+5	ikeje	keje	ADP	posp	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats
 
 # sent_id = nonato2008-a3-pesq-ZePesq.40
-# text = iwo rogu kuru rogu urudo tu ikuri ji
+# text = iwo rogu kururogu urudo tu ikuri ji
 # text_por = para eu esquentar um caldinho para mim dentro da minha barriga.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.40; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-040
@@ -178381,18 +178397,17 @@
 # ps_nonato = agr- mod suf. n suf. vi adv agr- n - pp
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 7/8
-1	iwo	a	PRON	bi	Mood=Sub|Number=Sing|Person=1	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	rogu	rogu	ADV	adv	Degree=Dim	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	kuru	kuru	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	rogu	rogu	NOUN	n	Degree=Dim	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	urudo	urudo	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	tu	tu	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	ikuri	kuri	NOUN	n	Number=Sing|Person=1	5	obl	_	_
-8	ji	ji	ADP	posp	Number=Sing|Person=1	7	case	_	Auto=morph|Morph=0-ji
+# auto_tokens = 5/7
+1	iwo	i	PRON	bi	Mood=Sub|Number=Sing|Person=1	4	nsubj	_	Auto=upos+xpos+feats+head+deprel
+2	rogu	rogu	ADV	adv	Degree=Dim	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	kururogu	kuru	NOUN	n	_	4	nmod	_	_
+4	urudo	urudo	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	tu	tu	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	ikuri	kuri	NOUN	n	Number=Sing|Person=1	4	obl	_	_
+7	ji	ji	ADP	posp	Number=Sing|Person=1	6	case	_	Auto=morph|Morph=0-ji
 
 # sent_id = nonato2008-a3-pesq-ZePesq.41
-# text = boere ki bito mare ireadodure tu aino awiagai kodire itukare etae toro roga
+# text = boere ki bito mare ireadodure tu oino awiagai kodire itukare etae toro roga .
 # text_por = as pessoas mataram uma anta, mas porque eu estou contando para você não fui ainda lá neles.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.41; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-041
@@ -178401,23 +178416,24 @@
 # ps_nonato = n - asp n impo vt C agr- vi (u) - asp adv adv agr- pp pp - asp | agr- v - tns- asp agr- pp part. ***
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 13/13
+# auto_tokens = 12/14
 1	boere	boe	NOUN	n	Mood=Ind	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	ki	ki	NOUN	n	_	3	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	mare	mare	CCONJ	cconj	_	5	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	ireadodure	irekodu	VERB	v	Mood=Ind|Number=Sing|Person=1	10	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	mare	mare	CCONJ	cconj	_	10	cc	_	Auto=lemma+upos+xpos+feats+deprel
+5	ireadodure	readodu	VERB	v	Mood=Ind|Number=Sing|Person=1	10	advcl	_	Auto=upos+xpos+feats+head
 6	tu	tu	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	aino	oino	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+7	oino	oino	ADV	adv	_	5	advmod	_	_
 8	awiagai	biagai	ADP	posp	_	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	kodire	kodi	ADV	adv	Mood=Ind	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-10	itukare	aidu	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+9	kodire	kodi	ADV	adv	Mood=Ind	5	mark	_	Auto=lemma+upos+xpos+feats
+10	itukare	aidu	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	conj	_	Auto=lemma+upos+xpos+feats+head
 11	etae	ae	ADP	posp	Number=Plur|Person=3	10	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 12	toro	toro	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 13	roga	roga	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+14	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.42
-# text = aino
+# text = oino .
 # text_por = assim.
 # source = Nonato (2008), Apêndice 3, Historia dos Pesquisadores, ref. ZePesq.42; falante: Zé Upe
 # source_unit = BOR-CORBO-NON08-04-042
@@ -178425,7 +178441,6 @@
 # gp_nonato = assim
 # ps_nonato = adv
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 1/1
-1	aino	oino	ADV	adv	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=oino
+1	oino	oino	ADV	adv	_	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
 

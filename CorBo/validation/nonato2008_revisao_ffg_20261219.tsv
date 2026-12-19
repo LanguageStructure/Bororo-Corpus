@@ -1,0 +1,336 @@
+sent_id	token	campo	antes	depois	origem
+nonato2008-a2-05-12-04t.20	oino	token novo		oino ako ADV adv _ 2 advmod	retokenização de FFG; manual
+nonato2008-a2-05-12-04t.20	aino	token apagado	aino ako ADV adv _ 2 advmod		retokenização de FFG
+nonato2008-a2-05-12-04t.20		# text	iadukejere romodukare aino	iadukejere romodukare oino	FFG
+nonato2008-a2-19-08-05t.88	oino	token novo		oino oino ADV adv _ 0 root	retokenização de FFG; manual
+nonato2008-a2-19-08-05t.88	aino	token apagado	aino oino ADV adv _ 0 root		retokenização de FFG
+nonato2008-a2-19-08-05t.88		# text	aino	oino	FFG
+nonato2008-a2-19-08-05t.89	oino	token novo		oino oino ADV adv _ 1 advmod	retokenização de FFG; manual
+nonato2008-a2-19-08-05t.89	aino	token apagado	aino oino ADV adv _ 1 advmod		retokenização de FFG
+nonato2008-a2-19-08-05t.89		# text	erokare aino marigudu	erokare oino marigudu	FFG
+nonato2008-a2-20-08-05m.50	akorodoino	token novo		akorodoino akorodao NOUN n Mood=Ind|Number=Sing|Person=1 0 root	retokenização de FFG; manual
+nonato2008-a2-20-08-05m.50	akorodaino	token apagado	akorodaino akorodao NOUN n Mood=Ind|Number=Sing|Person=1 0 root		retokenização de FFG
+nonato2008-a2-20-08-05m.50		# text	akorodaino	akorodoino	FFG
+nonato2008-a2-20-08-05m.51	ire	head	2	2	FFG
+nonato2008-a2-20-08-05m.51	itorodoino	token novo		itorodoino itorodao NOUN n Number=Sing|Person=1 0 root	retokenização de FFG; manual
+nonato2008-a2-20-08-05m.51	itorodaino	token apagado	itorodaino itorodao NOUN n Number=Sing|Person=1 0 root		retokenização de FFG
+nonato2008-a2-20-08-05m.51		# text	ire itorodaino	ire itorodoino	FFG
+nonato2008-a2-20-08-05m.52	ure	head	2	2	FFG
+nonato2008-a2-20-08-05m.52	torodoino	token novo		torodoino torodao NOUN n Mood=Ind|Number=Sing|Person=1 0 root	retokenização de FFG; manual
+nonato2008-a2-20-08-05m.52	torodaino	token apagado	torodaino torodao NOUN n Mood=Ind|Number=Sing|Person=1 0 root		retokenização de FFG
+nonato2008-a2-20-08-05m.52		# text	ure torodaino	ure torodoino	FFG
+nonato2008-a2-20-08-05m.54	ure	head	2	2	FFG
+nonato2008-a2-20-08-05m.54	torodoino	token novo		torodoino torodao NOUN n Number=Sing|Person=1 0 root	retokenização de FFG; manual
+nonato2008-a2-20-08-05m.54	boe	head	2	2	FFG
+nonato2008-a2-20-08-05m.54	torodaino	token apagado	torodaino torodao NOUN n Number=Sing|Person=1 0 root		retokenização de FFG
+nonato2008-a2-20-08-05m.54		# text	ure torodaino nowu boe piji	ure torodoino nowu boe piji	FFG
+nonato2008-a2-20-08-05m.55	ure	head	2	2	FFG
+nonato2008-a2-20-08-05m.55	torodoino	token novo		torodoino torodao NOUN n Number=Sing|Person=1 0 root	retokenização de FFG; manual
+nonato2008-a2-20-08-05m.55	jice	head	2	2	FFG
+nonato2008-a2-20-08-05m.55	piji	head	2	2	FFG
+nonato2008-a2-20-08-05m.55	torodaino	token apagado	torodaino torodao NOUN n Number=Sing|Person=1 0 root		retokenização de FFG
+nonato2008-a2-20-08-05m.55		# text	ure torodaino jice piji	ure torodoino jice piji	FFG
+nonato2008-a2-20-08-05m.56	ire	head	2	2	FFG
+nonato2008-a2-20-08-05m.56	torodoino	token novo		torodoino torodao NOUN n Number=Sing|Person=1 0 root	retokenização de FFG; manual
+nonato2008-a2-20-08-05m.56	jice	head	2	2	FFG
+nonato2008-a2-20-08-05m.56	piji	head	2	2	FFG
+nonato2008-a2-20-08-05m.56	torodaino	token apagado	torodaino torodao NOUN n Number=Sing|Person=1 0 root		retokenização de FFG
+nonato2008-a2-20-08-05m.56		# text	ire torodaino jice piji	ire torodoino jice piji	FFG
+nonato2008-a2-20-08-05m.57	ire	head	2	2	FFG
+nonato2008-a2-20-08-05m.57	torodoino	token novo		torodoino torodoino ADV adv _ 0 root	retokenização de FFG; manual
+nonato2008-a2-20-08-05m.57	boe	head	2	2	FFG
+nonato2008-a2-20-08-05m.57	torodaino	token apagado	torodaino torodaino ADV adv _ 0 root		retokenização de FFG
+nonato2008-a2-20-08-05m.57		# text	ire torodaino awu boe piji	ire torodoino awu boe piji	FFG
+nonato2008-a2-05-12-07.s23	pudumiie	token novo		pudumiie pudumiie PRON bi Number=Sing|Person=1|Speech=Ind 3 nsubj	retokenização de FFG; manual
+nonato2008-a2-05-12-07.s23	pumumiie	token apagado	pumumiie pumumi PRON bi Number=Sing|Person=1|Speech=Ind 3 nsubj		retokenização de FFG
+nonato2008-a2-05-12-07.s23		# text	akore pumumiie tudure poboto	akore pudumiie tudure poboto	FFG
+nonato2008-a2-05-12-07.s24	pudumi	token novo		pudumi pudumi ADV adv _ 1 advmod	retokenização de FFG; manual
+nonato2008-a2-05-12-07.s24	puduie	head	4	4	FFG
+nonato2008-a2-05-12-07.s24	iorudure	token novo		iorudure iorudu VERB v Mood=Ind|Number=Sing|Person=1 1 ccomp	retokenização de FFG; manual
+nonato2008-a2-05-12-07.s24	pumudi	token apagado	pumudi pumudi ADV adv _ 1 advmod		retokenização de FFG
+nonato2008-a2-05-12-07.s24	iiorudure	token apagado	iiorudure iorudu VERB v Mood=Ind|Number=Sing|Person=1 1 ccomp		retokenização de FFG
+nonato2008-a2-05-12-07.s24		# text	akore pumudi puduie iiorudure	akore pudumi puduie iorudure	FFG
+nonato2008-a2-07-12-07.s9	oino	token novo		oino oino ADV adv _ 1 advmod	retokenização de FFG; manual
+nonato2008-a2-07-12-07.s9	aino	token apagado	aino oino ADV adv _ 1 advmod		retokenização de FFG
+nonato2008-a2-07-12-07.s9		# text	rore aino	rore oino	FFG
+nonato2008-a3-pesc-kare.29	Ainore	lemma	aino	oino	FFG
+nonato2008-a3-agri-ZeAgr.7	oino	token novo		oino oino ADV adv _ 3 advmod	retokenização de FFG; manual
+nonato2008-a3-agri-ZeAgr.7	aino	token apagado	aino oino ADV adv _ 3 advmod		retokenização de FFG
+nonato2008-a3-agri-ZeAgr.7		# text	cere boe erokare aino pugeje	cere boe erokare oino pugeje	FFG
+nonato2008-a3-agri-ZeAgr.9	oino	token novo		oino oino ADV adv _ 3 advmod	retokenização de FFG; manual
+nonato2008-a3-agri-ZeAgr.9	aino	token apagado	aino oino ADV adv _ 3 advmod		retokenização de FFG
+nonato2008-a3-agri-ZeAgr.9		# text	kodire boe erokare aino	kodire boe erokare oino	FFG
+nonato2008-a3-agri-ZeAgr.10	pagare	head	5	5	FFG
+nonato2008-a3-agri-ZeAgr.10	oino	token novo		oino oino ADV adv _ 3 advmod	retokenização de FFG; manual
+nonato2008-a3-agri-ZeAgr.10	aino	token apagado	aino oino ADV adv _ 3 advmod		retokenização de FFG
+nonato2008-a3-agri-ZeAgr.10		# text	kodire boe edu pagare aino tuje boe epagare tu toro	kodire boe edu pagare oino tuje boe epagare tu toro	FFG
+nonato2008-a3-agri-ZeAgr.18	oino	token novo		oino oino ADV adv _ 4 advmod	retokenização de FFG; manual
+nonato2008-a3-agri-ZeAgr.18	aino	token apagado	aino oino ADV adv _ 4 advmod		retokenização de FFG
+nonato2008-a3-agri-ZeAgr.18		# text	aino boe eno kuiada bokware pugeje	oino boe eno kuiada bokware pugeje	FFG
+nonato2008-a3-agri-ZeAgr.22	oino	token novo		oino ako ADV adv _ 3 advmod	retokenização de FFG; manual
+nonato2008-a3-agri-ZeAgr.22	aino	token apagado	aino ako ADV adv _ 3 advmod		retokenização de FFG
+nonato2008-a3-agri-ZeAgr.22		# text	kodire boe ero kare aino	kodire boe ero kare oino	FFG
+nonato2008-a3-agri-ZeAgr.23	oino	token novo		oino oino ADV adv _ 1 advmod	retokenização de FFG; manual
+nonato2008-a3-agri-ZeAgr.23	oino	token novo		oino ako ADV adv _ 5 advmod	retokenização de FFG; manual
+nonato2008-a3-agri-ZeAgr.23	aino	token apagado	aino oino ADV adv _ 1 advmod		retokenização de FFG
+nonato2008-a3-agri-ZeAgr.23	aino	token apagado	aino ako ADV adv _ 5 advmod		retokenização de FFG
+nonato2008-a3-agri-ZeAgr.23		# text	pugeje aino pugeje boe ero kare aino	pugeje oino pugeje boe ero kare oino	FFG
+nonato2008-a3-anta-ZeAnta.20	oino	token novo		oino oino ADV adv _ 2 advmod	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.20	aino	token apagado	aino oino ADV adv _ 2 advmod		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.20		# text	boe eromode aino pugeje	boe eromode oino pugeje	FFG
+nonato2008-a3-anta-ZeAnta.25	mare	head	2	2	FFG
+nonato2008-a3-anta-ZeAnta.25	oino	token novo		oino oino ADV adv _ 4 advmod	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.25	aino	token apagado	aino oino ADV adv _ 4 advmod		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.25		# text	mare aino boe eidogodu pemegare ei jiwu re bimode etai	mare oino boe eidogodu pemegare ei jiwu re bimode etai	FFG
+nonato2008-a3-anta-ZeAnta.33	oino	token novo		oino oino ADV adv _ 4 advmod	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.33	oino	token novo		oino oino ADV adv _ 4 advmod	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.33	pegakare	deprel	obl	advmod	FFG
+nonato2008-a3-anta-ZeAnta.33	.	token novo		. . PUNCT punct _ 4 punct	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.33	aino	token apagado	aino oino ADV adv _ 4 advmod		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.33	aino	token apagado	aino oino ADV adv _ 4 advmod		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.33		# text	mare aino boere bito aino pegakare	mare oino boere bito oino pegakare .	FFG
+nonato2008-a3-anta-ZeAnta.34	boe	deprel	nsubj	discourse	FFG
+nonato2008-a3-anta-ZeAnta.34	boe	head	7	4	FFG
+nonato2008-a3-anta-ZeAnta.34	eiamedu	deprel	nsubj	nmod	FFG
+nonato2008-a3-anta-ZeAnta.34	eiamedu	head	7	3	FFG
+nonato2008-a3-anta-ZeAnta.34	boemode	token novo		boemode boe NOUN n Mood=Ind|Number=Sing|Person=3|Status=Irr 4 nsubj	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.34	ko	head	7	_	FFG
+nonato2008-a3-anta-ZeAnta.34	barimode	deprel	obj	nmod	FFG
+nonato2008-a3-anta-ZeAnta.34	togwakurido	lemma	togwakuri	okwakuri	FFG
+nonato2008-a3-anta-ZeAnta.34	togwakurido	deprel	root	obl	FFG
+nonato2008-a3-anta-ZeAnta.34	togwakurido	head	0	4	FFG
+nonato2008-a3-anta-ZeAnta.34	.	token novo		. . PUNCT punct _ 4 punct	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.34	boe	token apagado	boe boe NOUN n Number=Sing 7 obj		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.34	mode	token apagado	mode mode VERB vi Mood=Ind|Number=Sing|Person=3|Status=Irr 7 obj		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.34		# text	boe eiamedu boe mode ko barimode togwakurido tabo	boe eiamedu boemode ko barimode togwakurido tabo .	FFG
+nonato2008-a3-anta-ZeAnta.35	.	token novo		. . PUNCT punct _ 3 punct	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.35		# text	nono ure turugado	nono ure turugado .	FFG
+nonato2008-a3-anta-ZeAnta.40	rakojere	deprel	nsubj	advcl	FFG
+nonato2008-a3-anta-ZeAnta.40	dukeje	deprel	advmod	mark	FFG
+nonato2008-a3-anta-ZeAnta.40	.	token novo		. . PUNCT punct _ 6 punct	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.40		# text	mare bari rakojere dukeje boere bito	mare bari rakojere dukeje boere bito .	FFG
+nonato2008-a3-anta-ZeAnta.41	oino	token novo		oino oino ADV adv _ 3 advmod	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.41	jiwure	token novo		jiwure ji ADP posp Mood=Ind|Nomzr=Rel 3 obl	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.41	apu	token novo		apu apu NOUN n _ 3 obl	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.41	rema	token novo		rema rema AUX aux _ 3 aux	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.41	.	token novo		. . PUNCT punct _ 3 punct	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.41	aino	token apagado	aino oino ADV adv _ 3 advmod		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.41	jiwu	token apagado	jiwu ji ADP posp Nomzr=Rel 3 obl		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.41	re	token apagado	re re X x _ 3 dep		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.41	apurema	token apagado	apurema apurema NOUN n _ 3 obl		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.41		# text	aino boe enogwagere jiwu re apurema	oino boe enogwagere jiwure apu rema .	FFG
+nonato2008-a3-anta-ZeAnta.42	aa	upos	NOUN	INTJ	FFG
+nonato2008-a3-anta-ZeAnta.42	aa	xpos	n	intj	FFG
+nonato2008-a3-anta-ZeAnta.42	aa	deprel	nmod	discourse	FFG
+nonato2008-a3-anta-ZeAnta.42	akiwa	deprel	nsubj	root	FFG
+nonato2008-a3-anta-ZeAnta.42	akiwa	head	5	0	FFG
+nonato2008-a3-anta-ZeAnta.42	,	token novo		, , PUNCT punct _ 2 punct	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.42	akiwa	deprel	root	nsubj	FFG
+nonato2008-a3-anta-ZeAnta.42	akiwa	head	0	7	FFG
+nonato2008-a3-anta-ZeAnta.42	uke	head	5	2	FFG
+nonato2008-a3-anta-ZeAnta.42	.	token novo		. . PUNCT punct _ 2 punct	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.42	.	token apagado	. . PUNCT punct _ 2 punct		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.42		# text	aa akiwa jamedu. akiwa bope uke rema jamedu	aa akiwa jamedu , akiwa bope uke rema jamedu .	FFG
+nonato2008-a3-anta-ZeAnta.42		# text_por	ah, a capivara também. a capivara é comida de alma ruim também.	ah, a capivara também, a capivara é comida de alma ruim também.	FFG
+nonato2008-a3-anta-ZeAnta.61	oinore	token novo		oinore oino ADV adv Mood=Ind 1 advmod	retokenização de FFG; manual
+nonato2008-a3-anta-ZeAnta.61	ainore	token apagado	ainore aino ADV adv Mood=Ind 1 advmod		retokenização de FFG
+nonato2008-a3-anta-ZeAnta.61		# text	u ainore boe erore	u oinore boe erore	FFG
+nonato2008-a3-pesq-ZePesq.21	takigodure	lemma	taki	aki	FFG
+nonato2008-a3-pesq-ZePesq.21	meriri	deprel	nsubj	nmod	FFG
+nonato2008-a3-pesq-ZePesq.21	aiwo	lemma	ai	aiwo	FFG
+nonato2008-a3-pesq-ZePesq.21	aiwodo	head	8	3	FFG
+nonato2008-a3-pesq-ZePesq.21	ikuri	token novo		ikuri kuri VERB v Number=Sing|Person=1 6 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.21	to	token novo		to to ADP posp Number=Sing|Person=3 8 case	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.21	.	token novo		. . PUNCT punct _ 3 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.21	ikurito	token apagado	ikurito ikurito VERB v Number=Sing|Person=2 3 parataxis		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.21		# text	mare imire takigodure meriri aiwo aiwodo iagi ikurito	mare imire takigodure meriri aiwo aiwodo iagi ikuri to .	FFG
+nonato2008-a3-pesq-ZePesq.22	iraroguji	lemma	iraroguji	ra	FFG
+nonato2008-a3-pesq-ZePesq.22	ji	token novo		ji ji ADP posp Number=Sing|Person=3 1 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.22	.	token novo		. . PUNCT punct _ 1 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.22		# text	iraroguji	irarogu ji .	FFG
+nonato2008-a3-pesq-ZePesq.23	mori	lemma	meri	mori	FFG
+nonato2008-a3-pesq-ZePesq.23	morido	xpos	v	vt	FFG
+nonato2008-a3-pesq-ZePesq.23	morirogu	token novo		morirogu mori NOUN n Degree=Dim 6 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.23	bagai	head	8	7	FFG
+nonato2008-a3-pesq-ZePesq.23	.	token novo		. . PUNCT punct _ 6 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.23	mori	token apagado	mori meri NOUN n _ 8 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.23	rogu	token apagado	rogu rogu NOUN n Degree=Dim 6 obl		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.23		# text	mare ikare mori morido imago imagokare mori rogu bagai	mare ikare mori morido imago imagokare morirogu bagai .	FFG
+nonato2008-a3-pesq-ZePesq.24	ekudae	deprel	nsubj	obj	FFG
+nonato2008-a3-pesq-ZePesq.24	ekudae	head	4	6	FFG
+nonato2008-a3-pesq-ZePesq.24	codurogure	token novo		codurogure codu VERB v Degree=Dim|Mood=Ind 3 nmod	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.24	tugu	deprel	obj	root	FFG
+nonato2008-a3-pesq-ZePesq.24	tugu	head	8	0	FFG
+nonato2008-a3-pesq-ZePesq.24	tugu	deprel	root	discourse	FFG
+nonato2008-a3-pesq-ZePesq.24	tugu	head	0	6	FFG
+nonato2008-a3-pesq-ZePesq.24	ii	token novo		ii ji ADP posp Number=Sing|Person=1 6 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.24	.	token novo		. . PUNCT punct _ 6 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.24	codu	token apagado	codu co VERB v Mood=Ind|Number=Sing|Person=3|Voice=Pass 8 nsubj		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.24	rogure	token apagado	rogure rogure ADV adv Mood=Ind 4 advmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.24	i	token apagado	i i NOUN n _ 8 obl		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.24		# text	awu barae ekudae codu rogure ire tugu tugu i	awu barae ekudae codurogure ire tugu tugu ii .	FFG
+nonato2008-a3-pesq-ZePesq.24		# text_por	eu visto essas roupas usados dos brancos.	eu visto essas roupas usadas dos brancos.	FFG
+nonato2008-a3-pesq-ZePesq.25	inogwakiarikare	token novo		inogwakiarikare inogwakia VERB v Mod=Ind|Number=Sing|Person=1|Polarity=Neg 0 root	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.25	iragodu	token novo		iragodu rakodu VERB v Number=Sing|Person=1 1 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.25	ji	token novo		ji ji ADP posp Number=Sing|Person=3 2 case	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.25	.	token novo		. . PUNCT punct _ 1 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.25	inogwakiare	token apagado	inogwakiare inogwakia NOUN n _ 2 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.25	kare	token apagado	kare karo NOUN n Number=Plur 0 root		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.25	iragoduji	token apagado	iragoduji iragoduji ADP posp Number=Sing|Person=1 2 case		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.25		# text	inogwakiare kare iragoduji	inogwakiarikare iragodu ji .	FFG
+nonato2008-a3-pesq-ZePesq.26	inogwakiarikare	token novo		inogwakiarikare okwakiari NOUN n Mood=Ind|Number=Sing|Person=1|Polarity=Neg 0 root	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.26	imago	token novo		imago mako VERB v Number=Sing|Person=1 1 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.26	jire	token novo		jire ji ADP posp Mood=Ind|Number=Sing|Person=3 2 case	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.26	kiarire	head	0	1	FFG
+nonato2008-a3-pesq-ZePesq.26	.	token novo		. . PUNCT punct _ 5 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.26	inogwakiare	token apagado	inogwakiare inogwakia NOUN n _ 2 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.26	kare	token apagado	kare karo NOUN n Number=Plur 4 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.26	imagojire	token apagado	imagojire imagoji ADP posp Mood=Ind|Person=3 2 case		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.26		# text	inogwakiare kare imagojire inogwa kiarire	inogwakiarikare imago jire inogwa kiarire .	FFG
+nonato2008-a3-pesq-ZePesq.27	mare	head	4	7	FFG
+nonato2008-a3-pesq-ZePesq.27	iragodu	lemma	ra	rakodu	FFG
+nonato2008-a3-pesq-ZePesq.27	iragodu	deprel	ccomp	xcomp	FFG
+nonato2008-a3-pesq-ZePesq.27	iragodu	head	2	7	FFG
+nonato2008-a3-pesq-ZePesq.27	inogwa	deprel	obl	nsubj	FFG
+nonato2008-a3-pesq-ZePesq.27	inogwa	head	4	7	FFG
+nonato2008-a3-pesq-ZePesq.27	kiarikare	deprel	ccomp	conj	FFG
+nonato2008-a3-pesq-ZePesq.27	kiarikare	head	4	2	FFG
+nonato2008-a3-pesq-ZePesq.27	.	token novo		. . PUNCT punct _ 7 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.27		# text	inogwa kiarire mare iragodu jire inogwa kiarikare	inogwa kiarire mare iragodu jire inogwa kiarikare .	FFG
+nonato2008-a3-pesq-ZePesq.28	ma	upos	X	CCONJ	FFG
+nonato2008-a3-pesq-ZePesq.28	ma	xpos	x	cconj	FFG
+nonato2008-a3-pesq-ZePesq.28	ma	deprel	dep	cc	FFG
+nonato2008-a3-pesq-ZePesq.28	ma	head	7	3	FFG
+nonato2008-a3-pesq-ZePesq.28	care	head	7	3	FFG
+nonato2008-a3-pesq-ZePesq.28	ikogodu	deprel	nsubj	root	FFG
+nonato2008-a3-pesq-ZePesq.28	ikogodu	head	7	0	FFG
+nonato2008-a3-pesq-ZePesq.28	ierikare	upos	VERB	ADV	FFG
+nonato2008-a3-pesq-ZePesq.28	ierikare	deprel	nsubj	advmod	FFG
+nonato2008-a3-pesq-ZePesq.28	ierikare	head	7	3	FFG
+nonato2008-a3-pesq-ZePesq.28	kodicare	head	4	6	FFG
+nonato2008-a3-pesq-ZePesq.28	imugu	deprel	nsubj	parataxis	FFG
+nonato2008-a3-pesq-ZePesq.28	imugu	head	7	3	FFG
+nonato2008-a3-pesq-ZePesq.28	kiorore	upos	VERB	ADV	FFG
+nonato2008-a3-pesq-ZePesq.28	kiorore	deprel	root	advmod	FFG
+nonato2008-a3-pesq-ZePesq.28	kiorore	head	0	6	FFG
+nonato2008-a3-pesq-ZePesq.28	oino	token novo		oino oino ADV adv _ 6 advmod	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.28	woetuje	upos	NOUN	ADV	FFG
+nonato2008-a3-pesq-ZePesq.28	woetuje	xpos	n	adv	FFG
+nonato2008-a3-pesq-ZePesq.28	woetuje	deprel	nmod	advmod	FFG
+nonato2008-a3-pesq-ZePesq.28	woetuje	head	10	6	FFG
+nonato2008-a3-pesq-ZePesq.28	imuga	deprel	nmod	obl	FFG
+nonato2008-a3-pesq-ZePesq.28	imuga	head	11	6	FFG
+nonato2008-a3-pesq-ZePesq.28	keje	head	11	10	FFG
+nonato2008-a3-pesq-ZePesq.28	.	token novo		. . PUNCT punct _ 6 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.28	aino	token apagado	aino oino ADV adv _ 7 advmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.28	rogu	token apagado	rogu rogu NOUN n _ 7 obl		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.28		# text	ma care ikogodu ierikare kodicare imugu kiorore aino woetuje imuga rogu keje	ma care ikogodu ierikare kodicare imugu kiorore oino woetuje imugarogu keje .	FFG
+nonato2008-a3-pesq-ZePesq.29	.	token novo		. . PUNCT punct _ 1 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.29		# text	ikiaregodure boe ewadaru boe ereadodae bagai dukeje	ikiaregodure boe ewadaru boe ereadodae bagai dukeje .	FFG
+nonato2008-a3-pesq-ZePesq.30	ikodu	deprel	nsubj	root	FFG
+nonato2008-a3-pesq-ZePesq.30	ikodu	head	6	0	FFG
+nonato2008-a3-pesq-ZePesq.30	boe	head	6	1	FFG
+nonato2008-a3-pesq-ZePesq.30	etoiado	deprel	root	case	FFG
+nonato2008-a3-pesq-ZePesq.30	etoiado	head	0	5	FFG
+nonato2008-a3-pesq-ZePesq.30	.	token novo		. . PUNCT punct _ 1 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.30		# text	ikodu kuri toro awu boe etoiado	ikodu kuri toro awu boe etoiado .	FFG
+nonato2008-a3-pesq-ZePesq.31	boe	head	6	6	FFG
+nonato2008-a3-pesq-ZePesq.31	ewadarurogu	token novo		ewadarurogu bataru NOUN n Degree=Dim|Number=Plur|Person=3 7 nmod	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.31	boe	token novo		boe boe NOUN n Number=Sing 3 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.31	ji	token novo		ji ji ADP posp Number=Sing|Person=3 4 case	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.31	.	token novo		. . PUNCT punct _ 2 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.31	ewadaru	token apagado	ewadaru bataru NOUN n Number=Plur|Person=3 7 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.31	rogu	token apagado	rogu rogu NOUN n _ 2 obl		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.31	boeji	token apagado	boeji boeji ADP posp Number=Sing|Person=3 7 case		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.31		# text	dure imearudure tu ia boe ewadaru rogu boeji	dure imearudure tu ia boe ewadarurogu boe ji .	FFG
+nonato2008-a3-pesq-ZePesq.32	jiboerogu	token novo		jiboerogu jiboe NOUN n Degree=Dim 2 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.32	boe	token novo		boe boe NOUN n Number=Sing 3 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.32	ji	token novo		ji ji ADP posp Number=Sing|Person=3 4 case	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.32	.	token novo		. . PUNCT punct _ 2 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.32	jiboe	token apagado	jiboe jiboe NOUN n _ 4 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.32	rogu	token apagado	rogu rogu NOUN n Degree=Dim 2 obl		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.32	boeji	token apagado	boeji boeji ADP posp Number=Sing|Person=3 4 case		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.32		# text	boe emagore jiboe rogu boeji	boe emagore jiboerogu boe ji .	FFG
+nonato2008-a3-pesq-ZePesq.33	.	token novo		. . PUNCT punct _ 3 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.33		# text	imire iradodae bokware pugeje	imire iradodae bokware pugeje .	FFG
+nonato2008-a3-pesq-ZePesq.34	ireore	feats	Number=Sing|Person=3	Mood=Ind|Number=Sing|Person=1	FFG
+nonato2008-a3-pesq-ZePesq.34	imerukare	feats	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	FFG
+nonato2008-a3-pesq-ZePesq.34	imerukare	deprel	nsubj	parataxis	FFG
+nonato2008-a3-pesq-ZePesq.34	imerukare	head	7	3	FFG
+nonato2008-a3-pesq-ZePesq.34	iwogukare	feats	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	FFG
+nonato2008-a3-pesq-ZePesq.34	.	token novo		. . PUNCT punct _ 3 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.34		# text	ikare nono ireore kodi imerukare kodi iwogukare kodi	ikare nono ireore kodi imerukare kodi iwogukare kodi .	FFG
+nonato2008-a3-pesq-ZePesq.35	itagedunure	token novo		itagedunure akedu VERB n Aspect=IncProg|Mood=Ind|Number=Sing|Person=1 0 root	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.35	iwigodunure	lemma	iwigodu	bi	FFG
+nonato2008-a3-pesq-ZePesq.35	iwigodunure	feats	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	FFG
+nonato2008-a3-pesq-ZePesq.35	iwigodunure	deprel	nsubj	parataxis	FFG
+nonato2008-a3-pesq-ZePesq.35	iwigodunure	head	4	1	FFG
+nonato2008-a3-pesq-ZePesq.35	ipegagodunure	lemma	ipegagodu	pega	FFG
+nonato2008-a3-pesq-ZePesq.35	ipegagodunure	feats	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	FFG
+nonato2008-a3-pesq-ZePesq.35	ipegagodunure	deprel	root	parataxis	FFG
+nonato2008-a3-pesq-ZePesq.35	ipegagodunure	head	0	1	FFG
+nonato2008-a3-pesq-ZePesq.35	.	token novo		. . PUNCT punct _ 1 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.35	itagedu	token apagado	itagedu itage NOUN n Number=Sgtv 2 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.35	nure	token apagado	nure nure PROPN propn _ 3 nsubj		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.35		# text	itagedu nure iwigodunure ipegagodunure	itagedunure iwigodunure ipegagodunure .	FFG
+nonato2008-a3-pesq-ZePesq.36	irokare	lemma	iro	ro	FFG
+nonato2008-a3-pesq-ZePesq.36	irokare	feats	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	FFG
+nonato2008-a3-pesq-ZePesq.36	irokare	deprel	nsubj	root	FFG
+nonato2008-a3-pesq-ZePesq.36	irokare	head	3	0	FFG
+nonato2008-a3-pesq-ZePesq.36	irore	deprel	root	parataxis	FFG
+nonato2008-a3-pesq-ZePesq.36	irore	head	0	1	FFG
+nonato2008-a3-pesq-ZePesq.36	.	token novo		. . PUNCT punct _ 1 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.36		# text	irokare nono irore pugeje	irokare nono irore pugeje .	FFG
+nonato2008-a3-pesq-ZePesq.37	imago	deprel	nsubj	root	FFG
+nonato2008-a3-pesq-ZePesq.37	imago	head	3	0	FFG
+nonato2008-a3-pesq-ZePesq.37	rugado	upos	VERB	ADV	FFG
+nonato2008-a3-pesq-ZePesq.37	rugado	xpos	v	adv	FFG
+nonato2008-a3-pesq-ZePesq.37	rugado	feats	Number=Sing|Person=3|Voice=Cau	_	FFG
+nonato2008-a3-pesq-ZePesq.37	rugado	deprel	root	advmod	FFG
+nonato2008-a3-pesq-ZePesq.37	rugado	head	0	2	FFG
+nonato2008-a3-pesq-ZePesq.37	jao	head	3	2	FFG
+nonato2008-a3-pesq-ZePesq.37	.	token novo		. . PUNCT punct _ 2 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.37		# text	ca imago rugado jao	ca imago rugado jao .	FFG
+nonato2008-a3-pesq-ZePesq.38	imode	head	2	3	FFG
+nonato2008-a3-pesq-ZePesq.38	ikera	token novo		ikera era NOUN n Number=Plur|Person=1 3 obj	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.38	bararedo	token novo		bararedo barare VERB v Number=Plur|Person=3|Voice=Cau 0 root	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.38	boe	head	2	3	FFG
+nonato2008-a3-pesq-ZePesq.38	jice	head	2	3	FFG
+nonato2008-a3-pesq-ZePesq.38	jewu	lemma	je	jewu	FFG
+nonato2008-a3-pesq-ZePesq.38	jewu	upos	NOUN	DET	FFG
+nonato2008-a3-pesq-ZePesq.38	jewu	xpos	n	dem	FFG
+nonato2008-a3-pesq-ZePesq.38	jewu	feats	_	Deixis=Dist	FFG
+nonato2008-a3-pesq-ZePesq.38	jewu	head	2	3	FFG
+nonato2008-a3-pesq-ZePesq.38	ki	token novo		ki ki NUN n _ 6 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.38	ji	token novo		ji ji ADP posp Number=Sing|Person=3 7 case	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.38	.	token novo		. . PUNCT punct _ 3 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.38	ikerabararedo	token apagado	ikerabararedo ikerabarare VERB v Number=Plur|Person=3 0 root		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.38	kiji	token apagado	kiji kiji ADP posp Number=Sing|Person=3 5 case		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.38		# text	imode ikerabararedo boe jice jewu kiji	imode ikera bararedo boe jice jewu ki ji	FFG
+nonato2008-a3-pesq-ZePesq.39	ia	head	3	3	FFG
+nonato2008-a3-pesq-ZePesq.39	kodurogu	token novo		kodurogu kodu NOUN n _ 1 obl	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.39	bagai	head	4	3	FFG
+nonato2008-a3-pesq-ZePesq.39	ikeje	deprel	case	obl	FFG
+nonato2008-a3-pesq-ZePesq.39	ikeje	head	4	1	FFG
+nonato2008-a3-pesq-ZePesq.39	kodu	token apagado	kodu kodu NOUN n _ 4 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.39	rogu	token apagado	rogu rogu NOUN n _ 1 obl		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.39		# text	itaiwowo ia kodu rogu bagai ikeje	itaiwowo ia kodurogu bagai ikeje	FFG
+nonato2008-a3-pesq-ZePesq.40	iwo	lemma	a	i	FFG
+nonato2008-a3-pesq-ZePesq.40	kururogu	token novo		kururogu kuru NOUN n _ 4 nmod	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.40	kuru	token apagado	kuru kuru NOUN n _ 4 nmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.40	rogu	token apagado	rogu rogu NOUN n Degree=Dim 5 nsubj		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.40		# text	iwo rogu kuru rogu urudo tu ikuri ji	iwo rogu kururogu urudo tu ikuri ji	FFG
+nonato2008-a3-pesq-ZePesq.41	mare	head	5	10	FFG
+nonato2008-a3-pesq-ZePesq.41	ireadodure	lemma	irekodu	readodu	FFG
+nonato2008-a3-pesq-ZePesq.41	ireadodure	deprel	parataxis	advcl	FFG
+nonato2008-a3-pesq-ZePesq.41	oino	token novo		oino oino ADV adv _ 5 advmod	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.41	kodire	deprel	advmod	mark	FFG
+nonato2008-a3-pesq-ZePesq.41	kodire	head	10	5	FFG
+nonato2008-a3-pesq-ZePesq.41	itukare	deprel	parataxis	conj	FFG
+nonato2008-a3-pesq-ZePesq.41	.	token novo		. . PUNCT punct _ 3 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.41	aino	token apagado	aino oino ADV adv _ 5 advmod		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.41		# text	boere ki bito mare ireadodure tu aino awiagai kodire itukare etae toro roga	boere ki bito mare ireadodure tu oino awiagai kodire itukare etae toro roga .	FFG
+nonato2008-a3-pesq-ZePesq.42	oino	token novo		oino oino ADV adv _ 0 root	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.42	.	token novo		. . PUNCT punct _ 1 punct	retokenização de FFG; manual
+nonato2008-a3-pesq-ZePesq.42	aino	token apagado	aino oino ADV adv _ 0 root		retokenização de FFG
+nonato2008-a3-pesq-ZePesq.42		# text	aino	oino .	FFG

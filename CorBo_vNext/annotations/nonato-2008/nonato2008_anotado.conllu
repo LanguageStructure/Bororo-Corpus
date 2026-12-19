@@ -1520,7 +1520,7 @@
 # text = ere itudo.
 # text_por = eles me mandaram embora.
 1	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	2	nsubj	_	_+morph|Morph=e=re
-2	itudo	tu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+2	itudo	tu	VERB	vc	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a2-05-09-04m.2
@@ -1528,7 +1528,7 @@
 # text_por = foi ele/ela que me mandou embora.
 1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	dep	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
-3	itudo	tu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+3	itudo	tu	VERB	vc	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a2-05-09-04m.3
@@ -1536,7 +1536,7 @@
 # text_por = então eles/elas me mandaram embora.
 1	care	care	ADV	adv	_	3	advmod	_	_
 2	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	_+morph|Morph=e=re
-3	itudo	tu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+3	itudo	tu	VERB	vc	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a2-05-09-04m.4
@@ -1544,7 +1544,7 @@
 # text_por = então vocês me mandaram embora.
 1	care	care	ADV	adv	_	3	advmod	_	_
 2	tare	ta	PRON	bi	Mood=Ind|Number=Plur|Person=2	3	nsubj	_	_
-3	itudo	tu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+3	itudo	tu	VERB	vc	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a2-05-09-04m.5
@@ -1592,7 +1592,7 @@
 # text_por = eles me mandaram, Rafael, embora.
 1	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	_+morph|Morph=e=re
 2	Rafael	Rafael	PROPN	propn	_	3	obj	_	_
-3	itudo	tu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+3	itudo	tu	VERB	vc	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a2-05-09-04m.11
@@ -2870,11 +2870,11 @@
 3	tumodure	tumodu	VERB	v	Mood=Ind	0	root	_	_
 
 # sent_id = nonato2008-a2-05-12-04t.20
-# text = iadukejere romodukare aino
+# text = iadukejere romodukare oino
 # text_por = talvez ele não fará assim
 1	iadukejere	adukeje	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	romodukare	romodu	VERB	v	Mood=Ind|Polarity=Neg	1	ccomp	_	_
-3	aino	ako	ADV	adv	_	2	advmod	_	_|LookupForm=oino
+3	oino	ako	ADV	adv	_	2	advmod	_	_
 
 # sent_id = nonato2008-a2-05-12-04t.21
 # text = iadukejeie ire arigao bito
@@ -3135,7 +3135,7 @@
 # text_por = a nuvem faz eu estar indo
 1	boetugu	boetugu	VERB	v	Number=Sing|Person=3	0	root	_	_
 2	nure	nure	PROPN	propn	_	3	nsubj	_	_
-3	itudo	tu	VERB	vt	Number=Sing|Person=1|Voice=Cau	1	ccomp	_	_
+3	itudo	tu	VERB	vc	Number=Sing|Person=1|Voice=Cau	1	ccomp	_	_
 
 # sent_id = nonato2008-a2-06-12-04.12
 # text = aruduiware ure bitowuji?
@@ -7322,15 +7322,15 @@
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	_+morph|Morph=0-ji
 
 # sent_id = nonato2008-a2-19-08-05t.88
-# text = aino
+# text = oino
 # text_por = agora
-1	aino	oino	ADV	adv	_	0	root	_	_|LookupForm=oino
+1	oino	oino	ADV	adv	_	0	root	_	_
 
 # sent_id = nonato2008-a2-19-08-05t.89
-# text = erokare aino marigudu
+# text = erokare oino marigudu
 # text_por = eles não faziam assim antigamente
 1	erokare	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	_
-2	aino	oino	ADV	adv	_	1	advmod	_	_|LookupForm=oino
+2	oino	oino	ADV	adv	_	1	advmod	_	_
 3	marigudu	marigudu	ADV	adv	_	1	advmod	_	_
 
 # sent_id = nonato2008-a2-19-08-05t.90
@@ -7767,21 +7767,21 @@
 4	kuda	kuda	ADP	posp	Number=Sing|Person=3	3	case	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.50
-# text = akorodaino
+# text = akorodoino
 # text_por = dai daí
-1	akorodaino	akorodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	_
+1	akorodoino	akorodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.51
-# text = ire itorodaino
+# text = ire itorodoino
 # text_por = eu já saí daí
 1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	_+morph|Morph=i=re
-2	itorodaino	itorodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
+2	itorodoino	itorodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.52
-# text = ure torodaino
+# text = ure torodoino
 # text_por = ele saiu daí
 1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	_
-2	torodaino	torodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	_
+2	torodoino	torodao	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.53
 # text = ure toro jice
@@ -7791,35 +7791,35 @@
 3	jice	jice	ADV	adv	_	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.54
-# text = ure torodaino nowu boe piji
+# text = ure torodoino nowu boe piji
 # text_por = ele saiu de lá
 1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	_
-2	torodaino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
+2	torodoino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
 4	boe	boe	NOUN	n	Number=Sing	2	obl	_	_
 5	piji	piji	ADP	posp	Number=Sing|Person=3	4	obl	_	_+morph|Morph=0-piji
 
 # sent_id = nonato2008-a2-20-08-05m.55
-# text = ure torodaino jice piji
+# text = ure torodoino jice piji
 # text_por = ele saiu de longe dele
 1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	_
-2	torodaino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
+2	torodoino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
 3	jice	jice	ADV	adv	_	2	advmod	_	_
 4	piji	piji	ADP	posp	Number=Sing|Person=3	2	obl	_	_+morph|Morph=0-piji
 
 # sent_id = nonato2008-a2-20-08-05m.56
-# text = ire torodaino jice piji
+# text = ire torodoino jice piji
 # text_por = eu saí de junto dele pra lá
 1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_+morph|Morph=i=re
-2	torodaino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
+2	torodoino	torodao	NOUN	n	Number=Sing|Person=1	0	root	_	_
 3	jice	jice	ADV	adv	_	2	advmod	_	_
 4	piji	piji	ADP	posp	Number=Sing|Person=3	2	obl	_	_+morph|Morph=0-piji
 
 # sent_id = nonato2008-a2-20-08-05m.57
-# text = ire torodaino awu boe piji
+# text = ire torodoino awu boe piji
 # text_por = eu saí daqui
 1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	_+morph|Morph=i=re
-2	torodaino	torodaino	ADV	adv	_	0	root	_	_
+2	torodoino	torodoino	ADV	adv	_	0	root	_	_
 3	awu	awu	DET	dem	Deixis=Prox	4	det	_	_
 4	boe	boe	NOUN	n	Number=Sing	2	obl	_	_
 5	piji	piji	ADP	posp	Number=Sing|Person=3	4	obl	_	_+morph|Morph=0-piji
@@ -7940,7 +7940,7 @@
 # text = inure itamudo
 # text_por = estou descansando
 1	inure	i	PRON	bi	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	2	nsubj	_	_
-2	itamudo	amu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+2	itamudo	amu	VERB	vc	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05m.82
 # text = joku jeture piki pui
@@ -8629,7 +8629,7 @@
 # text = ire ekinogido
 # text_por = eu estiquei-os(as)
 1	ire	i	PRON	bi	Number=Sing|Person=1	2	nsubj	_	_+morph|Morph=i=re
-2	ekinogido	kekino	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+2	ekinogido	kekino	VERB	vc	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 
 # sent_id = nonato2008-a2-20-08-05t.1.57
 # text = bukigu inogire
@@ -9121,13 +9121,13 @@
 4	kowuje	kowuje	VERB	vt	Number=Sing|Person=3	1	ccomp	_	_+morph|Morph=0-kowuje
 
 # sent_id = nonato2008-a2-04-12-07m.s3
-# text = nege kügüre, nogware kügüre
+# text = nege kugure, nogware kugure
 # text_por = os meninos, as meninas
 1	nege	nege	NOUN	n	_	2	nmod	_	_
-2	kügüre	kugu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=kugure
+2	kugure	kugu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=kugure
 3	,	,	PUNCT	punct	_	2	punct	_	_
 4	nogware	nogwa	NOUN	n	_	5	nmod	_	_
-5	kügüre	kugu	NOUN	n	Mood=Ind	2	parataxis	_	_|LookupForm=kugure
+5	kugure	kugu	NOUN	n	Mood=Ind	2	parataxis	_	_|LookupForm=kugure
 
 # sent_id = nonato2008-a2-04-12-07m.s4
 # text = itora, ora
@@ -9137,11 +9137,11 @@
 3	ora	ora	NOUN	n	_	0	root	_	_
 
 # sent_id = nonato2008-a2-04-12-07m.s5
-# text = ikidörü, itörü
+# text = ikidoru, itoru
 # text_por = minha coluna cervical, coluna cervical dele
-1	ikidörü	iki	NOUN	n	Clusivity=Ex|Number=Plur|Person=1	3	nmod	_	_|LookupForm=ikidoru
+1	ikidoru	iki	NOUN	n	Clusivity=Ex|Number=Plur|Person=1	3	nmod	_	_|LookupForm=ikidoru
 2	,	,	PUNCT	punct	_	1	punct	_	_
-3	itörü	itoru	NOUN	n	Number=Sing	0	root	_	_|LookupForm=itoru
+3	itoru	itoru	NOUN	n	Number=Sing	0	root	_	_|LookupForm=itoru
 
 # sent_id = nonato2008-a2-04-12-07m.s6
 # text = ikuika, ukuika
@@ -9157,115 +9157,115 @@
 2	barege	barogo	NOUN	n	Number=Plur	0	root	_	_
 
 # sent_id = nonato2008-a2-04-12-07m.s9
-# text = kiege kügüre
+# text = kiege kugure
 # text_por = passarinhos
 1	kiege	kiogo	NOUN	n	Number=Plur	2	nmod	_	_
-2	kügüre	kugu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=kugure
+2	kugure	kugu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=kugure
 
 # sent_id = nonato2008-a2-04-12-07m.s10
-# text = tapiradoge kügüre
+# text = tapiradoge kugure
 # text_por = bezerros
 1	tapiradoge	tapira	NOUN	n	Number=Plur	2	nmod	_	_
-2	kügüre	kugu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=kugure
+2	kugure	kugu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=kugure
 
 # sent_id = nonato2008-a2-04-12-07m.s11
-# text = uiodo makü inai
+# text = uiodo maku inai
 # text_por = me dê o bastão dele
 1	uiodo	uio	VERB	v	Number=Sing|Person=1	0	root	_	_
-2	makü	maku	VERB	vt	Number=Sing|Person=3	1	ccomp	_	_|LookupForm=maku
+2	maku	maku	VERB	vt	Number=Sing|Person=3	1	ccomp	_	_|LookupForm=maku
 3	inai	ai	ADP	posp	Number=Sing|Person=1	2	obl	_	_
 
 # sent_id = nonato2008-a2-04-12-07t.s1
-# text = mügüre ira keje
+# text = mugure ira keje
 # text_por = tá em cima da madeira
-1	mügüre	mugu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_|LookupForm=mugure
+1	mugure	mugu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_|LookupForm=mugure
 2	ira	ira	NOUN	n	_	1	obl	_	_
 3	keje	keje	ADP	posp	Number=Sing|Person=3	2	case	_	_+morph|Morph=0-keje
 
 # sent_id = nonato2008-a2-04-12-07t.s2
-# text = mügüre iradoge ewugeje
+# text = mugure iradoge ewugeje
 # text_por = tá em cima dos bancos
-1	mügüre	mugu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_|LookupForm=mugure
+1	mugure	mugu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_|LookupForm=mugure
 2	iradoge	ira	NOUN	n	Number=Plur	1	obl	_	_
 3	ewugeje	bukeje	ADP	posp	Number=Plur|Person=3	2	case	_	_
 
 # sent_id = nonato2008-a2-04-12-07t.s3
-# text = ire buke bü keje
+# text = ire buke bu keje
 # text_por = pus a rede em cima dele
 1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	_+morph|Morph=i=re
 2	buke	buke	NOUN	n	_	3	obj	_	_
-3	bü	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=bu
+3	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=bu
 4	keje	keje	ADP	posp	Number=Sing|Person=3	3	obl	_	_+morph|Morph=0-keje
 
 # sent_id = nonato2008-a2-04-12-07t.s4
-# text = ire buke bü ewugeje
+# text = ire buke bu ewugeje
 # text_por = pus a rede em cima deles
 1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	_+morph|Morph=i=re
 2	buke	buke	NOUN	n	_	3	obj	_	_
-3	bü	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=bu
+3	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=bu
 4	ewugeje	bukeje	ADP	posp	Number=Plur|Person=3	3	obl	_	_
 
 # sent_id = nonato2008-a2-04-12-07t.s6
-# text = utu modükare iigoia
+# text = utu modukare iigoia
 # text_por = não vai por minha causa
 1	utu	utu	NOUN	n	_	2	nmod	_	_
-2	modükare	modu	NOUN	n	Mood=Ind	3	nmod	_	_|LookupForm=modukare
+2	modukare	modu	NOUN	n	Mood=Ind	3	nmod	_	_|LookupForm=modukare
 3	iigoia	iigoia	NOUN	n	Person=1	0	root	_	_
 
 # sent_id = nonato2008-a2-04-12-07t.s7
-# text = utu modükare tao biji
+# text = utu modukare tao biji
 # text_por = não vai por causa dele(a) mesmo(a)
 1	utu	utu	NOUN	n	_	2	nmod	_	_
-2	modükare	modu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=modukare
+2	modukare	modu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=modukare
 3	tao	ao	NOUN	n	Person=3|Reflex=Yes	2	obl	_	_
 4	biji	piji	ADP	posp	Number=Sing|Person=3	3	case	_	_
 
 # sent_id = nonato2008-a2-04-12-07t.s8
-# text = etu modükare tao biji
+# text = etu modukare tao biji
 # text_por = eles(as) não vão por causa deles(as) mesmos(as)
 1	etu	etu	PRON	bi	Number=Plur|Person=3	2	nsubj	_	_
-2	modükare	modu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=modukare
+2	modukare	modu	NOUN	n	Mood=Ind	0	root	_	_|LookupForm=modukare
 3	tao	ao	NOUN	n	Person=3|Reflex=Yes	2	obl	_	_
 4	biji	piji	ADP	posp	Number=Sing|Person=3	3	case	_	_
 
 # sent_id = nonato2008-a2-04-12-07t.s11
-# text = iwogu, iwögü
+# text = iwogu, iwogu
 # text_por = eu pesco, ele rouba
 1	iwogu	i	NOUN	n	Number=Sing|Person=1	3	nmod	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
-3	iwögü	i	NOUN	n	Person=2	0	root	_	_|LookupForm=iwogu|AutoLowConf=Yes
+3	iwogu	i	NOUN	n	Person=2	0	root	_	_|LookupForm=iwogu|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-05-12-07.s1
-# text = ure imode düdö
+# text = ure imode dudo
 # text_por = ele fez um exemplo de mim, uma coisa parecida comigo
 1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
 2	imode	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Status=Irr	3	nsubj	_	_
-3	düdö	du	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=dudo|AutoLowConf=Yes
+3	dudo	du	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=dudo|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-05-12-07.s3
-# text = ure idö karo kowuje
+# text = ure ido karo kowuje
 # text_por = ele me fez comer o peixe
 1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	_
-2	idö	i	PRON	bi	Number=Sing|Person=1|Voice=Cau	4	obj	_	_|LookupForm=ido
+2	ido	i	PRON	bi	Number=Sing|Person=1|Voice=Cau	4	obj	_	_|LookupForm=ido
 3	karo	karo	NOUN	n	Number=Sing	4	obj	_	_
 4	kowuje	kowuje	VERB	vt	Number=Sing|Person=3	0	root	_	_+morph|Morph=0-kowuje
 
 # sent_id = nonato2008-a2-05-12-07.s5
-# text = ure ikadö karo kowuje
+# text = ure ikado karo kowuje
 # text_por = ele me fez não comer o peixe
 1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	_
-2	ikadö	ika	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=ikado|AutoLowConf=Yes
+2	ikado	ika	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=ikado|AutoLowConf=Yes
 3	karo	karo	NOUN	n	Number=Sing	4	obj	_	_
 4	kowuje	kowuje	VERB	vt	Number=Sing|Person=3	2	ccomp	_	_+morph|Morph=0-kowuje
 
 # sent_id = nonato2008-a2-05-12-07.s8
-# text = akore pudaiie ire karo makü
+# text = akore pudaiie ire karo maku
 # text_por = disse que eu dei o peixe para ele(a) mesmo(a)
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	pudaiie	pudai	VERB	v	Number=Plur|Person=3	1	ccomp	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	5	nsubj	_	_+morph|Morph=i=re
 4	karo	karo	NOUN	n	Number=Sing	5	obj	_	_
-5	makü	maku	VERB	vt	Number=Sing|Person=3	1	ccomp	_	_|LookupForm=maku
+5	maku	maku	VERB	vt	Number=Sing|Person=3	1	ccomp	_	_|LookupForm=maku
 
 # sent_id = nonato2008-a2-05-12-07.s9
 # text = akore tuwaie ire to
@@ -9276,49 +9276,49 @@
 4	to	to	ADP	posp	Number=Sing|Person=3	1	ccomp	_	_+morph|Morph=0-to
 
 # sent_id = nonato2008-a2-05-12-07.s10
-# text = akore tuwagaiie iemarüre
+# text = akore tuwagaiie iemarure
 # text_por = disse que eu tenho medo dele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	tuwagaiie	tuwagai	PRON	bi	Number=Sing|Person=1|Speech=Ind	3	nsubj	_	_
-3	iemarüre	iemaru	VERB	v	Mood=Ind|Number=Sing|Person=3	1	ccomp	_	_|LookupForm=iemarure|AutoLowConf=Yes
+3	iemarure	iemaru	VERB	v	Mood=Ind|Number=Sing|Person=3	1	ccomp	_	_|LookupForm=iemarure|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-05-12-07.s11
-# text = akore tujeie ipagüdüre
+# text = akore tujeie ipagudure
 # text_por = disse que eu tenho medo dele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	tujeie	tuje	ADP	posp	Person=3	1	obl	_	_
-3	ipagüdüre	pagudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_|LookupForm=ipagudure
+3	ipagudure	pagudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_|LookupForm=ipagudure
 
 # sent_id = nonato2008-a2-05-12-07.s12
-# text = akore pudüie iiörüdüre
+# text = akore puduie iiorudure
 # text_por = disse que eu o vi
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
-2	pudüie	pudu	NOUN	n	_	3	nsubj	_	_|LookupForm=puduie|AutoLowConf=Yes
-3	iiörüdüre	iorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_|LookupForm=iiorudure|AutoLowConf=Yes
+2	puduie	pudu	NOUN	n	_	3	nsubj	_	_|LookupForm=puduie|AutoLowConf=Yes
+3	iiorudure	iorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_|LookupForm=iiorudure|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-05-12-07.s13
-# text = akore tugajejeie ire bü
+# text = akore tugajejeie ire bu
 # text_por = disse que eu o atravessei
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	tugajejeie	tugajeje	ADP	posp	Person=3	1	obl	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	_+morph|Morph=i=re
-4	bü	bu	VERB	vt	Number=Sing|Person=3	1	ccomp	_	_|LookupForm=bu
+4	bu	bu	VERB	vt	Number=Sing|Person=3	1	ccomp	_	_|LookupForm=bu
 
 # sent_id = nonato2008-a2-05-12-07.s14
-# text = akore tuwugejeie ire imugüdö
+# text = akore tuwugejeie ire imugudo
 # text_por = disse que eu sentei em cima dele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	tuwugejeie	tuwugeje	ADP	posp	Person=3	1	obl	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	_+morph|Morph=i=re
-4	imugüdö	mugu	VERB	v	Number=Sing|Person=1|Reflex=Yes|Voice=Cau	1	ccomp	_	_|LookupForm=imugudo
+4	imugudo	mugu	VERB	v	Number=Sing|Person=1|Reflex=Yes|Voice=Cau	1	ccomp	_	_|LookupForm=imugudo
 
 # sent_id = nonato2008-a2-05-12-07.s15
-# text = akore tüigoiaiie türe itüdö
+# text = akore tuigoiaiie ture itudo
 # text_por = disse que foi por causa dele que eu fui embora
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
-2	tüigoiaiie	tuigoiai	PRON	bi	Number=Sing|Person=1|Speech=Ind	3	nsubj	_	_|LookupForm=tuigoiaiie|AutoLowConf=Yes
-3	türe	tu	PRON	bi	Mood=Ind|Person=3	1	ccomp	_	_|LookupForm=ture
-4	itüdö	tu	VERB	vt	Number=Sing|Person=1|Voice=Cau	1	ccomp	_	_|LookupForm=itudo
+2	tuigoiaiie	tuigoiai	PRON	bi	Number=Sing|Person=1|Speech=Ind	3	nsubj	_	_|LookupForm=tuigoiaiie|AutoLowConf=Yes
+3	ture	tu	PRON	bi	Mood=Ind|Person=3	1	ccomp	_	_|LookupForm=ture
+4	itudo	tu	VERB	vc	Number=Sing|Person=1|Voice=Cau	1	ccomp	_	_|LookupForm=itudo
 
 # sent_id = nonato2008-a2-05-12-07.s17
 # text = akore irijoie tugori
@@ -9328,28 +9328,28 @@
 3	tugori	tugori	PROPN	propn	_	2	flat	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s18
-# text = akore arigao kodüie tuguda
+# text = akore arigao koduie tuguda
 # text_por = disse que o cachorro passou debaixo dele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	arigao	arigao	NOUN	n	_	3	nmod	_	_
-3	kodüie	koduie	NOUN	n	_	1	obl	_	_|LookupForm=koduie|AutoLowConf=Yes
+3	koduie	koduie	NOUN	n	_	1	obl	_	_|LookupForm=koduie|AutoLowConf=Yes
 4	tuguda	tuguda	ADP	posp	Person=3	3	case	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s19
-# text = akora tugudaie arigao kodüre
+# text = akora tugudaie arigao kodure
 # text_por = disse que o cachorro passou debaixo dele
 1	akora	kora	NOUN	n	Number=Sing|Person=2	2	nmod	_	_
 2	tugudaie	tuguda	NOUN	n	Number=Plur|Person=3|Speech=Quo	3	nmod	_	_
 3	arigao	arigao	NOUN	n	_	4	nsubj	_	_
-4	kodüre	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_|LookupForm=kodure
+4	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_|LookupForm=kodure
 
 # sent_id = nonato2008-a2-05-12-07.s20
-# text = akore tubijiie ire ikinorudö
+# text = akore tubijiie ire ikinorudo
 # text_por = disse que eu fugi dele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	tubijiie	tubiji	VERB	v	Number=Plur|Person=3	1	ccomp	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	_+morph|Morph=i=re
-4	ikinorudö	ikinoru	VERB	v	Number=Sing|Person=1|Voice=Cau	1	ccomp	_	_|LookupForm=ikinorudo|AutoLowConf=Yes
+4	ikinorudo	ikinoru	VERB	v	Number=Sing|Person=1|Voice=Cau	1	ccomp	_	_|LookupForm=ikinorudo|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-05-12-07.s21
 # text = akore bakuruie turemo tudo
@@ -9369,67 +9369,67 @@
 5	tudada	tudada	NOUN	n	_	2	ccomp	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s23
-# text = akore pumumiie tudure poboto
+# text = akore pudumiie tudure poboto
 # text_por = ele disse que ele mesmo foi na água
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
-2	pumumiie	pumumi	PRON	bi	Number=Sing|Person=1|Speech=Ind	3	nsubj	_	_
+2	pudumiie	pudumiie	PRON	bi	Number=Sing|Person=1|Speech=Ind	3	nsubj	_	_
 3	tudure	tudu	VERB	v	Mood=Ind|Number=Sing|Person=3	1	ccomp	_	_
 4	poboto	poboto	NOUN	n	_	3	obl	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s24
-# text = akore pumudi pudüie iiörüdüre
+# text = akore pudumi puduie iorudure
 # text_por = ele falou que eu o vi
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
-2	pumudi	pumudi	ADV	adv	_	1	advmod	_	_
-3	pudüie	pudu	NOUN	n	_	4	nsubj	_	_|LookupForm=puduie|AutoLowConf=Yes
-4	iiörüdüre	iorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_|LookupForm=iiorudure|AutoLowConf=Yes
+2	pudumi	pudumi	ADV	adv	_	1	advmod	_	_
+3	puduie	pudu	NOUN	n	_	4	nsubj	_	_
+4	iorudure	iorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s25
-# text = akore pudaboie itüre
+# text = akore pudaboie iture
 # text_por = ele disse que eu fui junto com ele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	pudaboie	pudabo	PROPN	propn	Speech=Ind	3	nsubj	_	_
-3	itüre	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_|LookupForm=iture
+3	iture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s27
-# text = ikadükigodükare karo ko
+# text = ikadukigodukare karo ko
 # text_por = eu nem sempre como peixe
-1	ikadükigodükare	ikadukigodu	NOUN	n	Mood=Ind|Polarity=Neg	2	nmod	_	_|LookupForm=ikadukigodukare|AutoLowConf=Yes
+1	ikadukigodukare	ikadukigodu	NOUN	n	Mood=Ind|Polarity=Neg	2	nmod	_	_|LookupForm=ikadukigodukare|AutoLowConf=Yes
 2	karo	karo	NOUN	n	Number=Sing	3	nsubj	_	_
 3	ko	ko	VERB	v	Number=Sing	0	root	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s29
-# text = aredü ure ikigodüdö karo ko
+# text = aredu ure ikigodudo karo ko
 # text_por = a mulher sempre me faz comer peixe
-1	aredü	are	NOUN	n	Number=Sgtv	3	nsubj	_	_|LookupForm=aredu
+1	aredu	are	NOUN	n	Number=Sgtv	3	nsubj	_	_|LookupForm=aredu
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
-3	ikigodüdö	ikigodu	VERB	v	Number=Sing|Person=3|Voice=Cau	5	obj	_	_|LookupForm=ikigodudo|AutoLowConf=Yes
+3	ikigodudo	ikigodu	VERB	v	Number=Sing|Person=3|Voice=Cau	5	obj	_	_|LookupForm=ikigodudo|AutoLowConf=Yes
 4	karo	karo	NOUN	n	Number=Sing	5	nsubj	_	_
 5	ko	ko	VERB	v	Number=Sing	0	root	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s2
-# text = are rorewü kare ewidö
+# text = are rorewu kare ewido
 # text_por = você matou alguns peixes gostosos
 1	are	a	PRON	bi	Number=Sing|Person=2	4	nsubj	_	_
-2	rorewü	rorewu	NOUN	n	Mood=Ind|Nomzr=Rel	3	nmod	_	_|LookupForm=rorewu
+2	rorewu	rorewu	NOUN	n	Mood=Ind|Nomzr=Rel	3	nmod	_	_|LookupForm=rorewu
 3	kare	karo	NOUN	n	Number=Plur	4	obj	_	_
-4	ewidö	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_|LookupForm=ewido
+4	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_|LookupForm=ewido
 
 # sent_id = nonato2008-a2-07-12-07.s3
-# text = are rorewüge kare ewidö
+# text = are rorewuge kare ewido
 # text_por = você matou alguns peixes gostosos
 1	are	a	PRON	bi	Number=Sing|Person=2	4	nsubj	_	_
-2	rorewüge	rore	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	3	nmod	_	_|LookupForm=rorewuge
+2	rorewuge	rore	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	3	nmod	_	_|LookupForm=rorewuge
 3	kare	karo	NOUN	n	Number=Plur	4	obj	_	_
-4	ewidö	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_|LookupForm=ewido
+4	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_|LookupForm=ewido
 
 # sent_id = nonato2008-a2-07-12-07.s4
-# text = are karo rorewüge ewidö
+# text = are karo rorewuge ewido
 # text_por = você matou alguns peixes gostosos
 1	are	a	PRON	bi	Number=Sing|Person=2	4	nsubj	_	_
 2	karo	karo	NOUN	n	Number=Sing	3	nmod	_	_
-3	rorewüge	rore	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	4	obj	_	_|LookupForm=rorewuge
-4	ewidö	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_|LookupForm=ewido
+3	rorewuge	rore	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	4	obj	_	_|LookupForm=rorewuge
+4	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	_|LookupForm=ewido
 
 # sent_id = nonato2008-a2-07-12-07.s5
 # text = inoba akiere?
@@ -9453,10 +9453,10 @@
 3	?	?	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s9
-# text = rore aino
+# text = rore oino
 # text_por = ele fez assim
 1	rore	ro	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
-2	aino	oino	ADV	adv	_	1	advmod	_	_|LookupForm=oino
+2	oino	oino	ADV	adv	_	1	advmod	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s10
 # text = rore ino
@@ -9465,10 +9465,10 @@
 2	ino	o	NOUN	n	Number=Sing|Person=1	1	obl	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s13
-# text = inoba aroredü taboba are karo bito?
+# text = inoba aroredu taboba are karo bito?
 # text_por = como você fez para matar o peixe? (R: buke tabo, buodo tabo, etc)
 1	inoba	inoba	PRON	pron	PronType=Int	2	nmod	_	_
-2	aroredü	arore	NOUN	n	Number=Sgtv	3	nmod	_	_|LookupForm=aroredu|AutoLowConf=Yes
+2	aroredu	arore	NOUN	n	Number=Sgtv	3	nmod	_	_|LookupForm=aroredu|AutoLowConf=Yes
 3	taboba	taboba	PRON	pron	Person=2|PronType=Int	6	nsubj	_	_
 4	are	a	PRON	bi	Number=Sing|Person=2	6	nsubj	_	_
 5	karo	karo	NOUN	n	Number=Sing	6	obj	_	_
@@ -9476,73 +9476,73 @@
 7	?	?	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s14
-# text = erüdüre iwogukaidüji
+# text = erudure iwogukaiduji
 # text_por = eles viram eu não pescar
-1	erüdüre	jorudu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_|LookupForm=erudure
-2	iwogukaidüji	iwogukaiduji	ADP	posp	Number=Sing|Person=1	1	obl	_	_|LookupForm=iwogukaiduji|AutoLowConf=Yes
+1	erudure	jorudu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_|LookupForm=erudure
+2	iwogukaiduji	iwogukaiduji	ADP	posp	Number=Sing|Person=1	1	obl	_	_|LookupForm=iwogukaiduji|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-07-12-07.s15
-# text = ipare egore boe eimejera uwadodüie pudae
+# text = ipare egore boe eimejera uwadoduie pudae
 # text_por = os jovens disseram que o cacique anunciou para eles
 1	ipare	ipa	NOUN	n	Number=Sing|Person=1	2	nsubj	_	_
 2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_+morph|Morph=e=ako=re
 3	boe	boe	NOUN	n	Number=Sing	4	nmod	_	_
 4	eimejera	imejera	NOUN	n	Number=Plur|Person=3	5	nmod	_	_
-5	uwadodüie	uwadodu	NOUN	n	Number=Sing|Person=3	6	nmod	_	_|LookupForm=uwadoduie|AutoLowConf=Yes
+5	uwadoduie	uwadodu	NOUN	n	Number=Sing|Person=3	6	nmod	_	_|LookupForm=uwadoduie|AutoLowConf=Yes
 6	pudae	pudae	NOUN	n	_	2	flat	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s16
-# text = karo mügüdö ikeje
+# text = karo mugudo ikeje
 # text_por = fez o peixe para mim (para comida minha)
 1	karo	karo	NOUN	n	Number=Sing	2	obj	_	_
-2	mügüdö	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=mugudo
+2	mugudo	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=mugudo
 3	ikeje	keje	ADP	posp	Number=Sing|Person=1	2	obl	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s17
-# text = karo mügüdö iwugeje
+# text = karo mugudo iwugeje
 # text_por = fez o peixe em cima de mim
 1	karo	karo	NOUN	n	Number=Sing	2	obj	_	_
-2	mügüdö	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=mugudo
+2	mugudo	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_|LookupForm=mugudo
 3	iwugeje	bukeje	ADP	posp	Number=Sing|Person=1	2	obl	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s18
-# text = akore tugejeie ire karo mügüdö
+# text = akore tugejeie ire karo mugudo
 # text_por = ele falou que estou cozinhando peixe para ele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	tugejeie	tugeje	ADP	posp	Person=3	1	obl	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	5	nsubj	_	_+morph|Morph=i=re
 4	karo	karo	NOUN	n	Number=Sing	5	obj	_	_
-5	mügüdö	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	1	ccomp	_	_|LookupForm=mugudo
+5	mugudo	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	1	ccomp	_	_|LookupForm=mugudo
 
 # sent_id = nonato2008-a2-07-12-07.s19
-# text = akore ukejeie ire karo mügüdö
+# text = akore ukejeie ire karo mugudo
 # text_por = falou que estou cozinhando peixe para outra pessoa
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	ukejeie	ukeje	PROPN	propn	Number=Plur|Person=3	3	dep	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	5	nsubj	_	_+morph|Morph=i=re
 4	karo	karo	NOUN	n	Number=Sing	5	obj	_	_
-5	mügüdö	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	1	ccomp	_	_|LookupForm=mugudo
+5	mugudo	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	1	ccomp	_	_|LookupForm=mugudo
 
 # sent_id = nonato2008-a2-07-12-07.s20
-# text = akore pudaiie ire karo mügüdö
+# text = akore pudaiie ire karo mugudo
 # text_por = falou que estou cozinhando peixe para ele
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_+morph|Morph=0-ako=re
 2	pudaiie	pudai	VERB	v	Number=Plur|Person=3	5	ccomp	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	5	nsubj	_	_+morph|Morph=i=re
 4	karo	karo	NOUN	n	Number=Sing	5	obj	_	_
-5	mügüdö	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	1	ccomp	_	_|LookupForm=mugudo
+5	mugudo	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	1	ccomp	_	_|LookupForm=mugudo
 
 # sent_id = nonato2008-a2-07-12-07.s21
-# text = makü inai ikeje
+# text = maku inai ikeje
 # text_por = dá para mim (para eu comer)
-1	makü	maku	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=maku
+1	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=maku
 2	inai	ai	ADP	posp	Number=Sing|Person=1	1	obl	_	_
 3	ikeje	keje	ADP	posp	Number=Sing|Person=1	1	obl	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s22
-# text = bü baku keje inai
+# text = bu baku keje inai
 # text_por = bota em cima da bandeija para mim
-1	bü	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=bu
+1	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_|LookupForm=bu
 2	baku	baku	NOUN	n	_	1	obl	_	_
 3	keje	keje	ADP	posp	Number=Sing|Person=3	2	case	_	_+morph|Morph=0-keje
 4	inai	inai	ADP	posp	Number=Sing|Person=1	1	obl	_	_
@@ -9625,20 +9625,20 @@
 6	biji	piji	ADP	posp	Number=Sing|Person=3	5	case	_	_
 
 # sent_id = nonato2008-a2-07-12-07.s33
-# text = ikera pu dogidü
+# text = ikera pu dogidu
 # text_por = dez
 1	ikera	era	NOUN	n	Number=Sing|Person=1	2	nmod	_	_
 2	pu	pu	NOUN	n	_	3	nmod	_	_
-3	dogidü	dogidu	NOUN	n	_	0	root	_	_|LookupForm=dogidu|AutoLowConf=Yes
+3	dogidu	dogidu	NOUN	n	_	0	root	_	_|LookupForm=dogidu|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-07-12-07.s34
-# text = ikera pu dogidü iwure pudogidü
+# text = ikera pu dogidu iwure pudogidu
 # text_por = vinte
 1	ikera	era	NOUN	n	Number=Sing|Person=1	2	nmod	_	_
 2	pu	pu	NOUN	n	_	3	nmod	_	_
-3	dogidü	dogidu	NOUN	n	_	4	nmod	_	_|LookupForm=dogidu|AutoLowConf=Yes
+3	dogidu	dogidu	NOUN	n	_	4	nmod	_	_|LookupForm=dogidu|AutoLowConf=Yes
 4	iwure	bure	NOUN	n	Number=Sing|Person=1	5	nmod	_	_
-5	pudogidü	pudogidu	NOUN	n	_	0	root	_	_|LookupForm=pudogidu|AutoLowConf=Yes
+5	pudogidu	pudogidu	NOUN	n	_	0	root	_	_|LookupForm=pudogidu|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-07-12-07.s35
 # text = karere ikera ao bodu pode ma metuia bokware
@@ -9970,7 +9970,7 @@
 # sent_id = nonato2008-a3-pesc-kare.29
 # text = Ainore boe erore.
 # text_por = Assim fazem os bororo.
-1	Ainore	aino	ADV	adv	Mood=Ind	3	advmod	_	_
+1	Ainore	oino	ADV	adv	Mood=Ind	3	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	_
 3	erore	ro	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -10045,12 +10045,12 @@
 10	kodire	kodi	ADV	adv	Mood=Ind	8	advmod	_	_
 
 # sent_id = nonato2008-a3-agri-ZeAgr.7
-# text = cere boe erokare aino pugeje
+# text = cere boe erokare oino pugeje
 # text_por = nós, os bororo não fazem mais assim.
 1	cere	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	3	nsubj	_	_+morph|Morph=ce=re
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	_
 3	erokare	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	_
-4	aino	oino	ADV	adv	_	3	advmod	_	_|LookupForm=oino
+4	oino	oino	ADV	adv	_	3	advmod	_	_
 5	pugeje	pugeje	ADV	adv	_	3	advmod	_	_
 
 # sent_id = nonato2008-a3-agri-ZeAgr.8
@@ -10067,21 +10067,21 @@
 9	boeji	boeji	ADP	posp	Number=Sing|Person=3	8	case	_	_
 
 # sent_id = nonato2008-a3-agri-ZeAgr.9
-# text = kodire boe erokare aino
+# text = kodire boe erokare oino
 # text_por = por isso as pessoas não fazem desse jeito.
 1	kodire	kodi	ADV	adv	Mood=Ind	3	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	_
 3	erokare	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	_
-4	aino	oino	ADV	adv	_	3	advmod	_	_|LookupForm=oino
+4	oino	oino	ADV	adv	_	3	advmod	_	_
 
 # sent_id = nonato2008-a3-agri-ZeAgr.10
-# text = kodire boe edu pagare aino tuje boe epagare tu toro
+# text = kodire boe edu pagare oino tuje boe epagare tu toro
 # text_por = por isso as pessoas ficam deitadas assim, esperando para lá.
 1	kodire	kodi	ADV	adv	Mood=Ind	3	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	_
 3	edu	e	VERB	v	Number=Sing	0	root	_	_
 4	pagare	pa	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	5	nsubj	_	_
-5	aino	oino	ADV	adv	_	3	advmod	_	_|LookupForm=oino
+5	oino	oino	ADV	adv	_	3	advmod	_	_
 6	tuje	tuje	X	x	_	8	nsubj	_	_
 7	boe	boe	NOUN	n	Number=Sing	8	nsubj	_	_
 8	epagare	paga	VERB	v	Mood=Ind|Number=Plur|Person=3	3	parataxis	_	_
@@ -10169,9 +10169,9 @@
 14	tabo	tabo	ADP	posp	Number=Sing|Person=3	11	obl	_	_+morph|Morph=0-tabo
 
 # sent_id = nonato2008-a3-agri-ZeAgr.18
-# text = aino boe eno kuiada bokware pugeje
+# text = oino boe eno kuiada bokware pugeje
 # text_por = agora as pessoas nem sempre tem milho.
-1	aino	oino	ADV	adv	_	4	advmod	_	_|LookupForm=oino
+1	oino	oino	ADV	adv	_	4	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nmod	_	_
 3	eno	o	NOUN	n	Number=Plur|Person=3	4	nmod	_	_
 4	kuiada	kuiada	NOUN	n	_	0	root	_	_
@@ -10207,24 +10207,24 @@
 6	tugu	tugu	VERB	v	Number=Sing|Person=3	0	root	_	_+morph|Morph=0-tugu
 
 # sent_id = nonato2008-a3-agri-ZeAgr.22
-# text = kodire boe ero kare aino
+# text = kodire boe ero kare oino
 # text_por = por isso não fazem mais desse jeito.
 1	kodire	kodi	ADV	adv	Mood=Ind	3	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	_
 3	ero	ro	VERB	v	Number=Plur|Person=3	0	root	_	_
 4	kare	karo	NOUN	n	Number=Plur	3	obl	_	_
-5	aino	ako	ADV	adv	_	3	advmod	_	_|LookupForm=oino
+5	oino	ako	ADV	adv	_	3	advmod	_	_
 
 # sent_id = nonato2008-a3-agri-ZeAgr.23
-# text = pugeje aino pugeje boe ero kare aino
+# text = pugeje oino pugeje boe ero kare oino
 # text_por = as pessoas não fazem mais assim.
 1	pugeje	pugeje	ADV	adv	_	5	advmod	_	_
-2	aino	oino	ADV	adv	_	1	advmod	_	_|LookupForm=oino
+2	oino	oino	ADV	adv	_	1	advmod	_	_
 3	pugeje	pugeje	ADV	adv	_	1	advmod	_	_
 4	boe	boe	NOUN	n	Number=Sing	5	nsubj	_	_
 5	ero	ro	VERB	v	Number=Plur|Person=3	0	root	_	_
 6	kare	karo	NOUN	n	Number=Plur	5	obl	_	_
-7	aino	ako	ADV	adv	_	5	advmod	_	_|LookupForm=oino
+7	oino	ako	ADV	adv	_	5	advmod	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.1
 # text = boe enure aroe nogwadu parudo
@@ -10393,11 +10393,11 @@
 7	pugeje	pugeje	ADV	adv	_	6	advmod	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.20
-# text = boe eromode aino pugeje
+# text = boe eromode oino pugeje
 # text_por = assim os bororo vão continuar fazendo.
 1	boe	boe	NOUN	n	Number=Sing	2	nsubj	_	_
 2	eromode	ero	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	0	root	_	_
-3	aino	oino	ADV	adv	_	2	advmod	_	_|LookupForm=oino
+3	oino	oino	ADV	adv	_	2	advmod	_	_
 4	pugeje	pugeje	ADV	adv	_	2	advmod	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.21
@@ -10443,10 +10443,10 @@
 5	ei	ji	ADP	posp	Number=Plur|Person=3	4	obl	_	_+morph|Morph=e=ji
 
 # sent_id = nonato2008-a3-anta-ZeAnta.25
-# text = mare aino boe eidogodu pemegare ei jiwu re bimode etai
+# text = mare oino boe eidogodu pemegare ei jiwu re bimode etai
 # text_por = mas, assim, para aqueles que atiram bem nelas (nas antas), elas morrem para eles
 1	mare	mare	CCONJ	cconj	_	2	cc	_	_
-2	aino	oino	ADV	adv	_	4	advmod	_	_|LookupForm=oino
+2	oino	oino	ADV	adv	_	4	advmod	_	_
 3	boe	boe	NOUN	n	Number=Sing	4	nsubj	_	_
 4	eidogodu	eidogodu	VERB	v	Number=Sing|Person=3	0	root	_	_
 5	pemegare	pemega	NOUN	n	Mood=Ind	4	obl	_	_
@@ -10546,33 +10546,35 @@
 8	bitoduji	bitoduji	ADP	posp	Number=Sing|Person=3	7	case	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.33
-# text = mare aino boere bito aino pegakare
+# text = mare oino boere bito oino pegakare .
 # text_por = mas do jeito que esse pessoal matou não é ruim.
 1	mare	mare	CCONJ	cconj	_	4	cc	_	_
-2	aino	oino	ADV	adv	_	4	advmod	_	_|LookupForm=oino
+2	oino	oino	ADV	adv	_	4	advmod	_	_
 3	boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	4	nsubj	_	_
 4	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	_
-5	aino	oino	ADV	adv	_	4	advmod	_	_|LookupForm=oino
-6	pegakare	pega	NOUN	n	Mood=Ind|Polarity=Neg	4	obl	_	_
+5	oino	oino	ADV	adv	_	4	advmod	_	_
+6	pegakare	pega	NOUN	n	Mood=Ind|Polarity=Neg	4	advmod	_	_
+7	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.34
-# text = boe eiamedu boe mode ko barimode togwakurido tabo
+# text = boe eiamedu boemode ko barimode togwakurido tabo .
 # text_por = todos os bororo vão comer com o pajé tendo benzido.
-1	boe	boe	NOUN	n	Number=Sing	7	nsubj	_	_
-2	eiamedu	jamedu	PRON	pron	Number=Plur|Person=3|PronType=Tot	7	nsubj	_	_
-3	boe	boe	NOUN	n	Number=Sing	7	obj	_	_
-4	mode	mode	VERB	vi	Mood=Ind|Number=Sing|Person=3|Status=Irr	7	obj	_	_
-5	ko	ko	VERB	v	Number=Sing|Person=3	7	nsubj	_	_
-6	barimode	bari	NOUN	n	Mood=Ind|Status=Irr	7	obj	_	_
-7	togwakurido	togwakuri	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
-8	tabo	tabo	ADP	posp	Number=Sing|Person=3	7	case	_	_+morph|Morph=0-tabo
+1	boe	boe	NOUN	n	Number=Sing	4	discourse	_	_
+2	eiamedu	jamedu	PRON	pron	Number=Plur|Person=3|PronType=Tot	3	nmod	_	_
+3	boemode	boe	NOUN	n	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	nsubj	_	_
+4	ko	ko	VERB	v	Number=Sing|Person=3	_	nsubj	_	_
+5	barimode	bari	NOUN	n	Mood=Ind|Status=Irr	6	nmod	_	_
+6	togwakurido	okwakuri	VERB	v	Number=Sing|Person=3|Voice=Cau	4	obl	_	_
+7	tabo	tabo	ADP	posp	Number=Sing|Person=3	6	case	_	_+morph|Morph=0-tabo
+8	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.35
-# text = nono ure turugado
+# text = nono ure turugado .
 # text_por = assim vai ficar muito bom.
 1	nono	nono	ADV	adv	_	3	advmod	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
 3	turugado	turuga	VERB	v	Person=3|Reflex=Yes|Voice=Cau	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.36
 # text = nowu (du) kejere boe ewikigodure kodi
@@ -10627,37 +10629,40 @@
 11	dukeje	dukeje	ADV	adv	_	8	advmod	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.40
-# text = mare bari rakojere dukeje boere bito
+# text = mare bari rakojere dukeje boere bito .
 # text_por = mas quando o pajé está junto as pessoas matam.
 1	mare	mare	CCONJ	cconj	_	3	cc	_	_
 2	bari	bari	NOUN	n	_	3	nsubj	_	_
-3	rakojere	rakoje	VERB	v	Mood=Ind	6	nsubj	_	_
-4	dukeje	dukeje	ADV	adv	_	3	advmod	_	_
+3	rakojere	rakoje	VERB	v	Mood=Ind	6	advcl	_	_
+4	dukeje	dukeje	ADV	adv	_	3	mark	_	_
 5	boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	6	nsubj	_	_
 6	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	_
+7	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.41
-# text = aino boe enogwagere jiwu re apurema
+# text = oino boe enogwagere jiwure apu rema .
 # text_por = assim o que as pessoas comem é a paca...
-1	aino	oino	ADV	adv	_	3	advmod	_	_|LookupForm=oino
+1	oino	oino	ADV	adv	_	3	advmod	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	_
 3	enogwagere	okwage	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
-4	jiwu	ji	ADP	posp	Nomzr=Rel	3	obl	_	_
-5	re	re	X	x	_	3	dep	_	_
-6	apurema	apurema	NOUN	n	_	3	obl	_	_
+4	jiwure	ji	ADP	posp	Mood=Ind|Nomzr=Rel	3	obl	_	_
+5	apu	apu	NOUN	n	_	3	obl	_	_
+6	rema	rema	AUX	aux	_	3	aux	_	_
+7	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.42
-# text = aa akiwa jamedu. akiwa bope uke rema jamedu
-# text_por = ah, a capivara também. a capivara é comida de alma ruim também.
-1	aa	aa	NOUN	n	_	2	nmod	_	_
-2	akiwa	akiwa	NOUN	n	_	5	nsubj	_	_
+# text = aa akiwa jamedu , akiwa bope uke rema jamedu .
+# text_por = ah, a capivara também, a capivara é comida de alma ruim também.
+1	aa	aa	INTJ	intj	_	2	discourse	_	_
+2	akiwa	akiwa	NOUN	n	_	0	root	_	_
 3	jamedu	jamedu	ADV	adv	_	2	advmod	_	_
-4	.	.	PUNCT	punct	_	2	punct	_	_
-5	akiwa	akiwa	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	akiwa	akiwa	VERB	v	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	_
 6	bope	bope	NOUN	n	_	7	nmod	_	_
-7	uke	ke	NOUN	n	Number=Sing|Person=3	5	parataxis	_	_
+7	uke	ke	NOUN	n	Number=Sing|Person=3	2	parataxis	_	_
 8	rema	rema	AUX	aux	_	7	aux	_	_
 9	jamedu	jamedu	ADV	adv	_	7	advmod	_	_
+10	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.43
 # text = mare boe ekere emawu re apurema
@@ -10854,10 +10859,10 @@
 4	tuje	tuje	X	x	_	3	dep	_	_
 
 # sent_id = nonato2008-a3-anta-ZeAnta.61
-# text = u ainore boe erore
+# text = u oinore boe erore
 # text_por = assim fazem os bororo.
 1	u	u	NOUN	n	_	3	nmod	_	_
-2	ainore	aino	ADV	adv	Mood=Ind	1	advmod	_	_
+2	oinore	oino	ADV	adv	Mood=Ind	1	advmod	_	_
 3	boe	boe	NOUN	n	Number=Sing	4	nsubj	_	_
 4	erore	ro	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 
@@ -11083,93 +11088,100 @@
 9	tawiagai	tawia	ADP	posp	Number=Plur|Person=2	3	obl	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.21
-# text = mare imire takigodure meriri aiwo aiwodo iagi ikurito
+# text = mare imire takigodure meriri aiwo aiwodo iagi ikuri to .
 # text_por = mas de mim vocês tiram fotografia, dentro da minha boca, dentro da minha barriga
 1	mare	mare	CCONJ	cconj	_	3	cc	_	_
 2	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	_
-3	takigodure	taki	VERB	v	Mood=Ind	0	root	_	_
-4	meriri	meriri	NOUN	n	_	5	nsubj	_	_
-5	aiwo	ai	VERB	v	Mood=Sub|Number=Sing|Person=3	6	nsubj	_	_
-6	aiwodo	aiwo	VERB	v	Number=Sing	8	parataxis	_	_
+3	takigodure	aki	VERB	v	Mood=Ind	0	root	_	_
+4	meriri	meriri	NOUN	n	_	5	nmod	_	_
+5	aiwo	aiwo	VERB	v	Mood=Sub|Number=Sing|Person=3	6	nsubj	_	_
+6	aiwodo	aiwo	VERB	v	Number=Sing	3	parataxis	_	_
 7	iagi	iagi	ADP	posp	Number=Sing|Person=1	6	obl	_	_
-8	ikurito	ikurito	VERB	v	Number=Sing|Person=2	3	parataxis	_	_
+8	ikuri	kuri	VERB	v	Number=Sing|Person=1	6	obl	_	_
+9	to	to	ADP	posp	Number=Sing|Person=3	8	case	_	_
+10	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.22
-# text = iraroguji
+# text = irarogu ji .
 # text_por = do meu cantozinho.
-1	iraroguji	iraroguji	ADP	posp	Number=Sing|Person=1	0	root	_	_
+1	iraroguji	ra	ADP	posp	Number=Sing|Person=1	0	root	_	_
+2	ji	ji	ADP	posp	Number=Sing|Person=3	1	obl	_	_
+3	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.23
-# text = mare ikare mori morido imago imagokare mori rogu bagai
+# text = mare ikare mori morido imago imagokare morirogu bagai .
 # text_por = mas eu nunca cobrei, nunca pedi pagamento.
 1	mare	mare	CCONJ	cconj	_	4	cc	_	_
 2	ikare	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	4	nsubj	_	_
-3	mori	meri	NOUN	n	_	4	obj	_	_
-4	morido	mori	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+3	mori	mori	NOUN	n	_	4	obj	_	_
+4	morido	mori	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 5	imago	mako	NOUN	n	Number=Sing|Person=1	6	nsubj	_	_
 6	imagokare	mako	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	4	parataxis	_	_
-7	mori	meri	NOUN	n	_	8	nmod	_	_
-8	rogu	rogu	NOUN	n	Degree=Dim	6	obl	_	_
-9	bagai	bogai	ADP	posp	Number=Sing|Person=3	8	case	_	_|LookupForm=bogai
+7	morirogu	mori	NOUN	n	Degree=Dim	6	obl	_	_
+8	bagai	bogai	ADP	posp	Number=Sing|Person=3	7	case	_	_|LookupForm=bogai
+9	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.24
-# text = awu barae ekudae codu rogure ire tugu tugu i
-# text_por = eu visto essas roupas usados dos brancos.
+# text = awu barae ekudae codurogure ire tugu tugu ii .
+# text_por = eu visto essas roupas usadas dos brancos.
 1	awu	awu	DET	dem	Deixis=Prox	3	det	_	_
 2	barae	barae	NOUN	n	Number=Plur	3	nmod	_	_
-3	ekudae	kudae	NOUN	n	Number=Plur|Person=3	4	nsubj	_	_
-4	codu	co	VERB	v	Mood=Ind|Number=Sing|Person=3|Voice=Pass	8	nsubj	_	_
-5	rogure	rogure	ADV	adv	Mood=Ind	4	advmod	_	_
-6	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	nsubj	_	_+morph|Morph=i=re
-7	tugu	tugu	VERB	v	Number=Sing|Person=3	8	obj	_	_+morph|Morph=0-tugu
-8	tugu	tugu	VERB	v	Number=Sing|Person=3	0	root	_	_+morph|Morph=0-tugu
-9	i	i	NOUN	n	_	8	obl	_	_
+3	ekudae	kudae	NOUN	n	Number=Plur|Person=3	6	obj	_	_
+4	codurogure	codu	VERB	v	Degree=Dim|Mood=Ind	3	nmod	_	_
+5	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	6	nsubj	_	_
+6	tugu	tugu	VERB	v	Number=Sing|Person=3	0	root	_	_
+7	tugu	tugu	VERB	v	Number=Sing|Person=3	6	discourse	_	_
+8	ii	ji	ADP	posp	Number=Sing|Person=1	6	obl	_	_
+9	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.25
-# text = inogwakiare kare iragoduji
+# text = inogwakiarikare iragodu ji .
 # text_por = eu não tenho preguiça de cantar
-1	inogwakiare	inogwakia	NOUN	n	_	2	nmod	_	_
-2	kare	karo	NOUN	n	Number=Plur	0	root	_	_
-3	iragoduji	iragoduji	ADP	posp	Number=Sing|Person=1	2	case	_	_
+1	inogwakiarikare	inogwakia	VERB	v	Mod=Ind|Number=Sing|Person=1|Polarity=Neg	0	root	_	_
+2	iragodu	rakodu	VERB	v	Number=Sing|Person=1	1	obl	_	_
+3	ji	ji	ADP	posp	Number=Sing|Person=3	2	case	_	_
+4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.26
-# text = inogwakiare kare imagojire inogwa kiarire
+# text = inogwakiarikare imago jire inogwa kiarire .
 # text_por = eu não tenho preguiça, eu tenho preguiça é de falar.
-1	inogwakiare	inogwakia	NOUN	n	_	2	nmod	_	_
-2	kare	karo	NOUN	n	Number=Plur	4	nmod	_	_
-3	imagojire	imagoji	ADP	posp	Mood=Ind|Person=3	2	case	_	_
+1	inogwakiarikare	okwakiari	NOUN	n	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	0	root	_	_
+2	imago	mako	VERB	v	Number=Sing|Person=1	1	obl	_	_
+3	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	_
 4	inogwa	okwa	NOUN	n	Number=Sing|Person=1	5	nsubj	_	_
-5	kiarire	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
+5	kiarire	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3	1	root	_	_
+6	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.27
-# text = inogwa kiarire mare iragodu jire inogwa kiarikare
+# text = inogwa kiarire mare iragodu jire inogwa kiarikare .
 # text_por = eu tenho preguiça, mas para cantar eu não tenho preguiça.
 1	inogwa	okwa	NOUN	n	Number=Sing|Person=1	2	nsubj	_	_
 2	kiarire	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
-3	mare	mare	CCONJ	cconj	_	4	cc	_	_
-4	iragodu	ra	VERB	v	Aspect=Inc|Number=Sing|Person=1	2	ccomp	_	_
+3	mare	mare	CCONJ	cconj	_	7	cc	_	_
+4	iragodu	rakodu	VERB	v	Aspect=Inc|Number=Sing|Person=1	7	xcomp	_	_
 5	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=1	4	obl	_	_
-6	inogwa	okwa	NOUN	n	Number=Sing|Person=1	4	obl	_	_
-7	kiarikare	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	4	ccomp	_	_
+6	inogwa	okwa	NOUN	n	Number=Sing|Person=1	7	nsubj	_	_
+7	kiarikare	kiari	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	2	conj	_	_
+8	.	.	PUNCT	punct	_	7	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.28
-# text = ma care ikogodu ierikare kodicare imugu kiorore aino woetuje imuga rogu keje
+# text = ma care ikogodu ierikare kodicare imugu kiorore oino woetuje imugarogu keje .
 # text_por = mas, assim, eu estou muito enfermiço, eu fico sempre sentado aqui quietinho no meu lugarzinho.
-1	ma	ma	X	x	_	7	dep	_	_
-2	care	care	ADV	adv	_	7	advmod	_	_
-3	ikogodu	ko	VERB	v	Aspect=Inc|Number=Sing|Person=1	7	nsubj	_	_
-4	ierikare	ieri	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	7	nsubj	_	_
-5	kodicare	kodicare	ADV	adv	_	4	advmod	_	_
-6	imugu	mugu	NOUN	n	Number=Sing|Person=1	7	nsubj	_	_
-7	kiorore	kioro	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
-8	aino	oino	ADV	adv	_	7	advmod	_	_|LookupForm=oino
-9	woetuje	woetuje	NOUN	n	_	10	nmod	_	_
-10	imuga	muga	NOUN	n	Number=Sing|Person=1	11	nmod	_	_
-11	rogu	rogu	NOUN	n	_	7	obl	_	_
-12	keje	keje	ADP	posp	Number=Sing|Person=3	11	case	_	_+morph|Morph=0-keje
+1	ma	ma	CCONJ	cconj	_	3	cc	_	_
+2	care	care	ADV	adv	_	3	advmod	_	_
+3	ikogodu	ko	VERB	v	Aspect=Inc|Number=Sing|Person=1	0	root	_	_
+4	ierikare	ieri	ADV	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	3	advmod	_	_
+5	kodicare	kodicare	ADV	adv	_	6	advmod	_	_
+6	imugu	mugu	NOUN	n	Number=Sing|Person=1	3	parataxis	_	_
+7	kiorore	kioro	ADV	v	Mood=Ind|Number=Sing|Person=3	6	advmod	_	_
+8	oino	oino	ADV	adv	_	6	advmod	_	_
+9	woetuje	woetuje	ADV	adv	_	6	advmod	_	_
+10	imuga	muga	NOUN	n	Number=Sing|Person=1	6	obl	_	_
+11	keje	keje	ADP	posp	Number=Sing|Person=3	10	case	_	_
+12	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.29
-# text = ikiaregodure boe ewadaru boe ereadodae bagai dukeje
+# text = ikiaregodure boe ewadaru boe ereadodae bagai dukeje .
 # text_por = quando estou com saudade da língua bororo, das coisas contadas pelos bororo
 1	ikiaregodure	ikiare	VERB	v	Mood=Ind	0	root	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	nmod	_	_
@@ -11178,133 +11190,144 @@
 5	ereadodae	readodae	NOUN	n	Number=Plur|Person=3	1	obl	_	_
 6	bagai	bogai	ADP	posp	Number=Sing|Person=3	5	case	_	_|LookupForm=bogai
 7	dukeje	dukeje	SCONJ	sconj	_	1	mark	_	_
+8	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.30
-# text = ikodu kuri toro awu boe etoiado
+# text = ikodu kuri toro awu boe etoiado .
 # text_por = eu vou para lá para o meio do pessoal.
-1	ikodu	kodu	NOUN	n	Number=Sing|Person=1	6	nsubj	_	_
+1	ikodu	kodu	NOUN	n	Number=Sing|Person=1	0	root	_	_
 2	kuri	kuri	ADV	adv	_	1	advmod	_	_
 3	toro	toro	ADV	adv	_	1	advmod	_	_
 4	awu	awu	DET	dem	Deixis=Prox	5	det	_	_
-5	boe	boe	NOUN	n	Number=Sing	6	obj	_	_
-6	etoiado	etoia	VERB	v	Number=Plur|Person=3|Voice=Cau	0	root	_	_
+5	boe	boe	NOUN	n	Number=Sing	1	obj	_	_
+6	etoiado	etoia	VERB	v	Number=Plur|Person=3|Voice=Cau	5	case	_	_
+7	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.31
-# text = dure imearudure tu ia boe ewadaru rogu boeji
+# text = dure imearudure tu ia boe ewadarurogu boe ji .
 # text_por = assim eu escuto algumas coisas contadas.
 1	dure	tu	ADV	adv	_	2	advmod	_	_
 2	imearudure	mearudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 3	tu	tu	ADV	adv	_	2	advmod	_	_
 4	ia	ia	DET	det	Definite=Ind|PronType=Art	5	det	_	_
 5	boe	boe	NOUN	n	Number=Sing	6	nmod	_	_
-6	ewadaru	bataru	NOUN	n	Number=Plur|Person=3	7	nmod	_	_
-7	rogu	rogu	NOUN	n	_	2	obl	_	_
-8	boeji	boeji	ADP	posp	Number=Sing|Person=3	7	case	_	_
+6	ewadarurogu	bataru	NOUN	n	Degree=Dim|Number=Plur|Person=3	7	nmod	_	_
+7	boe	boe	NOUN	n	Number=Sing	3	obl	_	_
+8	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	_
+9	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.32
-# text = boe emagore jiboe rogu boeji
+# text = boe emagore jiboerogu boe ji .
 # text_por = as coisinhas que os bororo falam.
 1	boe	boe	NOUN	n	Number=Sing	2	nsubj	_	_
 2	emagore	mako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
-3	jiboe	jiboe	NOUN	n	_	4	nmod	_	_
-4	rogu	rogu	NOUN	n	Degree=Dim	2	obl	_	_
-5	boeji	boeji	ADP	posp	Number=Sing|Person=3	4	case	_	_
+3	jiboerogu	jiboe	NOUN	n	Degree=Dim	2	obl	_	_
+4	boe	boe	NOUN	n	Number=Sing	3	obl	_	_
+5	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	_
+6	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.33
-# text = imire iradodae bokware pugeje
+# text = imire iradodae bokware pugeje .
 # text_por = eu próprio não tenho mais nada mesmo pra contar.
 1	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	_
 2	iradodae	radodae	NOUN	n	Number=Sing|Person=1	0	root	_	_
 3	bokware	bokwa	AUX	aux	Polarity=Neg	2	aux	_	_
 4	pugeje	pugeje	ADV	adv	_	2	advmod	_	_
+5	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.34
-# text = ikare nono ireore kodi imerukare kodi iwogukare kodi
+# text = ikare nono ireore kodi imerukare kodi iwogukare kodi .
 # text_por = porque eu não sou mais aquele pessoal, porque eu não caço, porque eu não pesco.
 1	ikare	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	nsubj	_	_
 2	nono	nono	ADV	adv	_	3	advmod	_	_
-3	ireore	ireo	VERB	v	Number=Sing|Person=3	0	root	_	_
+3	ireore	ireo	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 4	kodi	kodi	ADV	adv	_	3	advmod	_	_
-5	imerukare	imeru	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	7	nsubj	_	_
+5	imerukare	imeru	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	parataxis	_	_
 6	kodi	kodi	ADV	adv	_	5	advmod	_	_
-7	iwogukare	iwogu	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	3	parataxis	_	_
+7	iwogukare	iwogu	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	parataxis	_	_
 8	kodi	kodi	ADV	adv	_	7	advmod	_	_
+9	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.35
-# text = itagedu nure iwigodunure ipegagodunure
+# text = itagedunure iwigodunure ipegagodunure .
 # text_por = estou acabado, estou morrendo, estou envelhecendo.
-1	itagedu	itage	NOUN	n	Number=Sgtv	2	nmod	_	_
-2	nure	nure	PROPN	propn	_	3	nsubj	_	_
-3	iwigodunure	iwigodu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	4	nsubj	_	_
-4	ipegagodunure	ipegagodu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	_
+1	itagedunure	akedu	VERB	n	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	0	root	_	_
+2	iwigodunure	bi	VERB	v	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	1	parataxis	_	_
+3	ipegagodunure	pega	VERB	v	Aspect=IncProg|Mood=Ind|Number=Sing|Person=1	1	parataxis	_	_
+4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.36
-# text = irokare nono irore pugeje
+# text = irokare nono irore pugeje .
 # text_por = não faço mais como eu fazia.
-1	irokare	iro	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	3	nsubj	_	_
+1	irokare	ro	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	0	root	_	_
 2	nono	nono	ADV	adv	_	1	advmod	_	_
-3	irore	ro	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
+3	irore	ro	VERB	v	Mood=Ind|Number=Sing|Person=1	1	parataxis	_	_
 4	pugeje	pugeje	ADV	adv	_	3	advmod	_	_
+5	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.37
-# text = ca imago rugado jao
+# text = ca imago rugado jao .
 # text_por = sim, vou parar de falar um pouquinho.
 1	ca	ca	ADV	adv	_	3	advmod	_	_
-2	imago	mako	NOUN	n	Number=Sing|Person=1	3	nsubj	_	_
-3	rugado	ruga	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
-4	jao	jao	ADV	adv	_	3	advmod	_	_
+2	imago	mako	NOUN	n	Number=Sing|Person=1	0	root	_	_
+3	rugado	ruga	ADV	adv	_	2	advmod	_	_
+4	jao	jao	ADV	adv	_	2	advmod	_	_
+5	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.38
-# text = imode ikerabararedo boe jice jewu kiji
+# text = imode ikera bararedo boe jice jewu ki ji
 # text_por = eu vou ajudar as pessoas lá com aquela anta.
-1	imode	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Status=Irr	2	nsubj	_	_
-2	ikerabararedo	ikerabarare	VERB	v	Number=Plur|Person=3	0	root	_	_
-3	boe	boe	NOUN	n	Number=Sing	2	obl	_	_
-4	jice	jice	ADV	adv	_	2	advmod	_	_
-5	jewu	je	NOUN	n	_	2	obl	_	_
-6	kiji	kiji	ADP	posp	Number=Sing|Person=3	5	case	_	_
+1	imode	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Status=Irr	3	nsubj	_	_
+2	ikera	era	NOUN	n	Number=Plur|Person=1	3	obj	_	_
+3	bararedo	barare	VERB	v	Number=Plur|Person=3|Voice=Cau	0	root	_	_
+4	boe	boe	NOUN	n	Number=Sing	3	obl	_	_
+5	jice	jice	ADV	adv	_	3	advmod	_	_
+6	jewu	jewu	DET	dem	Deixis=Dist	3	obl	_	_
+7	ki	ki	NUN	n	_	6	obl	_	_
+8	ji	ji	ADP	posp	Number=Sing|Person=3	7	case	_	_
+9	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.39
-# text = itaiwowo ia kodu rogu bagai ikeje
+# text = itaiwowo ia kodurogu bagai ikeje
 # text_por = para eu ver alguns pedacinhos de carne para mim.
 1	itaiwowo	aiwo	VERB	v	Mood=Sub|Number=Sing|Person=1	0	root	_	_
 2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	_
-3	kodu	kodu	NOUN	n	_	4	nmod	_	_
-4	rogu	rogu	NOUN	n	_	1	obl	_	_
-5	bagai	bogai	ADP	posp	Number=Sing|Person=3	4	case	_	_|LookupForm=bogai
-6	ikeje	keje	ADP	posp	Number=Sing|Person=1	4	case	_	_
+3	kodurogu	kodu	NOUN	n	_	1	obl	_	_
+4	bagai	bogai	ADP	posp	Number=Sing|Person=3	3	case	_	_
+5	ikeje	keje	ADP	posp	Number=Sing|Person=1	1	obl	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.40
-# text = iwo rogu kuru rogu urudo tu ikuri ji
+# text = iwo rogu kururogu urudo tu ikuri ji
 # text_por = para eu esquentar um caldinho para mim dentro da minha barriga.
-1	iwo	a	PRON	bi	Mood=Sub|Number=Sing|Person=1	5	nsubj	_	_
-2	rogu	rogu	ADV	adv	Degree=Dim	5	advmod	_	_
-3	kuru	kuru	NOUN	n	_	4	nmod	_	_
-4	rogu	rogu	NOUN	n	Degree=Dim	5	nsubj	_	_
-5	urudo	urudo	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
-6	tu	tu	ADV	adv	_	5	advmod	_	_
-7	ikuri	kuri	NOUN	n	Number=Sing|Person=1	5	obl	_	_
-8	ji	ji	ADP	posp	Number=Sing|Person=1	7	case	_	_
+1	iwo	i	PRON	bi	Mood=Sub|Number=Sing|Person=1	4	nsubj	_	_
+2	rogu	rogu	ADV	adv	Degree=Dim	4	advmod	_	_
+3	kururogu	kuru	NOUN	n	_	4	nmod	_	_
+4	urudo	urudo	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+5	tu	tu	ADV	adv	_	4	advmod	_	_
+6	ikuri	kuri	NOUN	n	Number=Sing|Person=1	4	obl	_	_
+7	ji	ji	ADP	posp	Number=Sing|Person=1	6	case	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.41
-# text = boere ki bito mare ireadodure tu aino awiagai kodire itukare etae toro roga
+# text = boere ki bito mare ireadodure tu oino awiagai kodire itukare etae toro roga .
 # text_por = as pessoas mataram uma anta, mas porque eu estou contando para você não fui ainda lá neles.
 1	boere	boe	NOUN	n	Mood=Ind	3	nsubj	_	_
 2	ki	ki	NOUN	n	_	3	obj	_	_
 3	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	_
-4	mare	mare	CCONJ	cconj	_	5	cc	_	_
-5	ireadodure	irekodu	VERB	v	Mood=Ind|Number=Sing|Person=1	10	parataxis	_	_
+4	mare	mare	CCONJ	cconj	_	10	cc	_	_
+5	ireadodure	readodu	VERB	v	Mood=Ind|Number=Sing|Person=1	10	advcl	_	_
 6	tu	tu	ADV	adv	_	5	advmod	_	_
-7	aino	oino	ADV	adv	_	5	advmod	_	_|LookupForm=oino
+7	oino	oino	ADV	adv	_	5	advmod	_	_
 8	awiagai	biagai	ADP	posp	_	5	obl	_	_
-9	kodire	kodi	ADV	adv	Mood=Ind	10	advmod	_	_
-10	itukare	aidu	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	parataxis	_	_
+9	kodire	kodi	ADV	adv	Mood=Ind	5	mark	_	_
+10	itukare	aidu	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	3	conj	_	_
 11	etae	ae	ADP	posp	Number=Plur|Person=3	10	obl	_	_
 12	toro	toro	ADV	adv	_	10	advmod	_	_
 13	roga	roga	ADV	adv	_	10	advmod	_	_
+14	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = nonato2008-a3-pesq-ZePesq.42
-# text = aino
+# text = oino .
 # text_por = assim.
-1	aino	oino	ADV	adv	_	0	root	_	_|LookupForm=oino
+1	oino	oino	ADV	adv	_	0	root	_	_
+2	.	.	PUNCT	punct	_	1	punct	_	_
 
