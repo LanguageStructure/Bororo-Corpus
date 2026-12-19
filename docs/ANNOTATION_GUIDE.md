@@ -461,3 +461,20 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - 139 tokens preenchidos (registro em `CorBo/validation/upos_preenchidos_20261219.tsv`). Ficam para FFG 242: 142 de
   formas ambíguas e 100 de formas raras ou nunca anotadas.
 - Validação: 511 → 372 erros; linha de base refeita.
+
+## Lote 4: rótulo root duplicado (FFG, 19/12/2026)
+
+- 26 frases em que um token dependente tinha DEPREL `root`. Proposta por classe de palavra, aplicada no lote entregue
+  a FFG: pronome → `nsubj`; advérbio → `advmod`; verbo → `parataxis`; nome → `obj` (verbo `vt`), `nsubj` (outro verbo)
+  ou `nmod` (dependente de nome). FFG aceitou as propostas e mudou duas: 52-4, *jire* → `obl`; 68-4, *atu* → `obj`
+  (`scripts/fix_lote4_acertos_20261219.py`).
+- Integração por `scripts/merge_ffg_revision.py`; lote em `CorBo/validation/revisao_ffg/lote4_20261219_*`, registro em
+  `CorBo/validation/lote4_20261219_revisao_ffg.tsv`.
+- 104-6: árvore nova de FFG (*amedugo* raiz, *Imedu* `vocative`, *are* `nsubj`, *pagare* ADV `advmod`, *iwogai* `obl`),
+  com `# text` e `# text_por` revisados (lote em `CorBo/validation/revisao_ffg/104-6_20261219_*`).
+- 92-6: árvore de FFG, com *bowuje* como raiz, *Boe* `discourse` de *bowuje* e *kimo* `flat` de *Boe*; a vírgula
+  perdeu os traços `Number=Plur|Person=3` (lotes em `CorBo/validation/revisao_ffg/92-6_20261219_*`).
+- 101-7: retokenização e árvore de FFG (*baruto* → *baru to*; *baru* `obl` de *akurugudu*, *moto* `conj` de *baru*);
+  `# text` e `# text_por` revisados; saiu o `# auto_note` sobre sintaxe não anotada (lote em
+  `CorBo/validation/revisao_ffg/101-7_20261219_*`).
+- Validação: 372 → 339 erros (root_mismatch 109 → 76); linha de base refeita.

@@ -1,0 +1,11 @@
+sent_id	decisao	linha_antes	linha_depois
+101-7	FFG	# text = Boe akurugudu baruto, moto to .	# text = Boe akurugudu baru to, moto to .
+101-7	FFG	# text_por = Tudo ficou limpo para o céu e para a terra.,Depois ele ofereceu-me cigarro.	# text_por = Tudo ficou limpo para o céu e para a terra.
+101-7	FFG	# auto_tokens = 3/7	# auto_tokens = 3/8
+101-7	FFG	# auto_note = sintaxe não anotada: ids de token não numéricos	
+101-7	FFG	"3	baruto	baruto	NOUN	n	_	2	flat	_	Auto=lemma+upos+xpos|AutoLowConf=Yes"	"3	baru	baru	NOUN	n	_	2	obl	_	_"
+101-7	FFG	"4	,	,	PUNCT	punct	_	2	punct	_	_"	"4	to	to	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-to|Auto=morph"
+101-7	FFG	"5	moto	moto	NOUN	n	_	0	nmod	_	_"	"5	,	,	PUNCT	punct	_	3	punct	_	_"
+101-7	FFG	"6	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph"	"6	moto	moto	NOUN	n	_	3	conj	_	_"
+101-7	FFG	"7	.	.	PUNCT	punct	_	0	punct	_	_"	"7	to	to	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-to|Auto=morph"
+101-7	FFG		"8	.	.	PUNCT	punct	_	6	punct	_	_"

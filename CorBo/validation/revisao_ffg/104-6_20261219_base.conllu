@@ -1,0 +1,15 @@
+# sent_id = 104-6
+# model_projection = gold_sent_index:10 similarity:0.62
+# text = Imedu, pagare are amedugo iwogai .
+# text_por = Eu não tenho comida, você vai morrer de fome comigo.
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats
+# auto_tokens = 3/7
+1	Imedu	imedu	NOUN	n	Number=Sing	2	nmod	_	_
+2	,	,	PUNCT	punct	_	0	punct	_	_
+3	pagare	pa	NOUN	n	Clusivity=In|Mood=Ind|Number=Plur|Person=1	2	flat	_	Auto=lemma+upos+xpos+feats
+4	are	a	PRON	bi	Mood=Ind|Number=Sing|Person=2	2	punct	_	_
+5	amedugo	amedugo	NOUN	n	Number=Sing	2	appos	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+6	iwogai	bogai	ADP	posp	Number=Sing|Person=1	5	nmod	_	Auto=lemma+upos+xpos+feats
+7	.	.	PUNCT	punct	_	5	punct	_	_

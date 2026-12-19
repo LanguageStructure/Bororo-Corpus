@@ -33,37 +33,13 @@ AdugoBiri-2.10-38	9700	AdugoBiri	yes	no
 AdugoBiri-2.10-54	10060	AdugoBiri	yes	no	upos_missing
 AdugoBiri-2.10-55	10090	AdugoBiri	yes	no	
 AdugoBiri-2.10#54	10120	AdugoBiri	yes	no	
-3-3	10340	numérico (NNN-N)	yes	yes	root_mismatch
-11-6	10802	numérico (NNN-N)	no	yes	root_mismatch
-40-2	12196	numérico (NNN-N)	yes	yes	root_mismatch
 40-8	12244	numérico (NNN-N)	no	no	
-42-1	12306	numérico (NNN-N)	no	yes	root_mismatch
-42-2	12320	numérico (NNN-N)	no	yes	root_mismatch
-47-1	12546	numérico (NNN-N)	no	no	root_mismatch
-49-4	12631	numérico (NNN-N)	no	yes	root_mismatch
-52-4	12809	numérico (NNN-N)	yes	yes	root_mismatch
-54-3	12935	numérico (NNN-N)	yes	yes	root_mismatch
-55-7	13000	numérico (NNN-N)	no	yes	root_mismatch
-57-1	13069	numérico (NNN-N)	no	yes	root_mismatch
-58-2	13157	numérico (NNN-N)	yes	yes	root_mismatch
+47-1	12546	numérico (NNN-N)	no	no	
 58-4	13191	numérico (NNN-N)	yes	no	
-59-2	13225	numérico (NNN-N)	no	yes	root_mismatch
 60-5	13263	numérico (NNN-N)	yes	no	
 60-6	13276	numérico (NNN-N)	yes	no	
 61-8	13344	numérico (NNN-N)	no	no	
-67-1	13614	numérico (NNN-N)	no	yes	root_mismatch
-68-4	13722	numérico (NNN-N)	no	yes	root_mismatch
-75-11	14097	numérico (NNN-N)	yes	yes	root_mismatch
-83-2	14531	numérico (NNN-N)	no	yes	root_mismatch
-90-2	14892	numérico (NNN-N)	no	yes	root_mismatch
-92-5	15110	numérico (NNN-N)	no	yes	root_mismatch
-92-6	15121	numérico (NNN-N)	yes	yes	root_mismatch
-93-2	15164	numérico (NNN-N)	yes	yes	root_mismatch
-100-1	15551	numérico (NNN-N)	yes	yes	root_mismatch
-101-7	15693	numérico (NNN-N)	yes	no	root_mismatch
-104-6	15968	numérico (NNN-N)	yes	yes	root_mismatch
 106-2	16087	numérico (NNN-N)	yes	no	
-110-2	16321	numérico (NNN-N)	yes	yes	root_mismatch
 111-9	16489	numérico (NNN-N)	yes	no	root_mismatch
 115-3	16800	numérico (NNN-N)	yes	no	
 120-2	17150	numérico (NNN-N)	yes	no	
@@ -117,7 +93,6 @@ AdugoBiri-2.10#54	10120	AdugoBiri	yes	no
 202-3	26724	numérico (NNN-N)	yes	no	
 204-12	27197	numérico (NNN-N)	yes	no	upos_missing
 204-12#2	27222	numérico (NNN-N)	no	no	upos_missing
-209-1	27663	numérico (NNN-N)	no	yes	root_mismatch
 212-4	27946	numérico (NNN-N)	yes	yes	root_mismatch
 217-3	28510	numérico (NNN-N)	yes	yes	root_mismatch
 219-5	28730	numérico (NNN-N)	no	no	

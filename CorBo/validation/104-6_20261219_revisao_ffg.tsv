@@ -1,0 +1,9 @@
+sent_id	decisao	linha_antes	linha_depois
+104-6	FFG	# text = Imedu, pagare are amedugo iwogai .	# text = Imedu , pagare are amedugo iwogai .
+104-6	FFG	# text_por = Eu não tenho comida, você vai morrer de fome comigo.	# text_por = Filho, foi a à toa que você cansou para vir até mim
+104-6	FFG	"1	Imedu	imedu	NOUN	n	Number=Sing	2	nmod	_	_"	"1	Imedu	imedu	NOUN	n	Number=Sing	5	vocative	_	_"
+104-6	FFG	"2	,	,	PUNCT	punct	_	0	punct	_	_"	"2	,	,	PUNCT	punct	_	1	punct	_	_"
+104-6	FFG	"3	pagare	pa	NOUN	n	Clusivity=In|Mood=Ind|Number=Plur|Person=1	2	flat	_	Auto=lemma+upos+xpos+feats"	"3	pagare	pa	ADV	n	Clusivity=In|Mood=Ind|Number=Plur|Person=1	5	advmod	_	Auto=lemma+upos+xpos+feats"
+104-6	FFG	"4	are	a	PRON	bi	Mood=Ind|Number=Sing|Person=2	2	punct	_	_"	"4	are	a	PRON	bi	Mood=Ind|Number=Sing|Person=2	5	nsubj	_	_"
+104-6	FFG	"5	amedugo	amedugo	NOUN	n	Number=Sing	2	appos	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes"	"5	amedugo	amedugo	NOUN	n	Number=Sing	0	root	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes"
+104-6	FFG	"6	iwogai	bogai	ADP	posp	Number=Sing|Person=1	5	nmod	_	Auto=lemma+upos+xpos+feats"	"6	iwogai	bogai	ADP	posp	Number=Sing|Person=1	5	obl	_	Auto=lemma+upos+xpos+feats"

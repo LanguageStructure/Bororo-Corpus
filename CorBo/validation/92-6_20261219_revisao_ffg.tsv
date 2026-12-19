@@ -1,0 +1,5 @@
+sent_id	decisao	linha_antes	linha_depois
+92-6	FFG	"1	Boe	Boe	PROPN	propn	Number=Plur	2	nsubj	_	_"	"1	Boe	Boe	PROPN	propn	Number=Plur	7	nsubj	_	_"
+92-6	FFG	"2	kimo	kimo	ADV	adv	_	0	advmod	_	Auto=head"	"2	kimo	kimo	ADV	adv	_	1	flat	_	Auto=head"
+92-6	FFG	"3	,	,	PUNCT	punct	Number=Plur|Person=3	2	punct	_	_"	"3	,	,	PUNCT	punct	Number=Plur|Person=3	1	punct	_	_"
+92-6	FFG	"7	bowuje	bowuje	VERB	vt	Number=Sing|Person=3	2	parataxis	_	_"	"7	bowuje	bowuje	VERB	vt	Number=Sing|Person=3	0	root	_	_"

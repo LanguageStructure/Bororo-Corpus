@@ -1,0 +1,16 @@
+# sent_id = 104-6
+# model_projection = gold_sent_index:10 similarity:0.62
+# text = Imedu , pagare are amedugo iwogai .
+# text_por = Filho, foi a à toa que você cansou para vir até mim
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats
+# auto_tokens = 3/7
+1	Imedu	imedu	NOUN	n	Number=Sing	5	vocative	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	pagare	pa	ADV	n	Clusivity=In|Mood=Ind|Number=Plur|Person=1	5	advmod	_	Auto=lemma+upos+xpos+feats
+4	are	a	PRON	bi	Mood=Ind|Number=Sing|Person=2	5	nsubj	_	_
+5	amedugo	amedugo	NOUN	n	Number=Sing	0	root	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+6	iwogai	bogai	ADP	posp	Number=Sing|Person=1	5	obl	_	Auto=lemma+upos+xpos+feats
+7	.	.	PUNCT	punct	_	5	punct	_	_
+
