@@ -1253,8 +1253,8 @@
 # auto_tokens = 2/2
 1	Beo	beo	NOUN	n	_	2	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
-3	Pao	_	_	_	_	_	_	_	_
-4	pega	_	_	_	_	_	_	_	_
+3	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	_	_	_	Auto=lemma+upos+xpos+feats
+4	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 5	aregodu	_	_	_	_	_	_	_	_
 6	"	"	PUNCT	punct	_	_	_	_	_
 7	,	,	PUNCT	punct	_	_	punct	_	_
@@ -1263,7 +1263,7 @@
 10	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 11	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
 12	Ioga	_	_	_	_	_	_	_	_
-13	pega	_	_	_	_	_	_	_	_
+13	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 14	aregodu	_	_	_	_	_	_	_	_
 15	"	"	PUNCT	punct	_	_	_	_	_
 16	,	,	PUNCT	punct	_	_	punct	_	_
@@ -1271,14 +1271,14 @@
 18	.	.	PUNCT	punct	_	_	punct	_	_
 19	"	"	PUNCT	punct	_	_	_	_	_
 20	Ioga	_	_	_	_	_	_	_	_
-21	pega	_	_	_	_	_	_	_	_
+21	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 22	,	,	PUNCT	punct	_	_	punct	_	_
 23	amugudo	_	_	_	_	_	_	_	_
 24	,	,	PUNCT	punct	_	_	punct	_	_
 25	amugudo	_	_	_	_	_	_	_	_
 26	,	,	PUNCT	punct	_	_	punct	_	_
 27	amugudo	_	_	_	_	_	_	_	_
-28	!	_	_	_	_	_	_	_	_
+28	!	!	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos
 29	"	"	PUNCT	punct	_	_	_	_	_
 30	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -1603,7 +1603,7 @@
 10	,	,	PUNCT	punct	_	9	punct	_	_
 11	mato	mato	ADV	adv	_	5	conj	_	_
 12	.	.	PUNCT	punct	_	11	punct	_	Auto=head+deprel
-13	Ah	_	_	_	_	_	_	_	_
+13	Ah	ah	X	x	_	_	_	_	Auto=lemma+upos+xpos
 14	!	!	PUNCT	punct	_	11	punct	_	Auto=head+deprel
 15	Aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0=are-godu=re|Auto=lemma+upos+xpos+feats
 16	,	,	PUNCT	punct	_	11	punct	_	Auto=head+deprel
@@ -2210,11 +2210,11 @@
 9	iwororaere	_	_	_	_	_	_	_	_
 10	.	.	PUNCT	punct	_	_	punct	_	_
 11	Icare	icare	ADV	adv	_	_	advmod	_	_
-12	maragodure	_	_	_	_	_	_	_	_
+12	maragodure	maragodu	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 13	,	,	PUNCT	punct	_	_	punct	_	_
 14	Icare	icare	ADV	adv	_	_	advmod	_	_
 15	boe	_	_	_	_	_	_	_	_
-16	etujere	_	_	_	_	_	_	_	_
+16	etujere	etuje	NOUN	n	Mood=Ind	_	_	_	Auto=lemma+upos+xpos+feats
 17	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	_	_	_	_
 18	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -2317,7 +2317,7 @@
 1	Icare	icare	ADV	adv	_	2	advmod	_	Auto=head
 2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
 3	Imuga	muga	NOUN	n	Number=Sing|Person=1	_	_	_	_
-4	pega	_	_	_	_	_	_	_	_
+4	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 5	"	"	PUNCT	punct	_	_	_	_	_
 6	,	,	PUNCT	punct	_	_	punct	_	_
 7	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2326,7 +2326,7 @@
 10	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 11	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
 12	Ituie	_	_	_	_	_	_	_	_
-13	pega	_	_	_	_	_	_	_	_
+13	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 14	"	"	PUNCT	punct	_	_	_	_	_
 15	,	,	PUNCT	punct	_	_	punct	_	_
 16	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2335,7 +2335,7 @@
 19	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 20	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
 21	Paje	_	_	_	_	_	_	_	_
-22	pega	_	_	_	_	_	_	_	_
+22	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 23	"	"	PUNCT	punct	_	_	_	_	_
 24	,	,	PUNCT	punct	_	_	punct	_	_
 25	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2344,7 +2344,7 @@
 28	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 29	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
 30	Pajarugo	_	_	_	_	_	_	_	_
-31	pega	_	_	_	_	_	_	_	_
+31	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 32	"	"	PUNCT	punct	_	_	_	_	_
 33	,	,	PUNCT	punct	_	_	punct	_	_
 34	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2353,7 +2353,7 @@
 37	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 38	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
 39	Parago	_	_	_	_	_	_	_	_
-40	pega	_	_	_	_	_	_	_	_
+40	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 41	"	"	PUNCT	punct	_	_	_	_	_
 42	,	,	PUNCT	punct	_	_	punct	_	_
 43	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2361,7 +2361,7 @@
 45	.	.	PUNCT	punct	_	_	punct	_	_
 46	"	"	PUNCT	punct	_	_	_	_	_
 47	Ituie	_	_	_	_	_	_	_	_
-48	pega	_	_	_	_	_	_	_	_
+48	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 49	"	"	PUNCT	punct	_	_	_	_	_
 50	,	,	PUNCT	punct	_	_	punct	_	_
 51	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2372,7 +2372,7 @@
 56	:	:	PUNCT	punct	_	_	_	_	_
 57	"	"	PUNCT	punct	_	_	_	_	_
 58	Aredu	are	NOUN	n	Number=Sgtv	_	_	_	_
-59	pega	_	_	_	_	_	_	_	_
+59	pega	pega	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 60	"	"	PUNCT	punct	_	_	_	_	_
 61	,	,	PUNCT	punct	_	_	punct	_	_
 62	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2513,10 +2513,10 @@
 9	iwogagodunure	_	_	_	_	_	_	_	_
 10	,	,	PUNCT	punct	_	_	punct	_	_
 11	iwoganure	_	_	_	_	_	_	_	_
-12	tabiji	_	_	_	_	_	_	_	_
+12	tabiji	piji	ADP	posp	Clusivity=Ex|Number=Plur|Person=2	_	_	_	Auto=lemma+upos+xpos+feats
 13	,	,	PUNCT	punct	_	_	punct	_	_
 14	iwoganure	_	_	_	_	_	_	_	_
-15	apiji	_	_	_	_	_	_	_	_
+15	apiji	piji	ADP	posp	Number=Sing|Person=2	_	_	_	Auto=lemma+upos+xpos+feats
 16	"	"	PUNCT	punct	_	_	_	_	_
 17	.	.	PUNCT	punct	_	_	punct	_	_
 18	Oino	oino	ADV	adv	_	_	advmod	_	_
@@ -2571,9 +2571,9 @@
 8	"	"	PUNCT	punct	_	_	_	_	_
 9	Imedu	ime	NOUN	n	Number=Sgtv	_	_	_	_
 10	,	,	PUNCT	punct	_	_	punct	_	_
-11	arduwado	_	_	_	_	_	_	_	_
+11	arduwado	arduwa	VERB	v	Number=Sing|Person=2|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
 12	,	,	PUNCT	punct	_	_	punct	_	_
-13	aroiwado	_	_	_	_	_	_	_	_
+13	aroiwado	aroiwa	VERB	v	Number=Sing|Person=2|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
 14	,	,	PUNCT	punct	_	_	punct	_	_
 15	akagoiwado	_	_	_	_	_	_	_	_
 16	"	"	PUNCT	punct	_	_	_	_	_
@@ -3705,80 +3705,80 @@
 19	Dukeje	dukeje	ADV	_	_	_	_	_	_
 20	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	_	nsubj	_	Morph=e=re
 21	kodo	_	_	_	_	_	_	_	_
-22	towuje	_	_	_	_	_	_	_	_
+22	towuje	towuje	VERB	vt	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 23	:	:	PUNCT	punct	_	_	_	_	_
 24	"	"	PUNCT	punct	_	_	_	_	_
-25	Akado	_	_	_	_	_	_	_	_
+25	Akado	ado	VERB	v	Number=Sing|Person=2	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 26	,	,	PUNCT	punct	_	_	punct	_	_
 27	jewu	_	_	_	_	_	_	_	_
-28	inodu	_	_	_	_	_	_	_	_
+28	inodu	inodu	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 29	,	,	PUNCT	punct	_	_	punct	_	_
 30	jewu	_	_	_	_	_	_	_	_
-31	inodu	_	_	_	_	_	_	_	_
-32	towuje	_	_	_	_	_	_	_	_
+31	inodu	inodu	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+32	towuje	towuje	VERB	vt	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 33	,	,	PUNCT	punct	_	_	punct	_	_
-34	kodokora	_	_	_	_	_	_	_	_
-35	towuje	_	_	_	_	_	_	_	_
+34	kodokora	kodokora	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
+35	towuje	towuje	VERB	vt	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 36	akoredu	_	_	_	_	_	_	_	_
 37	kudawuce	_	_	_	_	_	_	_	_
 38	,	,	PUNCT	punct	_	_	punct	_	_
-39	uce	_	_	_	_	_	_	_	_
+39	uce	ce	NOUN	n	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 40	kudawuce	_	_	_	_	_	_	_	_
-41	;	_	_	_	_	_	_	_	_
+41	;	;	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos
 42	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
-43	beto	_	_	_	_	_	_	_	_
-44	to	_	_	_	_	_	_	_	_
+43	beto	beto	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
+44	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 45	,	,	PUNCT	punct	_	_	punct	_	_
 46	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
 47	micigu	_	_	_	_	_	_	_	_
-48	towuje	_	_	_	_	_	_	_	_
+48	towuje	towuje	VERB	vt	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 49	"	"	PUNCT	punct	_	_	_	_	_
 50	.	.	PUNCT	punct	_	_	punct	_	_
 51	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 52	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
 53	Oino	oino	ADV	adv	_	_	advmod	_	_
-54	irore	_	_	_	_	_	_	_	_
+54	irore	iro	VERB	v	Mood=Ind|Number=Sing|Person=1	_	_	_	Auto=lemma+upos+xpos+feats
 55	,	,	PUNCT	punct	_	_	punct	_	_
-56	oinore	_	_	_	_	_	_	_	_
-57	inagore	_	_	_	_	_	_	_	_
+56	oinore	oino	ADV	adv	Mood=Ind	_	_	_	Auto=lemma+upos+xpos+feats
+57	inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 58	.	.	PUNCT	punct	_	_	punct	_	_
 59	Micigu	_	_	_	_	_	_	_	_
 60	rogure	_	_	_	_	_	_	_	_
 61	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	_	nsubj	_	Morph=i=re
-62	to	_	_	_	_	_	_	_	_
+62	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 63	,	,	PUNCT	punct	_	_	punct	_	_
 64	kodorabo	_	_	_	_	_	_	_	_
 65	rogure	_	_	_	_	_	_	_	_
 66	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	_	nsubj	_	Morph=i=re
-67	to	_	_	_	_	_	_	_	_
+67	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 68	,	,	PUNCT	punct	_	_	punct	_	_
-69	baku	_	_	_	_	_	_	_	_
+69	baku	baku	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 70	rogure	_	_	_	_	_	_	_	_
 71	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	_	nsubj	_	Morph=i=re
-72	to	_	_	_	_	_	_	_	_
+72	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 73	,	,	PUNCT	punct	_	_	punct	_	_
 74	parikiboto	_	_	_	_	_	_	_	_
 75	rogure	_	_	_	_	_	_	_	_
 76	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	_	nsubj	_	Morph=i=re
-77	to	_	_	_	_	_	_	_	_
+77	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 78	"	"	PUNCT	punct	_	_	_	_	_
 79	.	.	PUNCT	punct	_	_	punct	_	_
 80	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 81	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
-82	cewu	_	_	_	_	_	_	_	_
+82	cewu	cewu	DET	dem	Deixis=Med	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 83	pitorirogu	pitori	NOUN	n	Degree=Dim	_	_	_	_
 84	ji	ji	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-ji
 85	,	,	PUNCT	punct	_	_	punct	_	_
 86	du	_	_	_	_	_	_	_	_
-87	iera	_	_	_	_	_	_	_	_
-88	kodure	_	_	_	_	_	_	_	_
+87	iera	era	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
+88	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 89	ji	ji	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-ji
 90	rugadu	rugadu	ADV	adv	_	_	advmod	_	_
 91	,	,	PUNCT	punct	_	_	punct	_	_
 92	turijodu	_	_	_	_	_	_	_	_
 93	tabo	tabo	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-tabo
 94	jii	jii	ADV	adv	_	_	advmod	_	_
-95	je	_	_	_	_	_	_	_	_
+95	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 96	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = boe_ero_04_10
@@ -20048,7 +20048,7 @@
 5	E	e	PROPN	propn	Number=Plur	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 6	!	!	PUNCT	punct	_	_	punct	_	_
 7	..	..	PUNCT	punct	_	_	punct	_	_
-8	Kocare	_	_	_	_	_	_	_	_
+8	Kocare	kocare	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos
 9	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 146-16
@@ -26595,7 +26595,7 @@
 5	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
 6	...	...	PUNCT	punct	_	_	punct	_	_
 7	jugodoge	_	NOUN	n	Number=Plur	_	_	_	_
-8	eiogi	_	_	_	_	_	_	_	_
+8	eiogi	eiogi	ADP	posp	Number=Plur|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 9	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 200-12
@@ -29766,7 +29766,7 @@
 # text_por = Ele o recebe.
 # text_eng =
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	iedaga	_	_	_	_	_	_	_	_
+2	iedaga	edaga	NOUN	n	Number=Sing|Person=1	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 3	,	,	PUNCT	punct	_	_	punct	_	_
 4	pago	_	_	_	_	_	_	_	_
 5	aroe	aroe	NOUN	n	Number=Plur	_	_	_	_
@@ -30154,7 +30154,7 @@
 11	,	,	PUNCT	punct	_	_	punct	_	_
 12	jii	jii	ADV	adv	_	_	advmod	_	_
 13	...	...	PUNCT	punct	_	_	punct	_	_
-14	je	_	_	_	_	_	_	_	_
+14	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 15	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 238-1
@@ -30320,7 +30320,7 @@
 19	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 20	o	o	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
 21	...	...	PUNCT	punct	_	_	punct	_	_
-22	Bako	_	_	_	_	_	_	_	_
+22	Bako	bako	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 23	...	...	PUNCT	punct	_	_	punct	_	_
 24	roro	_	_	_	_	_	_	_	_
 25	...	...	PUNCT	punct	_	_	punct	_	_
@@ -30335,7 +30335,7 @@
 # sent_id = 239-4#2
 # text = Bako .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
-1	Bako	_	_	_	_	_	_	_	_
+1	Bako	bako	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 2	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 239-4#3
@@ -30430,7 +30430,7 @@
 32	butuguwo	_	_	_	_	_	_	_	_
 33	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
 34	,	,	PUNCT	punct	_	_	punct	_	_
-35	ekera	_	_	_	_	_	_	_	_
+35	ekera	era	NOUN	n	Number=Plur|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 36	butuguwo	_	_	_	_	_	_	_	_
 37	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
 38	.	.	PUNCT	punct	_	_	punct	_	_
@@ -30438,12 +30438,12 @@
 # sent_id = 240-1#2
 # text = je je je je je je .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
-1	je	_	_	_	_	_	_	_	_
-2	je	_	_	_	_	_	_	_	_
-3	je	_	_	_	_	_	_	_	_
-4	je	_	_	_	_	_	_	_	_
-5	je	_	_	_	_	_	_	_	_
-6	je	_	_	_	_	_	_	_	_
+1	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+2	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+3	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+4	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+5	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+6	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 7	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 240-2
@@ -31745,7 +31745,7 @@
 7	bai	bai	NOUN	n	Number=Sing	_	_	_	_
 8	piji	piji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-piji
 9	...	...	PUNCT	punct	_	_	punct	_	_
-10	toragudu	_	_	_	_	_	_	_	_
+10	toragudu	toragudu	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 11	tabo	tabo	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-tabo
 12	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -32398,7 +32398,7 @@
 9	ewudore	_	_	_	_	_	_	_	_
 10	kiadodu	_	_	_	_	_	_	_	_
 11	jetugae	_	_	_	_	_	_	_	_
-12	ewororo	_	_	_	_	_	_	_	_
+12	ewororo	ewororo	NOUN	n	Number=Plur|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 13	Paremodu	_	_	_	_	_	_	_	_
 14	Bororo	bororo	NOUN	n	_	_	_	_	_
 15	bukorire	_	_	_	_	_	_	_	_
@@ -32406,7 +32406,7 @@
 17	aio	_	_	_	_	_	_	_	_
 18	iogodurega	_	_	_	_	_	_	_	_
 19	kiadodu	_	_	_	_	_	_	_	_
-20	jeture	_	_	_	_	_	_	_	_
+20	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 21	gaje	_	_	_	_	_	_	_	_
 22	.	.	PUNCT	punct	_	_	punct	_	_
 23	,	,	PUNCT	punct	_	_	punct	_	_
@@ -32960,7 +32960,7 @@
 4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0-ako=re
 5	Baroroto	baroroto	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 6	...	...	PUNCT	punct	_	_	punct	_	_
-7	Bororoto	_	_	_	_	_	_	_	_
+7	Bororoto	bororoto	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 8	...	...	PUNCT	punct	_	_	punct	_	_
 9	!	!	PUNCT	punct	_	_	punct	_	_
 
@@ -33563,16 +33563,16 @@
 10	...	...	PUNCT	punct	_	_	punct	_	_
 11	goia	_	_	_	_	_	_	_	_
 12	...	...	PUNCT	punct	_	_	punct	_	_
-13	Bako	_	_	_	_	_	_	_	_
+13	Bako	bako	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 14	...	...	PUNCT	punct	_	_	punct	_	_
 15	ho	_	_	_	_	_	_	_	_
 16	...	...	PUNCT	punct	_	_	punct	_	_
-17	ro	_	_	_	_	_	_	_	_
+17	ro	ro	VERB	v	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 18	.	.	PUNCT	punct	_	_	punct	_	_
-19	ro	_	_	_	_	_	_	_	_
+19	ro	ro	VERB	v	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 20	O	_	_	_	_	_	_	_	_
 21	Icai	_	_	_	_	_	_	_	_
-22	tudui	_	_	_	_	_	_	_	_
+22	tudui	tudui	VERB	vi	Person=3|Reflex=Yes	_	_	_	Auto=lemma+upos+xpos+feats
 23	toro	toro	ADV	adv	_	_	advmod	_	_
 24	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
 25	kodi	kodi	_	_	_	_	_	_	_
@@ -33593,7 +33593,7 @@
 # sent_id = 276-2#4
 # text = Bako .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
-1	Bako	_	_	_	_	_	_	_	_
+1	Bako	bako	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 2	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 276-2#5
@@ -34456,7 +34456,7 @@
 20	dodo	_	_	_	_	_	_	_	_
 21	jetuia	_	_	_	_	_	_	_	_
 22	...	...	PUNCT	punct	_	_	punct	_	_
-23	rega	_	_	_	_	_	_	_	_
+23	rega	rega	AUX	aux	_	_	_	_	Auto=lemma+upos+xpos
 24	...	...	PUNCT	punct	_	_	punct	_	_
 25	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0-ako=re
 26	,	,	PUNCT	punct	_	_	punct	_	_
@@ -34467,7 +34467,7 @@
 31	bato	_	_	_	_	_	_	_	_
 32	,	,	PUNCT	punct	_	_	punct	_	_
 33	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	_
-34	bororo	_	_	_	_	_	_	_	_
+34	bororo	bororo	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 35	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
 36	jii	jii	ADV	adv	_	_	advmod	_	_
 37	..	..	PUNCT	punct	_	_	_	_	_
@@ -34515,7 +34515,7 @@
 # sent_id = 291-1#8
 # text = rega .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
-1	rega	_	_	_	_	_	_	_	_
+1	rega	rega	AUX	aux	_	_	_	_	Auto=lemma+upos+xpos
 2	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 291-2
@@ -34567,13 +34567,13 @@
 8	do	_	_	_	_	_	_	_	_
 9	o	_	_	_	_	_	_	_	_
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	je	_	_	_	_	_	_	_	_
+11	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 12	...	...	PUNCT	punct	_	_	punct	_	_
-13	tuia	_	_	_	_	_	_	_	_
+13	tuia	tuia	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 14	...	...	PUNCT	punct	_	_	punct	_	_
-15	rega	_	_	_	_	_	_	_	_
+15	rega	rega	AUX	aux	_	_	_	_	Auto=lemma+upos+xpos
 16	...	...	PUNCT	punct	_	_	punct	_	_
-17	ha	_	_	_	_	_	_	_	_
+17	ha	ha	X	x	_	_	_	_	Auto=lemma+upos+xpos
 18	a	_	_	_	_	_	_	_	_
 19	.	.	PUNCT	punct	_	_	punct	_	_
 20	.	.	PUNCT	punct	_	_	punct	_	_
@@ -34594,19 +34594,19 @@
 # sent_id = 291-4#4
 # text = je .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
-1	je	_	_	_	_	_	_	_	_
+1	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 2	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 291-4#5
 # text = tuia .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
-1	tuia	_	_	_	_	_	_	_	_
+1	tuia	tuia	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 2	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 291-4#6
 # text = rega .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
-1	rega	_	_	_	_	_	_	_	_
+1	rega	rega	AUX	aux	_	_	_	_	Auto=lemma+upos+xpos
 2	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 291-5
@@ -34703,7 +34703,7 @@
 20	boei	_	_	_	_	_	_	_	_
 21	eiaoro	_	_	_	_	_	_	_	_
 22	tugu	tugu	VERB	v	Number=Sing|Person=3	_	_	_	Morph=0-tugu
-23	kuruga	_	_	_	_	_	_	_	_
+23	kuruga	kuruga	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 24	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-to
 25	du	du	X	x	_	_	dep	_	_
 26	kae	kae	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-kae
@@ -35299,15 +35299,15 @@
 11	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
 12	...	...	PUNCT	punct	_	_	punct	_	_
 13	inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-14	A	_	_	_	_	_	_	_	_
+14	A	a	INTJ	intj	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 15	!	!	PUNCT	punct	_	_	punct	_	_
 16	..	..	PUNCT	punct	_	_	punct	_	_
 17	Cewu	cewu	DET	dem	Deixis=Med	_	_	_	_
 18	boe	boe	NOUN	n	Number=Sing	_	_	_	_
 19	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
-20	Birikigadurewu	_	_	_	_	_	_	_	_
+20	Birikigadurewu	birikigadu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	Auto=lemma+upos+xpos+feats
 21	,	,	PUNCT	punct	_	_	punct	_	_
-22	Birikigadurewu	_	_	_	_	_	_	_	_
+22	Birikigadurewu	birikigadu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	Auto=lemma+upos+xpos+feats
 23	ino	o	NOUN	n	Number=Sing|Person=1	_	_	_	_
 24	jiboe	_	_	_	_	_	_	_	_
 25	kana	_	_	_	_	_	_	_	_
@@ -35326,7 +35326,7 @@
 # text = inagore A .
 # text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
 1	inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	A	_	_	_	_	_	_	_	_
+2	A	a	INTJ	intj	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 3	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 300-3
@@ -35361,7 +35361,7 @@
 6	ha	ha	X	x	_	_	_	_	Auto=lemma+upos+xpos
 7	ha	ha	X	x	_	_	_	_	Auto=lemma+upos+xpos
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	ro	_	_	_	_	_	_	_	_
+9	ro	ro	VERB	v	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 10	perigodunure	_	VERB	v	Aspect=Prog|Mood=Ind	_	_	_	_
 11	ikenoto	_	_	_	_	_	_	_	_
 12	.	.	PUNCT	punct	_	_	punct	_	_
@@ -35472,15 +35472,15 @@
 8	...	...	PUNCT	punct	_	_	punct	_	_
 9	inure	_	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	_	_	_	Auto=feats
 10	kowuje	kowuje	VERB	vt	Number=Sing|Person=3	_	_	_	Morph=0-kowuje
-11	ju	_	_	_	_	_	_	_	_
+11	ju	ju	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 12	tabo	tabo	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-tabo
 13	,	,	PUNCT	punct	_	_	punct	_	_
 14	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	_	nsubj	_	Morph=i=re
-15	ju	_	_	_	_	_	_	_	_
+15	ju	ju	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 16	bu	bu	VERB	vt	Number=Sing|Person=3	_	_	_	Morph=0-bu
 17	keje	keje	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-keje
 18	,	,	PUNCT	punct	_	_	punct	_	_
-19	ju	_	_	_	_	_	_	_	_
+19	ju	ju	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 20	bu	bu	VERB	vt	Number=Sing|Person=3	_	_	_	Morph=0-bu
 21	keje	keje	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-keje
 22	.	.	PUNCT	punct	_	_	punct	_	_
@@ -36207,7 +36207,7 @@
 8	tugu	tugu	VERB	v	Number=Sing|Person=3	_	_	_	Morph=0-tugu
 9	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-to
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	Itaiwore	_	_	_	_	_	_	_	_
+11	Itaiwore	aiwo	VERB	v	Mood=Ind|Number=Sing|Person=1	_	_	_	Auto=lemma+upos+xpos+feats
 12	rekodaji	rekodaji	ADP	posp	Number=Sing|Person=3	_	_	_	_
 13	,	,	PUNCT	punct	_	_	punct	_	_
 14	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	_	_	_	Morph=i=ako=re
@@ -36217,7 +36217,7 @@
 18	Icare	icare	ADV	adv	_	_	advmod	_	_
 19	amode	a	PRON	bi	Mood=Ind|Number=Sing|Person=2|Status=Irr	_	_	_	_
 20	kare	karo	NOUN	n	Number=Plur	_	_	_	_
-21	erego	_	_	_	_	_	_	_	_
+21	erego	reko	VERB	v	Number=Plur|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 22	iwuodo	_	_	_	_	_	_	_	_
 23	piji	piji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-piji
 24	!	!	PUNCT	punct	_	_	punct	_	_
@@ -37362,7 +37362,7 @@
 6	...	...	PUNCT	punct	_	_	punct	_	_
 7	cedaregodure	aregodu	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	_	_	_	Morph=ce=are-godu=re
 8	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
-9	ceda	_	_	_	_	_	_	_	_
+9	ceda	ceda	NOUN	n	Clusivity=Ex|Number=Plur|Person=1	_	_	_	Auto=lemma+upos+xpos+feats
 10	kae	kae	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-kae
 11	Uu	uu	PART	prcl	_	_	_	_	_
 12	!	!	PUNCT	punct	_	_	punct	_	_
@@ -37579,12 +37579,12 @@
 11	..	..	PUNCT	punct	_	_	punct	_	_
 12	ia	ia	DET	det	Definite=Ind|PronType=Art	_	_	_	_
 13	boe	boe	NOUN	n	Number=Sing	_	_	_	_
-14	moturewu	_	_	_	_	_	_	_	_
+14	moturewu	motu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	Auto=lemma+upos+xpos+feats
 15	pugeje	pugeje	ADV	adv	_	_	advmod	_	_
 16	,	,	PUNCT	punct	_	_	punct	_	_
 17	ia	ia	DET	det	Definite=Ind|PronType=Art	_	_	_	_
 18	boe	boe	NOUN	n	Number=Sing	_	_	_	_
-19	moturewu	_	_	_	_	_	_	_	_
+19	moturewu	motu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	Auto=lemma+upos+xpos+feats
 20	pugeje	pugeje	ADV	adv	_	_	advmod	_	_
 21	!	!	PUNCT	punct	_	_	punct	_	_
 
@@ -38371,21 +38371,21 @@
 20	toro	toro	ADV	adv	_	_	advmod	_	_
 21	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats
 22	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	_	nsubj	_	Morph=e=re
-23	kireru	_	_	_	_	_	_	_	_
+23	kireru	kireru	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 24	butudo	butu	VERB	vt	Number=Sing|Person=3|Voice=Cau	_	_	_	_
 25	awure	awu	PRON	pron	Deixis=Prox|Mood=Ind|PronType=Dem	_	_	_	_
 26	keje	keje	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-keje
 27	toro	toro	ADV	adv	_	_	advmod	_	_
 28	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats
 29	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	_	nsubj	_	Morph=e=re
-30	kireru	_	_	_	_	_	_	_	_
+30	kireru	kireru	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 31	butudo	butu	VERB	vt	Number=Sing|Person=3|Voice=Cau	_	_	_	_
-32	akera	_	_	_	_	_	_	_	_
+32	akera	era	NOUN	n	Number=Sing|Person=2	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 33	bukeje	bukeje	ADP	posp	Number=Sing|Person=3	_	_	_	_
 34	toro	toro	ADV	adv	_	_	advmod	_	_
 35	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats
 36	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	_	nsubj	_	Morph=e=re
-37	kireru	_	_	_	_	_	_	_	_
+37	kireru	kireru	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 38	butudo	butu	VERB	vt	Number=Sing|Person=3|Voice=Cau	_	_	_	_
 39	akogwa	_	_	_	_	_	_	_	_
 40	bukeje	bukeje	ADP	posp	Number=Sing|Person=3	_	_	_	_
@@ -38401,7 +38401,7 @@
 50	are	a	PRON	bi	Number=Sing|Person=2	_	nsubj	_	Auto=lemma+upos+xpos+feats
 51	barigu	barigu	VERB	vt	Number=Sing|Person=3	_	_	_	_
 52	toro	toro	ADV	adv	_	_	advmod	_	_
-53	cebegi	_	_	_	_	_	_	_	_
+53	cebegi	cebegi	ADP	posp	Person=1	_	_	_	Auto=lemma+upos+xpos+feats
 54	,	,	PUNCT	punct	_	_	punct	_	_
 55	Wo	_	_	_	_	_	_	_	_
 56	!	!	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats
@@ -40878,7 +40878,7 @@
 16	toro	toro	ADV	adv	_	_	advmod	_	_
 17	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
 18	imaragodumode	_	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	_	_	_	_
-19	jiwu	_	_	_	_	_	_	_	_
+19	jiwu	ji	ADP	posp	Nomzr=Rel	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 20	itura	itura	NOUN	n	_	_	_	_	_
 21	kae	kae	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-kae
 22	.	.	PUNCT	punct	_	_	punct	_	_
@@ -41061,7 +41061,7 @@
 6	itabo	apo	ADP	posp	Number=Sing|Person=1	_	_	_	_
 7	jii	jii	ADV	adv	_	_	advmod	_	_
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	je	_	_	_	_	_	_	_	_
+9	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 10	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 362-3
@@ -47268,7 +47268,7 @@
 8	iregodaji	rekodaji	ADP	posp	Number=Sing|Person=1	_	_	_	Auto=lemma+upos+xpos+feats
 9	..	..	PUNCT	punct	_	_	punct	_	_
 10	,	,	PUNCT	punct	_	_	_	_	_
-11	A	_	_	_	_	_	_	_	_
+11	A	a	INTJ	intj	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 12	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 411-10
@@ -49541,7 +49541,7 @@
 11	icare	icare	ADV	adv	_	_	advmod	_	_
 12	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	_	nsubj	_	Morph=i=re
 13	ikeragu	eragu	VERB	v	Number=Sing|Person=1	_	_	_	_
-14	toriji	_	_	_	_	_	_	_	_
+14	toriji	toriji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 15	...	...	PUNCT	punct	_	_	punct	_	_
 16	ta	_	_	_	_	_	_	_	_
 17	.	.	PUNCT	punct	_	_	punct	_	_
@@ -50448,17 +50448,17 @@
 9	ba	ba	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos+feats
 10	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-to|Auto=lemma+upos+xpos+feats
 11	...	...	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats
-12	Tagaregodu	_	_	_	_	_	_	_	_
+12	Tagaregodu	tagare	VERB	v	Number=Plur|Person=2	_	_	_	Auto=lemma+upos+xpos+feats
 13	bato	_	_	_	_	_	_	_	_
 14	,	,	PUNCT	punct	_	_	punct	_	_
-15	epeguru	_	_	_	_	_	_	_	_
+15	epeguru	epeguru	NOUN	n	Number=Plur	_	_	_	Auto=lemma+upos+xpos+feats
 16	ta	_	_	_	_	_	_	_	_
 17	,	,	PUNCT	punct	_	_	punct	_	_
-18	epeguru	_	_	_	_	_	_	_	_
+18	epeguru	epeguru	NOUN	n	Number=Plur	_	_	_	Auto=lemma+upos+xpos+feats
 19	bowuje	bowuje	VERB	vt	Number=Sing|Person=3	_	_	_	_
 20	,	,	PUNCT	punct	_	_	punct	_	_
 21	ewu	_	_	_	_	_	_	_	_
-22	kowu	_	_	_	_	_	_	_	_
+22	kowu	kowu	VERB	vt	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 23	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 433-13
@@ -51483,7 +51483,7 @@
 12	cireruia	_	_	_	_	_	_	_	_
 13	Oko	_	_	_	_	_	_	_	_
 14	cireruia	_	_	_	_	_	_	_	_
-15	Tadari	_	_	_	_	_	_	_	_
+15	Tadari	tadari	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 16	cireruia	_	_	_	_	_	_	_	_
 17	Apeo	_	_	_	_	_	_	_	_
 18	cireruia	_	_	_	_	_	_	_	_
@@ -51714,14 +51714,14 @@
 7	tu	tu	ADV	adv	_	_	advmod	_	_
 8	...	...	PUNCT	punct	_	_	punct	_	_
 9	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
-10	oto	_	_	_	_	_	_	_	_
+10	oto	oto	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 11	kabi	_	_	_	_	_	_	_	_
 12	,	,	PUNCT	punct	_	_	punct	_	_
 13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
 14	mugu	_	_	_	_	_	_	_	_
 15	pemegado	pemega	VERB	v	Number=Sing|Person=3|Voice=Cau	_	_	_	_
 16	tu	tu	ADV	adv	_	_	advmod	_	_
-17	je	_	_	_	_	_	_	_	_
+17	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 18	,	,	PUNCT	punct	_	_	punct	_	_
 19	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
 20	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
@@ -51792,7 +51792,7 @@
 9	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
 10	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	_	nsubj	_	Morph=e=re
 11	tudadu	_	_	_	_	_	_	_	_
-12	oto	_	_	_	_	_	_	_	_
+12	oto	oto	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 13	kabi	_	_	_	_	_	_	_	_
 14	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -53890,7 +53890,7 @@
 6	...	...	PUNCT	punct	_	_	punct	_	_
 7	u	u	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	je	_	_	_	_	_	_	_	_
+9	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 10	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 453-16
@@ -56053,7 +56053,7 @@
 2	ioruduiwakare	joruduiwa	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg	1	ccomp	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
 4	du	du	X	x	_	_	dep	_	_
-5	inodu	_	_	_	_	_	_	_	_
+5	inodu	inodu	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 6	tabo	tabo	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-tabo
 7	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Morph=e=ako=re
 8	ikaiagu	_	VERB	v	Mood=Quot	_	_	_	_
@@ -65884,7 +65884,7 @@
 6	itaogeje	ibukeje	ADP	posp	Number=Sing|Person=1	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 7	tu	tu	ADV	adv	_	_	advmod	_	_
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	je	_	_	_	_	_	_	_	_
+9	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 10	,	,	PUNCT	punct	_	_	punct	_	_
 11	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
 12	bubutuji	_	_	_	_	_	_	_	_
@@ -66819,7 +66819,7 @@
 4	cei	ji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	_	_	_	_
 5	tu	tu	ADV	adv	_	_	advmod	_	_
 6	...	...	PUNCT	punct	_	_	punct	_	_
-7	cegodui	_	_	_	_	_	_	_	_
+7	cegodui	kodu	VERB	v	Clusivity=Ex|Number=Plur|Person=1|VerbForm=Ger	_	_	_	Auto=lemma+upos+xpos+feats
 8	ia	ia	DET	det	Definite=Ind|PronType=Art	_	_	_	_
 9	baraedu	barae	NOUN	n	Number=Sgtv	_	_	_	_
 10	o	_	_	_	_	_	_	_	_
@@ -70615,7 +70615,7 @@
 9	tugu	tugu	VERB	v	Number=Sing|Person=3	_	_	_	Morph=0-tugu
 10	tu	tu	ADV	adv	_	_	advmod	_	_
 11	...	...	PUNCT	punct	_	_	punct	_	_
-12	cegeje	_	_	_	_	_	_	_	_
+12	cegeje	keje	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	_	_	_	Auto=lemma+upos+xpos+feats
 13	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 536-17
@@ -76217,7 +76217,7 @@
 16	!	!	PUNCT	punct	_	_	punct	_	_
 17	..	..	PUNCT	punct	_	_	punct	_	_
 18	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=u=re
-19	tugado	_	_	_	_	_	_	_	_
+19	tugado	tugado	VERB	v	Person=3|Reflex=Yes|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
 20	rugadu	rugadu	ADV	adv	_	_	advmod	_	_
 21	!	!	PUNCT	punct	_	_	punct	_	_
 
@@ -83765,7 +83765,7 @@
 9	..	..	PUNCT	punct	_	_	punct	_	_
 10	Oinore	oino	ADV	adv	Mood=Ind	_	advmod	_	Morph=oino=re
 11	awu	awu	DET	dem	Deixis=Prox	_	_	_	_
-12	akurara	_	_	_	_	_	_	_	_
+12	akurara	akurara	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 13	cerewu	_	_	_	_	_	_	_	_
 14	,	,	PUNCT	punct	_	_	punct	_	_
 15	oecerewuge	_	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	_	_	_	_
@@ -83776,7 +83776,7 @@
 20	oinore	oino	ADV	adv	Mood=Ind	_	advmod	_	Morph=oino=re
 21	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	_	nsubj	_	Morph=e=re
 22	pobo	pobo	NOUN	n	_	_	_	_	_
-23	aoji	_	_	_	_	_	_	_	_
+23	aoji	aoji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 24	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 598-7
@@ -83851,7 +83851,7 @@
 6	tuiedui	jetu	VERB	v	Person=3|Reflex=Yes	_	_	_	Auto=lemma+upos+xpos+feats
 7	toro	toro	ADV	adv	_	_	advmod	_	_
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	Korogedu	_	_	_	_	_	_	_	_
+9	Korogedu	Korogedu	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
 10	Paru	_	_	_	_	_	_	_	_
 11	keje	keje	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-keje
 12	.	.	PUNCT	punct	_	_	punct	_	_
@@ -85737,7 +85737,7 @@
 9	...	...	PUNCT	punct	_	_	punct	_	_
 10	cedaregodure	aregodu	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	_	_	_	Morph=ce=are-godu=re
 11	tabo	tabo	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-tabo
-12	oiado	_	_	_	_	_	_	_	_
+12	oiado	oiado	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 13	rugadu	rugadu	ADV	adv	_	_	advmod	_	_
 14	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -88847,7 +88847,7 @@
 7	tu	tu	ADV	adv	_	_	advmod	_	_
 8	...	...	PUNCT	punct	_	_	punct	_	_
 9	boe	boe	NOUN	n	Number=Sing	_	_	_	_
-10	oto	_	_	_	_	_	_	_	_
+10	oto	oto	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 11	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
 12	tuginoi	_	_	_	_	_	_	_	_
 13	ceegai	_	_	_	_	_	_	_	_
@@ -94741,7 +94741,7 @@
 8	bu	bu	VERB	vt	Number=Sing|Person=3	_	_	_	Morph=0-bu
 9	jii	jii	ADV	adv	_	_	advmod	_	_
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	je	_	_	_	_	_	_	_	_
+11	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 12	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 649-10
@@ -95755,7 +95755,7 @@
 8	kudogo	kudogo	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 9	...	...	PUNCT	punct	_	_	punct	_	_
 10	Mare	mare	CCONJ	conj	_	_	cc	_	_
-11	cekare	_	_	_	_	_	_	_	_
+11	cekare	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 12	ewido	bito	VERB	vt	Number=Plur|Person=3	_	_	_	_
 13	Buwodo	_	_	_	_	_	_	_	_
 14	ukare	u	PRON	bi	Number=Sing|Person=3|Polarity=Neg	_	_	_	_
@@ -95973,7 +95973,7 @@
 # auto_tokens = 3/3
 1	Cegiarigodu	arigodu	VERB	v	Clusivity=Ex|Number=Plur|Person=1	2	nsubj	_	AutoLowConf=Yes
 2	remawunure	rema	VERB	v	Aspect=Prog|Mood=Ind	0	root	_	Auto=lemma+deprel+head
-3	n	_	_	_	_	_	_	_	_
+3	n	n	X	x	_	_	_	_	Auto=lemma+upos+xpos
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 655-15
@@ -99147,7 +99147,7 @@
 10	tu	tu	ADV	adv	_	_	advmod	_	_
 11	...	...	PUNCT	punct	_	_	punct	_	_
 12	:	:	PUNCT	punct	_	_	_	_	_
-13	Korobadure	_	_	_	_	_	_	_	_
+13	Korobadure	korobadu	VERB	v	Aspect=Inc|Mood=Ind|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 14	rugadu	rugadu	ADV	adv	_	_	advmod	_	_
 15	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -99546,7 +99546,7 @@
 7	tu	tu	ADV	adv	_	_	advmod	_	_
 8	...	...	PUNCT	punct	_	_	punct	_	_
 9	mato	mato	ADV	adv	_	_	advmod	_	_
-10	iregodaji	_	_	_	_	_	_	_	_
+10	iregodaji	rekodaji	ADP	posp	Number=Sing|Person=1	_	_	_	Auto=lemma+upos+xpos+feats
 11	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 672-14
@@ -102246,10 +102246,10 @@
 17	maku	maku	VERB	vt	Number=Sing|Person=3	_	_	_	Morph=0-maku
 18	ai	ji	ADP	posp	Number=Sing|Person=3	_	_	_	_
 19	,	,	PUNCT	punct	_	_	punct	_	_
-20	cebaru	_	_	_	_	_	_	_	_
+20	cebaru	cebaru	NOUN	n	Clusivity=Ex	_	_	_	Auto=lemma+upos+xpos+feats
 21	tabo	tabo	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-tabo
 22	,	,	PUNCT	punct	_	_	punct	_	_
-23	butugugoduwo	_	_	_	_	_	_	_	_
+23	butugugoduwo	butugugoduwo	VERB	v	Mood=Sub|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 24	cei	ji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	_	_	_	_
 25	,	,	PUNCT	punct	_	_	punct	_	_
 26	uwo	u	PRON	bi	Mood=Sub|Number=Sing|Person=3	_	nsubj	_	_
@@ -106589,7 +106589,7 @@
 9	..	..	PUNCT	punct	_	_	punct	_	_
 10	Icare	icare	ADV	adv	_	_	advmod	_	_
 11	iwo	a	PRON	bi	Mood=Sub|Number=Sing|Person=1	_	_	_	_
-12	aidugirire	_	_	_	_	_	_	_	_
+12	aidugirire	aidugiri	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 13	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 705-6
@@ -112618,7 +112618,7 @@
 7	br	br	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 8	...	...	PUNCT	punct	_	_	punct	_	_
 9	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
-10	tumugudo	_	_	_	_	_	_	_	_
+10	tumugudo	mugu	VERB	v	Person=3|Reflex=Yes|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
 11	woe	woe	ADV	adv	_	_	advmod	_	_
 12	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -118853,7 +118853,7 @@
 8	jooo	_	_	_	_	_	_	_	_
 9	iogi	_	_	_	_	_	_	_	_
 10	ike	ke	NOUN	n	Number=Sing|Person=1	_	_	_	_
-11	boi	_	_	_	_	_	_	_	_
+11	boi	boi	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 12	koia	koia	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-koia
 13	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -122718,7 +122718,7 @@
 14	Wo	wo	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
 15	!	!	PUNCT	punct	_	_	punct	_	_
 16	..	..	PUNCT	punct	_	_	punct	_	_
-17	awuge	_	_	_	_	_	_	_	_
+17	awuge	awu	PRON	pron	Number=Plur|PronType=Dem	_	_	_	Auto=lemma+upos+xpos+feats
 18	padu	_	_	_	_	_	_	_	_
 19	rakado	raka	VERB	vt	Number=Sing|Person=3|Voice=Cau	_	_	_	_
 20	!	!	PUNCT	punct	_	_	punct	_	_
@@ -123424,7 +123424,7 @@
 11	...	...	PUNCT	punct	_	_	punct	_	_
 12	Dukeje	dukeje	ADV	adv	_	_	advmod	_	_
 13	iage	ia	DET	det	Definite=Ind|Number=Plur|PronType=Art	_	_	_	_
-14	etaregodo	_	_	_	_	_	_	_	_
+14	etaregodo	aregodu	VERB	v	Number=Plur|Person=3|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
 15	pugeje	pugeje	ADV	adv	_	_	advmod	_	_
 16	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -133449,7 +133449,7 @@
 9	!	!	PUNCT	punct	_	_	punct	_	_
 10	..	..	PUNCT	punct	_	_	punct	_	_
 11	Tamearudu	_	_	_	_	_	_	_	_
-12	awadudo	_	_	_	_	_	_	_	_
+12	awadudo	awadu	VERB	v	Mood=Imp|Number=Sing|Person=2|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
 13	tai	_	_	_	_	_	_	_	_
 14	!	!	PUNCT	punct	_	_	punct	_	_
 
@@ -134862,7 +134862,7 @@
 4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0-ako=re
 5	kia	kia	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 6	...	...	PUNCT	punct	_	_	punct	_	_
-7	je	_	_	_	_	_	_	_	_
+7	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 8	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 847-7
@@ -149440,9 +149440,9 @@
 5	tb	tb	X	x	_	4	dep	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 6	!	!	PUNCT	punct	_	4	punct	_	Auto=head
 7	..	..	PUNCT	punct	_	4	punct	_	Auto=head+deprel
-8	tb	_	_	_	_	_	_	_	_
+8	tb	tb	X	x	_	_	_	_	Auto=lemma+upos+xpos
 9	...	...	PUNCT	punct	_	4	punct	_	Auto=head+deprel
-10	tb	_	_	_	_	_	_	_	_
+10	tb	tb	X	x	_	_	_	_	Auto=lemma+upos+xpos
 11	..	..	PUNCT	punct	_	4	punct	_	Auto=head+deprel
 12	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -152275,12 +152275,12 @@
 15	...	...	PUNCT	punct	_	_	punct	_	_
 16	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=u=re
 17	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
-18	agulha	_	_	_	_	_	_	_	_
+18	agulha	agulha	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
 19	ta	_	_	_	_	_	_	_	_
 20	piji	piji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-piji
 21	,	,	PUNCT	punct	_	_	punct	_	_
 22	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
-23	tumegido	_	_	_	_	_	_	_	_
+23	tumegido	tumegi	VERB	v	Person=3|Reflex=Yes|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
 24	paci	_	_	_	_	_	_	_	_
 25	toro	toro	ADV	adv	_	_	advmod	_	_
 26	piji	piji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-piji
@@ -153067,7 +153067,7 @@
 7	kuri	kuri	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos
 8	...	...	PUNCT	punct	_	_	punct	_	_
 9	kur	_	_	_	_	_	_	_	_
-10	i	_	_	_	_	_	_	_	_
+10	i	i	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 11	..	..	PUNCT	punct	_	_	_	_	_
 12	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -155497,9 +155497,9 @@
 9	Nonore	nono	ADV	adv	Mood=Ind	_	advmod	_	_
 10	icare	icare	ADV	adv	_	_	advmod	_	_
 11	kuri	_	_	_	_	_	_	_	_
-12	je	_	_	_	_	_	_	_	_
+12	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
-14	Missa	_	_	_	_	_	_	_	_
+14	Missa	missa	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
 15	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-to
 16	.	.	PUNCT	punct	_	_	punct	_	_
 
@@ -159804,7 +159804,7 @@
 12	toro	toro	ADV	adv	_	_	advmod	_	_
 13	,	,	PUNCT	punct	_	_	punct	_	_
 14	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
-15	Jarudori	_	_	_	_	_	_	_	_
+15	Jarudori	Jarudori	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
 16	paru	paru	NOUN	n	_	_	_	_	_
 17	towu	_	_	_	_	_	_	_	_
 18	awara	awara	NOUN	n	_	_	_	_	_

@@ -450,3 +450,14 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - boe_ero_07_31: FFG tirou *arokagado* do `# text` e fez de *Inagore* a raiz (lote em
   `CorBo/validation/revisao_ffg/boe_ero_07_31_20261219_*`).
 - Linha de base da validação (`CorBo/validation/baseline.json`) refeita com os números depois desta rodada.
+
+## Tokens sem UPOS preenchidos por consulta ao corpus (19/12/2026)
+
+- `scripts/fill_upos_lookup_20261219.py`: um token sem UPOS recebe a análise (LEMMA, UPOS, XPOS, FEATS) mais frequente
+  da mesma forma no corpus, quando a forma tem pelo menos 2 ocorrências anotadas e uma UPOS responde por 90% ou mais
+  delas. Só células vazias; HEAD e DEPREL não mudam.
+- É anotação automática: os campos preenchidos levam `Auto=`, e `AutoLowConf=Yes` quando a UPOS não é unânime. As
+  frases continuam silver; o gold não mudou.
+- 139 tokens preenchidos (registro em `CorBo/validation/upos_preenchidos_20261219.tsv`). Ficam para FFG 242: 142 de
+  formas ambíguas e 100 de formas raras ou nunca anotadas.
+- Validação: 511 → 372 erros; linha de base refeita.
