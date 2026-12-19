@@ -7,7 +7,7 @@
     "tokens": 101397,
     "sentences_with_full_syntax": 13377,
     "auto_sentences": 11774,
-    "auto_tokens": 55440,
+    "auto_tokens": 55579,
     "sentences_without_full_syntax": 591,
     "sentences_pending_tokenization": 259
   },
@@ -16,7 +16,7 @@
     "missing_text": 1,
     "private_use_character": 17,
     "root_mismatch": 109,
-    "upos_missing": 381
+    "upos_missing": 242
   },
   "warnings": {
     "feat_undocumented": 22,
@@ -25,5 +25,5 @@
     "pending_tokenization": 259,
     "text_punct_mismatch": 43
   },
-  "error_total": 511
+  "error_total": 372
 }
