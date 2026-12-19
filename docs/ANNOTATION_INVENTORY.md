@@ -10,9 +10,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 22057 |
 | `VERB` | verbo | 19544 |
-| `NOUN` | substantivo | 18993 |
-| `ADV` | advérbio | 12312 |
-| `ADP` | posposição | 9636 |
+| `NOUN` | substantivo | 18992 |
+| `ADV` | advérbio | 12313 |
+| `ADP` | posposição | 9637 |
 | `PRON` | pronome | 7165 |
 | `PROPN` | nome próprio | 3761 |
 | `DET` | determinante/artigo/demonstrativo | 3253 |
@@ -30,10 +30,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (22057) |
-| `n` | `NOUN` (18914), `VERB` (19), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (18913), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15115), `NOUN` (56), `ADV` (8) |
 | `adv` | `ADV` (12257), `NOUN` (1), `PRON` (1) |
-| `posp` | `ADP` (9628), `ADV` (4), `NOUN` (2), `VERB` (1) |
+| `posp` | `ADP` (9629), `ADV` (4), `NOUN` (2), `VERB` (1) |
 | `bi` | `PRON` (5982), `PROPN` (1) |
 | `propn` | `PROPN` (3710) |
 | `vt` | `VERB` (2598) |
@@ -69,30 +69,30 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | DEPREL | Tokens |
 |---|---:|
-| `punct` | 21902 |
-| `root` | 13629 |
-| `nsubj` | 11786 |
-| `advmod` | 11348 |
-| `obl` | 8945 |
-| `parataxis` | 5527 |
-| `nmod` | 5327 |
-| `case` | 5120 |
+| `punct` | 21901 |
+| `root` | 13602 |
+| `nsubj` | 11793 |
+| `advmod` | 11351 |
+| `obl` | 8948 |
+| `parataxis` | 5534 |
+| `nmod` | 5330 |
+| `case` | 5121 |
 | `_` | 3347 |
 | `ccomp` | 3241 |
 | `det` | 2763 |
-| `obj` | 2708 |
+| `obj` | 2712 |
 | `dep` | 1407 |
-| `flat` | 1262 |
-| `conj` | 909 |
+| `flat` | 1261 |
+| `conj` | 910 |
 | `aux` | 630 |
 | `cc` | 466 |
-| `discourse` | 377 |
+| `discourse` | 378 |
 | `xcomp` | 211 |
 | `mark` | 127 |
-| `appos` | 115 |
+| `appos` | 114 |
 | `advcl` | 65 |
 | `iobj:agent` | 59 |
-| `vocative` | 43 |
+| `vocative` | 44 |
 | `obl:agent` | 32 |
 | `dislocated` | 29 |
 | `iobj` | 12 |
@@ -132,9 +132,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1350 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 14026 |
+| `Number` | `Plur` | UD | plural | 14025 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 434 |
-| `Number` | `Sing` | UD | singular | 28281 |
+| `Number` | `Sing` | UD | singular | 28282 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 64 |
 | `Person` | `1` | UD | primeira pessoa | 10277 |
