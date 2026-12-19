@@ -70,12 +70,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 21901 |
-| `root` | 13612 |
-| `nsubj` | 11790 |
-| `advmod` | 11342 |
+| `root` | 13617 |
+| `nsubj` | 11789 |
+| `advmod` | 11339 |
 | `obl` | 8950 |
-| `parataxis` | 5536 |
-| `nmod` | 5329 |
+| `parataxis` | 5539 |
+| `nmod` | 5328 |
 | `case` | 5119 |
 | `_` | 3347 |
 | `ccomp` | 3241 |
@@ -83,7 +83,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `obj` | 2712 |
 | `dep` | 1407 |
 | `flat` | 1262 |
-| `conj` | 910 |
+| `conj` | 906 |
 | `aux` | 630 |
 | `cc` | 466 |
 | `discourse` | 378 |
@@ -93,7 +93,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `advcl` | 65 |
 | `iobj:agent` | 59 |
 | `vocative` | 44 |
-| `obl:agent` | 32 |
+| `obl:agent` | 33 |
 | `dislocated` | 29 |
 | `iobj` | 12 |
 | `acl` | 5 |
