@@ -9,10 +9,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 22059 |
-| `VERB` | verbo | 19514 |
-| `NOUN` | substantivo | 18934 |
+| `VERB` | verbo | 19515 |
+| `NOUN` | substantivo | 18935 |
 | `ADV` | advérbio | 12287 |
-| `ADP` | posposição | 9620 |
+| `ADP` | posposição | 9619 |
 | `PRON` | pronome | 7163 |
 | `PROPN` | nome próprio | 3758 |
 | `DET` | determinante/artigo/demonstrativo | 3252 |
@@ -32,13 +32,13 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (22059) |
-| `n` | `NOUN` (18856), `VERB` (19), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (15098), `NOUN` (56), `ADV` (8) |
+| `n` | `NOUN` (18857), `VERB` (19), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (15095), `NOUN` (56), `ADV` (8) |
 | `adv` | `ADV` (12232), `NOUN` (1), `PRON` (1) |
-| `posp` | `ADP` (9612), `ADV` (4), `VERB` (1), `NOUN` (1) |
+| `posp` | `ADP` (9611), `ADV` (4), `VERB` (1), `NOUN` (1) |
 | `bi` | `PRON` (5981), `PROPN` (1) |
 | `propn` | `PROPN` (3707) |
-| `vt` | `VERB` (2587) |
+| `vt` | `VERB` (2591) |
 | `dem` | `DET` (2476) |
 | `x` | `X` (1819), `AUX` (9), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1763) |
@@ -73,23 +73,23 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 21903 |
-| `root` | 13612 |
-| `nsubj` | 11781 |
+| `root` | 13637 |
+| `nsubj` | 11782 |
 | `advmod` | 11316 |
-| `obl` | 8945 |
-| `parataxis` | 5541 |
+| `obl` | 8943 |
+| `parataxis` | 5519 |
 | `nmod` | 5327 |
-| `case` | 5113 |
+| `case` | 5114 |
 | `_` | 3404 |
-| `ccomp` | 3235 |
-| `det` | 2764 |
-| `obj` | 2707 |
-| `dep` | 1410 |
-| `flat` | 1251 |
-| `conj` | 910 |
+| `ccomp` | 3234 |
+| `det` | 2763 |
+| `obj` | 2708 |
+| `dep` | 1407 |
+| `flat` | 1253 |
+| `conj` | 908 |
 | `aux` | 629 |
 | `cc` | 466 |
-| `discourse` | 375 |
+| `discourse` | 377 |
 | `xcomp` | 210 |
 | `mark` | 127 |
 | `appos` | 118 |
@@ -130,11 +130,11 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Gender` | `Fem` | UD | feminino (empréstimos?) | 6 |
 | `Gender` | `Masc` | UD | masculino (empréstimos?) | 2 |
 | `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 31 |
-| `Mood` | `Imp` | UD | imperativo | 278 |
+| `Mood` | `Imp` | UD | imperativo | 279 |
 | `Mood` | `Ind` | UD | indicativo | 18849 |
 | `Mood` | `Opt` | UD | optativo | 40 |
 | `Mood` | `Qop` | CorBo | (sem descrição) | 3 |
-| `Mood` | `Quot` | UD | quotativo (a confirmar) | 90 |
+| `Mood` | `Quot` | UD | quotativo (a confirmar) | 91 |
 | `Mood` | `Sub` | UD | subjuntivo/dependente (a confirmar) | 1080 |
 | `Nomzr` | `Loc` | CorBo | nominalização locativa (a confirmar) | 12 |
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1345 |
@@ -142,13 +142,13 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
 | `Number` | `Plur` | UD | plural | 13958 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 434 |
-| `Number` | `Sing` | UD | singular | 28293 |
+| `Number` | `Sing` | UD | singular | 28294 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 64 |
 | `Person` | `1` | UD | primeira pessoa | 10265 |
-| `Person` | `2` | UD | segunda pessoa | 2541 |
+| `Person` | `2` | UD | segunda pessoa | 2542 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 25732 |
+| `Person` | `3` | UD | terceira pessoa | 25731 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 67 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
@@ -163,7 +163,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 1856 |
 | `Speech` | `Ind` | CorBo | discurso indireto (a confirmar) | 149 |
 | `Speech` | `IndTrans` | CorBo | (a definir) | 7 |
-| `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 39 |
+| `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 38 |
 | `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1470 |
 | `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 355 |
 | `Voice` | `CPass` | CorBo | (sem descrição) | 7 |
