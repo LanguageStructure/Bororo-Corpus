@@ -438,3 +438,15 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - *kodiba* (ADV): `PronType=Int` em todas as 43 ocorrências (antes `_`, `Int` ou `Int=Yes`).
 - `scripts/fix_pamode_kodiba_20261219.py`, registro em `CorBo/validation/pamode_kodiba_20261219.tsv`. Gold alteradas por
   regra: 211-3, 580-5, 608-7, dic_0437; entrou no gold: 152-9. Validação: 540 → 529 erros.
+
+## Lote 3: duas raízes e rótulos root duplicados (revisão de FFG, 19/12/2026)
+
+- 36 frases entregues a FFG em CoNLL-U, com propostas já aplicadas nas 9 de duas raízes (o segundo verbo vira `ccomp`
+  de verbo de fala ou percepção, ou `parataxis`; *eto* `obl`; *jokodu* `flat`; *ji* ADP `obl`; ponto ligado à raiz).
+  FFG aceitou as propostas e revisou mais 8 frases (entre elas 96-1, 103-5, 105-2, 106-3, 209-7 e 894-3).
+  Integração por `scripts/merge_ffg_revision.py`, com o lote original (sem as propostas) como base; lote em
+  `CorBo/validation/revisao_ffg/lote3_20261219_*`, registro em `CorBo/validation/lote3_20261219_revisao_ffg.tsv`.
+- Acerto mecânico (`scripts/fix_lote3_acertos_20261219.py`): 894-3, FORM *Ma* → *ma*, como no `# text`.
+- boe_ero_07_31: FFG tirou *arokagado* do `# text` e fez de *Inagore* a raiz (lote em
+  `CorBo/validation/revisao_ffg/boe_ero_07_31_20261219_*`).
+- Linha de base da validação (`CorBo/validation/baseline.json`) refeita com os números depois desta rodada.

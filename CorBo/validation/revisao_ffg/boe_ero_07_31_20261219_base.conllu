@@ -1,0 +1,12 @@
+# sent_id = boe_ero_07_31
+# text = Inagore , arokagado , awiremode , mare kajao, akodo mai.
+# text_por = Eu disse: esforça-te. Ainda vais ter mulher. Mas aguarde, ainda és novo.
+1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	_	_	_	Morph=i=ako=re
+2	awiremode	awire	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	ccomp	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	mare	mare	CCONJ	cconj	_	5	cc	_	_
+5	kajao	kajao	NOUN	n	_	2	conj	_	Auto=lemma+upos+xpos
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	akodo	ako	VERB	v	Number=Sing|Person=2	8	advmod	_	_
+8	mai	mai	NOUN	posp	Number=Sing|Person=3	5	parataxis	_	_
+9	.	.	PUNCT	punct	_	8	punct	_	_
