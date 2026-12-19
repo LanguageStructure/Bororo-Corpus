@@ -10,12 +10,12 @@
           "origin": "CorBo"
         },
         "IncProg": {
-          "count": 4,
+          "count": 7,
           "description": "incoativo-progressivo (-godu- + -nu-)",
           "origin": "CorBo"
         },
         "Prog": {
-          "count": 523,
+          "count": 521,
           "description": "progressivo",
           "origin": "UD"
         }
@@ -57,7 +57,7 @@
           "origin": "UD"
         },
         "Dim": {
-          "count": 587,
+          "count": 588,
           "description": "diminutivo",
           "origin": "UD"
         }
@@ -66,7 +66,7 @@
     "Deixis": {
       "values": {
         "Dist": {
-          "count": 9,
+          "count": 10,
           "description": "distal",
           "origin": "UD"
         },
@@ -136,7 +136,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 18846,
+          "count": 18849,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -189,17 +189,17 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 13959,
+          "count": 13958,
           "description": "plural",
           "origin": "UD"
         },
         "Sgtv": {
-          "count": 435,
+          "count": 434,
           "description": "singulativo (formas em -du/-edu: baraedu, imedu, onaregedu)",
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28285,
+          "count": 28293,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,12 +222,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10252,
+          "count": 10265,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 2542,
+          "count": 2541,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -237,7 +237,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25737,
+          "count": 25732,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -265,7 +265,7 @@
     "Polarity": {
       "values": {
         "Neg": {
-          "count": 1530,
+          "count": 1532,
           "description": "negativo",
           "origin": "UD"
         }
@@ -379,7 +379,7 @@
           "origin": "CorBo"
         },
         "Pass": {
-          "count": 85,
+          "count": 84,
           "description": "passivo",
           "origin": "UD"
         }
