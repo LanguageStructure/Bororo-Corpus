@@ -8,9 +8,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | UPOS | Descrição | Tokens |
 |---|---|---:|
-| `PUNCT` | pontuação | 22057 |
-| `VERB` | verbo | 19517 |
-| `NOUN` | substantivo | 18935 |
+| `PUNCT` | pontuação | 22055 |
+| `VERB` | verbo | 19515 |
+| `NOUN` | substantivo | 18937 |
 | `ADV` | advérbio | 12293 |
 | `ADP` | posposição | 9621 |
 | `PRON` | pronome | 7163 |
@@ -29,14 +29,14 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | XPOS | UPOS observados |
 |---|---|
-| `punct` | `PUNCT` (22057) |
-| `n` | `NOUN` (18857), `VERB` (19), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (15097), `NOUN` (56), `ADV` (8) |
+| `punct` | `PUNCT` (22055) |
+| `n` | `NOUN` (18858), `VERB` (19), `ADV` (7), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (15093), `NOUN` (56), `ADV` (8) |
 | `adv` | `ADV` (12238), `NOUN` (1), `PRON` (1) |
-| `posp` | `ADP` (9613), `ADV` (4), `VERB` (1), `NOUN` (1) |
+| `posp` | `ADP` (9613), `ADV` (4), `NOUN` (2), `VERB` (1) |
 | `bi` | `PRON` (5981), `PROPN` (1) |
 | `propn` | `PROPN` (3707) |
-| `vt` | `VERB` (2591) |
+| `vt` | `VERB` (2593) |
 | `dem` | `DET` (2476) |
 | `x` | `X` (1819), `AUX` (9), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1763) |
@@ -69,30 +69,30 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | DEPREL | Tokens |
 |---|---:|
-| `punct` | 21903 |
-| `root` | 13639 |
-| `nsubj` | 11785 |
-| `advmod` | 11344 |
-| `obl` | 8944 |
-| `parataxis` | 5524 |
+| `punct` | 21902 |
+| `root` | 13629 |
+| `nsubj` | 11786 |
+| `advmod` | 11348 |
+| `obl` | 8945 |
+| `parataxis` | 5527 |
 | `nmod` | 5327 |
-| `case` | 5119 |
-| `_` | 3353 |
-| `ccomp` | 3235 |
+| `case` | 5120 |
+| `_` | 3347 |
+| `ccomp` | 3241 |
 | `det` | 2763 |
 | `obj` | 2708 |
 | `dep` | 1407 |
-| `flat` | 1263 |
-| `conj` | 908 |
+| `flat` | 1262 |
+| `conj` | 909 |
 | `aux` | 630 |
 | `cc` | 466 |
 | `discourse` | 377 |
-| `xcomp` | 210 |
+| `xcomp` | 211 |
 | `mark` | 127 |
-| `appos` | 118 |
+| `appos` | 115 |
 | `advcl` | 65 |
 | `iobj:agent` | 59 |
-| `vocative` | 42 |
+| `vocative` | 43 |
 | `obl:agent` | 32 |
 | `dislocated` | 29 |
 | `iobj` | 12 |
@@ -127,7 +127,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Mood` | `Opt` | UD | optativo | 40 |
 | `Mood` | `Qop` | CorBo | (sem descrição) | 3 |
 | `Mood` | `Quot` | UD | quotativo (a confirmar) | 91 |
-| `Mood` | `Sub` | UD | subjuntivo/dependente (a confirmar) | 1080 |
+| `Mood` | `Sub` | UD | subjuntivo/dependente (a confirmar) | 1081 |
 | `Nomzr` | `Loc` | CorBo | nominalização locativa (a confirmar) | 12 |
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1345 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
@@ -138,9 +138,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 64 |
 | `Person` | `1` | UD | primeira pessoa | 10266 |
-| `Person` | `2` | UD | segunda pessoa | 2543 |
+| `Person` | `2` | UD | segunda pessoa | 2545 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 25734 |
+| `Person` | `3` | UD | terceira pessoa | 25732 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 67 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
