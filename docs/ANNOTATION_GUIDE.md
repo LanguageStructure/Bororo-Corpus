@@ -417,3 +417,24 @@ Decisões de FFG sobre dois tipos de erro de validação, aplicadas por `scripts
 - Ficam para FFG: ciclos em 373-6, 710-5 e 986-4; 464-18 (Bororo no `# text_por`, sem `# text`); 240-1 (tokens sem
   anotação).
 - Validação: 578 → 552 erros (ciclos 6 → 3); gold +9 frases (1.972).
+
+## Correções mecânicas de formato (19/12/2026)
+
+`scripts/fix_mecanicos_20261219.py` (registro em `CorBo/validation/mecanicos_20261219.tsv`), sem decisão de análise:
+valores tirados da mesma forma no resto do corpus ou de regras já decididas (FORM segue o `# text`; posposição sem
+prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
+
+- FEATS malformados: *boekare* `Polarity` → `Polarity=Neg`; *pijire* `=Sing` → `Number=Sing`; espaço solto em
+  *remawunure*; *tawo* `Number=≈` → `Number=Plur|Person=2`; `Reflex` → `Reflex=Yes` (dic_0393, dic_0394); `1` → `_`
+  num ponto (dic_0895).
+- FORM segue o `# text`: 199-1 *Ba*, 211-2 *Icare*, 267-1 *hu*.
+- Token que faltava: *to* final (ADP, `case` de *moto*) em 434-6 e 486-8.
+- Validação: 552 → 540 erros.
+
+## *pamode* e *kodiba* (FFG, 19/12/2026)
+
+- *pamode* (PRON): o número é sempre plural. Todos os tokens passam a `Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr`
+  (51 tinham `Number=Sing`, 1 tinha FEATS corrompido), e o lema passa a ser *pa* (53 tinham *u*, o pronome de 3ª pessoa).
+- *kodiba* (ADV): `PronType=Int` em todas as 43 ocorrências (antes `_`, `Int` ou `Int=Yes`).
+- `scripts/fix_pamode_kodiba_20261219.py`, registro em `CorBo/validation/pamode_kodiba_20261219.tsv`. Gold alteradas por
+  regra: 211-3, 580-5, 608-7, dic_0437; entrou no gold: 152-9. Validação: 540 → 529 erros.

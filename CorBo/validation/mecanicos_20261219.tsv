@@ -1,0 +1,13 @@
+sent_id	token	forma	coluna	antes	depois
+criação-016	9	boekare	FEATS	Mood=Ind|Polarity	Mood=Ind|Polarity=Neg
+6-3	3	pijire	FEATS	=Sing|Mood=Ind|Person=3	Mood=Ind|Number=Sing|Person=3
+199-1	8	ba	FORM	ba	Ba
+211-2	4	icare	FORM	icare	Icare
+267-1	8	Hu	FORM	Hu	hu
+335-4	3	remawunure	FEATS	 |Aspect=Prog|Mood=Ind	Aspect=Prog|Mood=Ind
+434-6	10	to	token novo		"10	to	to	ADP	posp	Number=Sing|Person=3	9	case	_	Morph=0-to"
+486-8	22	to	token novo		"22	to	to	ADP	posp	Number=Sing|Person=3	21	case	_	Morph=0-to"
+767-2	4	tawo	FEATS	Mood=Sub|Number=≈	Mood=Sub|Number=Plur|Person=2
+dic_0393	3	cibi	FEATS	Person=3|Reflex	Person=3|Reflex=Yes
+dic_0394	2	cie	FEATS	Person=3|Reflex	Person=3|Reflex=Yes
+dic_0895	5	.	FEATS	1	_
