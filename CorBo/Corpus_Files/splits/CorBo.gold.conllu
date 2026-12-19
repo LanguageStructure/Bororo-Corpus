@@ -1946,6 +1946,18 @@
 2	raire	rai	ADV	adv	Mood=Ind	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
+# sent_id = 6-3
+# text = Adugo Jari pijire cedure Bopejao kae .
+# text_por = De Adugo Jari fomos para Bopejao.
+# text_eng =
+1	Adugo	adugo	NOUN	n	_	2	nmod	_	_
+2	Jari	jari	NOUN	n	_	4	obl	_	_
+3	pijire	piji	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	_
+4	cedure	tu	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=tu=re
+5	Bopejao	Bopejao	PROPN	propn	_	4	obl	_	_
+6	kae	kae	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-kae
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
 # sent_id = 7-1
 # text = Icare cedure piji pugeje .
 # text_por = Depois fomos embora dali novamente.
@@ -5861,6 +5873,15 @@
 2	iture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=tu=re
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
+# sent_id = 152-9
+# text = Kodiba taregodukare iwogai ?
+# text_por = Por que vocês não vieram me procurar?
+# text_eng =
+1	Kodiba	kodiba	ADV	adv	PronType=Int	2	advmod	_	_
+2	taregodukare	aregodu	VERB	v	Mood=Ind|Number=Plur|Person=2|Polarity=Neg	0	root	_	_
+3	iwogai	bogai	ADP	posp	Number=Sing|Person=1	2	obl	_	_
+4	?	?	PUNCT	punct	_	2	punct	_	_
+
 # sent_id = 152-11
 # text = Kirabodu !
 # text_por = Que coisa!
@@ -6503,7 +6524,7 @@
 1	Awu	awu	DET	dem	Deixis=Prox	2	det	_	_
 2	domingo	domingo	NOUN	n	_	6	obl	_	_
 3	kejere	keje	ADP	posp	_	2	case	_	_
-4	pamode	u	PRON	bi	Clusivity=In|Mood=Ind|Number=Sing|Person=1|Status=Irr	6	nsubj	_	_
+4	pamode	pa	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr	6	nsubj	_	_
 5	boe	boe	NOUN	n	Number=Sing	6	obj	_	_
 6	akedudo	akedu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
 7	.	.	PUNCT	punct	_	6	punct	_	_
@@ -9390,7 +9411,7 @@
 3	kae	kae	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-kae
 4	dukeje	dukeje	SCONJ	sconj	_	1	mark	_	_
 5	,	,	PUNCT	punct	_	1	punct	_	_
-6	pamode	u	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr	10	nsubj	_	_
+6	pamode	pa	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr	10	nsubj	_	_
 7	nowu	nowu	DET	dem	Deixis=Med	8	det	_	_
 8	kare	karo	NOUN	n	Number=Plur	10	obj	_	_
 9	ki	ki	NOUN	n	_	8	nmod	_	_
@@ -9699,7 +9720,7 @@
 # text = Kodiba ?
 # text_por = Por que?
 # text_eng =
-1	Kodiba	kodiba	ADV	adv	_	0	root	_	_
+1	Kodiba	kodiba	ADV	adv	PronType=Int	0	root	_	_
 2	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 610-22
@@ -13451,6 +13472,26 @@
 3	cemagu	maku	VERB	v	Clusivity=Ex|Number=Plur|Person=1	1	ccomp	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
+# sent_id = dic_0393
+# text = amode pori cibi .
+# text_por = você vai encher de água o pote.
+# text_eng = 
+1	amode	a	PRON	bi	Mood=Ind|Number=Sing|Person=2|Status=Irr	3	nsubj	_	_
+2	pori	pori	NOUN	n	_	3	obj	_	_
+3	cibi	ibi	VERB	vt	Person=3|Reflex=Yes	0	root	_	_
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = dic_0394
+# text = ure cie bu bapera keje .
+# text_por = ele pôs seu próprio nome no papel: assinou.
+# text_eng = 
+1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Morph=u=re
+2	cie	ie	NOUN	n	Person=3|Reflex=Yes	3	obj	_	_
+3	bu	bu	VERB	v	Number=Sing|Person=3	0	root	_	Morph=0-bu
+4	bapera	bapera	NOUN	n	_	3	obl	_	_
+5	keje	keje	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-keje
+6	.	.	PUNCT	punct	_	3	punct	_	_
+
 # sent_id = dic_0397
 # text = kabida .
 # text_por = lugar onde se limpa algo.
@@ -13594,7 +13635,7 @@
 # text = kodiba are aedurudo ?
 # text_por = porque você se ofendeu?
 # text_eng = 
-1	kodiba	kodiba	ADV	adv	Int=Yes	3	advmod	_	_
+1	kodiba	kodiba	ADV	adv	PronType=Int	3	advmod	_	_
 2	are	a	PRON	bi	Number=Sing|Person=2	3	nsubj	_	_
 3	aedurudo	aeduru	VERB	vt	Number=Sing|Person=2|Voice=Cau	0	root	_	_
 4	?	?	PUNCT	punct	_	3	punct	_	_
@@ -15301,6 +15342,16 @@
 1	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Morph=u=re
 2	tuguo	kuo	VERB	v	Number=Sing|Person=3	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = dic_0895
+# text = akurodudo ba aregodu tabo .
+# text_por = fica acordado de madrugada.
+# text_eng = 
+1	akurodudo	kurodu	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
+2	ba	ba	NOUN	n	_	3	nmod	_	_
+3	aregodu	aregodu	VERB	vi	_	1	obl	_	_
+4	tabo	tabo	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-tabo
+5	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = dic_0896
 # text = are acebado akuroro ce .
