@@ -375,3 +375,28 @@ ser a base da rodada seguinte.
   `# text` (confirmados por FFG); ZeAnta.34 *ko* sem HEAD > raiz e ZePesq.26 *kiarire* `root` > `parataxis`
   (suposições, a conferir por FFG). Registro: `CorBo/validation/nonato2008_correcoes_20261219.tsv`.
 - As sentenças continuam silver (`# auto_annotation`). Erros de validação: 657, sem mudança.
+
+## Ciclos e raízes mal rotuladas (19/12/2026)
+
+Decisões de FFG sobre dois tipos de erro de validação, aplicadas por `scripts/fix_cycles_and_roots_20261219.py`
+(registro em `CorBo/validation/ciclos_raizes_20261219.tsv`):
+
+- **Token que depende de si mesmo** (HEAD = o próprio ID): passa a depender da raiz da frase, com o DEPREL que já
+  tinha. Ex.: em *Akado awu Boe ero ji .*, *ero* (obl) passa a depender de *Akado*. 57 frases. Os ciclos mais
+  longos (7 frases: 373-6, 710-5, 986-4, dic_0491, dic_0581, dic_0686, dic_1319; a dic_0491 foi resolvida depois por FFG) ficam para revisão manual.
+- **Raiz com outro rótulo** (um só token com HEAD=0, rotulado advmod, nsubj, punct…, e nenhum root): o verbo
+  principal vira root (o primeiro VERB sem outro VERB entre ele e a raiz antiga), e a raiz antiga passa a depender
+  dele com o rótulo que tinha. Ex.: *Oino . Ainore Boe egore*: *egore* vira root e *Oino* fica advmod de *egore*.
+  25 frases (24 com troca de raiz, 1 em que a raiz já era VERB e só o rótulo mudou).
+- **Frases sem verbo** com o mesmo problema (65: 55 com predicado não verbal, como *Boe kimo* e *Ukare edo kabi*,
+  e 10 só com pontuação) não mudaram: a decisão sobre a raiz é de FFG.
+- Mudanças por regra, sem `Auto=`. 47 frases totalmente manuais passaram a não ter erro e entraram no gold;
+  estão listadas para FFG conferir. Validação: 657 → 579 erros (cycle 60 → 7, root_mismatch 141 → 116).
+- **Revisão de FFG das 48 frases** (as 47 que entraram no gold e a dic_0491): FFG corrigiu 21 delas (árvores,
+  traços, lemas, XPOS, `# text` e `# text_por`, inclusive traduções que estavam em linhas trocadas, como 111-4 e
+  370-5). Integradas por `scripts/merge_ffg_revision.py` (mescla em três vias; lote guardado em
+  `CorBo/validation/revisao_ffg/`, registro em `CorBo/validation/ciclos_raizes_20261219_revisao_ffg.tsv`).
+  Acertos depois da revisão em `scripts/fix_revisao_ciclos_raizes_20261219.py`: `cases` → `case` (53-2),
+  `disocurse` → `discourse` (873-13), `# text` com *uu* (464-15) e com *taeruduiwado* (701-6, a conferir).
+  dic_0491: *kare* passa a ser obj de *erego* (HEAD 3 → 5, FFG), o que desfaz o ciclo. Validação final: 578 erros;
+  gold +48 frases.

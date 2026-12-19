@@ -1,0 +1,225 @@
+sent_id	regra	token	forma	campo	antes	depois	nota
+boe_ero_02_22	raiz	13	roiwado	HEAD/DEPREL	6/ccomp	0/root	verbo principal
+boe_ero_02_22	raiz	1	Ica	HEAD	0	13	antiga raiz, mantém advmod
+boe_ero_02_33-2	raiz	4	ema				pulado: frase sem VERB
+boe_ero_03_33	raiz	5	erduwakare	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+boe_ero_03_33	raiz	1	Mare	HEAD	0	5	antiga raiz, mantém cc
+boe_ero_07_69	raiz	7	egore	HEAD/DEPREL	3/parataxis	0/root	verbo principal
+boe_ero_07_69	raiz	3	Oino	HEAD	0	7	antiga raiz, mantém advmod
+boe_ero_08_10	ciclo	4	ero	HEAD	4	1	raiz: 1 Akado
+boe_ero_08_10	gold?						sem marcas automáticas: pode entrar no gold
+AdugoBiri-2.10#54	ciclo	4	apodu	HEAD	4	3	raiz: 3 etaregodui
+AdugoBiri-2.10#54	ciclo	12	reo	HEAD	12	3	raiz: 3 etaregodui
+4-5	ciclo	9	dupijire	HEAD	9	4	raiz: 4 eture
+4-5	ciclo	14	dupijire	HEAD	14	4	raiz: 4 eture
+19-3	ciclo	6	ure	HEAD	6	3	raiz: 3 maku
+19-3	ciclo	13	ure	HEAD	13	3	raiz: 3 maku
+19-3	gold?						sem marcas automáticas: pode entrar no gold
+44-1	ciclo	2	tagiarimodukana	HEAD	2	1	raiz: 1 Inagore
+44-1	gold?						sem marcas automáticas: pode entrar no gold
+53-2	ciclo	2	nowu	HEAD	2	1	raiz: 1 Cedaregodure
+53-2	gold?						sem marcas automáticas: pode entrar no gold
+84-1#2	raiz	1	Iregodure	DEPREL	det	root	a raiz já é VERB
+90-9	ciclo	1	Inure	HEAD	1	2	raiz: 2 gorido
+90-9	gold?						sem marcas automáticas: pode entrar no gold
+100-2	ciclo	2	itaregodu	HEAD	2	1	raiz: 1 Inagore
+100-2	gold?						sem marcas automáticas: pode entrar no gold
+111-4	ciclo	3	meriri	HEAD	3	4	raiz: 4 kudugodure
+111-4	gold?						sem marcas automáticas: pode entrar no gold
+146-7	raiz	5	pemegakare	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+146-7	raiz	1	Woe	HEAD	0	5	antiga raiz, mantém advmod
+149-4	raiz	1	Marigu				pulado: frase sem VERB
+159-7	raiz	5	egore	HEAD/DEPREL	2/parataxis	0/root	verbo principal
+159-7	raiz	2	!	HEAD	0	5	antiga raiz, mantém punct
+197-8	raiz	1	Nono				pulado: frase sem VERB
+212-4	raiz	2	rugadu				pulado: frase sem VERB
+217-3	raiz	1	Toro				pulado: frase sem VERB
+278-6	ciclo	2	ere	HEAD	2	3	raiz: 3 tumugudo
+278-6	gold?						sem marcas automáticas: pode entrar no gold
+336-1	raiz	1	...				pulado: frase sem VERB
+337-14	raiz	2	padure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+337-14	raiz	1	Emare	HEAD	0	2	antiga raiz, mantém nsubj
+339-4	raiz	5	amagadu	HEAD/DEPREL	2/parataxis	0/root	verbo principal
+339-4	raiz	2	dukodire	HEAD	0	5	antiga raiz, mantém advmod
+345-1	raiz	1	...				pulado: frase sem VERB
+347-3	ciclo	2	bogai	HEAD	2	1	raiz: 1 Tarego
+360-5	raiz	2	kodure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+360-5	raiz	1	Emare	HEAD	0	2	antiga raiz, mantém nsubj
+370-5	ciclo	5	kae	HEAD	5	1	raiz: 1 Cedaregodure
+370-5	gold?						sem marcas automáticas: pode entrar no gold
+374-9	ciclo	2	ure	HEAD	2	3	raiz: 3 tawuje
+374-9	gold?						sem marcas automáticas: pode entrar no gold
+374-18	ciclo	3	tu	HEAD	3	2	raiz: 2 ko
+374-18	gold?						sem marcas automáticas: pode entrar no gold
+391-1	raiz	3	jice				pulado: frase sem VERB
+402-7	raiz	3	marigudu				pulado: frase sem VERB
+407-6	raiz	1	Marigu				pulado: frase sem VERB
+426-4	ciclo	2	kaiba	HEAD	2	1	raiz: 1 Egore
+426-4	gold?						sem marcas automáticas: pode entrar no gold
+439-10	ciclo	2	ji	HEAD	2	1	raiz: 1 iorudure
+459-2	raiz	3	woe				pulado: frase sem VERB
+459-3	raiz	2	jamedu				pulado: frase sem VERB
+464-15	ciclo	1	Icare	HEAD	1	2	raiz: 2 inagore
+464-15	gold?						sem marcas automáticas: pode entrar no gold
+492-8	raiz	3	woe				pulado: frase sem VERB
+493-16	raiz	6	jerimagadure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+493-16	raiz	1	Mare	HEAD	0	6	antiga raiz, mantém cc
+496-19	raiz	2	kimo				pulado: frase sem VERB
+502-15	raiz	1	Marigu				pulado: frase sem VERB
+502-19	raiz	1	Marigu				pulado: frase sem VERB
+511-5	raiz	5	jamedu				pulado: frase sem VERB
+517-7	raiz	1	Barogwa				pulado: frase sem VERB
+517-15	raiz	4	jamedu				pulado: frase sem VERB
+518-6	ciclo	1	Care	HEAD	1	2	raiz: 2 cedure
+518-6	gold?						sem marcas automáticas: pode entrar no gold
+538-2	raiz	2	mugure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+538-2	raiz	1	Emare	HEAD	0	2	antiga raiz, mantém nsubj
+541-11	raiz	6	kodure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+541-11	raiz	1	Barogwa	HEAD	0	6	antiga raiz, mantém nsubj
+544-12	raiz	4	kimo				pulado: frase sem VERB
+580-9	ciclo	1	Icare	HEAD	1	2	raiz: 2 boecodure
+580-9	gold?						sem marcas automáticas: pode entrar no gold
+581-4	ciclo	2	buke	HEAD	2	3	raiz: 3 bu
+581-4	gold?						sem marcas automáticas: pode entrar no gold
+585-3	raiz	3	ire				pulado: frase sem VERB
+585-12	raiz	1	Ire				pulado: frase sem VERB
+590-3	raiz	1	Ure				pulado: frase sem VERB
+591-4	raiz	2	kodure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+591-4	raiz	1	Emare	HEAD	0	2	antiga raiz, mantém nsubj
+592-1	raiz	1	...				pulado: frase sem VERB
+600-17	raiz	1	Tu				pulado: frase sem VERB
+601-1	raiz	1	...				pulado: frase sem VERB
+615-1	raiz	1	...				pulado: frase sem VERB
+616-15	raiz	2	jamedu				pulado: frase sem VERB
+623-10	raiz	1	Icare				pulado: frase sem VERB
+636-5	raiz	2	jordiware	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+636-5	raiz	1	Emare	HEAD	0	2	antiga raiz, mantém nsubj
+636-7	raiz	2	makore	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+636-7	raiz	1	Emare	HEAD	0	2	antiga raiz, mantém nsubj
+647-1	raiz	1	Care				pulado: frase sem VERB
+650-11	raiz	4	woe				pulado: frase sem VERB
+673-1	raiz	1	Dukejere				pulado: frase sem VERB
+678-8	raiz	3	pagare				pulado: frase sem VERB
+701-6	ciclo	4	inure	HEAD	4	2	raiz: 2 tawie
+701-6	gold?						sem marcas automáticas: pode entrar no gold
+705-3	raiz	3	udo				pulado: frase sem VERB
+712-8	raiz	2	mugure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+712-8	raiz	1	Emare	HEAD	0	2	antiga raiz, mantém nsubj
+720-8	raiz	5	baruto				pulado: frase sem VERB
+722-9	raiz	5	baruto				pulado: frase sem VERB
+726-2	raiz	2	pagare				pulado: frase sem VERB
+735-4	raiz	3	ure				pulado: frase sem VERB
+747-6	raiz	2	jamedu				pulado: frase sem VERB
+756-5	raiz	2	edo				pulado: frase sem VERB
+756-7	raiz	3	edo				pulado: frase sem VERB
+758-7	ciclo	1	Boe	HEAD	1	9	raiz: 9 ekamode
+758-7	gold?						sem marcas automáticas: pode entrar no gold
+758-9	ciclo	3	boe	HEAD	3	2	raiz: 2 ekudure
+758-9	gold?						sem marcas automáticas: pode entrar no gold
+770-18	raiz	4	baruto				pulado: frase sem VERB
+773-18	ciclo	5	boito	HEAD	5	1	raiz: 1 Kodure
+775-1	raiz	1	...				pulado: frase sem VERB
+778-1	raiz	1	...				pulado: frase sem VERB
+782-1	raiz	1	...				pulado: frase sem VERB
+791-2	raiz	5	emagare	HEAD/DEPREL	2/parataxis	0/root	verbo principal
+791-2	raiz	2	!	HEAD	0	5	antiga raiz, mantém punct
+797-5	raiz	2	cere				pulado: frase sem VERB
+799-5	raiz	1	oino				pulado: frase sem VERB
+799-13	raiz	2	jice				pulado: frase sem VERB
+813-3	raiz	7	mugudodure	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+813-3	raiz	1	Mare	HEAD	0	7	antiga raiz, mantém cc
+818-2	raiz	1	Emare				pulado: frase sem VERB
+818-3	raiz	5	towuje	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+818-3	raiz	1	Emare	HEAD	0	5	antiga raiz, mantém nsubj
+832-4	raiz	2	jamedu				pulado: frase sem VERB
+840-1	raiz	9	akedudo	HEAD/DEPREL	2/parataxis	0/root	verbo principal
+840-1	raiz	2	!	HEAD	0	9	antiga raiz, mantém punct
+847-5	raiz	3	jamedu				pulado: frase sem VERB
+847-9	raiz	1	Marigu				pulado: frase sem VERB
+848-3	raiz	3	padu	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+848-3	raiz	1	Emare	HEAD	0	3	antiga raiz, mantém nsubj
+856-11	raiz	3	tado				pulado: frase sem VERB
+862-3	ciclo	4	bakororodoge	HEAD	4	5	raiz: 5 emedure
+862-3	gold?						sem marcas automáticas: pode entrar no gold
+865-6	ciclo	2	bokwa	HEAD	2	1	raiz: 1 Rokoe
+865-6	gold?						sem marcas automáticas: pode entrar no gold
+865-11	raiz	1	Mariguduboe				pulado: frase sem VERB
+866-11	ciclo	3	ewidodu	HEAD	3	4	raiz: 4 akedudo
+866-11	gold?						sem marcas automáticas: pode entrar no gold
+872-4	ciclo	2	kurirewu	HEAD	2	3	raiz: 3 mugure
+872-4	gold?						sem marcas automáticas: pode entrar no gold
+873-13	ciclo	1	Ioku	HEAD	1	2	raiz: 2 butu
+873-13	gold?						sem marcas automáticas: pode entrar no gold
+885-9	raiz	1	Oinore				pulado: frase sem VERB
+888-8	raiz	2	are				pulado: frase sem VERB
+891-12	raiz	1	Oinore				pulado: frase sem VERB
+895-4	ciclo	2	kuiada	HEAD	2	1	raiz: 1 Tagudumode
+895-4	ciclo	3	kuru	HEAD	3	1	raiz: 1 Tagudumode
+895-4	gold?						sem marcas automáticas: pode entrar no gold
+917-4	raiz	4	cenagore	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+917-4	raiz	1	Care	HEAD	0	4	antiga raiz, mantém advmod
+922-4	raiz	5	ure				pulado: frase sem VERB
+933-5	ciclo	2	padre	HEAD	2	3	raiz: 3 bie
+933-5	gold?						sem marcas automáticas: pode entrar no gold
+943-6	raiz	4	Akore	HEAD/DEPREL	5/parataxis	0/root	verbo principal
+943-6	raiz	5	emagere	HEAD	0	4	antiga raiz, mantém nsubj
+943-8	raiz	2	ekodo	HEAD/DEPREL	1/parataxis	0/root	verbo principal
+943-8	raiz	1	Emagere	HEAD	0	2	antiga raiz, mantém nsubj
+956-1	raiz	1	.				pulado: frase sem VERB
+957-1	raiz	1	...				pulado: frase sem VERB
+960-11	raiz	1	Icare				pulado: frase sem VERB
+961-12	raiz	1	Mare				pulado: frase sem VERB
+964-7	raiz	5	woe				pulado: frase sem VERB
+974-6	ciclo	5	bokware	HEAD	5	1	raiz: 1 Ierimaga
+974-6	raiz	1	Ierimaga				pulado: frase sem VERB
+982-8	ciclo	9	Ri	HEAD	9	1	raiz: 1 Kodo
+982-8	gold?						sem marcas automáticas: pode entrar no gold
+984-7	raiz	6	aremo	HEAD/DEPREL	2/parataxis	0/root	verbo principal
+984-7	raiz	2	rugadu	HEAD	0	6	antiga raiz, mantém advmod
+dic_0352	ciclo	1	ceiagu	HEAD	1	2	raiz: 2 cemagu
+dic_0352	gold?						sem marcas automáticas: pode entrar no gold
+dic_0470	ciclo	4	boe	HEAD	4	1	raiz: 1 akore
+dic_0470	gold?						sem marcas automáticas: pode entrar no gold
+dic_0491	ciclo	1	ere	HEAD	1	5	raiz: 5 erego
+dic_0491	gold?						sem marcas automáticas: pode entrar no gold
+dic_0503	ciclo	4	buke	HEAD	4	1	raiz: 1 iwiagodure
+dic_0548	ciclo	2	ji	HEAD	2	1	raiz: 1 iorudure
+dic_0548	gold?						sem marcas automáticas: pode entrar no gold
+dic_0555	ciclo	3	mare	HEAD	3	1	raiz: 1 ioruduwa
+dic_0555	gold?						sem marcas automáticas: pode entrar no gold
+dic_0578	ciclo	1	cege	HEAD	1	2	raiz: 2 rore
+dic_0578	gold?						sem marcas automáticas: pode entrar no gold
+dic_0590	ciclo	2	bai	HEAD	2	1	raiz: 1 igwarinure
+dic_0590	gold?						sem marcas automáticas: pode entrar no gold
+dic_0686	ciclo	3	ikudo				pulado: 0 raízes
+dic_0702	ciclo	3	are	HEAD	3	4	raiz: 4 ewido
+dic_0736	ciclo	3	pobo	HEAD	3	2	raiz: 2 ikiredo
+dic_0736	gold?						sem marcas automáticas: pode entrar no gold
+dic_0769	ciclo	1	ure	HEAD	1	2	raiz: 2 tuiwodo
+dic_0769	gold?						sem marcas automáticas: pode entrar no gold
+dic_0772	ciclo	4	tabo	HEAD	4	2	raiz: 2 iworinure
+dic_0772	gold?						sem marcas automáticas: pode entrar no gold
+dic_0968	raiz	3	ure				pulado: frase sem VERB
+dic_0994	ciclo	2	pudonaji	HEAD	2	1	raiz: 1 eture
+dic_0994	gold?						sem marcas automáticas: pode entrar no gold
+dic_1082	ciclo	1	parade	HEAD	1	2	raiz: 2 pamagu
+dic_1082	gold?						sem marcas automáticas: pode entrar no gold
+dic_1140	ciclo	1	ure	HEAD	1	2	raiz: 2 turiago
+dic_1140	gold?						sem marcas automáticas: pode entrar no gold
+dic_1306	ciclo	1	ui	HEAD	1	2	raiz: 2 tugeragu
+dic_1306	gold?						sem marcas automáticas: pode entrar no gold
+dic_0006	ciclo	2	woewu	HEAD	2	4	raiz: 4 pemegare
+dic_0006	gold?						sem marcas automáticas: pode entrar no gold
+dic_0021	ciclo	3	boe	HEAD	3	4	raiz: 4 maku
+dic_0021	gold?						sem marcas automáticas: pode entrar no gold
+dic_0150	ciclo	1	anure	HEAD	1	2	raiz: 2 amagu
+dic_0150	gold?						sem marcas automáticas: pode entrar no gold
+dic_0151	ciclo	1	anure	HEAD	1	2	raiz: 2 akeragu
+dic_0151	gold?						sem marcas automáticas: pode entrar no gold
+dic_0207	ciclo	2	jiba	HEAD	2	3	raiz: 3 akaidure
+dic_0290	ciclo	1	ikana	HEAD	1	2	raiz: 2 bururugodunure
+dic_0290	gold?						sem marcas automáticas: pode entrar no gold
+dic_0729	ciclo	1	irade	HEAD	1	2	raiz: 2 imagu
+dic_0729	gold?						sem marcas automáticas: pode entrar no gold
+dic_1333	ciclo	1	ukare	HEAD	1	2	raiz: 2 tumagu
+dic_1333	gold?						sem marcas automáticas: pode entrar no gold
