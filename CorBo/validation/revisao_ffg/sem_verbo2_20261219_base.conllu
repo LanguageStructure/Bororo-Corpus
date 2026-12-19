@@ -1,0 +1,75 @@
+# sent_id = 492-8
+# text = Ere edo woe ia bai tada .
+# text_por = Os colocaram aqui em um salão.
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = head,deprel
+# auto_tokens = 5/7
+1	Ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	2	nsubj	_	Morph=e=re|Auto=head
+2	edo	e	PRON	bi	Number=Plur|Person=3|Voice=Cau	3	nsubj	_	Auto=head|AutoLowConf=Yes|Morph=e-do
+3	woe	woe	ADV	adv	_	0	advmod	_	Auto=head
+4	ia	ia	DET	det	Definite=Ind|PronType=Art	5	det	_	_
+5	bai	bai	NOUN	n	Number=Sing	3	obl	_	Auto=deprel+head
+6	tada	tada	ADP	posp	Number=Sing|Person=3	5	case	_	_
+7	.	.	PUNCT	punct	_	3	punct	_	Auto=head
+
+# sent_id = 496-19
+# text = Boe kimo rema poboe etawadu rabodu .
+# text_por =
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel
+# auto_tokens = 7/7
+1	Boe	Boe	PROPN	propn	Number=Plur	2	nsubj	_	Auto=deprel+head
+2	kimo	kimo	ADV	adv	_	0	advmod	_	Auto=head
+3	rema	rema	AUX	aux	_	2	aux	_	Auto=deprel+head
+4	poboe	poboe	NOUN	n	Number=Plur	5	nmod	_	AutoLowConf=Yes
+5	etawadu	Etawadu	NOUN	n	Number=Plur|Person=3	6	nsubj	_	_
+6	rabodu	rabodu	ADV	adv	_	2	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+7	.	.	PUNCT	punct	_	6	punct	_	Auto=head
+
+# sent_id = 502-15
+# text = Marigu, marigu, marigu .
+# text_por =
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,head,deprel
+# auto_tokens = 6/6
+1	Marigu	marigu	ADV	adv	_	0	advmod	_	Auto=head
+2	,	,	PUNCT	punct	_	1	punct	_	Auto=head
+3	marigu	marigu	ADV	adv	_	1	conj	_	Auto=lemma+upos+xpos+deprel+head
+4	,	,	PUNCT	punct	_	3	punct	_	Auto=head
+5	marigu	marigu	ADV	adv	_	1	conj	_	Auto=lemma+upos+xpos+deprel+head
+6	.	.	PUNCT	punct	_	1	punct	_	Auto=head
+
+# sent_id = 502-19
+# text = Marigu, marigu, marigu !
+# text_por =
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,head,deprel
+# auto_tokens = 6/6
+1	Marigu	marigu	ADV	adv	_	0	advmod	_	Auto=head
+2	,	,	PUNCT	punct	_	1	punct	_	Auto=head
+3	marigu	marigu	ADV	adv	_	1	conj	_	Auto=lemma+upos+xpos+deprel+head
+4	,	,	PUNCT	punct	_	3	punct	_	Auto=head
+5	marigu	marigu	ADV	adv	_	1	conj	_	Auto=lemma+upos+xpos+deprel+head
+6	!	!	PUNCT	punct	_	1	punct	_	Auto=head
+
+# sent_id = 511-5
+# text = Ire cewu ike aroe jamedu makai tu je .
+# text_por = Era uma lata grande dos brancos cheia de arroz que eu dei para ele..
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,head,deprel
+# auto_tokens = 8/9
+1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Morph=i=re|Auto=head
+2	cewu	cewu	DET	dem	Deixis=Med	3	det	_	Auto=deprel+head
+3	ike	ke	NOUN	n	Number=Sing|Person=1	4	nmod	_	Auto=deprel+head
+4	aroe	aroe	NOUN	n	Number=Plur	5	nsubj	_	Auto=deprel+head
+5	jamedu	jamedu	ADV	adv	_	0	advmod	_	Auto=head
+6	makai	makai	ADV	adv	_	5	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+7	tu	tu	ADV	adv	_	6	advmod	_	Auto=head
+8	je	je	ADV	adv	_	7	flat	_	_
+9	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+
