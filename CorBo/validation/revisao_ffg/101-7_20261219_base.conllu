@@ -1,0 +1,16 @@
+# sent_id = 101-7
+# model_projection = gold_sent_index:10 similarity:0.62
+# text = Boe akurugudu baruto, moto to .
+# text_por = Tudo ficou limpo para o céu e para a terra.,Depois ele ofereceu-me cigarro.
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,morph
+# auto_tokens = 3/7
+# auto_note = sintaxe não anotada: ids de token não numéricos
+1	Boe	Boe	PROPN	propn	Number=Plur	2	nmod	_	_
+2	akurugudu	akurugudu	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos
+3	baruto	baruto	NOUN	n	_	2	flat	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	moto	moto	NOUN	n	_	0	nmod	_	_
+6	to	to	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-to|Auto=morph
+7	.	.	PUNCT	punct	_	0	punct	_	_
