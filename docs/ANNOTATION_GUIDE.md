@@ -478,3 +478,14 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   `# text` e `# text_por` revisados; saiu o `# auto_note` sobre sintaxe não anotada (lote em
   `CorBo/validation/revisao_ffg/101-7_20261219_*`).
 - Validação: 372 → 339 erros (root_mismatch 109 → 76); linha de base refeita.
+
+## Frases sem verbo, lote 1 (FFG, 19/12/2026)
+
+- 10 frases sem verbo cuja raiz tinha outro rótulo (boe_ero_02_33-2, 149-4, 197-8, 212-4, 217-3, 391-1, 402-7, 407-6,
+  459-2, 459-3). FFG escolheu a raiz e revisou as árvores e as traduções (inclusive as que tinham uma segunda frase
+  colada, como 391-1 e 459-3). O arquivo devolvido por FFG não tem as linhas `# auto_annotation`, `# auto_fields` e
+  `# auto_tokens`: FFG as tirou de propósito, como marca de frase revisada (convenção: quando FFG retira essas linhas,
+  a frase deixa de estar pendente de revisão). Lote em `CorBo/validation/revisao_ffg/sem_verbo1_20261219_*`.
+- Acertos (`scripts/fix_sem_verbo1_acertos_20261219.py`): DEPREL `root` no token que FFG manteve com HEAD=0 em 402-7
+  (*marigudu*) e 459-3 (*Missare*); `_` solto no MISC retirado (459-2, 459-3).
+- Validação: 339 → 329 erros; linha de base refeita. Entraram no gold: 149-4, 217-3, 407-6, 459-2, boe_ero_02_33-2.

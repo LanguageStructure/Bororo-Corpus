@@ -14,15 +14,15 @@
   "sentences": 13968,
   "tokens": 101398,
   "sentences_full_syntax": 13378,
-  "gold_sentences": 1997,
-  "silver_sentences": 11308,
-  "review_sentences": 663,
-  "gold_tokens": 10437,
-  "silver_tokens": 83826,
+  "gold_sentences": 2002,
+  "silver_sentences": 11313,
+  "review_sentences": 653,
+  "gold_tokens": 10465,
+  "silver_tokens": 83862,
   "pct_tokens_lemma": 99.7,
   "pct_tokens_upos": 99.8,
   "pct_tokens_feats": 52.6,
-  "pct_tokens_automatic": 75.6
+  "pct_tokens_automatic": 75.5
  },
  "groups": {
   "numérico (NNN-N)": {
@@ -31,15 +31,15 @@
    "sentences": 10354,
    "tokens": 69734,
    "sentences_full_syntax": 9796,
-   "gold_sentences": 1055,
-   "silver_sentences": 8676,
-   "review_sentences": 623,
-   "gold_tokens": 6103,
-   "silver_tokens": 57316,
+   "gold_sentences": 1059,
+   "silver_sentences": 8681,
+   "review_sentences": 614,
+   "gold_tokens": 6125,
+   "silver_tokens": 57352,
    "pct_tokens_lemma": 99.7,
    "pct_tokens_upos": 99.7,
    "pct_tokens_feats": 50.1,
-   "pct_tokens_automatic": 74.6
+   "pct_tokens_automatic": 74.5
   },
   "nonato": {
    "units": 1458,
@@ -95,15 +95,15 @@
    "sentences": 286,
    "tokens": 4740,
    "sentences_full_syntax": 268,
-   "gold_sentences": 40,
+   "gold_sentences": 41,
    "silver_sentences": 222,
-   "review_sentences": 24,
-   "gold_tokens": 379,
+   "review_sentences": 23,
+   "gold_tokens": 385,
    "silver_tokens": 3747,
    "pct_tokens_lemma": 99.2,
    "pct_tokens_upos": 99.2,
    "pct_tokens_feats": 47.4,
-   "pct_tokens_automatic": 71.2
+   "pct_tokens_automatic": 71.1
   },
   "AdugoBiri": {
    "units": 82,

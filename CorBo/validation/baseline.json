@@ -3,11 +3,11 @@
   "stats": {
     "blocks": 14227,
     "sentences": 13968,
-    "manual_sentences": 2194,
+    "manual_sentences": 2204,
     "tokens": 101398,
     "sentences_with_full_syntax": 13378,
-    "auto_sentences": 11774,
-    "auto_tokens": 55579,
+    "auto_sentences": 11764,
+    "auto_tokens": 55532,
     "sentences_without_full_syntax": 590,
     "sentences_pending_tokenization": 259
   },
@@ -15,7 +15,7 @@
     "cycle": 3,
     "missing_text": 1,
     "private_use_character": 17,
-    "root_mismatch": 76,
+    "root_mismatch": 66,
     "upos_missing": 242
   },
   "warnings": {
@@ -25,5 +25,5 @@
     "pending_tokenization": 259,
     "text_punct_mismatch": 43
   },
-  "error_total": 339
+  "error_total": 329
 }

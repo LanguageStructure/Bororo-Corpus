@@ -17445,6 +17445,18 @@
 4	ii	ji	ADP	posp	Number=Sing|Person=1	3	obl	_	Morph=i=ji|Auto=deprel+head
 5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
+# sent_id = 197-8
+# text = Nono tuwoadu tabo, tuiegare tabo .
+# text_por = Estavam alegres com os seus queixadas.
+# text_eng =
+1	Nono	nono	ADV	adv	_	2	advmod	_	_
+2	tuwoadu	boadu	NOUN	n	Person=3|Reflex=Yes	0	root	_	_
+3	tabo	tabo	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-tabo|Auto=deprel+head
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	tuiegare	iega	NOUN	n	Person=3|Reflex=Yes	2	obl	_	_
+6	tabo	tabo	ADP	posp	Number=Sing|Person=3	5	obl	_	Morph=0-tabo|Auto=deprel+head
+7	.	.	PUNCT	punct	_	5	punct	_	_
+
 # sent_id = 197-9
 # text = Eegarenure nowu tuge jugodogei .
 # text_por =
@@ -18662,6 +18674,17 @@
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	uu	uu	PART	prcl	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
+
+# sent_id = 212-4
+# text = Boe rugadu, boe rugadu !
+# text_por = É verdade, é verdade!
+# text_eng =
+1	Boe	Boe	PROPN	propn	Number=Plur	2	nsubj	_	Auto=deprel+head
+2	rugadu	rugadu	ADV	adv	_	0	root	_	_
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	boe	boe	NOUN	n	Number=Sing	2	parataxis	_	Auto=deprel+head
+5	rugadu	rugadu	ADV	adv	_	4	advmod	_	_
+6	!	!	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 212-5
 # text = Kode, cewu pagoda oto kaere pagodumode kuri je .
@@ -30912,6 +30935,18 @@
 8	eibagi	eibagi	ADP	posp	Number=Sing|Person=3	7	obl	_	AutoLowConf=Yes
 9	.	.	PUNCT	punct	_	7	punct	_	Auto=head
 
+# sent_id = 391-1
+# text = Ikodo gu jice tori kudu kae .
+# text_por = Fui lá para a beira do morro, olhando para lá longe.
+# text_eng =
+1	Ikodo	kodo	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=deprel+head
+2	gu	gu	X	x	_	1	discourse	_	_
+3	jice	jice	ADV	adv	_	1	advmod	_	_
+4	tori	tori	NOUN	n	Number=Sing	5	nmod	_	Auto=deprel+head
+5	kudu	kudu	NOUN	n	_	3	obl	_	Auto=deprel+head
+6	kae	kae	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-kae|Auto=deprel+head
+7	.	.	PUNCT	punct	_	3	punct	_	_
+
 # sent_id = 391-2
 # text = Itaiwo tabo toooro .
 # text_por = Ela gritou Ga?
@@ -32521,6 +32556,16 @@
 6	tu	tu	ADV	adv	_	4	advmod	_	Auto=head
 7	je	je	ADV	adv	_	6	flat	_	_
 8	.	.	PUNCT	punct	_	4	punct	_	Auto=head
+
+# sent_id = 402-7
+# text = Dukodire cegare marigudu apiji .
+# text_por = por isso que não fomos embora de você
+# text_eng =
+1	Dukodire	dukodi	ADV	adv	Mood=Ind	3	advmod	_	_
+2	cegare	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	3	nsubj	_	_
+3	marigudu	marigudu	ADV	adv	_	0	root	_	_
+4	apiji	piji	ADP	posp	Number=Sing|Person=2	3	obl	_	Auto=deprel+head|AutoLowConf=Yes
+5	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 402-8
 # text = Cegodumode jice jewu kune eke noa puredugodu .
@@ -40029,6 +40074,22 @@
 14	Missa	missa	PROPN	propn	_	13	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 15	kae	kae	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-kae|Auto=deprel+head
 16	.	.	PUNCT	punct	_	13	punct	_	Auto=head
+
+# sent_id = 459-3
+# text = Boe jamedu jire Missare barogwa kododu tabo, maragodurewuge etai .
+# text_por = Sempre tinha Missa de manhã cedo para os trabalhadores.
+# text_eng =
+1	Boe	Boe	PROPN	propn	Number=Plur	4	obl	_	Auto=deprel+head
+2	jamedu	jamedu	ADV	adv	_	1	flat	_	_
+3	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=1	2	case	_	Auto=deprel+head
+4	Missare	missa	PROPN	propn	_	0	root	_	AutoLowConf=Yes
+5	barogwa	barogwa	NOUN	n	_	6	nsubj	_	_
+6	kododu	kododu	NOUN	n	_	4	conj	_	_
+7	tabo	tabo	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-tabo|Auto=deprel+head
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	maragodurewuge	maragodurewu	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	4	conj	_	Auto=lemma+deprel+head|AutoLowConf=Yes
+10	etai	ai	ADP	posp	Number=Plur|Person=3	9	obl	_	Auto=deprel+head
+11	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = 459-4
 # text = Du icare iture .

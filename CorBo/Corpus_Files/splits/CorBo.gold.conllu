@@ -354,6 +354,16 @@
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	obl	_	Morph=0-ji
 5	.	.	PUNCT	punct	_	3	punct	_	_
 
+# sent_id = boe_ero_02_33-2
+# text = Icare boe etujere ema pugeje.
+# text_por = Aí ela se torna a mãe da gente.
+1	Icare	icare	ADV	adv	_	3	advmod	_	_
+2	boe	boe	NOUN	n	Number=Sing	3	nmod	_	_
+3	etujere	etuje	NOUN	n	Mood=Ind	0	root	_	_
+4	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+5	pugeje	pugeje	ADV	adv	_	3	advmod	_	_
+6	.	.	PUNCT	punct	_	3	punct	_	_
+
 # sent_id = boe_ero_03_07
 # text = Dukeje Boe emearutorumode ai , dukeje Boe emago pemegamode ai .
 # text_por = Aí a gente vão acreditar em você, aí as pessoas vão falar bem de você.
@@ -6068,6 +6078,16 @@
 2	iture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=tu=re
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
+# sent_id = 149-4
+# text = Marigu, marigu marigu .
+# text_por = Vamos, vamos, vamos.
+# text_eng =
+1	Marigu	marigu	ADV	adv	_	0	root	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	marigu	marigu	ADV	adv	_	1	conj	_	_
+4	marigu	marigu	ADV	adv	_	1	conj	_	_
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
 # sent_id = 151-1
 # text = Icare iture .
 # text_por = Aí eu fui embora.
@@ -6823,6 +6843,17 @@
 2	Kudure	kudu	PROPN	propn	Mood=Ind	1	flat	_	_
 3	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-mako=re
 4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 217-3
+# text = Toro, toro, toro !
+# text_por = Lá, lá, vai.
+# text_eng =
+1	Toro	toro	ADV	adv	_	0	root	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	toro	toro	ADV	adv	_	1	parataxis	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	toro	toro	ADV	adv	_	1	parataxis	_	_
+6	!	!	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = 222-4
 # text = Egore atudo apo !
@@ -8176,6 +8207,17 @@
 3	..	..	PUNCT	punct	_	1	punct	_	_
 4	.	.	PUNCT	punct	_	1	punct	_	_
 
+# sent_id = 407-6
+# text = Marigu, marigu, marigu !
+# text_por = Depressa, depressa, depressa!
+# text_eng =
+1	Marigu	marigu	ADV	adv	_	0	root	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	marigu	marigu	ADV	adv	_	1	conj	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	marigu	marigu	ADV	adv	_	1	conj	_	_
+6	!	!	PUNCT	punct	_	1	punct	_	_
+
 # sent_id = 407-11
 # text = Cegodo jii .. .
 # text_por =
@@ -8505,6 +8547,16 @@
 1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 459-2
+# text = Oinore ure woe marigudu .
+# text_por = Assim que era aqui antigamente.
+# text_eng =
+1	Oinore	oino	ADV	adv	Mood=Ind	0	root	_	Morph=oino=re
+2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	1	nsubj	_	Morph=u=re
+3	woe	woe	ADV	adv	_	1	advmod	_	_
+4	marigudu	marigudu	ADV	adv	_	1	advmod	_	_
+5	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 459-12
 # text = Inagore .
