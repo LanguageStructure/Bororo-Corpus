@@ -489,3 +489,12 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - Acertos (`scripts/fix_sem_verbo1_acertos_20261219.py`): DEPREL `root` no token que FFG manteve com HEAD=0 em 402-7
   (*marigudu*) e 459-3 (*Missare*); `_` solto no MISC retirado (459-2, 459-3).
 - Validação: 339 → 329 erros; linha de base refeita. Entraram no gold: 149-4, 217-3, 407-6, 459-2, boe_ero_02_33-2.
+
+## Frases sem verbo, lote 2 (FFG, 19/12/2026)
+
+- 5 frases (492-8, 496-19, 502-15, 502-19, 511-5): FFG escolheu a raiz (*woe*, *poboe*, *Marigu*, *Marigu*, *makai*),
+  revisou as árvores (em 492-8, *edo* passa a `obl:agent`; em 502-15 e 502-19, os *marigu* seguintes são `parataxis`)
+  e tirou as linhas de anotação automática. Lote em `CorBo/validation/revisao_ffg/sem_verbo2_20261219_*`.
+- Acertos aprovados por FFG (`scripts/fix_sem_verbo2_acertos_20261219.py`): 496-19, *Boe* → `nsubj` de *poboe*
+  (desfaz o ciclo com *kimo*); 502-19, ponto final → *!*, como no `# text`.
+- Validação: 329 → 324 erros; linha de base refeita.
