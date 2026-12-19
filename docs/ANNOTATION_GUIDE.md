@@ -400,3 +400,20 @@ Decisões de FFG sobre dois tipos de erro de validação, aplicadas por `scripts
   `disocurse` → `discourse` (873-13), `# text` com *uu* (464-15) e com *taeruduiwado* (701-6, a conferir).
   dic_0491: *kare* passa a ser obj de *erego* (HEAD 3 → 5, FFG), o que desfaz o ciclo. Validação final: 578 erros;
   gold +48 frases.
+
+## Erros estruturais: revisão de FFG de 18 frases (19/12/2026)
+
+- FFG revisou no editor 18 frases com erros estruturais (colunas trocadas, IDs, ciclos, rótulos fora do UD, `# text`
+  ausente) e corrigiu 14 delas: 449-5, 581-4.1, 862-5, boe_ero_08_19 (árvore nova, com o `# text` de uma frase só),
+  dic_0581, dic_0686, 122-1 (`ccomp`), 718-7 (`case`), 711-8, 85-5, 240-1 (árvore parcial), além de traduções.
+  Integradas por `scripts/merge_ffg_revision.py` (lote em `CorBo/validation/revisao_ffg/erros18_20261219_*`,
+  registro em `CorBo/validation/erros18_20261219_revisao_ffg.tsv`).
+- **HEAD e DEPREL trocados** (colunas 7 e 8): FFG autorizou a correção por regra. `scripts/fix_swapped_head_deprel_20261219.py`
+  troca as colunas quando HEAD traz um rótulo e DEPREL traz um número ou `_`. Eram 26 tokens *Oino* em frases ainda
+  sem árvore (HEAD `advmod` → `_`, DEPREL `_` → `advmod`). Registro em `CorBo/validation/head_deprel_trocados_20261219.tsv`.
+- Acertos mecânicos aprovados por FFG (`scripts/fix_erros18_acertos_20261219.py`, registro em
+  `CorBo/validation/erros18_20261219_acertos.tsv`): dic_0271-2, ID 71 → 1; 652-15, *ereore* com UPOS `AUX` e XPOS `aux`
+  (colunas estavam deslocadas); dic_1319, *tumagu* → 1 `ccomp` de *akore* (desfaz o ciclo).
+- Ficam para FFG: ciclos em 373-6, 710-5 e 986-4; 464-18 (Bororo no `# text_por`, sem `# text`); 240-1 (tokens sem
+  anotação).
+- Validação: 578 → 552 erros (ciclos 6 → 3); gold +9 frases (1.972).

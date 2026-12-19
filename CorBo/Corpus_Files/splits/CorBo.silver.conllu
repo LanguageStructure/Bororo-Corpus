@@ -5391,6 +5391,22 @@
 9	aeruduwamodukare	aerudujorudu	VERB	v	Mood=Ind|Number=Sing|Person=2|Polarity=Neg	4	parataxis	_	AutoLowConf=Yes
 10	.	.	PUNCT	punct	_	9	punct	_	Auto=head
 
+# sent_id = boe_ero_08_19
+# text = Boenure aki , Boe aki reo , awuge rema barae reo .
+# text_por = Tu és bororo. Bororo és. Agora esses são brancos.
+1	Boenure	Boe	PROPN	propn	Aspect=Prog|Mood=Ind|Number=Plur	0	root	_	_
+2	aki	aki	PRON	pron	Number=Sing|Person=2|PronType=Prs	1	nsubj	_	_
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	Boe	Boe	PROPN	propn	Number=Plur	1	parataxis	_	_
+5	aki	aki	PRON	pron	Number=Sing|Person=2|PronType=Prs	4	nsubj	_	_
+6	reo	reo	AUX	aux	_	4	aux	_	_
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	awuge	awu	PRON	pron	Number=Plur|PronType=Dem	10	nsubj	_	_
+9	rema	rema	AUX	aux	_	10	aux	_	Auto=lemma+upos+xpos
+10	barae	barae	NOUN	n	Number=Plur	1	parataxis	_	_
+11	reo	reo	AUX	aux	_	10	aux	_	_
+12	.	.	PUNCT	punct	_	10	punct	_	_
+
 # sent_id = boe_ero_08_20
 # text = Ainore Boe egore botugodudogei.
 # text_por = Assim os bororo falam com os adolescentes:
@@ -74661,6 +74677,23 @@
 6	ii	ji	ADP	posp	Number=Sing|Person=1	4	obl	_	Morph=i=ji|Auto=deprel+head
 7	.	.	PUNCT	punct	_	2	punct	_	_
 
+# sent_id = 652-15
+# text = Akore arumode ia areme etarego mato ewogai , edo nono ereore .
+# text_por = O Senhor vai trazer para cada um deles uma mulher.
+# text_eng =
+1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
+2	arumode	aru	VERB	v	Mood=Ind|Number=Sing|Status=Irr	5	nsubj	_	Auto=lemma|AutoLowConf=Yes
+3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
+4	areme	areme	NOUN	n	Number=Plur	5	obj	_	_
+5	etarego	areko	VERB	vt	Number=Plur|Person=3	1	ccomp	_	_
+6	mato	mato	ADV	adv	_	5	advmod	_	_
+7	ewogai	bogai	ADP	posp	Number=Plur|Person=3	5	obl	_	_
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	edo	e	PRON	bi	Number=Plur|Person=3|Voice=Cau	10	nsubj	_	Auto=head|AutoLowConf=Yes|Morph=e-do
+10	nono	nono	ADV	adv	_	11	advmod	_	Auto=head
+11	ereore	reo	AUX	aux	_	5	parataxis	_	Auto=deprel+head|AutoLowConf=Yes
+12	.	.	PUNCT	punct	_	11	punct	_	Auto=head
+
 # sent_id = 653-3
 # text = Erore ta , imi jamedu ipagudugodure jamedu .
 # text_por = Eles fizeram assim, eu também fiquei com medo.
@@ -87162,6 +87195,18 @@
 9	biegarewu	biega	NOUN	n	Mood=Ind|Nomzr=Rel	6	nmod	_	Auto=deprel+head
 10	bogai	bogai	ADP	posp	Number=Sing|Person=3	9	case	_	Morph=0-bogai|Auto=deprel+head
 11	.	.	PUNCT	punct	_	6	punct	_	Auto=head
+
+# sent_id = 718-7
+# text = Padre inspetor aregodumode tago diiero tabo .
+# text_por = O padre inspetor vai chegar com o dinheiro de vocês.
+# text_eng =
+1	Padre	padre	NOUN	n	_	3	nsubj	_	_
+2	inspetor	inspetor	NOUN	n	_	1	flat	_	_
+3	aregodumode	aregodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	_
+4	tago	tago	ADP	posp	Number=Plur|Person=2	3	obl	_	AutoLowConf=Yes
+5	diiero	diiero	NOUN	n	_	3	obl	_	_
+6	tabo	tabo	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-tabo
+7	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 718-10
 # text = Dukejere icare jaruru aregodure .
