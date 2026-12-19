@@ -264,17 +264,17 @@
  ],
  "conllu": {
   "sentences": 13968,
-  "tokens": 101398,
-  "gold_sentences": 1958,
-  "silver_sentences": 11275,
-  "review_sentences": 735,
+  "tokens": 101397,
+  "gold_sentences": 1967,
+  "silver_sentences": 11278,
+  "review_sentences": 723,
   "pending_tokenization": 259,
   "pct_tokens_automatic": 75.5
  },
  "upos": [
   [
    "VERB",
-   19515
+   19517
   ],
   [
    "NOUN",
@@ -282,7 +282,7 @@
   ],
   [
    "ADV",
-   12287
+   12293
   ],
   [
    "ADP",
@@ -306,7 +306,7 @@
   ],
   [
    "AUX",
-   693
+   694
   ],
   [
    "PART",
@@ -327,14 +327,6 @@
   [
    "NUM",
    160
-  ],
-  [
-   "dukeje",
-   1
-  ],
-  [
-   "reo",
-   1
   ]
  ]
 }
