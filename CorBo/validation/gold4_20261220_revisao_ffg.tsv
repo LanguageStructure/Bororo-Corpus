@@ -1,0 +1,18 @@
+sent_id	decisao	linha_antes	linha_depois
+153-16	FFG	# text_por = Lá eles são muitos.	# text_por = Eles são muitos.
+153-16	FFG	# auto_annotation = pendente de revisão manual	
+153-16	FFG	# auto_fields = head,deprel	
+153-16	FFG	# auto_tokens = 1/4	
+154-11	FFG	# auto_annotation = pendente de revisão manual	
+154-11	FFG	# auto_fields = lemma	
+154-11	FFG	# auto_tokens = 1/10	
+154-11	FFG	"9	remawunure	rema	ADV	v	Aspect=Prog|Mood=Ind	7	advmod	_	Auto=lemma"	"9	remawunure	rema	ADV	v	Aspect=Prog|Mood=Ind	7	advmod	_	_"
+154-4	FFG	# text = Egore emarice pado oino .***	# text = Egore emarice pado oino .
+154-4	FFG	"6	***	***	PUNCT	punct	_	3	punct	_	Auto=head+deprel"	
+155-14	FFG	# auto_annotation = pendente de revisão manual	
+155-14	FFG	# auto_fields = head,deprel	
+155-14	FFG	# auto_tokens = 1/10	
+159-2	FFG	# text_por = Escute! Eu disse Sim!	# text_por = Escute!
+159-2	FFG	# auto_annotation = pendente de revisão manual	
+159-2	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+159-2	FFG	# auto_tokens = 2/2	

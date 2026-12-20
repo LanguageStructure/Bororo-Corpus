@@ -1,0 +1,14 @@
+sent_id	decisao	linha_antes	linha_depois
+143-2	FFG	# auto_annotation = pendente de revisão manual	"1	Imedumage	imedu	NOUN	n	Number=Plur|Number[psor]=Sing|Person[psor]=1	0	root	_	_"
+143-2	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+143-2	FFG	# auto_tokens = 2/2	
+143-2	FFG	"1	Imedumage	imedu	NOUN	n	Number=Plur	0	root	_	_"	
+151-11	FFG	# text_por = Ai um deles sorriu e disse Era este que estava chorando.	# text_por = 
+151-11	FFG	# auto_annotation = pendente de revisão manual	
+151-11	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+151-11	FFG	# auto_tokens = 2/2	
+153-12	FFG	# text_por = Agora eu vou lá onde nosso finado parente para cantar sobre ele.	# text_por = Agora eu vou lá onde está nosso finado parente para cantar sobre ele.
+153-12	FFG	# auto_annotation = pendente de revisão manual	
+153-12	FFG	# auto_fields = xpos	
+153-12	FFG	# auto_tokens = 1/11	
+153-12	FFG	"3	cewu	cewu	DET	dem	Deixis=Med	5	det	_	Auto=xpos"	"3	cewu	cewu	DET	dem	Deixis=Dist	5	det	_	Auto=xpos"
