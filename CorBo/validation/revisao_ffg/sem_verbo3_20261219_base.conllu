@@ -1,0 +1,86 @@
+# sent_id = 517-7
+# text = Barogwa kododu, barogwa kododu !
+# text_por = Disseram Sim!
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel
+# auto_tokens = 6/6
+1	Barogwa	barogwa	NOUN	n	_	0	nsubj	_	Auto=head
+2	kododu	kododu	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+deprel+head
+3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
+4	barogwa	barogwa	NOUN	n	_	5	nsubj	_	Auto=head
+5	kododu	kododu	NOUN	n	Number=Sing|Voice=Cau	1	parataxis	_	_
+6	!	!	PUNCT	punct	_	5	punct	_	Auto=head
+
+# sent_id = 517-15
+# text = Nono icare awubowu jamedu okware .
+# text_por = E fecharam.
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel
+# auto_tokens = 6/6
+1	Nono	nono	ADV	adv	_	4	advmod	_	Auto=head
+2	icare	icare	ADV	adv	_	4	advmod	_	Auto=head
+3	awubowu	awubowu	PRON	pron	PronType=Dem	4	nsubj	_	AutoLowConf=Yes
+4	jamedu	jamedu	ADV	adv	_	0	advmod	_	Auto=head
+5	okware	okwa	ADV	adv	Mood=Ind	4	advmod	_	_
+6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
+
+# sent_id = 544-12
+# text = Dukodire, boe kimo .
+# text_por =
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel
+# auto_tokens = 5/5
+1	Dukodire	dukodi	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+deprel+head
+2	,	,	PUNCT	punct	_	1	punct	_	Auto=head
+3	boe	boe	NOUN	n	Number=Sing	4	nsubj	_	Auto=deprel+head
+4	kimo	kimo	ADV	adv	Mood=Ind|Number=Plur|Person=3	0	advmod	_	Auto=feats+head
+5	.	.	PUNCT	punct	_	4	punct	_	Auto=head
+
+# sent_id = 585-3
+# text = Dukejere icare ire cewu ure peguru tawujewuge ire ewu nowu ino iporogu ji tu tu tu .
+# text_por = Eu pus as varas nas forquilhas, depois eu fui pondo nas varas os peixes que ele tinha limpado.
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel
+# auto_tokens = 17/17
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du-keje=re|Auto=head
+2	icare	icare	ADV	adv	_	3	advmod	_	Auto=head
+3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	0	nsubj	_	Morph=i=re|Auto=head
+4	cewu	cewu	DET	dem	Deixis=Med	5	det	_	Auto=deprel+head
+5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	12	nsubj	_	Morph=u=re|Auto=head
+6	peguru	peguru	NOUN	n	_	12	obj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+7	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	12	nmod	_	AutoLowConf=Yes
+8	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	12	nsubj	_	Morph=i=re|Auto=head
+9	ewu	ewu	DET	dem	Deixis=Med|Person=3	12	det	_	AutoLowConf=Yes
+10	nowu	nowu	DET	dem	Deixis=Med	11	det	_	Auto=deprel+head
+11	ino	o	NOUN	n	Number=Sing|Person=1	12	nmod	_	Auto=deprel+head
+12	iporogu	ipo	NOUN	n	Degree=Dim	3	parataxis	_	Auto=deprel+head
+13	ji	ji	ADP	posp	Number=Sing|Person=3	12	case	_	Morph=0-ji
+14	tu	tu	ADV	adv	_	12	advmod	_	Auto=head
+15	tu	tu	ADV	adv	_	14	advmod	_	Auto=head
+16	tu	tu	ADV	adv	_	15	advmod	_	Auto=head
+17	.	.	PUNCT	punct	_	12	punct	_	Auto=head
+
+# sent_id = 585-12
+# text = Ire nowu ure peguru tawujewuge ire ewu pugeje nowu tumedage epaji .
+# text_por = Ele respondeu Sim!
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel
+# auto_tokens = 12/12
+1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	0	nsubj	_	Morph=i=re|Auto=head
+2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=deprel+head
+3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Morph=u=re|Auto=head
+4	peguru	peguru	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+5	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	7	nmod	_	AutoLowConf=Yes
+6	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	nsubj	_	Morph=i=re|Auto=head
+7	ewu	ewu	DET	dem	_	1	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+8	pugeje	pugeje	ADV	adv	_	7	advmod	_	Auto=head
+9	nowu	nowu	DET	dem	Deixis=Med	10	det	_	Auto=deprel+head
+10	tumedage	metuia	NOUN	n	Person=3|Reflex=Yes	7	obl	_	Auto=deprel+head|AutoLowConf=Yes
+11	epaji	epaji	ADP	posp	Number=Plur|Person=3	10	case	_	AutoLowConf=Yes
+12	.	.	PUNCT	punct	_	7	punct	_	Auto=head
+

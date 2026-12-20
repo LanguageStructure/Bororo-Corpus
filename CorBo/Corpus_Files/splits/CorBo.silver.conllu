@@ -50528,6 +50528,17 @@
 4	tamugudo	mugu	VERB	v	Number=Plur|Person=2	2	parataxis	_	_
 5	!	!	PUNCT	punct	_	4	punct	_	Auto=head
 
+# sent_id = 517-7
+# text = Barogwa kododu, barogwa kododu !
+# text_por = Está amanhecendo, está amanhecendo!
+# text_eng =
+1	Barogwa	barogwa	NOUN	n	_	2	nsubj	_	Auto=head
+2	kododu	kododu	ADV	adv	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+3	,	,	PUNCT	punct	_	2	punct	_	Auto=head
+4	barogwa	barogwa	NOUN	n	_	5	nsubj	_	Auto=head
+5	kododu	kododu	NOUN	n	Number=Sing|Voice=Cau	1	parataxis	_	_
+6	!	!	PUNCT	punct	_	5	punct	_	Auto=head
+
 # sent_id = 517-8
 # text = Egore uu !
 # text_por = O povo disse Agora vamos limpá -lo aqui de novo.
@@ -50642,6 +50653,17 @@
 19	,	,	PUNCT	punct	_	14	punct	_	Auto=head+deprel
 20	A	a	INTJ	intj	_	2	conj	_	Auto=lemma+upos+xpos+deprel+head
 21	!	!	PUNCT	punct	_	20	punct	_	Auto=head
+
+# sent_id = 517-15
+# text = Nono icare awubowu jamedu okware .
+# text_por = Aí um lado sumiu todo
+# text_eng =
+1	Nono	nono	ADV	adv	_	5	advmod	_	Auto=head
+2	icare	icare	ADV	adv	_	5	advmod	_	Auto=head
+3	awubowu	awubowu	NOUN	n	_	5	nsubj	_	_
+4	jamedu	jamedu	ADV	adv	_	3	advmod	_	_
+5	okware	okwa	VERB	adv	Mood=Ind	0	root	_	_
+6	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 
 # sent_id = 517-16
 # text = Ere nowu awubowu tugu kodoto pugeje .
@@ -54771,6 +54793,16 @@
 8	mito	mito	NUM	num	_	7	dep	_	Auto=deprel+head
 9	ekao	ekao	NOUN	n	Number=Plur|Person=3	8	obl	_	AutoLowConf=Yes
 10	.	.	PUNCT	punct	_	7	punct	_	Auto=head
+
+# sent_id = 544-12
+# text = Dukodire, boe kimo .
+# text_por = Depois, não foi nada.
+# text_eng =
+1	Dukodire	dukodi	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+deprel+head
+2	,	,	PUNCT	punct	_	1	punct	_	Auto=head
+3	boe	boe	NOUN	n	Number=Sing	4	nsubj	_	Auto=deprel+head
+4	kimo	kimo	ADV	adv	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=feats+head
+5	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 544-13
 # text = Iwure jonure joruto ituwo toro .
@@ -62094,6 +62126,28 @@
 7	tada	tada	ADP	posp	Number=Sing|Person=3	6	obl	_	Auto=head
 8	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 
+# sent_id = 585-3
+# text = Dukejere icare ire cewu ure peguru tawujewuge ire ewu nowu ino iporogu ji tu tu tu .
+# text_por = Depois eu fui pondo nas varas os peixes que ele tinha limpado.
+# text_eng =
+1	Dukejere	dukeje	ADV	adv	Mood=Ind	9	advmod	_	Morph=du-keje=re|Auto=head
+2	icare	icare	ADV	adv	_	9	advmod	_	Auto=head
+3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	9	nsubj	_	_
+4	cewu	cewu	DET	dem	Deixis=Med	7	det	_	Auto=deprel+head
+5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	_
+6	peguru	peguru	NOUN	n	_	7	obj	_	_
+7	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	9	obj	_	_
+8	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	9	discourse	_	_
+9	ewu	bu	VERB	vt	Number=Plur|Person=1	0	root	_	_
+10	nowu	nowu	DET	dem	Deixis=Med	11	det	_	Auto=deprel+head
+11	ino	o	NOUN	n	Number=Sing|Person=1	9	obl	_	Auto=deprel+head
+12	iporogu	ipo	NOUN	n	Degree=Dim	11	appos	_	Auto=deprel+head
+13	ji	ji	ADP	posp	Number=Sing|Person=3	11	case	_	Morph=0-ji
+14	tu	tu	ADV	adv	_	11	advmod	_	Auto=head
+15	tu	tu	ADV	adv	_	14	discourse	_	Auto=head
+16	tu	tu	ADV	adv	_	15	advmod	_	Auto=head
+17	.	.	PUNCT	punct	_	11	punct	_	Auto=head
+
 # sent_id = 585-4
 # text = Ca !
 # text_por = Eles estavam muito gordos por isso pingavam no fogo.
@@ -62178,6 +62232,27 @@
 10	ta	ta	X	x	_	6	dep	_	Auto=lemma+upos+xpos+deprel+head
 11	ta	ta	X	x	_	6	dep	_	Auto=lemma+upos+xpos+deprel+head
 12	.	.	PUNCT	punct	_	6	punct	_	Auto=head
+
+# sent_id = 585-12
+# text = Ire nowu ure peguru tawujewuge ire ewu pugeje nowu tumedage epa ji .
+# text_por = Ele respondeu Sim!
+# text_eng =
+# auto_annotation = pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel
+# auto_tokens = 12/12
+1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	nsubj	_	Morph=i=re|Auto=head
+2	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=deprel+head
+3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re|Auto=head
+4	peguru	peguru	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+5	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	7	obj	_	AutoLowConf=Yes
+6	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	discourse	_	Morph=i=re|Auto=head
+7	ewu	bu	VERB	vt	Number=Plur|Person=1	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+8	pugeje	pugeje	ADV	adv	_	7	advmod	_	Auto=head
+9	nowu	nowu	DET	dem	Deixis=Med	11	det	_	Auto=deprel+head
+10	tumedage	metuia	NOUN	n	Person=3|Reflex=Yes	11	nmod	_	Auto=deprel+head|AutoLowConf=Yes
+11	epa	epa	NOUN	n	_	7	obl	_	_
+12	ji	ji	ADP	posp	Number=Plur|Person=3	11	case	_	_
+13	.	.	PUNCT	punct	_	7	punct	_	Auto=head
 
 # sent_id = 585-13
 # text = Itaiwore tu .
