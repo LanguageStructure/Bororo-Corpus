@@ -518,4 +518,5 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   tradução, *hm*/*o* em minúscula, ponto duplicado retirado em 111-6). As linhas `# model_projection` e `# orig_ids`,
   que o arquivo devolvido não trazia, foram mantidas (proveniência). Integração por `scripts/merge_ffg_revision.py`
   (`CorBo/validation/revisao_ffg/gold1_20261220_*`); marcas retiradas em `CorBo/validation/gold1_20261220_promovidas.tsv`.
+- 104-5: a tradução era a da 104-6; FFG deu a certa, "Então eu disse: hm!" (`scripts/fix_gold1_traducao_20261220.py`).
 - Gold: 2.007 → 2.027 frases. Validação: 319 erros (sem mudança).
