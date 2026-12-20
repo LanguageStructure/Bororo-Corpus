@@ -132,7 +132,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1350 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 14027 |
+| `Number` | `Plur` | UD | plural | 14029 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 434 |
 | `Number` | `Sing` | UD | singular | 28282 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
