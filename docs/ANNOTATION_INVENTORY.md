@@ -71,7 +71,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---:|
 | `punct` | 21900 |
 | `root` | 13622 |
-| `nsubj` | 11788 |
+| `nsubj` | 11780 |
 | `advmod` | 11334 |
 | `obl` | 8951 |
 | `parataxis` | 5537 |
@@ -86,7 +86,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `conj` | 906 |
 | `aux` | 630 |
 | `cc` | 466 |
-| `discourse` | 381 |
+| `discourse` | 389 |
 | `xcomp` | 211 |
 | `mark` | 127 |
 | `appos` | 115 |
