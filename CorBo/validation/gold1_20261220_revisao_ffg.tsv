@@ -1,0 +1,86 @@
+sent_id	decisao	linha_antes	linha_depois
+102-3	FFG	# auto_annotation = pendente de revisão manual	
+102-3	FFG	# auto_fields = lemma,upos,xpos	
+102-3	FFG	# auto_tokens = 1/2	
+102-4	FFG	# text_por = Com calma.	# text_por = Com calma!
+102-4	FFG	# auto_annotation = pendente de revisão manual	
+102-4	FFG	# auto_fields = lemma,upos,xpos,feats	
+102-4	FFG	# auto_tokens = 1/2	
+104-5	FFG	# text = Icare akore Hm !	# text = Icare akore hm !
+104-5	FFG	# auto_annotation = pendente de revisão manual	
+104-5	FFG	# auto_fields = lemma,upos,xpos	
+104-5	FFG	# auto_tokens = 1/4	
+104-5	FFG	"3	Hm	hm	INTJ	intj	_	2	advmod	_	Auto=lemma+upos+xpos"	"3	hm	hm	INTJ	intj	_	2	advmod	_	Auto=lemma+upos+xpos"
+107-8	FFG	# auto_annotation = pendente de revisão manual	
+107-8	FFG	# auto_fields = lemma	
+107-8	FFG	# auto_tokens = 1/3	
+109-3	FFG		# orig_ids = 1 2 3 4 6 7
+109-3	FFG	# auto_annotation = pendente de revisão manual	
+109-3	FFG	# auto_fields = deprel	
+109-3	FFG	# auto_tokens = 1/6	
+109-3	FFG	# orig_ids = 1 2 3 4 6 7	
+11-2	FFG	# text = Icare Boe erore taci, cai tugodure kodi .	# text = Icare Boe erore taci , cai tugodure kodi .
+11-2	FFG	# auto_annotation = pendente de revisão manual	
+11-2	FFG	# auto_fields = xpos	
+11-2	FFG	# auto_tokens = 1/9	
+111-3	FFG	# auto_annotation = pendente de revisão manual	
+111-3	FFG	# auto_fields = xpos	
+111-3	FFG	# auto_tokens = 1/5	
+111-6	FFG	# text = Itaiwore tu. .	# text = Itaiwore tu .
+111-6	FFG	# text_por = eis que um rapaz falou Vamos!	# text_por = Eu fiquei olhando.
+111-6	FFG	"4	.	.	PUNCT	punct	_	1	punct	_	Auto=head+deprel"	
+111-8	FFG	# text_por = Fiquei observando..	# text_por = Fiquei observando.
+111-8	FFG	# auto_annotation = pendente de revisão manual	
+111-8	FFG	# auto_fields = xpos	
+111-8	FFG	# auto_tokens = 1/2	
+112-3.1	FFG	# text_por = Ele disse Nós agora vamos beber canjica de milho.	# text_por = Ele disse: nós agora vamos beber canjica de milho.
+112-3.1	FFG	# auto_annotation = pendente de revisão manual	
+112-3.1	FFG	# auto_fields = lemma	
+112-3.1	FFG	# auto_tokens = 1/8	
+112-4	FFG	# auto_annotation = pendente de revisão manual	"1	Oinore	oino	ADV	adv	Mood=Ind	3	advmod	_	Morph=oino=re"
+112-4	FFG	# auto_fields = lemma,upos,xpos	"2	boere	boe	NOUN	n	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	Auto=lemma+upos+xpos"
+112-4	FFG	# auto_tokens = 1/4	"3	woe	woe	ADV	adv	_	0	root	_	_"
+112-4	FFG	"1	Oinore	oino	ADV	adv	Mood=Ind	2	advmod	_	Morph=oino=re"	
+112-4	FFG	"2	boere	boe	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos"	
+112-4	FFG	"3	woe	woe	ADV	adv	_	2	advmod	_	_"	
+112-5	FFG	# text = Inagore O !	# orig_ids = 1 3 4
+112-5	FFG	# text_por = Eu respondi O!	# text = Inagore o !
+112-5	FFG		# text_por = Eu respondi: oh!
+112-5	FFG	# auto_annotation = pendente de revisão manual	
+112-5	FFG	# auto_fields = lemma,upos,xpos	
+112-5	FFG	# auto_tokens = 1/3	
+112-5	FFG	# orig_ids = 1 3 4	
+112-5	FFG	"2	O	o	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos"	"2	o	o	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos"
+118-9	FFG	# text_por = Entrei, e entrando, eu me ajoelhei.	# text_por = Tudo certo!
+118-9	FFG	# auto_annotation = pendente de revisão manual	
+118-9	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+118-9	FFG	# auto_tokens = 2/2	
+125-2	FFG	# text = Ire inogwa pagado nowu kuiada kuru ji ma, Uu !	# text = Ire inogwa pagado nowu kuiada kuru ji ma , uu !
+125-2	FFG	# text_por = Eu experimentei a canjica..	# text_por = Eu experimentei a canjica, sim.
+125-2	FFG	# auto_annotation = pendente de revisão manual	
+125-2	FFG	# auto_fields = head	
+125-2	FFG	# auto_tokens = 1/11	
+125-2	FFG	"10	Uu	uu	PART	prcl	_	3	discourse	_	_"	"10	uu	uu	PART	prcl	_	3	discourse	_	_"
+129-3	FFG	# text = Inagore Ceboere !	# orig_ids = 1 3 4
+129-3	FFG	# text_por = Está na hora!	# text = Inagore ceboere !
+129-3	FFG		# text_por = Eu disse: está na hora!
+129-3	FFG	# auto_annotation = pendente de revisão manual	
+129-3	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+129-3	FFG	# auto_tokens = 2/3	
+129-3	FFG	# orig_ids = 1 3 4	
+129-3	FFG	"2	Ceboere	ceboe	INTJ	intj	Mood=Ind	1	ccomp	_	_"	"2	ceboere	ceboe	INTJ	intj	Mood=Ind	1	ccomp	_	_"
+130-4	FFG	# auto_annotation = pendente de revisão manual	
+130-4	FFG	# auto_fields = xpos	
+130-4	FFG	# auto_tokens = 1/2	
+130-6	FFG	# auto_annotation = pendente de revisão manual	
+130-6	FFG	# auto_fields = xpos	
+130-6	FFG	# auto_tokens = 1/2	
+131-8	FFG	# auto_annotation = pendente de revisão manual	
+131-8	FFG	# auto_fields = deprel	
+131-8	FFG	# auto_tokens = 1/4	
+132-1	FFG	# auto_annotation = pendente de revisão manual	
+132-1	FFG	# auto_fields = deprel	
+132-1	FFG	# auto_tokens = 1/9	
+132-8	FFG	# auto_annotation = pendente de revisão manual	
+132-8	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+132-8	FFG	# auto_tokens = 2/2	
