@@ -507,3 +507,15 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - Acertos mecânicos (`scripts/fix_sem_verbo3_acertos_20261220.py`): 517-7, *Barogwa* dependia de si mesmo → `nsubj`
   da raiz *kododu*, e o segundo *kododu* → `parataxis` da raiz (FFG); 544-12, *kimo* (HEAD=0) → `root`; 585-3, coluna vazia a mais em *ewu* retirada.
 - Validação: 324 → 319 erros; linha de base refeita.
+
+## Promoção ao gold: lote 1 (FFG, 20/12/2026)
+
+- Convenção: quando FFG devolve um lote sem as linhas `# auto_annotation`, `# auto_fields` e `# auto_tokens` de uma
+  frase, a frase foi revisada por inteiro. `scripts/promote_reviewed_ffg.py ARQUIVO --tag NOME` retira então dos tokens
+  dessa frase os atributos `Auto=`, `AutoLowConf=` e `PosMorphAnnot=AI` do MISC; sem erro de validação, a frase entra
+  no gold.
+- Lote 1: 20 frases silver com um só token automático (102-3 a 132-8). FFG revisou todas e corrigiu algumas (texto,
+  tradução, *hm*/*o* em minúscula, ponto duplicado retirado em 111-6). As linhas `# model_projection` e `# orig_ids`,
+  que o arquivo devolvido não trazia, foram mantidas (proveniência). Integração por `scripts/merge_ffg_revision.py`
+  (`CorBo/validation/revisao_ffg/gold1_20261220_*`); marcas retiradas em `CorBo/validation/gold1_20261220_promovidas.tsv`.
+- Gold: 2.007 → 2.027 frases. Validação: 319 erros (sem mudança).
