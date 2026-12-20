@@ -505,5 +505,5 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   *okware* passa a VERB raiz; em 585-3 e 585-12, *ewu* (lema *bu*) é o verbo raiz; em 585-12, *epaji* → *epa ji*.
   Lote em `CorBo/validation/revisao_ffg/sem_verbo3_20261219_*`.
 - Acertos mecânicos (`scripts/fix_sem_verbo3_acertos_20261220.py`): 517-7, *Barogwa* dependia de si mesmo → `nsubj`
-  da raiz *kododu*; 544-12, *kimo* (HEAD=0) → `root`; 585-3, coluna vazia a mais em *ewu* retirada.
+  da raiz *kododu*, e o segundo *kododu* → `parataxis` da raiz (FFG); 544-12, *kimo* (HEAD=0) → `root`; 585-3, coluna vazia a mais em *ewu* retirada.
 - Validação: 324 → 319 erros; linha de base refeita.

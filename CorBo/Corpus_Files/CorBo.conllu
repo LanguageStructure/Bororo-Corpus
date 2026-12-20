@@ -67104,7 +67104,7 @@
 2	kododu	kododu	ADV	adv	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
 3	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 4	barogwa	barogwa	NOUN	n	_	5	nsubj	_	Auto=head
-5	kododu	kododu	NOUN	n	Number=Sing|Voice=Cau	1	parataxis	_	_
+5	kododu	kododu	NOUN	n	Number=Sing|Voice=Cau	2	parataxis	_	_
 6	!	!	PUNCT	punct	_	5	punct	_	Auto=head
 
 # sent_id = 517-8

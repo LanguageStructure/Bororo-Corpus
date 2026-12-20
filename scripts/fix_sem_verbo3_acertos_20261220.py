@@ -3,6 +3,7 @@
 
 - 517-7, token 1 'Barogwa': HEAD 1 (ele mesmo) → 2, a raiz *kododu*, com o DEPREL nsubj
   (regra dos ciclos de um token, decidida por FFG em 19/12).
+- 517-7, token 5 'kododu': HEAD 1 → 2 (parataxis da raiz, o primeiro *kododu*; FFG).
 - 544-12, token 4 'kimo': DEPREL advmod → root (o token que FFG manteve com HEAD=0).
 - 585-3, token 9 'ewu': havia uma coluna vazia a mais depois da FORM (11 colunas);
   ela sai e o lema *bu* volta para a coluna LEMMA.
@@ -41,6 +42,9 @@ def main():
         elif sid == '517-7' and c[0] == '1' and c[1] == 'Barogwa' and c[6] == '1':
             c[6] = '2'
             log.append(dict(sent_id=sid, token='1', forma=c[1], coluna='HEAD', antes='1', depois='2'))
+        elif sid == '517-7' and c[0] == '5' and c[1] == 'kododu' and c[6] == '1':
+            c[6] = '2'
+            log.append(dict(sent_id=sid, token='5', forma=c[1], coluna='HEAD', antes='1', depois='2'))
         elif sid == '544-12' and c[0] == '4' and c[1] == 'kimo' and c[6] == '0' and c[7] == 'advmod':
             c[7] = 'root'
             log.append(dict(sent_id=sid, token='4', forma=c[1], coluna='DEPREL', antes='advmod', depois='root'))
@@ -49,6 +53,10 @@ def main():
         print(x)
     if a.apply:
         CONLLU.write_text('\n'.join(lines), encoding='utf-8')
+        if LOG.exists():   # acertos aplicados numa execução anterior continuam no registro
+            with open(LOG, encoding='utf-8') as f:
+                old = list(csv.DictReader(f, delimiter='\t'))
+            log = old + [x for x in log if x not in old]
         with open(LOG, 'w', encoding='utf-8', newline='') as f:
             w = csv.DictWriter(f, ['sent_id', 'token', 'forma', 'coluna', 'antes', 'depois'], delimiter='\t', lineterminator='\n')
             w.writeheader()
