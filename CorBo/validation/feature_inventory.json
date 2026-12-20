@@ -66,12 +66,12 @@
     "Deixis": {
       "values": {
         "Dist": {
-          "count": 10,
+          "count": 11,
           "description": "distal",
           "origin": "UD"
         },
         "Med": {
-          "count": 1848,
+          "count": 1847,
           "description": "medial",
           "origin": "UD"
         },
@@ -213,7 +213,7 @@
           "origin": "UD"
         },
         "Sing": {
-          "count": 64,
+          "count": 65,
           "description": "possuidor singular",
           "origin": "UD"
         }
@@ -246,7 +246,7 @@
     "Person[psor]": {
       "values": {
         "1": {
-          "count": 67,
+          "count": 68,
           "description": "possuidor de 1ª pessoa",
           "origin": "UD"
         },
