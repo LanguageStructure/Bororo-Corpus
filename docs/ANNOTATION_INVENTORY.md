@@ -8,7 +8,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | UPOS | Descrição | Tokens |
 |---|---|---:|
-| `PUNCT` | pontuação | 22057 |
+| `PUNCT` | pontuação | 22056 |
 | `VERB` | verbo | 19547 |
 | `NOUN` | substantivo | 18994 |
 | `ADV` | advérbio | 12312 |
@@ -29,7 +29,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | XPOS | UPOS observados |
 |---|---|
-| `punct` | `PUNCT` (22057) |
+| `punct` | `PUNCT` (22056) |
 | `n` | `NOUN` (18915), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15115), `NOUN` (56), `ADV` (8) |
 | `adv` | `ADV` (12256), `NOUN` (1), `VERB` (1), `PRON` (1) |
@@ -69,10 +69,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | DEPREL | Tokens |
 |---|---:|
-| `punct` | 21901 |
+| `punct` | 21900 |
 | `root` | 13622 |
-| `nsubj` | 11787 |
-| `advmod` | 11335 |
+| `nsubj` | 11788 |
+| `advmod` | 11334 |
 | `obl` | 8951 |
 | `parataxis` | 5537 |
 | `nmod` | 5326 |
@@ -119,7 +119,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Deixis` | `Remt` | UD | remoto (a confirmar) | 2 |
 | `Dub` | `Yes` | CorBo | (sem descrição) | 8 |
 | `Emph` | `Yes` | UD | enfático (a confirmar) | 41 |
-| `Gender` | `Fem` | UD | feminino (empréstimos?) | 6 |
+| `Gender` | `Fem` | UD | feminino (empréstimos?) | 7 |
 | `Gender` | `Masc` | UD | masculino (empréstimos?) | 2 |
 | `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 30 |
 | `Mood` | `Imp` | UD | imperativo | 280 |
