@@ -1,0 +1,21 @@
+sent_id	decisao	linha_antes	linha_depois
+160-1	FFG	# text_por = Eles disseram Você escutou?,Eu disse Sim!	# text_por = Eles disseram Você escutou?
+160-1	FFG	# auto_annotation = pendente de revisão manual	
+160-1	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+160-1	FFG	# auto_tokens = 2/3	
+160-1	FFG	"3	?	?	PUNCT	punct	_	1	punct	_	Auto=head"	"3	?	?	PUNCT	punct	_	1	punct	_	_"
+160-3	FFG	# text_por = Sim!	# text_por = Escutei.
+160-3	FFG	# auto_annotation = pendente de revisão manual	
+160-3	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+160-3	FFG	# auto_tokens = 2/2	
+160-3	FFG	"2	.	.	PUNCT	punct	_	1	punct	_	Auto=head"	"2	.	.	PUNCT	punct	_	1	punct	_	_"
+178-6	FFG	# text_por = 116,Eu disse M!	# text_por = Que bom!
+178-6	FFG	# auto_annotation = pendente de revisão manual	
+178-6	FFG	# auto_fields = xpos	
+178-6	FFG	# auto_tokens = 1/2	
+2-2	FFG	# text_por = Foi ele quem embelezou o meu mundo/caminho/ambiente/vida/realidade.	# text_por = Foi ele quem me ensinou o bem.
+2-2	FFG	# auto_annotation = pendente de revisão manual	
+2-2	FFG	# auto_fields = lemma,feats	
+2-2	FFG	# auto_tokens = 1/7	
+206-6	FFG	"9	rokoe	rokoe	NOUN	n	_	5	conj	_	_"	"9	rokoe	roko	NOUN	n	Number=Plur	5	conj	_	_"
+206-6	FFG	"11	orare	ora	NOUN	n	_	5	conj	_	_"	"11	orare	orari	NOUN	n	Number=Plur	5	conj	_	_"
