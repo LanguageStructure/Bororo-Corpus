@@ -9,13 +9,13 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 22057 |
-| `VERB` | verbo | 19544 |
-| `NOUN` | substantivo | 18992 |
-| `ADV` | advérbio | 12313 |
+| `VERB` | verbo | 19547 |
+| `NOUN` | substantivo | 18994 |
+| `ADV` | advérbio | 12312 |
 | `ADP` | posposição | 9637 |
-| `PRON` | pronome | 7165 |
+| `PRON` | pronome | 7164 |
 | `PROPN` | nome próprio | 3761 |
-| `DET` | determinante/artigo/demonstrativo | 3253 |
+| `DET` | determinante/artigo/demonstrativo | 3251 |
 | `X` | outro / não classificado | 1833 |
 | `AUX` | auxiliar | 698 |
 | `PART` | partícula | 564 |
@@ -30,17 +30,17 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (22057) |
-| `n` | `NOUN` (18913), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (18915), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15115), `NOUN` (56), `ADV` (8) |
-| `adv` | `ADV` (12257), `NOUN` (1), `PRON` (1) |
+| `adv` | `ADV` (12256), `NOUN` (1), `VERB` (1), `PRON` (1) |
 | `posp` | `ADP` (9629), `ADV` (4), `NOUN` (2), `VERB` (1) |
 | `bi` | `PRON` (5982), `PROPN` (1) |
 | `propn` | `PROPN` (3710) |
-| `vt` | `VERB` (2598) |
-| `dem` | `DET` (2477) |
+| `vt` | `VERB` (2600) |
+| `dem` | `DET` (2475) |
 | `x` | `X` (1824), `AUX` (9), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1765) |
-| `pron` | `PRON` (1164), `PROPN` (2) |
+| `pron` | `PRON` (1163), `PROPN` (2) |
 | `aux` | `AUX` (689) |
 | `det` | `DET` (663) |
 | `prcl` | `PART` (561) |
@@ -70,26 +70,26 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 21901 |
-| `root` | 13617 |
-| `nsubj` | 11789 |
-| `advmod` | 11339 |
-| `obl` | 8950 |
-| `parataxis` | 5539 |
-| `nmod` | 5328 |
+| `root` | 13622 |
+| `nsubj` | 11787 |
+| `advmod` | 11335 |
+| `obl` | 8951 |
+| `parataxis` | 5537 |
+| `nmod` | 5326 |
 | `case` | 5119 |
 | `_` | 3347 |
 | `ccomp` | 3241 |
-| `det` | 2763 |
-| `obj` | 2712 |
+| `det` | 2762 |
+| `obj` | 2714 |
 | `dep` | 1407 |
 | `flat` | 1262 |
 | `conj` | 906 |
 | `aux` | 630 |
 | `cc` | 466 |
-| `discourse` | 378 |
+| `discourse` | 381 |
 | `xcomp` | 211 |
 | `mark` | 127 |
-| `appos` | 114 |
+| `appos` | 115 |
 | `advcl` | 65 |
 | `iobj:agent` | 59 |
 | `vocative` | 44 |
@@ -114,7 +114,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Degree` | `Aug` | UD | aumentativo | 3 |
 | `Degree` | `Dim` | UD | diminutivo | 588 |
 | `Deixis` | `Dist` | UD | distal | 10 |
-| `Deixis` | `Med` | UD | medial | 1849 |
+| `Deixis` | `Med` | UD | medial | 1848 |
 | `Deixis` | `Prox` | UD | proximal | 544 |
 | `Deixis` | `Remt` | UD | remoto (a confirmar) | 2 |
 | `Dub` | `Yes` | CorBo | (sem descrição) | 8 |
@@ -132,21 +132,21 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1350 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 14025 |
+| `Number` | `Plur` | UD | plural | 14027 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 434 |
 | `Number` | `Sing` | UD | singular | 28282 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 64 |
-| `Person` | `1` | UD | primeira pessoa | 10277 |
+| `Person` | `1` | UD | primeira pessoa | 10279 |
 | `Person` | `2` | UD | segunda pessoa | 2553 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 25764 |
+| `Person` | `3` | UD | terceira pessoa | 25763 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 67 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
 | `Polarity` | `Neg` | UD | negativo | 1535 |
 | `PronType` | `Art` | UD | artigo | 777 |
-| `PronType` | `Dem` | UD | demonstrativo | 96 |
+| `PronType` | `Dem` | UD | demonstrativo | 95 |
 | `PronType` | `Ind` | UD | indefinido | 79 |
 | `PronType` | `Int` | UD | interrogativo | 231 |
 | `PronType` | `Prs` | UD | pessoal | 493 |
