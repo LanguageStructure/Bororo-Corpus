@@ -3,12 +3,12 @@
   "stats": {
     "blocks": 14227,
     "sentences": 13968,
-    "manual_sentences": 2213,
-    "tokens": 101399,
-    "sentences_with_full_syntax": 13378,
-    "auto_sentences": 11755,
-    "auto_tokens": 55527,
-    "sentences_without_full_syntax": 590,
+    "manual_sentences": 2249,
+    "tokens": 101391,
+    "sentences_with_full_syntax": 13381,
+    "auto_sentences": 11719,
+    "auto_tokens": 55480,
+    "sentences_without_full_syntax": 587,
     "sentences_pending_tokenization": 259
   },
   "errors": {
@@ -16,14 +16,14 @@
     "missing_text": 1,
     "private_use_character": 17,
     "root_mismatch": 56,
-    "upos_missing": 242
+    "upos_missing": 238
   },
   "warnings": {
     "feat_undocumented": 22,
-    "head_deprel_mismatch": 2419,
+    "head_deprel_mismatch": 2399,
     "misc_malformed": 3,
     "pending_tokenization": 259,
-    "text_punct_mismatch": 43
+    "text_punct_mismatch": 45
   },
-  "error_total": 319
+  "error_total": 315
 }
