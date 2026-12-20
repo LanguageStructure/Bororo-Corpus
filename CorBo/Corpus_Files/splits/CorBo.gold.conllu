@@ -262,6 +262,31 @@
 3	oino	oino	ADV	adv	_	2	advmod	_	_
 4	.	.	PUNCT	punct	_	2	punct	_	_
 
+# sent_id = boe_ero_01_34
+# text = Boe egore Pao", oino ji. Boe egore Ioga", oino ji, gu, gu, gu...
+# text_por = O bororo falam: "Oh, nosso pai". Os bororo falam: "Oh, meu pai", por muito tempo...
+# source_unit = 34
+1	Boe	Boe	PROPN	propn	Number=Plur	2	nsubj	_	_
+2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
+3	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	2	ccomp	_	_
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	oino	oino	ADV	adv	_	2	advmod	_	_
+6	ji	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=0-ji
+7	.	.	PUNCT	punct	_	2	punct	_	_
+8	Boe	Boe	PROPN	propn	Number=Plur	9	nsubj	_	_
+9	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	2	parataxis	_	Morph=e=ako=re
+10	Ioga	oga	NOUN	n	Number=Sing|Person=1	9	ccomp	_	_
+11	,	,	PUNCT	punct	_	9	punct	_	_
+12	oino	oino	ADV	adv	_	9	advmod	_	_
+13	ji	ji	ADP	posp	Number=Sing|Person=3	9	obl	_	Morph=0-ji
+14	,	,	PUNCT	punct	_	9	punct	_	_
+15	gu	gu	X	x	_	9	discourse	_	_
+16	,	,	PUNCT	punct	_	15	punct	_	_
+17	gu	gu	X	x	_	15	conj	_	_
+18	,	,	PUNCT	punct	_	17	punct	_	_
+19	gu	gu	X	x	_	15	conj	_	_
+20	...	...	PUNCT	punct	_	19	punct	_	_
+
 # sent_id = boe_ero_02_03
 # text = Uu , ema rugadu, ema rugadu .
 # text_por = Ah! Sim ela mesmo, ela mesmo.
@@ -353,6 +378,18 @@
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	obl	_	Morph=0-ji
 5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = boe_ero_02_21
+# text = Boe egore nogwaredu , oino ji .
+# text_por = A gente diz: "Mocinha", assim, prá ela.
+# source_unit = 21
+1	Boe	Boe	PROPN	propn	Number=Plur	2	nsubj	_	_
+2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
+3	nogwaredu	nogware	NOUN	n	_	2	ccomp	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	oino	oino	ADV	adv	_	2	advmod	_	_
+6	ji	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=0-ji
+7	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = boe_ero_02_33-2
 # text = Icare boe etujere ema pugeje.
@@ -7217,6 +7254,20 @@
 2	atudo	tu	VERB	vi	Mood=Imp|Number=Sing|Person=2	1	ccomp	_	_
 3	apo	apo	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=0-apo
 4	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 223-3
+# text = Ure togwa to ji, togwa to ji.
+# text_por = Ele fumou, fumou.
+# text_eng =
+1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Morph=u=re
+2	togwa	okwa	NOUN	n	Person=3|Reflex=Yes	3	obj	_	_
+3	to	to	ADP	posp	Number=Sing|Person=3	0	root	_	Morph=0-to
+4	ji	ji	ADP	posp	Number=Sing|Person=3	3	obl	_	Morph=0-ji
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	togwa	okwa	NOUN	n	Person=3|Reflex=Yes	7	obj	_	_
+7	to	to	ADP	posp	Number=Sing|Person=3	3	parataxis	_	Morph=0-to
+8	ji	ji	ADP	posp	Number=Sing|Person=3	7	obl	_	Morph=0-ji
+9	..	..	PUNCT	punct	_	7	punct	_	_
 
 # sent_id = 235-2
 # text = Egore

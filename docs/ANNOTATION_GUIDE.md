@@ -563,3 +563,16 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   160-3 "Escutei."; 178-6 "Que bom!"; 2-2 "Foi ele quem me ensinou o bem.").
 - Mesmos scripts (`CorBo/validation/revisao_ffg/gold5_20261220_*`, `CorBo/validation/gold5_20261220_promovidas.tsv`).
 - Gold: 2.033 → 2.038 frases. Validação: 319 erros (sem mudança).
+
+## Erros de validação: lote de UPOS 1 (FFG, 20/12/2026)
+
+- 5 frases com tokens sem UPOS, com a análise mais frequente da forma já proposta no arquivo: 229-5, Jussila-6, 223-3,
+  boe_ero_02_21, boe_ero_01_34. FFG revisou as análises, as árvores, os textos e as traduções (em 223-3, a segunda
+  frase colada, *Akore ps !*, saiu do texto; em boe_ero_02_21, as aspas soltas saíram do texto).
+- Integração por `scripts/merge_ffg_revision.py` (`CorBo/validation/revisao_ffg/validacao_upos1_20261220_*`); as linhas
+  `# source_unit` mantidas; `# orig_ids` de boe_ero_01_34 não mantida, porque a tokenização mudou.
+- Acerto mecânico (`scripts/fix_validacao_upos1_20261220.py`): boe_ero_01_34, FORM *ioga* → *Ioga*, como no texto.
+- Promovidas ao gold (linhas `# auto_*` apagadas por FFG): boe_ero_02_21 e boe_ero_01_34
+  (`CorBo/validation/validacao_upos1_20261220_promovidas.tsv`); 223-3 entrou no gold por não ter marcas automáticas.
+  Jussila-6 continua incompleta (*durogu* sem análise; *pijire* e *rogu* sem HEAD) e não foi promovida.
+- Validação: 319 → 315 erros; linha de base refeita. Gold: 2.038 → 2.041.
