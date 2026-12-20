@@ -556,3 +556,10 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   marca `***` da fonte; em 153-16 e 159-2 a tradução foi corrigida ("Eles são muitos.", "Escute!").
 - Mesmos scripts (`CorBo/validation/revisao_ffg/gold4_20261220_*`, `CorBo/validation/gold4_20261220_promovidas.tsv`).
 - Gold: 2.028 → 2.033 frases. Validação: 319 erros (sem mudança).
+
+## Promoção ao gold: lote 5 (FFG, 20/12/2026)
+
+- 5 frases revisadas por FFG (160-1, 160-3, 178-6, 2-2, 206-6), com traduções corrigidas (160-1 sem a frase colada;
+  160-3 "Escutei."; 178-6 "Que bom!"; 2-2 "Foi ele quem me ensinou o bem.").
+- Mesmos scripts (`CorBo/validation/revisao_ffg/gold5_20261220_*`, `CorBo/validation/gold5_20261220_promovidas.tsv`).
+- Gold: 2.033 → 2.038 frases. Validação: 319 erros (sem mudança).
