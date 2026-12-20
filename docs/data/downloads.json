@@ -34,11 +34,11 @@
    "path": "CorBo/Corpus_Files/CorBo.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/CorBo.conllu",
    "format": "CoNLL-U",
-   "bytes": 9770716,
+   "bytes": 9770109,
    "pt": "Arquivo canônico de anotação (lemas, classes, traços, dependências), incluindo anotação automática marcada com Auto=.",
    "en": "Canonical annotation file (lemmas, POS, features, dependencies), including automatic annotation marked with Auto=.",
-   "counts_pt": "14.227 sentenças · 101.397 tokens",
-   "counts_en": "14,227 sentences · 101,397 tokens"
+   "counts_pt": "14.227 sentenças · 101.391 tokens",
+   "counts_en": "14,227 sentences · 101,391 tokens"
   },
   {
    "group": "anotacao",
@@ -46,11 +46,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "format": "CoNLL-U",
-   "bytes": 759989,
+   "bytes": 762096,
    "pt": "Camada gold: só anotação manual, sintaxe completa, sem erros estruturais.",
    "en": "Gold layer: manual annotation only, complete syntax, no structural errors.",
-   "counts_pt": "2.038 sentenças · 10.630 tokens",
-   "counts_en": "2,038 sentences · 10,630 tokens"
+   "counts_pt": "2.041 sentenças · 10.666 tokens",
+   "counts_en": "2,041 sentences · 10,666 tokens"
   },
   {
    "group": "anotacao",
@@ -58,11 +58,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "format": "CoNLL-U",
-   "bytes": 8431058,
+   "bytes": 8431552,
    "pt": "Camada silver: estruturalmente válida, com anotação automática.",
    "en": "Silver layer: structurally valid, includes automatic annotation.",
-   "counts_pt": "11.287 sentenças · 83.777 tokens",
-   "counts_en": "11,287 sentences · 83,777 tokens"
+   "counts_pt": "11.288 sentenças · 83.784 tokens",
+   "counts_en": "11,288 sentences · 83,784 tokens"
   },
   {
    "group": "anotacao",
@@ -70,7 +70,7 @@
    "path": "CorBo/Corpus_Files/splits/review_sentences.tsv",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/review_sentences.tsv",
    "format": "TSV",
-   "bytes": 27500,
+   "bytes": 27303,
    "pt": "Sentenças que aguardam revisão, com o motivo.",
    "en": "Sentences awaiting review, with the reason.",
    "counts_pt": "",
@@ -118,7 +118,7 @@
    "path": "docs/ANNOTATION_GUIDE.md",
    "url": "https://github.com/LanguageStructure/Bororo-Corpus/blob/main/docs/ANNOTATION_GUIDE.md",
    "format": "Markdown",
-   "bytes": 43966,
+   "bytes": 45100,
    "pt": "Guia de anotação do CoNLL-U.",
    "en": "CoNLL-U annotation guide (Portuguese).",
    "counts_pt": "",
