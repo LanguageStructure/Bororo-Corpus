@@ -533,3 +533,26 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - Nota sobre as contagens do gold de 19–20/12/2026: os números absolutos dados nas mensagens e nos PRs desses dias
   contavam também 5 linhas `# sent_id_original` e ficaram 5 acima do real; os acréscimos estavam certos. Em 20/12/2026,
   depois desta rodada, o gold tem 2.022 frases (eram 1.910 em 19/12 de manhã).
+
+## Promoção ao gold: lote 2 (FFG, 20/12/2026)
+
+- 5 frases enviadas; FFG devolveu 3 revisadas (135-8, 136-1, 137-2), com traduções novas ("Eu disse Sim!",
+  "Não é nada!", "Wow!") e as linhas `# auto_*` apagadas. 143-12 e 143-15 ficam para depois.
+- `scripts/merge_ffg_revision.py` (lote em `CorBo/validation/revisao_ffg/gold2_20261220_*`) e
+  `scripts/promote_reviewed_ffg.py` (`CorBo/validation/gold2_20261220_promovidas.tsv`); a linha `# orig_ids` da 135-8,
+  que o arquivo devolvido não trazia, foi mantida (`revisao_ffg/gold2_20261220_proveniencia_*`).
+- Gold: 2.022 → 2.025 frases. Validação: 319 erros (sem mudança).
+
+## Promoção ao gold: lote 3 (FFG, 20/12/2026)
+
+- 5 frases enviadas; FFG devolveu 3 revisadas (143-2, 151-11, 153-12). Em 151-11 (*Ino .*) a tradução, que era de
+  outra frase, ficou vazia; em 153-12 a tradução ganhou "está". 143-12 e 143-15 (*Ceboere !*) continuam silver.
+- Mesmos scripts (`CorBo/validation/revisao_ffg/gold3_20261220_*`, `CorBo/validation/gold3_20261220_promovidas.tsv`).
+- Gold: 2.025 → 2.028 frases. Validação: 319 erros (sem mudança).
+
+## Promoção ao gold: lote 4 (FFG, 20/12/2026)
+
+- 5 frases revisadas por FFG (153-16, 154-11, 154-4, 155-14, 159-2). Em 154-4, FFG tirou do `# text` e dos tokens a
+  marca `***` da fonte; em 153-16 e 159-2 a tradução foi corrigida ("Eles são muitos.", "Escute!").
+- Mesmos scripts (`CorBo/validation/revisao_ffg/gold4_20261220_*`, `CorBo/validation/gold4_20261220_promovidas.tsv`).
+- Gold: 2.028 → 2.033 frases. Validação: 319 erros (sem mudança).
