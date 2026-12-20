@@ -1,0 +1,53 @@
+sent_id	decisao	linha_antes	linha_depois
+517-7	FFG	# text_por = Disseram Sim!	# text_por = Está amanhecendo, está amanhecendo!
+517-7	FFG	# auto_annotation = pendente de revisão manual	"1	Barogwa	barogwa	NOUN	n	_	1	nsubj	_	Auto=head"
+517-7	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	"2	kododu	kododu	ADV	adv	_	0	root	_	Auto=lemma+upos+xpos+deprel+head"
+517-7	FFG	# auto_tokens = 6/6	"3	,	,	PUNCT	punct	_	2	punct	_	Auto=head"
+517-7	FFG	"1	Barogwa	barogwa	NOUN	n	_	0	nsubj	_	Auto=head"	
+517-7	FFG	"2	kododu	kododu	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+deprel+head"	
+517-7	FFG	"3	,	,	PUNCT	punct	_	1	punct	_	Auto=head"	
+517-15	FFG	# text_por = E fecharam.	# text_por = Aí um lado sumiu todo
+517-15	FFG	# auto_annotation = pendente de revisão manual	"1	Nono	nono	ADV	adv	_	5	advmod	_	Auto=head"
+517-15	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	"2	icare	icare	ADV	adv	_	5	advmod	_	Auto=head"
+517-15	FFG	# auto_tokens = 6/6	"3	awubowu	awubowu	NOUN	n	_	5	nsubj	_	_"
+517-15	FFG	"1	Nono	nono	ADV	adv	_	4	advmod	_	Auto=head"	"4	jamedu	jamedu	ADV	adv	_	3	advmod	_	_"
+517-15	FFG	"2	icare	icare	ADV	adv	_	4	advmod	_	Auto=head"	"5	okware	okwa	VERB	adv	Mood=Ind	0	root	_	_"
+517-15	FFG	"3	awubowu	awubowu	PRON	pron	PronType=Dem	4	nsubj	_	AutoLowConf=Yes"	"6	.	.	PUNCT	punct	_	5	punct	_	Auto=head"
+517-15	FFG	"4	jamedu	jamedu	ADV	adv	_	0	advmod	_	Auto=head"	
+517-15	FFG	"5	okware	okwa	ADV	adv	Mood=Ind	4	advmod	_	_"	
+517-15	FFG	"6	.	.	PUNCT	punct	_	4	punct	_	Auto=head"	
+544-12	FFG	# text_por =	# text_por = Depois, não foi nada.
+544-12	FFG	# auto_annotation = pendente de revisão manual	
+544-12	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	
+544-12	FFG	# auto_tokens = 5/5	
+585-3	FFG	# text_por = Eu pus as varas nas forquilhas, depois eu fui pondo nas varas os peixes que ele tinha limpado.	# text_por = Depois eu fui pondo nas varas os peixes que ele tinha limpado.
+585-3	FFG	# auto_annotation = pendente de revisão manual	"1	Dukejere	dukeje	ADV	adv	Mood=Ind	9	advmod	_	Morph=du-keje=re|Auto=head"
+585-3	FFG	# auto_fields = lemma,upos,xpos,feats,head,deprel	"2	icare	icare	ADV	adv	_	9	advmod	_	Auto=head"
+585-3	FFG	# auto_tokens = 17/17	"3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	9	nsubj	_	_"
+585-3	FFG	"1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du-keje=re|Auto=head"	"4	cewu	cewu	DET	dem	Deixis=Med	7	det	_	Auto=deprel+head"
+585-3	FFG	"2	icare	icare	ADV	adv	_	3	advmod	_	Auto=head"	"5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	_"
+585-3	FFG	"3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	0	nsubj	_	Morph=i=re|Auto=head"	"6	peguru	peguru	NOUN	n	_	7	obj	_	_"
+585-3	FFG	"4	cewu	cewu	DET	dem	Deixis=Med	5	det	_	Auto=deprel+head"	"7	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	9	obj	_	_"
+585-3	FFG	"5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	12	nsubj	_	Morph=u=re|Auto=head"	"8	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	9	discourse	_	_"
+585-3	FFG	"6	peguru	peguru	NOUN	n	_	12	obj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes"	"9	ewu		bu	VERB	vt	Number=Plur|Person=1	0	root	_	_"
+585-3	FFG	"7	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	12	nmod	_	AutoLowConf=Yes"	
+585-3	FFG	"8	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	12	nsubj	_	Morph=i=re|Auto=head"	
+585-3	FFG	"9	ewu	ewu	DET	dem	Deixis=Med|Person=3	12	det	_	AutoLowConf=Yes"	
+585-3	FFG	"11	ino	o	NOUN	n	Number=Sing|Person=1	12	nmod	_	Auto=deprel+head"	"11	ino	o	NOUN	n	Number=Sing|Person=1	9	obl	_	Auto=deprel+head"
+585-3	FFG	"12	iporogu	ipo	NOUN	n	Degree=Dim	3	parataxis	_	Auto=deprel+head"	"12	iporogu	ipo	NOUN	n	Degree=Dim	11	appos	_	Auto=deprel+head"
+585-3	FFG	"13	ji	ji	ADP	posp	Number=Sing|Person=3	12	case	_	Morph=0-ji"	"13	ji	ji	ADP	posp	Number=Sing|Person=3	11	case	_	Morph=0-ji"
+585-3	FFG	"14	tu	tu	ADV	adv	_	12	advmod	_	Auto=head"	"14	tu	tu	ADV	adv	_	11	advmod	_	Auto=head"
+585-3	FFG	"15	tu	tu	ADV	adv	_	14	advmod	_	Auto=head"	"15	tu	tu	ADV	adv	_	14	discourse	_	Auto=head"
+585-3	FFG	"17	.	.	PUNCT	punct	_	12	punct	_	Auto=head"	"17	.	.	PUNCT	punct	_	11	punct	_	Auto=head"
+585-12	FFG	# text = Ire nowu ure peguru tawujewuge ire ewu pugeje nowu tumedage epaji .	# text = Ire nowu ure peguru tawujewuge ire ewu pugeje nowu tumedage epa ji .
+585-12	FFG	"1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	0	nsubj	_	Morph=i=re|Auto=head"	"1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	nsubj	_	Morph=i=re|Auto=head"
+585-12	FFG	"2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=deprel+head"	"2	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=deprel+head"
+585-12	FFG	"3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Morph=u=re|Auto=head"	"3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re|Auto=head"
+585-12	FFG	"5	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	7	nmod	_	AutoLowConf=Yes"	"5	tawujewuge	tawu	NOUN	n	Nomzr=Rel|Number=Plur	7	obj	_	AutoLowConf=Yes"
+585-12	FFG	"6	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	nsubj	_	Morph=i=re|Auto=head"	"6	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	7	discourse	_	Morph=i=re|Auto=head"
+585-12	FFG	"7	ewu	ewu	DET	dem	_	1	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes"	"7	ewu	bu	VERB	vt	Number=Plur|Person=1	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes"
+585-12	FFG	"9	nowu	nowu	DET	dem	Deixis=Med	10	det	_	Auto=deprel+head"	"9	nowu	nowu	DET	dem	Deixis=Med	11	det	_	Auto=deprel+head"
+585-12	FFG	"10	tumedage	metuia	NOUN	n	Person=3|Reflex=Yes	7	obl	_	Auto=deprel+head|AutoLowConf=Yes"	"10	tumedage	metuia	NOUN	n	Person=3|Reflex=Yes	11	nmod	_	Auto=deprel+head|AutoLowConf=Yes"
+585-12	FFG	"11	epaji	epaji	ADP	posp	Number=Plur|Person=3	10	case	_	AutoLowConf=Yes"	"11	epa	epa	NOUN	n	_	7	obl	_	_"
+585-12	FFG	"12	.	.	PUNCT	punct	_	7	punct	_	Auto=head"	"12	ji	ji	ADP	posp	Number=Plur|Person=3	11	case	_	_"
+585-12	FFG		"13	.	.	PUNCT	punct	_	7	punct	_	Auto=head"

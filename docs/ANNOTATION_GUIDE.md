@@ -498,3 +498,12 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - Acertos aprovados por FFG (`scripts/fix_sem_verbo2_acertos_20261219.py`): 496-19, *Boe* → `nsubj` de *poboe*
   (desfaz o ciclo com *kimo*); 502-19, ponto final → *!*, como no `# text`.
 - Validação: 329 → 324 erros; linha de base refeita.
+
+## Frases sem verbo, lote 3 (FFG, 20/12/2026)
+
+- 5 frases (517-7, 517-15, 544-12, 585-3, 585-12): FFG escolheu a raiz e revisou árvores e traduções. Em 517-15,
+  *okware* passa a VERB raiz; em 585-3 e 585-12, *ewu* (lema *bu*) é o verbo raiz; em 585-12, *epaji* → *epa ji*.
+  Lote em `CorBo/validation/revisao_ffg/sem_verbo3_20261219_*`.
+- Acertos mecânicos (`scripts/fix_sem_verbo3_acertos_20261220.py`): 517-7, *Barogwa* dependia de si mesmo → `nsubj`
+  da raiz *kododu*, e o segundo *kododu* → `parataxis` da raiz (FFG); 544-12, *kimo* (HEAD=0) → `root`; 585-3, coluna vazia a mais em *ewu* retirada.
+- Validação: 324 → 319 erros; linha de base refeita.
