@@ -192797,7 +192797,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	Auto=lemma+upos+xpos+head+deprel
+1	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1|PronType=Prs	3	discourse	_	Auto=lemma+upos+xpos+head
 2	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
 3	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -192812,7 +192812,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	emagere	ema	PRON	pron	Mood=Ind|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	Auto=lemma+upos+xpos+head+deprel
+1	emagere	ema	PRON	pron	Mood=Ind|Number=Plur|Person=3|PronType=Prs	3	discourse	_	Auto=lemma+upos+xpos+head
 2	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=re
 3	bito	bito	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -192827,7 +192827,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	imi	imi	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	imi	imi	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	discourse	_	Auto=lemma+upos+xpos+feats+head
 2	inudure	nudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -192841,7 +192841,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	aki	aki	PRON	pron	Number=Sing|Person=2|PronType=Prs	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	aki	aki	PRON	pron	Number=Sing|Person=2|PronType=Prs	2	discourse	_	Auto=lemma+upos+xpos+feats+head
 2	anudure	anudu	VERB	v	Mood=Ind|Number=Sing|Person=2	0	root	_	Auto=lemma+upos+xpos+head+deprel
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -192855,7 +192855,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=ema
+1	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	2	discourse	_	Auto=lemma+upos+xpos+feats+head+morph|Morph=ema
 2	unudure	nudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -192869,7 +192869,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	cegi	cegi	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	cegi	cegi	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	2	discourse	_	Auto=lemma+upos+xpos+feats+head
 2	cenudure	nudu	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -192883,7 +192883,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	pagi	pagi	ADP	posp	Clusivity=In|Number=Plur|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	pagi	pagi	ADP	posp	Clusivity=In|Number=Plur|Person=1	2	discourse	_	Auto=lemma+upos+xpos+feats+head
 2	panudure	panudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -192897,7 +192897,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	emage	e	PRON	pron	Number=Plur|Person=3|PronType=Prs	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	emage	e	PRON	pron	Number=Plur|Person=3|PronType=Prs	2	discourse	_	Auto=lemma+upos+xpos+feats+head
 2	enudure	nudu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
