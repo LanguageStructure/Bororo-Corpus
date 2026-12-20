@@ -416,7 +416,7 @@ Decisões de FFG sobre dois tipos de erro de validação, aplicadas por `scripts
   (colunas estavam deslocadas); dic_1319, *tumagu* → 1 `ccomp` de *akore* (desfaz o ciclo).
 - Ficam para FFG: ciclos em 373-6, 710-5 e 986-4; 464-18 (Bororo no `# text_por`, sem `# text`); 240-1 (tokens sem
   anotação).
-- Validação: 578 → 552 erros (ciclos 6 → 3); gold +9 frases (1.972).
+- Validação: 578 → 552 erros (ciclos 6 → 3); gold +9 frases (1.967).
 
 ## Correções mecânicas de formato (19/12/2026)
 
@@ -520,4 +520,16 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   (`CorBo/validation/revisao_ffg/gold1_20261220_*`); marcas retiradas em `CorBo/validation/gold1_20261220_promovidas.tsv`.
 - 104-5: a tradução era a da 104-6; FFG deu a certa, "Então eu disse: hm!" (`scripts/fix_gold1_traducao_20261220.py`).
 - 132-1: tradução sem a segunda frase colada e *jewudo* com `Gender=Fem` (FFG; `CorBo/validation/revisao_ffg/132-1_20261220_*`).
-- Gold: 2.007 → 2.027 frases. Validação: 319 erros (sem mudança).
+- Gold: 2.002 → 2.022 frases. Validação: 319 erros (sem mudança).
+
+## Nonato (2008): terceira rodada de revisão de FFG (20/12/2026)
+
+- 8 frases do paradigma de pronomes independentes do Apêndice 2 (nonato2008-a2-02-09-04.28 a .35: *imire ire bito*,
+  *emagere ere bito*, *imi inudure*, *aki anudure*, *ema unudure*, *cegi cenudure*, *pagi panudure*, *emage enudure*): o
+  pronome independente (ou a forma posposicional) que antecede o verbo passa de `nsubj` a `discourse`; o sujeito é o
+  índice pessoal do verbo.
+- Mesclagem por `scripts/merge_nonato_2008_ffg.py`, como nas rodadas anteriores (registro em
+  `CorBo/validation/nonato2008_revisao_ffg_20261220.tsv`); o arquivo de FFG passa a ser a base da próxima rodada.
+- Nota sobre as contagens do gold de 19–20/12/2026: os números absolutos dados nas mensagens e nos PRs desses dias
+  contavam também 5 linhas `# sent_id_original` e ficaram 5 acima do real; os acréscimos estavam certos. Em 20/12/2026,
+  depois desta rodada, o gold tem 2.022 frases (eram 1.910 em 19/12 de manhã).
