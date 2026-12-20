@@ -519,4 +519,5 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   que o arquivo devolvido não trazia, foram mantidas (proveniência). Integração por `scripts/merge_ffg_revision.py`
   (`CorBo/validation/revisao_ffg/gold1_20261220_*`); marcas retiradas em `CorBo/validation/gold1_20261220_promovidas.tsv`.
 - 104-5: a tradução era a da 104-6; FFG deu a certa, "Então eu disse: hm!" (`scripts/fix_gold1_traducao_20261220.py`).
+- 132-1: tradução sem a segunda frase colada e *jewudo* com `Gender=Fem` (FFG; `CorBo/validation/revisao_ffg/132-1_20261220_*`).
 - Gold: 2.007 → 2.027 frases. Validação: 319 erros (sem mudança).

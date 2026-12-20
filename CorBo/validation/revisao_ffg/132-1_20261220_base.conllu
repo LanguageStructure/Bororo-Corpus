@@ -1,0 +1,13 @@
+# sent_id = 132-1
+# text = Akore ire akerogu maku jewudo ai toro marigudu .
+# text_por = Ele disse eu já entreguei sua comidinha lá para a mulher.Eu disse Está bem, está bem, está bem.
+# text_eng =
+1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
+2	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Morph=i=re
+3	akerogu	ke	NOUN	n	Degree=Dim|Number=Sing|Person=2	4	obj	_	_
+4	maku	maku	VERB	vt	Number=Sing|Person=3	1	ccomp	_	Morph=0-maku
+5	jewudo	je	PRON	pron	PronType=Dem	4	obl	_	_
+6	ai	ji	ADP	posp	Number=Sing|Person=2	5	case	_	_
+7	toro	toro	ADV	adv	_	4	advmod	_	_
+8	marigudu	marigudu	ADV	adv	_	4	advmod	_	_
+9	.	.	PUNCT	punct	_	4	punct	_	_
