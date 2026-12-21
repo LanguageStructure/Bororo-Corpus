@@ -57,6 +57,7 @@ O corpus inclui, entre outros materiais:
 - **Nonato 2008 · Narrativas** — as quatro narrativas do Apêndice 3 da dissertação de Rafael Bezerra Nonato (*Ainore Boe egore*, IEL-UNICAMP, 2008): *História da Pescaria* (Dário Brame) e *História da Agricultura*, *da Anta* e *dos Pesquisadores* (Zé Upe), 155 frases em texto paralelo, com a análise morfológica do autor (`\mb \gp \ps`). As frases elicitadas do Apêndice 2 e as narrativas estão também na camada anotada (`CorBo.conllu`, silver, 1.458 sentenças), em revisão manual.
 - **Saberes Indígenas na Escola** — textos em bororo do livro organizado por Félix Rondon Adugoenau (EdUFMT, 2019), de professoras, professores e alunos de Meruri, Córrego Grande, Piebaga, Tadarimana e Pobore: as duas versões do canto *Kuiada Paru*, frutas do cerrado, aves, peixes e animais dos clãs, *Juko Ro* e o mito narrado por Maria José dos Anjos (14 textos, 318 unidades, 66 com a versão em português do livro).
 - **Noções de Catecismo (1919)** — catecismo em perguntas e respostas da Missão Salesiana (*Noções de Catecismo em lingua Boróro*, Cuiabá: Calhão & Filho, 1919), com a versão em português do livro: 484 unidades em 14 seções (232 perguntas, 232 respostas, mandamentos e orações), com o texto impresso e a ortografia bororo revista por Fabrício Ferraz Gerardi, em andamento ([leitor](https://languagestructure.github.io/Bororo-Corpus/catecismo-1919.html); [convenções](CorBo_vNext/texts/catecismo-1919/README.md)).
+- **Pajé Maria Pedrosa** — a onça (*adugo*) e o tamanduá (*buke*), narrativa de Maria Pedrosa colhida, transcrita e traduzida por Fabrício Ferraz Gerardi e Mariel Kujibo Ekureu: 68 unidades paralelas Bororo–Português ([leitor](https://languagestructure.github.io/Bororo-Corpus/paje-maria-pedrosa.html)).
 - **Oiegos** — cantos Oieigo e documentos relacionados, preservados como textos independentes;
 - **História da Corujinha — Tagogorogu** — narrativa de tradição oral;
 - **Etnobotânica** — unidades incorporadas a partir de material tabular;
@@ -70,7 +71,7 @@ As coleções não têm necessariamente o mesmo grau de tradução, revisão ou 
 
 Após a integração documental de outubro de 2026, o índice público contém **10.268 unidades**. Esse total inclui **261 unidades de Pemo–Coqueiro**, **226 Archive additions** e **305 Archive parallel witnesses**. A incorporação dessas fontes usa uma camada explícita de colação: unidades `confirmed` ou `component` não são republicadas como novas unidades; `unique` e `parallel_formulaic` podem entrar no índice público; unidades `unresolved` permanecem fora até revisão humana.
 
-Em 1.º de dezembro de 2026, com a inclusão de 36 lendas da *Enciclopédia Bororo II* (2.147 unidades, 20.745 tokens), o índice público contém **21.635 unidades**, **559.862 tokens** e **21.962 formas gráficas distintas**. Em 5 de dezembro de 2026, com os 9 cantos da *Enciclopédia Bororo III* (1.116 unidades, 6.329 tokens), passa a **22.772 unidades**, **567.404 tokens** e **22.343 formas gráficas distintas**, em 39 coleções. Em 17 de dezembro de 2026, com as narrativas de Nonato (2008) (155 unidades, 973 tokens), passa a **23.232 unidades**, **572.763 tokens** e **22.463 formas gráficas distintas**, em 40 coleções. Os números atuais ficam em [`docs/data/statistics-summary.json`](docs/data/statistics-summary.json) e na [página de estatísticas](https://languagestructure.github.io/Bororo-Corpus/statistics.html), recalculados a cada push no `main`.
+Em 1.º de dezembro de 2026, com a inclusão de 36 lendas da *Enciclopédia Bororo II* (2.147 unidades, 20.745 tokens), o índice público contém **21.635 unidades**, **559.862 tokens** e **21.962 formas gráficas distintas**. Em 5 de dezembro de 2026, com os 9 cantos da *Enciclopédia Bororo III* (1.116 unidades, 6.329 tokens), passa a **22.772 unidades**, **567.404 tokens** e **22.343 formas gráficas distintas**, em 39 coleções. Em 17 de dezembro de 2026, com as narrativas de Nonato (2008) (155 unidades, 973 tokens), passa a **23.232 unidades**, **572.763 tokens** e **22.463 formas gráficas distintas**, em 40 coleções. Em 21 de dezembro de 2026, com o Catecismo de 1919 (484 unidades), os textos dos Saberes Indígenas na Escola (318) e a narrativa de Maria Pedrosa (68 unidades, 708 tokens), passa a **24.102 unidades**, **583.895 tokens** e **23.262 formas gráficas distintas**, em 43 coleções. Os números atuais ficam em [`docs/data/statistics-summary.json`](docs/data/statistics-summary.json) e na [página de estatísticas](https://languagestructure.github.io/Bororo-Corpus/statistics.html), recalculados a cada push no `main`.
 
 ## Organização dos dados
 
@@ -128,7 +129,7 @@ O CoNLL-U canônico é verificado por `scripts/validate_conllu.py` (estrutura, r
 - `CorBo/Corpus_Files/splits/review_sentences.tsv` — sentenças a revisar;
 - `docs/data/annotation-coverage.json` — números exibidos na página **Cobertura** do site.
 
-Estado na v0.12.0 (18 de dezembro de 2026): 14.227 unidades no CoNLL-U, das quais 13.968 tokenizadas (101.374 tokens, com o Evangelho de Marcos e as frases de Nonato 2008); **1.910 sentenças gold** (9.862 tokens), **11.244 silver** e 814 a revisar; 259 unidades aguardam tokenização; 657 erros de validação restantes. Cerca de 75% dos tokens têm ao menos um campo preenchido automaticamente (`Auto=`, `AutoLowConf=` ou `PosMorphAnnot=AI:…`).
+Estado em 21 de dezembro de 2026 (depois da v0.12.0): 14.227 unidades no CoNLL-U, das quais 13.968 tokenizadas (101.386 tokens, com o Evangelho de Marcos e as frases de Nonato 2008); **2.047 sentenças gold** (10.716 tokens), **11.289 silver** (83.794 tokens) e 632 a revisar; 259 unidades aguardam tokenização; 307 erros de validação restantes (eram 657 na v0.12.0). Cerca de 75% dos tokens têm ao menos um campo preenchido automaticamente (`Auto=`, `AutoLowConf=` ou `PosMorphAnnot=AI:…`).
 
 Para impedir regressões, a linha de base `CorBo/validation/baseline.json` registra o número de erros por categoria; a validação em CI falha se alguma categoria aumentar. Ao corrigir erros, atualize-a com `cp CorBo/validation/summary.json CorBo/validation/baseline.json`.
 
@@ -147,7 +148,7 @@ Os recursos derivados distinguem:
 - morfemas explicitamente analisados;
 - relações de dependência.
 
-A busca por morfema usa segmentação/anotação explícita, não correspondência arbitrária de substring. A segmentação está no MISC como `Morph=` (12.478 tokens; `-` marca fronteira afixal, `=` clítica e `0` o morfema zero); o build lê `Morph=` e `MORPH=` como equivalentes. A página **Análise de formas** também se baseia em anotações explícitas.
+A busca por morfema usa segmentação/anotação explícita, não correspondência arbitrária de substring. A segmentação está no MISC como `Morph=` (15.587 tokens; `-` marca fronteira afixal, `=` clítica e `0` o morfema zero); o build lê `Morph=` e `MORPH=` como equivalentes. A página **Análise de formas** também se baseia em anotações explícitas.
 
 ## Interface digital
 
