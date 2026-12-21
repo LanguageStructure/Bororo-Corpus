@@ -576,3 +576,25 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
   (`CorBo/validation/validacao_upos1_20261220_promovidas.tsv`); 223-3 entrou no gold por não ter marcas automáticas.
   Jussila-6 continua incompleta (*durogu* sem análise; *pijire* e *rogu* sem HEAD) e não foi promovida.
 - Validação: 319 → 315 erros; linha de base refeita. Gold: 2.038 → 2.041.
+
+## Erros de validação: lote de UPOS 2 (FFG, 21/12/2026)
+
+- 5 frases enviadas com propostas; FFG devolveu 4 revisadas (627-3, 837-4, 597-14, 269-1), com textos reescritos (sem
+  as falas coladas com `!..`), árvores completas e traduções; 552-12 (*Pe .*) fica para depois.
+- Integração por `scripts/merge_ffg_revision.py` (`CorBo/validation/revisao_ffg/validacao_upos2_20261221_*`); as linhas
+  `# orig_ids` não foram mantidas, porque a tokenização mudou.
+- Acertos mecânicos (`scripts/fix_validacao_upos2_20261221.py`): 597-14, FORM *inhe* → *Inhe*, como no texto; IDs
+  renumerados em 269-1 (11 → 1) e 837-4 (1 2 3 5 6 → 1–5).
+- As quatro entraram no gold (linhas `# auto_*` apagadas por FFG; `CorBo/validation/validacao_upos2_20261221_promovidas.tsv`).
+- Validação: 315 → 311 erros; linha de base refeita. Gold: 2.041 → 2.045.
+
+## Erros de validação: lote de UPOS 3 (FFG, 21/12/2026)
+
+- 3 frases revisadas por FFG (348-3, 464-18, 495-9). Em 495-9, *Jaruruto* → *Jaruru to*.
+- Integração por `scripts/merge_ffg_revision.py` (`CorBo/validation/revisao_ffg/validacao_upos3_20261221_*`).
+- Acertos (`scripts/fix_validacao_upos3_20261221.py`): 495-9, HEAD `2_` → `2`; 464-18, o Bororo que estava em
+  `# text_por` passa para `# text` e a tradução que FFG escreveu em `# text_eng` passa para `# text_por` (a frase
+  deixa de ter `# text` ausente); 837-4, a tradução nova de FFG, escrita em `# text_eng`, passa para `# text_por`.
+- Entraram no gold 348-3 (linhas `# auto_*` apagadas por FFG) e 495-9 (sem marcas automáticas); 464-18 mantém `Auto=`
+  em *inodu* e continua silver. Gold: 2.045 → 2.047.
+- Validação: 311 → 307 erros; linha de base refeita.
