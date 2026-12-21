@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-21",
  "frequency_review": {
-  "decisions": 343,
-  "applied": 343,
+  "decisions": 382,
+  "applied": 382,
   "not_applied": []
  },
  "conllu_morph": {
@@ -25,7 +25,7 @@
      "meru/VERB"
     ],
     "other_readings": {
-     "imeru/VERB": 2
+     "imeru/VERB": 3
     }
    },
    {
@@ -36,19 +36,19 @@
      "ji/ADP"
     ],
     "other_readings": {
-     "jii/ADV": 315
+     "jii/ADV": 318
     }
    }
   ],
-  "tokens_with_auto_morph_ignored": 160
+  "tokens_with_auto_morph_ignored": 869
  },
  "closed_class": {
-  "rows": 221,
+  "rows": 219,
   "suggestions": {
    "revisar: índice pessoal + base": 127,
-   "revisar: base + =re": 62,
-   "remover": 13,
-   "revisar": 19
+   "revisar: base + =re": 60,
+   "remover": 12,
+   "revisar": 20
   },
   "decided_remove": 0
  },
@@ -59,10 +59,10 @@
   "proposed_low_support": 148
  },
  "review_status_counts_v6": {
-  "confirmed": 477,
-  "proposed": 1599,
-  "proposed_low_support": 146,
-  "unanalysed": 20841
+  "confirmed": 516,
+  "proposed": 1754,
+  "proposed_low_support": 145,
+  "unanalysed": 21556
  },
  "graphic_variants": [
   {
@@ -124,10 +124,20 @@
    "variante": "pegareuge",
    "forma_padrao": "pegarewuge",
    "estado": "confirmed"
+  },
+  {
+   "variante": "pegarewuji",
+   "forma_padrao": "pegarewu ji",
+   "estado": "unanalysed"
+  },
+  {
+   "variante": "pemegarewuji",
+   "forma_padrao": "pemegarewu ji",
+   "estado": "unanalysed"
   }
  ],
  "composition": {
-  "hosts": 407,
+  "hosts": 452,
   "suffixes": {
    "aku": "=",
    "do": "-",
@@ -143,16 +153,16 @@
    "wo": "=",
    "wu": "-"
   },
-  "forms_proposed": 1069
+  "forms_proposed": 1229
  },
  "documentary_corpus": {
-  "forms_added_unanalysed": 16082,
+  "forms_added_unanalysed": 16982,
   "tokens_by_status": {
-   "confirmed": 385804,
-   "unanalysed": 162056,
-   "proposed": 18052,
-   "proposed_low_support": 2663
+   "confirmed": 403294,
+   "unanalysed": 158585,
+   "proposed": 19537,
+   "proposed_low_support": 2479
   },
-  "confirmed_token_share": 0.6785
+  "confirmed_token_share": 0.6907
  }
 }
