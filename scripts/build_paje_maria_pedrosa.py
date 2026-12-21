@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Texto paralelo "Pajé Maria Pedrosa" (a onça e o tamanduá).
 
-Narrativa colhida por Fabrício Ferraz Gerardi e Mariel Kujibo Ekurewu, que também a
+Narradora: Maria Pedrosa (FFG, 21/12/2026). Narrativa colhida por Fabrício Ferraz Gerardi e Mariel Kujibo Ekureu, que também a
 transcreveram e traduziram. Fonte: CorBo_vNext/texts/paje-maria-pedrosa/fonte/
 Paje_Maria_Pedrosa.pdf (texto extraído em fonte/Paje_Maria_Pedrosa.txt).
 
@@ -73,7 +73,12 @@ def y_to_u(t):
 
 
 NOTES = {
-    'BOR-CORBO-PMP-042': 'no PDF, "DyBoe": talvez "Dy Boe" (a conferir)',
+    'BOR-CORBO-PMP-042': 'no PDF, "DyBoe"; FFG (21/12/2026): Duboe',
+}
+
+# Correções de FFG ao texto em Bororo, aplicadas depois da troca y → u.
+FIXES = {
+    'BOR-CORBO-PMP-042': ('DuBoe', 'Duboe'),
 }
 
 
@@ -85,7 +90,12 @@ def main():
     for k, (bor, por) in enumerate(units(SRC.read_text(encoding='utf-8')), 1):
         uid = f'BOR-CORBO-PMP-{k:03d}'
         src = norm_space(bor)
-        rows.append(dict(id=uid, source=src, bororo=y_to_u(src), portuguese=y_to_u(norm_space(por)),
+        bor_u = y_to_u(src)
+        if uid in FIXES:
+            old, new = FIXES[uid]
+            assert old in bor_u, (uid, bor_u)
+            bor_u = bor_u.replace(old, new)
+        rows.append(dict(id=uid, source=src, bororo=bor_u, portuguese=y_to_u(norm_space(por)),
                          editorial_note=NOTES.get(uid, '')))
     for r in rows:
         print(r['id'], '|', r['bororo'], '|', r['portuguese'])

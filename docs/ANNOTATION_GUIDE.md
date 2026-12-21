@@ -637,3 +637,10 @@ Correções mecânicas autorizadas por FFG (lemas e formato), por regra e sem `A
 - Registros em `CorBo/validation/nomes_lemas_maiusc_20261221.tsv`, `deps_20261221.tsv` e
   `text_espaco_final_20261221.tsv`. Gold alterado por regra: 583-4, 894-3 (nomes e lemas); 1-4, dic_0296 (DEPS);
   29-4, 682-5, dic_0440 (espaço final). Validação: 307 erros (sem mudança).
+
+## *Ecerae* PROPN, *Deu* NOUN (FFG, 21/12/2026)
+
+- *Ecerae* (metade clânica) é PROPN: `scripts/fix_ecerae_propn_20261221.py` muda os 6 tokens que estavam como NOUN
+  (16-5, 220-5, 221-3, 221-9, 222-1, 228-1) para PROPN, XPOS propn; o resto do token não muda. Registro em
+  `CorBo/validation/ecerae_propn_20261221.tsv`. Gold alterado por regra: 16-5. Validação: 307 erros (sem mudança).
+- *Deu* (Deus, nos textos da criação) fica NOUN.

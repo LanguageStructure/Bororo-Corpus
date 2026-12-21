@@ -5,8 +5,11 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+- Pajé Maria Pedrosa: narradora registrada (Maria Pedrosa); PMP-042 *Duboe* (no PDF, *DyBoe*), por FFG.
+- *Ecerae* passa a PROPN em 6 tokens (FFG); *Deu* fica NOUN.
+
 - Nova coleção **Pajé Maria Pedrosa** (a onça e o tamanduá): narrativa colhida, transcrita e traduzida por Fabrício
-  Ferraz Gerardi e Mariel Kujibo Ekurewu; 68 unidades paralelas Bororo–Português (`BOR-CORBO-PMP-001` a `-068`),
+  Ferraz Gerardi e Mariel Kujibo Ekureu; 68 unidades paralelas Bororo–Português (`BOR-CORBO-PMP-001` a `-068`),
   com leitor próprio (`docs/paje-maria-pedrosa.html`). Ortografia: todo *y* da fonte é *u* (FFG). Fonte e extração em
   `CorBo_vNext/texts/paje-maria-pedrosa/fonte/`; montagem por `scripts/build_paje_maria_pedrosa.py`.
 
