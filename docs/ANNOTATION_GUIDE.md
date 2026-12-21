@@ -644,3 +644,11 @@ Correções mecânicas autorizadas por FFG (lemas e formato), por regra e sem `A
   (16-5, 220-5, 221-3, 221-9, 222-1, 228-1) para PROPN, XPOS propn; o resto do token não muda. Registro em
   `CorBo/validation/ecerae_propn_20261221.tsv`. Gold alterado por regra: 16-5. Validação: 307 erros (sem mudança).
 - *Deu* (Deus, nos textos da criação) fica NOUN.
+
+## *joruduwadowuge* `Morph=joruduwa-do-wu-ge` (FFG, 21/12/2026)
+
+- FFG segmentou *joruduwadowuge* como `joruduwa-do-wu-ge` (na revisão do tokenizador; antes `joruduwadowu-ge` no
+  inventário). `scripts/add_morph_joruduwadowuge_20261221.py` acrescenta `Morph=joruduwa-do-wu-ge` aos 52 tokens com
+  lema *joruduwadowu* que não tinham `Morph=` (49 frases, nenhuma gold). Registro em
+  `CorBo/validation/morph_joruduwadowuge_20261221.tsv`. Validação: 307 erros (sem mudança).
+- *joruduwadowugebo* são duas palavras, *joruduwadowuge ebo* (NOUN ADP): variante gráfica no tokenizador.

@@ -98,7 +98,8 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   `akedu-do`, *boekare* `boe-ka=re` (NOUN ou VERB, tanto faz), *jodo* indivisível (VERB), *ko* `0-ko` (VERB),
   *tudawuje* `tu=tawuje` (VERB), *tagaba* `ta=kaba` (PRON, lema *bi*), *tonaregedu* `t=onarege=du` (NOUN). Ainda em
   aberto: *dure*, *nakore*, *nouia*, *padui* (sem análise); *utugarege* (fronteira sem tipo);
-  *dumogadure*, *joruduwadowugebo* (possíveis erros de grafia).
+  *dumogadure* (possível erro de grafia). *joruduwadowugebo* são duas palavras, *joruduwadowuge ebo* (NOUN ADP;
+  FFG: `joruduwa-do-wu-ge` + *ebo*), variante gráfica; *joruduwadowuge* passa de `joruduwadowu-ge` a `joruduwa-do-wu-ge`.
 
 ## Composição e linha de análise (15/12/2026)
 
