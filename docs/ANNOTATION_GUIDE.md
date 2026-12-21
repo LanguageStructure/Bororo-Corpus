@@ -123,7 +123,7 @@ Ao revisar um token, **remova** a marca correspondente. Uma sentença só entra 
 
 | Chave | Uso |
 |---|---|
-| `Morph=` | segmentação explícita (`-` afixo, `=` clítico; `0` = morfema zero). Grafia usada no arquivo (12.478 tokens); o build aceita `MORPH=` e `Morph=` e alimenta a busca por morfema do site |
+| `Morph=` | segmentação explícita (`-` afixo, `=` clítico; `0` = morfema zero). Grafia usada no arquivo (15.587 tokens); o build aceita `MORPH=` e `Morph=` e alimenta a busca por morfema do site |
 | `Gloss=` | glosa (o campo foi criado para glosas soltas que estavam sem chave) |
 | `Auto=`, `AutoLowConf=`, `PosMorphAnnot=` | ver §6 |
 
