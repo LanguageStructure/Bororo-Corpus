@@ -598,3 +598,42 @@ prefixo = `Number=Sing|Person=3`, `Morph=0-<pos>`).
 - Entraram no gold 348-3 (linhas `# auto_*` apagadas por FFG) e 495-9 (sem marcas automáticas); 464-18 mantém `Auto=`
   em *inodu* e continua silver. Gold: 2.045 → 2.047.
 - Validação: 311 → 307 erros; linha de base refeita.
+
+## Lemas isolados e *ai*/*ei* (FFG, 21/12/2026)
+
+- **Lemas isolados.** FFG: os lemas minoritários de formas frequentes são erros. `scripts/fix_lemas_ai_ei_20261221.py`
+  dá o lema dominante ao token quando a forma tem 10 ou mais ocorrências, o lema dominante tem 90% ou mais, o lema
+  minoritário tem até 3 ocorrências (até 5%) e o token tem a mesma UPOS da análise dominante. 53 tokens (ex.: *ji* com
+  lema *ki*; *ere* com *a*; *aregodure* com *are*; *toro* com *Toro*). O par *Boe*/*boe* fica de fora; 31 casos com UPOS
+  diferente da dominante (ex.: *inagore* ADV com lema *icare*; *cei* PRON com lema *ce*) ficam para revisão.
+- **_ai_ e _ei_ são sempre ADP** (FFG): LEMMA *ji*, UPOS ADP, XPOS posp, só Number e Person nos traços. 18 tokens
+  mudaram: 8 eram PRON com `VerbForm=Ger` nos exemplos do dicionário (dic_0038–0041, dic_0444–0447), 1 era VERB
+  (boe_ero_01_14-2) e 9 tinham o lema *ai*. HEAD e DEPREL não mudaram.
+- Registro em `CorBo/validation/lemas_ai_ei_20261221.tsv`. Gold alterado por regra: 1-1, 16-1, 278-3, 283-1, 477-5.1,
+  58-1, 82-2, 83-2, 894-18, 90-2, 941-1, 983-10, dic_0031, dic_0038–0041, dic_0234, dic_0412, dic_0444–0447, dic_0663,
+  dic_0743, dic_0873, dic_1150. Validação: 307 erros (sem mudança).
+
+## Nomes próprios, lemas com maiúscula e formato UD (21/12/2026)
+
+Correções mecânicas autorizadas por FFG (lemas e formato), por regra e sem `Auto=`.
+
+- **Nomes próprios** (`scripts/fix_nomes_lemas_maiusc_20261221.py`). Passam a PROPN, XPOS propn:
+  - nomes portugueses de pessoa e lugar: *Rafael* (15 tokens, antes PRON com Person=1), *Dario* (10), *João* (7),
+    *Elias* (6), *Filomena* (5), *André* (4, antes PRON), *Adão* (2), *Pedro*, *Maria* (*Ave Mariamode*), *Galiléia*
+    (antes PRON), *Sangradouro* (antes VERB);
+  - lemas que são PROPN em 80% ou mais das ocorrências, com forma em maiúscula: *Cibae Tawadu* (281-1), *Ave*.
+
+  Os traços vindos de uma análise PRON ou VERB passam a `_`; os de NOUN ficam. 58 tokens. HEAD e DEPREL não mudam.
+- **Lema com maiúscula do início da frase** vai para minúscula quando o lema minúsculo existe com a mesma UPOS:
+  *Oecerewu* → *oecerewu* (536-5, 583-4), *Butugugodu* → *butugugodu* (854-8), *Metuia* → *metuia* (940-17).
+- **Lema igual à etiqueta** (`NOUN`) em 15-1: *enogwage* → *okwage* (lema das outras ocorrências), *Parabara* e
+  *Bakorodoge* → a própria forma.
+- **Coluna DEPS** (`scripts/fix_deps_20261221.py`): o CorBo não usa DEPS. Quatro tokens tinham ali o conteúdo de outra
+  coluna; passam a `_`. Em 514-3, *eto* tinha em DEPS os traços Number=Plur|Person=3, que vão para FEATS (é a anotação
+  de 13 das 16 ocorrências). Some o erro de formato `invalid-deps` do validador do UD (1-4, dic_0296).
+- **Espaço no fim de `# text`** (`scripts/fix_text_espaco_final_20261221.py`): apagado em 10 frases.
+- Ficam para FFG: *Deu* (NOUN, 24 vezes, criação), *Ecerae* (NOUN 6, PROPN 5), *etawadu* (496-19), *Kogure* (VERB),
+  *Boere* (AdugoBiri-2.1), *Mano*, *Bororo*, *Kadagare*, e os dois `# text` de AdugoBiri-2.10#38.
+- Registros em `CorBo/validation/nomes_lemas_maiusc_20261221.tsv`, `deps_20261221.tsv` e
+  `text_espaco_final_20261221.tsv`. Gold alterado por regra: 583-4, 894-3 (nomes e lemas); 1-4, dic_0296 (DEPS);
+  29-4, 682-5, dic_0440 (espaço final). Validação: 307 erros (sem mudança).

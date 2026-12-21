@@ -108,7 +108,7 @@
 # auto_tokens = 1/25
 1	Icare	icare	ADV	adv	_	2	advmod	_	_
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-3	ioga	o	NOUN	n	Number=Sing|Person=1	2	ccomp	_	_
+3	ioga	oga	NOUN	n	Number=Sing|Person=1	2	ccomp	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	oino	oino	ADV	adv	_	2	advmod	_	_
 6	,	,	PUNCT	punct	_	2	punct	_	_
@@ -129,7 +129,7 @@
 21	,	,	PUNCT	punct	_	17	punct	_	_
 22	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-ako=re
 23	ike	ke	NOUN	n	Number=Sing|Person=1	24	nsubj	_	_
-24	boire	boire	VERB	v	Mood=Ind|Number=Sing|Person=3	22	ccomp	_	_
+24	boire	boi	VERB	v	Mood=Ind|Number=Sing|Person=3	22	ccomp	_	_
 25	.	.	PUNCT	punct	_	24	punct	_	_
 
 # sent_id = boe_ero_01_07
@@ -233,7 +233,7 @@
 1	Bari	bari	NOUN	n	_	5	discourse	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Boe	Boe	PROPN	propn	Number=Plur	4	nmod	_	_
-4	etore	tore	NOUN	n	Number=Plur|Person=3	5	nsubj	_	_
+4	etore	etore	NOUN	n	Number=Plur|Person=3	5	nsubj	_	_
 5	epagudure	pagudu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 6	bari	bari	NOUN	n	_	5	obl	_	_
 7	ce	ce	ADP	posp	_	6	case	_	_
@@ -337,7 +337,7 @@
 16	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	2	parataxis	_	Morph=e=ako=re
 17	umode	u	PRON	bi	Mood=Ind|Number=Plur|Person=3|Status=Irr	2	nsubj	_	_
 18	tododo	otodo	VERB	v	Person=3|Reflex=Yes	2	parataxis	_	_
-19	ai	ji	VERB	posp	Number=Sing|Person=2	16	obl	_	_
+19	ai	ji	ADP	posp	Number=Sing|Person=2	16	obl	_	_
 20	,	,	PUNCT	punct	_	16	punct	_	_
 21	oino	oino	ADV	adv	_	23	advmod	_	_
 22	Boe	Boe	PROPN	propn	Number=Plur	23	nsubj	_	_
@@ -1531,7 +1531,7 @@
 14	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	6	parataxis	_	Morph=0-ako=re
 15	:	:	PUNCT	punct	_	14	punct	_	Auto=head+deprel
 16	"	"	PUNCT	punct	_	14	punct	_	Auto=head+deprel
-17	Ioga	ogwa	NOUN	n	Number=Sing|Person=1	14	ccomp	_	_
+17	Ioga	oga	NOUN	n	Number=Sing|Person=1	14	ccomp	_	_
 18	"	"	PUNCT	punct	_	17	punct	_	Auto=head+deprel
 19	,	,	PUNCT	punct	_	14	punct	_	_
 20	oino	oino	ADV	adv	_	14	advmod	_	_
@@ -2364,7 +2364,7 @@
 63	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = boe_ero_02_39
-# text = 
+# text =
 # text_por = A sogra dela fala: "Minha nora velha" assim prá ela, "Minha nora" assim, "Minha sogra velha" assim, "Minha tia velha" velha, a gente fala: "Mulher velha" assim.
 # section = 2
 # source_unit = 39
@@ -6118,7 +6118,7 @@
 7	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 
 # sent_id = boe_ero_07_51_2
-# text = 
+# text =
 # text_por = Todas as pessoas, o branco também.
 # section = 7
 # source_unit = 51
@@ -7357,7 +7357,7 @@
 2	meri	meri	NOUN	n	_	5	obl	_	_
 3	keje	keje	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-keje
 4	Satanae	Satanae	PROPN	propn	_	5	nsubj	_	_
-5	aregodure	are	VERB	v	Aspect=Inc|Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re|Auto=morph
+5	aregodure	aregodu	VERB	v	Aspect=Inc|Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re|Auto=morph
 6	aredu	are	NOUN	n	Number=Sgtv	5	obl	_	_
 7	ae	ae	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-ae
 8	,	,	PUNCT	punct	_	5	punct	_	_
@@ -7457,7 +7457,7 @@
 # auto_fields = lemma,upos,xpos,feats,morph,head,deprel
 # auto_tokens = 22/22
 1	Satanae	satanae	NOUN	n	_	2	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-2	aregodure	are	VERB	v	Aspect=Inc|Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re|Auto=morph+deprel+head
+2	aregodure	aregodu	VERB	v	Aspect=Inc|Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re|Auto=morph+deprel+head
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re|Auto=head
 4	tudu	tu	VERB	v	Person=3|Reflex=Yes	2	parataxis	_	_
 5	nono	nono	ADV	adv	_	4	advmod	_	Auto=head
@@ -7555,7 +7555,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,morph,head,deprel
 # auto_tokens = 20/21
-1	Adão	Adão	NOUN	n	_	4	advmod	_	Auto=lemma+upos+xpos+deprel+head
+1	Adão	Adão	PROPN	propn	_	4	advmod	_	Auto=lemma+upos+xpos+deprel+head
 2	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 3	Eva	Eva	PROPN	propn	Number=Plur	4	nsubj	_	_
 4	ewire	ewi	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	AutoLowConf=Yes
@@ -7634,7 +7634,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 15/15
-1	Adão	Adão	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	Adão	Adão	PROPN	propn	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
 2	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 3	Eva	Eva	PROPN	propn	Number=Plur	4	nsubj	_	_
 4	etuwo	tu	VERB	v	Mood=Sub|Number=Plur|Person=3	1	parataxis	_	AutoLowConf=Yes
@@ -7935,7 +7935,7 @@
 # text_por = Chamaram: padrinho Kigaio, Aroe Kigaio.
 # text_eng =
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	iedaga	idaga	NOUN	n	_	1	ccomp	_	_
+2	iedaga	edaga	NOUN	n	_	1	ccomp	_	_
 3	Kigaio	Kigaio	PROPN	propn	_	2	flat	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	iedaga	edaga	NOUN	n	Number=Sing|Person=1	2	conj	_	Auto=lemma+upos+xpos+feats
@@ -8736,7 +8736,7 @@
 23	ipo	ipo	NOUN	n	_	24	obj	_	_
 24	to	to	VERB	vt	Number=Sing|Person=3	16	parataxis	_	Morph=0-to
 25	jiwu	ji	ADP	posp	Nomzr=Rel	24	obl	_	_
-26	ai	ai	ADP	posp	Number=Sing|Person=3	25	case	_	_
+26	ai	ji	ADP	posp	Number=Sing|Person=3	25	case	_	_
 27	.	.	PUNCT	punct	_	24	punct	_	_
 
 # sent_id = AdugoBiri-2.4
@@ -8888,7 +8888,7 @@
 # auto_tokens = 1/7
 1	Boe	Boe	PROPN	propn	Number=Plur	4	nsubj	_	_
 2	icare	icare	ADV	adv	_	4	advmod	_	_
-3	are	u	PRON	bi	Mood=Ind|Number=Sing|Person=2	4	dep	_	_
+3	are	a	PRON	bi	Mood=Ind|Number=Sing|Person=2	4	dep	_	_
 4	akedudo	akedu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=deprel+head
 5	tu	tu	ADV	adv	_	4	advmod	_	_
 6	je	je	ADV	adv	_	5	advmod	_	_
@@ -9230,7 +9230,7 @@
 3	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=xpos
 4	ukudawu	kudawu	NOUN	n	Number=Sing|Person=3	5	nmod	_	_
 5	remawu	rema	NOUN	n	Nomzr=Rel	6	nsubj	_	_
-6	aregodure	aregodure	VERB	v	Mood=Ind	0	root	_	Morph=0=are-godu=re|Auto=morph
+6	aregodure	aregodu	VERB	v	Mood=Ind	0	root	_	Morph=0=are-godu=re|Auto=morph
 7	mato	mato	ADV	adv	_	6	advmod	_	_
 8	tuwabo	bapo	NOUN	n	Person=3|Reflex=Yes	6	obl	_	_
 9	tabo	tabo	ADP	posp	Person=3|Reflex=Yes	8	case	_	Morph=0-tabo
@@ -9275,7 +9275,7 @@
 7	Bakororo	Bakororo	PROPN	propn	_	9	nmod	_	_
 8	ika	ika	NOUN	n	_	7	flat	_	_
 9	epa	epa	NOUN	n	_	5	obl	_	_
-10	ai	ai	ADP	posp	Number=Sing|Person=3	9	case	_	_
+10	ai	ji	ADP	posp	Number=Sing|Person=3	9	case	_	_
 11	tu	tu	ADV	adv	_	5	advmod	_	_
 12	.	.	PUNCT	punct	_	5	punct	_	_
 
@@ -9361,7 +9361,7 @@
 5	,	,	PUNCT	punct	_	2	punct	_	_
 6	Boe	Boe	PROPN	propn	Number=Plur	7	dep	_	Auto=lemma+feats
 7	enogwa	okwa	NOUN	n	Number=Plur|Person=3	8	nsubj	_	_
-8	padui	padu	VERB	v	Number=Plur|Person=3|VerbForm=Ger	2	advcl	_	_
+8	padui	padui	VERB	v	Number=Plur|Person=3|VerbForm=Ger	2	advcl	_	_
 9	kimo	kimo	ADV	adv	_	8	advmod	_	_
 10	dutabo	dutabo	SCONJ	sconj	_	8	mark	_	_
 11	.	.	PUNCT	punct	_	8	punct	_	_
@@ -9807,7 +9807,7 @@
 9	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = AdugoBiri-2.10-43
-# text = Awu ia ipare ekare turokagado tu oino nowu uragodure tu jiwuge eegai ! 
+# text = Awu ia ipare ekare turokagado tu oino nowu uragodure tu jiwuge eegai !
 # text_por = Nenhum destes rapazes experimentou na frente dos que cantam. 
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -10167,7 +10167,7 @@
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	cowu	cowu	DET	dem	Deixis=Med	4	det	_	Auto=xpos+deprel|AutoLowConf=Yes
 4	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re|Auto=deprel
-5	tugeragu	keragu	VERB	v	Person=3|Reflex=Yes	1	parataxis	_	_
+5	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	1	parataxis	_	_
 6	karo	karo	NOUN	n	Number=Sing	5	nmod	_	Auto=deprel
 7	boetojiwu	boeotoji	NOUN	n	Nomzr=Rel	5	nmod	_	Auto=deprel|AutoLowConf=Yes
 8	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	9	nsubj	_	_
@@ -10182,7 +10182,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,morph,deprel
 # auto_tokens = 16/21
-1	Ire	ire	PRON	i	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Morph=i=re|Auto=morph+deprel
+1	Ire	i	PRON	i	Number=Sing|Person=1|PronType=Prs	5	nsubj	_	Morph=i=re|Auto=morph+deprel
 2	cowu	cowu	DET	dem	_	4	det	_	Auto=upos+xpos+deprel|AutoLowConf=Yes
 3	bapera	bapera	NOUN	n	_	4	nmod	_	Auto=deprel
 4	atugo	atugo	NOUN	n	_	5	nsubj	_	Auto=upos+xpos+deprel|AutoLowConf=Yes
@@ -10208,7 +10208,7 @@
 # text = Iedaga koiare ure ikie maku inai .
 # text_por = Foi por cuasa do meu Pai, foi que ele me deu o nome.
 # text_eng =
-1	Iedaga	iedaga	NOUN	n	_	5	obl	_	_
+1	Iedaga	edaga	NOUN	n	_	5	obl	_	_
 2	koiare	koia	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	_
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re
 4	ikie	ie	NOUN	n	Number=Sing|Person=1	5	obj	_	_
@@ -10245,7 +10245,7 @@
 3	iwadaru	bataru	NOUN	n	Number=Sing|Person=1	4	obj	_	_
 4	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-maku
 5	inai	ai	ADP	posp	Number=Sing|Person=1	4	iobj	_	_
-6	.	.	PUNCT	punct	_	4	punct	4	_
+6	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 2-1
 # text = Koiare ure ioruduiwado ikerogu boe ji .
@@ -10982,7 +10982,7 @@
 23	Paru	paru	NOUN	n	_	4	conj	_	_
 24	,	,	PUNCT	punct	_	23	punct	_	_
 25	Aroe	aroe	NOUN	n	Number=Plur	26	nmod	_	Auto=feats
-26	enogwage	NOUN	NOUN	n	Number=Plur|Person=3	27	nmod	_	Auto=feats|AutoLowConf=Yes
+26	enogwage	okwage	NOUN	n	Number=Plur|Person=3	27	nmod	_	Auto=feats|AutoLowConf=Yes
 27	Paru	paru	NOUN	n	_	4	conj	_	_
 28	aije	aije	NOUN	n	_	29	nmod	_	_
 29	Paru	paru	NOUN	n	_	4	conj	_	_
@@ -11000,11 +11000,11 @@
 41	Rekodajiwu	rekodaji	ADP	posp	Nomzr=Rel	43	nmod	_	_
 42	Toro	Toro	NOUN	n	_	43	nmod	_	_
 43	Paru	paru	NOUN	n	_	4	conj	_	_
-44	Parabara	NOUN	NOUN	n	_	45	nmod	_	_
+44	Parabara	Parabara	NOUN	n	_	45	nmod	_	_
 45	Paru	paru	NOUN	n	_	4	conj	_	_
 46	Kewara	Kewara	NOUN	n	_	47	nmod	_	_
 47	Paru	paru	NOUN	n	_	4	conj	_	_
-48	Bakorodoge	NOUN	NOUN	n	Number=Plur	49	nmod	_	_
+48	Bakorodoge	Bakorodoge	NOUN	n	Number=Plur	49	nmod	_	_
 49	Eparu	paru	NOUN	n	Number=Plur|Person=3	4	conj	_	_
 50	.	.	PUNCT	punct	_	49	punct	_	_
 
@@ -11025,7 +11025,7 @@
 11	inago	ako	VERB	v	Number=Sing|Person=3	5	parataxis	_	_
 12	oino	oino	ADV	adv	_	11	advmod	_	_
 13	,	,	PUNCT	punct	_	11	punct	_	_
-14	itore	ore	NOUN	v	Number=Sing|Person=1	11	obl	_	_
+14	itore	itore	NOUN	v	Number=Sing|Person=1	11	obl	_	_
 15	tagae	ae	ADP	posp	Number=Plur|Person=2	14	case	_	_
 16	,	,	PUNCT	punct	_	14	punct	_	_
 17	imedumage	imedu	NOUN	n	Number=Plur	14	conj	_	_
@@ -11493,7 +11493,7 @@
 14	ji	ji	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-ji|Auto=feats
 15	:	:	PUNCT	punct	_	10	punct	_	_
 16	barogwa	barogwa	NOUN	n	_	17	nmod	_	_
-17	kododu	kodu	NOUN	n	Voice=Cau	18	nsubj	_	_
+17	kododu	kododu	NOUN	n	Voice=Cau	18	nsubj	_	_
 18	moture	motu	VERB	vi	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	_
 19	jetu	jetu	ADV	adv	_	18	advmod	_	_
 20	,	,	PUNCT	punct	_	18	punct	_	_
@@ -11713,7 +11713,7 @@
 4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 29-4
-# text = itaregodure Po Corewu to pugeje . 
+# text = itaregodure Po Corewu to pugeje .
 # text_por = Cheguei a Poxoréu. 
 # text_eng =
 1	itaregodure	aregodu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
@@ -11883,7 +11883,7 @@
 2	tabagudukare	taba	VERB	v	Mood=Ind|Number=Plur|Person=2|Polarity=Neg	0	root	_	Auto=lemma|AutoLowConf=Yes
 3	,	,	PUNCT	punct	_	2	punct	_	_
 4	tabagudu	pagudu	NOUN	n	Number=Plur|Person=2	2	parataxis	_	_
-5	bokware	bokware	AUX	aux	Polarity=Neg	4	aux	_	_
+5	bokware	bokwa	AUX	aux	Polarity=Neg	4	aux	_	_
 6	butaodoge	butao	NOUN	n	Number=Plur	4	obl	_	Auto=feats|AutoLowConf=Yes
 7	ce	ce	ADP	posp	_	6	case	_	_
 8	!	!	PUNCT	punct	_	4	punct	_	_
@@ -13126,7 +13126,7 @@
 # text_eng =
 1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du-keje=re
 2	nowu	nowu	DET	dem	Number=Plur	3	det	_	_
-3	baraedu	baraedu	NOUN	n	Number=Sgtv	4	nsubj	_	_
+3	baraedu	barae	NOUN	n	Number=Sgtv	4	nsubj	_	_
 4	jetadure	jetadu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 5	.	.	PUNCT	punct	_	4	punct	_	_
 
@@ -13886,7 +13886,7 @@
 6	nowu	nowu	DET	dem	Deixis=Med	7	det	_	_
 7	kawaru	kawaru	NOUN	n	_	9	nsubj	_	_
 8	kogu	kogu	NOUN	n	_	9	obj	_	_
-9	rakado	rakado	VERB	vt	Number=Sing|Person=3|Voice=Cau	3	ccomp	_	_
+9	rakado	raka	VERB	vt	Number=Sing|Person=3|Voice=Cau	3	ccomp	_	_
 10	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = 72-2
@@ -14420,7 +14420,7 @@
 # text = Kode Pemore iwie .
 # text_por = Então Deus me avisou.
 # text_eng =
-1	Kode	Kode	ADV	adv	_	3	advmod	_	_
+1	Kode	kode	ADV	adv	_	3	advmod	_	_
 2	Pemore	Pemo	PROPN	propn	_	3	nsubj	_	_
 3	iwie	bie	VERB	v	Number=Sing|Person=1	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -14508,7 +14508,7 @@
 # text = Ie padu etae ta !
 # text_por = Topei com eles de repente.
 # text_eng =
-1	Ie	e	NOUN	n	Number=Sing|Person=1	2	nsubj	_	_
+1	Ie	ie	NOUN	n	Number=Sing|Person=1	2	nsubj	_	_
 2	padu	padu	VERB	v	_	0	root	_	_
 3	etae	ae	ADP	posp	Number=Plur|Person=3	2	appos	_	_
 4	ta	ta	X	x	_	2	discourse	_	_
@@ -14870,7 +14870,7 @@
 # text_por = Eu peguei o meu machado, eu fui batendo machado, na madeira do curral daquele branco, para assar o meu tatu.
 # text_eng =
 1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Morph=i=re
-2	ikeragu	eraku	VERB	v	Number=Sing|Person=1	0	root	_	_
+2	ikeragu	eragu	VERB	v	Number=Sing|Person=1	0	root	_	_
 3	paro	paro	NOUN	n	_	2	obl	_	_
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-ji
 5	ta	ta	X	x	_	2	advmod	_	_
@@ -16605,7 +16605,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 9/11
-1	Sangradouro	Sangradouro	VERB	v	Person=3	0	root	_	Auto=lemma+upos+xpos+feats
+1	Sangradouro	Sangradouro	PROPN	propn	_	0	root	_	Auto=lemma+upos+xpos+feats
 2	kejere	keje	ADP	posp	_	1	obl	_	Auto=deprel+head
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re|Auto=head
 4	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	1	flat	_	Auto=lemma+upos+xpos+feats
@@ -17068,7 +17068,7 @@
 13	jamedu	jamedu	ADV	adv	_	12	advmod	_	Auto=head
 14	,	,	PUNCT	punct	_	12	punct	_	Auto=head
 15	amode	a	PRON	bi	Mood=Ind|Number=Sing|Person=2|Status=Irr	17	nsubj	_	_
-16	akera	kera	NOUN	n	Number=Sing|Person=2	17	obj	_	_
+16	akera	era	NOUN	n	Number=Sing|Person=2	17	obj	_	_
 17	to	to	ADP	posp	Number=Sing|Person=3	12	case	_	Morph=0-to|Auto=deprel+head
 18	aeri	aeri	NOUN	n	_	12	conj	_	Auto=upos+xpos+deprel+head|AutoLowConf=Yes
 19	to	to	ADP	posp	Number=Sing|Person=3	18	case	_	Morph=0-to|Auto=feats+head
@@ -23304,7 +23304,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 7/7
-1	Elias	Elias	NOUN	n	Person=3	0	root	_	_
+1	Elias	Elias	PROPN	propn	Person=3	0	root	_	_
 2	Tuborekia	tuborekia	PROPN	propn	_	1	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 4	Eugênio	eugênio	PROPN	propn	Number=Plur	5	nmod	_	AutoLowConf=Yes
@@ -33006,7 +33006,7 @@
 7	!	!	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 272-6
-# text = Wao! 
+# text = Wao!
 # text_por = Roia Mugurewu Meri jiwu
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -33548,14 +33548,14 @@
 # text = Ere tudo turugadu, ere tugujagudo , ere aroe eerubo tugu tudo .
 # text_por = Eles se prepararam, se pintaram, se passaram remédio.
 # text_eng =
-1	Ere	ere	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	_
+1	Ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	_
 2	tudo	to	ADP	posp	Person=3|Reflex=Yes	3	obl	_	_
 3	turugadu	rugadu	ADV	adv	Reflex=Yes	0	root	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	6	nsubj	_	Morph=e=re
 6	tugujagudo	kujagu	VERB	v	Person=3|Reflex=Yes|Voice=Cau	3	parataxis	_	_
 7	,	,	PUNCT	punct	_	6	punct	_	_
-8	ere	ere	PRON	bi	Number=Plur|Person=3	11	nsubj	_	_
+8	ere	e	PRON	bi	Number=Plur|Person=3	11	nsubj	_	_
 9	aroe	aroe	NOUN	n	_	10	nmod	_	_
 10	eerubo	jorubo	NOUN	n	Number=Plur|Person=3	11	obj	_	_
 11	tugu	tugu	VERB	v	Number=Sing|Person=3	3	parataxis	_	Morph=0-tugu
@@ -33751,7 +33751,7 @@
 17	tudu	tu	NOUN	n	Person=3|Reflex=Yes	13	obl	_	_
 18	tabo	tabo	ADP	posp	Number=Sing|Person=3	17	case	_	Morph=0-tabo
 19	,	,	ADP	posp	Number=Sing|Person=3	17	case	_	_
-20	nabure	tabo	NOUN	n	Number=Sing|Person=3	21	nmod	_	_
+20	nabure	nabure	NOUN	n	Number=Sing|Person=3	21	nmod	_	_
 21	ego	ako	NOUN	n	Number=Sing|Person=3	22	nsubj	_	_
 22	reore	reo	VERB	v	Number=Sing|Person=3	13	parataxis	_	_
 23	.	.	PUNCT	punct	_	22	punct	_	Auto=head+deprel
@@ -33802,14 +33802,14 @@
 # auto_fields = lemma
 # auto_tokens = 1/12
 1	Icare	icare	ADV	adv	_	5	advmod	_	_
-2	Cibae	Cibae	NOUN	n	_	4	nmod	_	_
-3	Tawadu	Tawadu	NOUN	n	_	2	flat	_	_
+2	Cibae	Cibae	PROPN	propn	_	4	nmod	_	_
+3	Tawadu	Tawadu	PROPN	propn	_	2	flat	_	_
 4	epa	epa	NOUN	n	_	5	dep	_	_
 5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Morph=u=re
 6	turagojedo	ragoje	VERB	v	Person=3|Reflex=Yes	0	root	_	Auto=lemma
 7	nowu	nowu	DET	dem	Deixis=Med	8	det	_	_
-8	Cibae	Cibae	NOUN	n	_	6	obl	_	_
-9	Tawadu	Tawadu	NOUN	n	_	8	flat	_	_
+8	Cibae	Cibae	PROPN	propn	_	6	obl	_	_
+9	Tawadu	Tawadu	PROPN	propn	_	8	flat	_	_
 10	tabo	tabo	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-tabo
 11	pugeje	pugeje	ADV	adv	_	6	advmod	_	_
 12	.	.	PUNCT	punct	_	6	punct	_	_
@@ -33835,7 +33835,7 @@
 1	Akedure	akedu	VERB	v	Mood=Ind|Number=Sing|Person=3	7	advcl	_	_
 2	dukeje	dukeje	SCONJ	sconj	_	1	mark	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	Roia	Roia	NOUN	n	_	6	nmod	_	_
+4	Roia	roia	NOUN	n	_	6	nmod	_	_
 5	Kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Rel	4	nmod	_	_
 6	epa	epa	NOUN	n	_	7	nsubj	_	_
 7	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re
@@ -35639,7 +35639,7 @@
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 305-8
-# text = Iragoje keje gurae noidoguru jeture! 
+# text = Iragoje keje gurae noidoguru jeture!
 # text_por =
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -40170,7 +40170,7 @@
 17	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	19	nsubj	_	Morph=u=re
 18	ika	ika	NOUN	n	_	19	obj	_	_
 19	maku	maku	VERB	vt	Number=Sing|Person=3	5	parataxis	_	Morph=0-maku
-20	ai	ai	ADP	posp	Number=Sing|Person=3	19	obl	_	_
+20	ai	ji	ADP	posp	Number=Sing|Person=3	19	obl	_	_
 21	tu	tu	ADV	adv	_	19	advmod	_	_
 22	.	.	PUNCT	punct	_	19	punct	_	_
 
@@ -41971,7 +41971,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/10
-1	Ikudure	kuru	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
+1	Ikudure	kudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	toro	toro	ADV	adv	_	1	advmod	_	_
 3	kuru	kuru	NOUN	n	_	1	obl	_	_
 4	ce	ce	ADP	adp	_	3	case	_	_
@@ -45456,7 +45456,7 @@
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 399-11
-# text = Icare iegarere! 
+# text = Icare iegarere!
 # text_por =
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -47836,7 +47836,7 @@
 # text_por = Diziam Ponha a rede, ponha a rede, ponha a rede. Eles estão descendo, eles estão descendo, eles estão descendo.
 # text_eng =
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	ere	ere	PRON	bi	Number=Plur|Person=3	_	_	_	_
+2	ere	e	PRON	bi	Number=Plur|Person=3	_	_	_	_
 3	turawuje	rawuje	VERB	v	Person=3|Reflex=Yes	1	ccomp	_	_
 4	,	,	PUNCT	punct	_	1	punct	_	_
 5	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	6	nsubj	_	Morph=e=re
@@ -48165,7 +48165,7 @@
 7	!	!	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 420-4
-# text = 
+# text =
 # text_por = Nossas mãos não estão vazias! Aí eles fizeram as almas gritar Kae!!!
 # text_eng =
 
@@ -58279,7 +58279,7 @@
 # text_eng =
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	cewu	cewu	DET	dem	Deixis=Med	3	det	_	_
-3	aroia	ro	NOUN	n	Number=Sing|Person=2	1	ccomp	_	_
+3	aroia	aroia	NOUN	n	Number=Sing|Person=2	1	ccomp	_	_
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-ji
 5	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -66525,7 +66525,7 @@
 7	ceiore	ceio	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	1	parataxis	_	Auto=lemma|AutoLowConf=Yes
 8	nowu	nowu	DET	dem	Deixis=Med	9	det	_	_
 9	barae	barae	NOUN	n	Number=Plur	7	obl	_	_
-10	eto	to	ADP	posp	Number=Sing|Person=3	9	case	Number=Plur|Person=3	_
+10	eto	to	ADP	posp	Number=Plur|Person=3	9	case	_	_
 11	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = 514-4
@@ -69464,7 +69464,7 @@
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 6/6
 # orig_ids = 1 2 3 4 7 8
-1	João	João	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+deprel+head
+1	João	João	PROPN	propn	_	4	nsubj	_	Auto=lemma+upos+xpos+deprel+head
 2	ae	ae	ADP	posp	Number=Sing|Person=3	1	case	_	Morph=0-ae|Auto=deprel+head
 3	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 4	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
@@ -70281,7 +70281,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
 1	Oinore	oino	ADV	adv	Mood=Ind	2	advmod	_	Morph=oino=re|Auto=head
-2	oecerewugere	Oecerewu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
+2	oecerewugere	oecerewu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 3	tu	tu	ADV	adv	_	2	advmod	_	Auto=head
 4	tu	tu	ADV	adv	_	2	advmod	_	Auto=head
 5	.	.	PUNCT	punct	_	2	punct	_	Auto=head
@@ -78398,7 +78398,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 11/11
-1	Pedro	Pedro	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	Pedro	Pedro	PROPN	propn	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
 2	reo	reo	AUX	aux	_	1	aux	_	Auto=head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 4	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=deprel+head
@@ -80443,7 +80443,7 @@
 # text = Oecerewugere , kare kigadurewugere , rokoere , akoroere , dukeje jarudodogere .
 # text_por = Tinha matrinchão, voadeira, papa-lama, jurupoca, e tinha também bagre.
 # text_eng =
-1	Oecerewugere	Oecerewu	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	0	root	_	_
+1	Oecerewugere	oecerewu	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	kare	karo	NOUN	n	Number=Plur	1	parataxis	_	_
 4	kigadurewugere	kigadurewu	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	3	nmod	_	_
@@ -85877,7 +85877,7 @@
 # text_eng =
 1	Care	care	ADV	adv	_	5	advmod	_	_
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
-3	Padre	Padre	PROPN	propn	_	5	nsubj	_	_
+3	Padre	padre	PROPN	propn	_	5	nsubj	_	_
 4	Pedro	Pedro	PROPN	propn	_	3	flat	_	_
 5	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re
 6	cedae	ae	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	5	obl	_	_
@@ -89669,7 +89669,7 @@
 # auto_fields = upos,xpos,head,deprel
 # auto_tokens = 5/5
 1	Icare	icare	ADV	adv	_	3	advmod	_	Auto=head
-2	Padre	Padre	PROPN	propn	_	3	nsubj	_	Auto=upos+xpos+deprel+head
+2	Padre	padre	PROPN	propn	_	3	nsubj	_	Auto=upos+xpos+deprel+head
 3	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re|Auto=deprel+head
 4	mato	mato	ADV	adv	_	3	advmod	_	Auto=head
 5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
@@ -101755,7 +101755,7 @@
 6	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 682-5
-# text = Boe emaragodae kuricigo . 
+# text = Boe emaragodae kuricigo .
 # text_por = Tem muito trabalho. mas vocês vão fazer limpeza na sua casa . 
 # text_eng =
 1	Boe	Boe	PROPN	propn	Number=Plur	2	nmod	_	_
@@ -132623,7 +132623,7 @@
 3	aria	aria	NOUN	n	_	6	obj	_	_
 4	meriri	meriri	NOUN	n	_	3	nmod	_	_
 5	kurirewuge	kuri	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	3	nmod	_	_
-6	erego	rego	VERB	v	Number=Plur|Person=3	0	root	_	_
+6	erego	reko	VERB	v	Number=Plur|Person=3	0	root	_	_
 7	toro	toro	ADV	adv	_	6	advmod	_	_
 8	boe	boe	NOUN	n	Number=Sing	9	nmod	_	_
 9	eke	ke	NOUN	n	Number=Plur|Person=3	10	nmod	_	Auto=deprel+head
@@ -133061,7 +133061,7 @@
 1	Boe	Boe	PROPN	propn	Number=Plur	2	dep	_	_
 2	jokodu	jokodu	NOUN	n	_	0	root	_	_
 3	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=1	2	case	_	Auto=deprel+head
-4	ego	ego	VERB	v	Number=Plur|Person=3	2	parataxis	_	Auto=upos+xpos+feats+head
+4	ego	ako	VERB	v	Number=Plur|Person=3	2	parataxis	_	Auto=upos+xpos+feats+head
 5	oino	oino	ADV	adv	_	4	advmod	_	AutoLowConf=Yes|Auto=lemma+upos+xpos+feats
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -135868,7 +135868,7 @@
 2	je	je	ADV	adv	_	1	flat	_	Auto=lemma+upos+xpos+deprel+head
 3	karega	karega	AUX	aux	Polarity=Neg	1	aux	_	Auto=deprel+head
 4	:	:	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+deprel+head
-5	butugugodu	Butugugodu	VERB	v	Number=Sing|Person=3	1	parataxis	_	_
+5	butugugodu	butugugodu	VERB	v	Number=Sing|Person=3	1	parataxis	_	_
 6	goro	goro	X	x	_	5	dep	_	Auto=lemma+upos+xpos+deprel+head
 7	goro	goro	X	x	_	6	conj	_	Auto=lemma+upos+xpos+deprel+head
 8	goro	goro	X	x	_	6	conj	_	Auto=lemma+upos+xpos+deprel+head
@@ -138958,7 +138958,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 9/18
-1	Meri	Meri	NOUN	n	_	2	nsubj	_	_
+1	Meri	meri	NOUN	n	_	2	nsubj	_	_
 2	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 3	pagudu	pagudu	NOUN	n	Clusivity=In|Number=Plur|Person=1	2	obl	_	Auto=feats+head|AutoLowConf=Yes
 4	to	to	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-to
@@ -139061,7 +139061,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats
 # auto_tokens = 1/10
-1	Boekare	boekare	NOUN	n	Mood=Ind|Polarity=Neg	0	root	_	_
+1	Boekare	boe	NOUN	n	Mood=Ind|Polarity=Neg	0	root	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Morph=i=re
 4	itado	ita	VERB	v	Number=Sing|Person=1|Voice=Cau	1	parataxis	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
@@ -144280,8 +144280,8 @@
 3	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-bu
 4	pawugeje	bukeje	ADP	posp	Clusivity=In|Number=Plur|Person=1	3	obl	_	_
 5	,	,	PUNCT	punct	_	3	punct	_	_
-6	Ave	Ave	NOUN	n	_	3	parataxis	_	_
-7	Mariamode	Maria	NOUN	n	Mood=Ind|Status=Irr	6	flat	_	_
+6	Ave	Ave	PROPN	propn	_	3	parataxis	_	_
+7	Mariamode	Maria	PROPN	propn	Mood=Ind|Status=Irr	6	flat	_	_
 8	pobe	pobe	NUM	num	_	6	nummod	_	_
 9	ma	ma	X	x	_	8	flat	_	_
 10	awu	awu	DET	dem	Deixis=Prox	9	flat	_	_
@@ -144400,7 +144400,7 @@
 # text = Ere egore kae gae ga !
 # text_por =
 # text_eng =
-1	Ere	a	PRON	bi	Number=Sing|Person=3	2	nsubj	_	_
+1	Ere	e	PRON	bi	Number=Sing|Person=3	2	nsubj	_	_
 2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 3	kae	kae	X	x	_	2	ccomp	_	_
 4	gae	gae	X	x	_	3	flat	_	_
@@ -152317,7 +152317,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 7/7
-1	Elias	Elias	NOUN	n	Person=3	2	nsubj	_	_
+1	Elias	Elias	PROPN	propn	Person=3	2	nsubj	_	_
 2	makokare	mako	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	0	root	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 4	aije	aije	NOUN	n	_	5	nmod	_	Auto=deprel+head|AutoLowConf=Yes
@@ -154332,7 +154332,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/4
-1	Metage	Metuia	NOUN	n	Number=Plur	2	nsubj	_	Auto=deprel+head
+1	Metage	metuia	NOUN	n	Number=Plur	2	nsubj	_	Auto=deprel+head
 2	emagare	maka	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 3	ikujeto	ikujeto	VERB	v	Number=Sing|Person=1	2	parataxis	_	Auto=lemma+upos+xpos+feats+head|AutoLowConf=Yes
 4	.	.	PUNCT	punct	_	3	punct	_	Auto=head
@@ -154369,7 +154369,7 @@
 2	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Morph=i=re
 3	ipanela	panela	NOUN	n	Number=Sing|Person=1	4	obj	_	_
 4	maku	maku	VERB	v	Number=Sing|Person=3	0	root	_	Morph=0-maku
-5	ai	ai	ADP	posp	Number=Sing|Person=2	4	obl	_	_
+5	ai	ji	ADP	posp	Number=Sing|Person=2	4	obl	_	_
 6	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 941-2
@@ -155899,7 +155899,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 5/5
-1	João	João	NOUN	n	_	2	nsubj	_	Auto=lemma+upos+xpos+deprel+head
+1	João	João	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+deprel+head
 2	bire	bi	VERB	v	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=deprel+head
 3	dukeje	dukeje	SCONJ	sconj	_	2	mark	_	Auto=xpos+deprel+head+upos
 4	ikiarigodure	kiari	VERB	v	Mood=Ind	0	root	_	Auto=lemma+deprel+head
@@ -162618,7 +162618,7 @@
 # text_eng =
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	maku	maku	VERB	v	Number=Sing|Person=3	1	ccomp	_	Morph=0-maku
-3	inai	ae	ADP	posp	Number=Sing|Person=1	2	obl	_	_
+3	inai	ai	ADP	posp	Number=Sing|Person=1	2	obl	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	maku	maku	VERB	vt	Number=Sing|Person=3	2	conj	_	Morph=0-maku
 6	inai	ai	ADP	posp	Number=Sing|Person=1	5	obl	_	_
@@ -162947,7 +162947,7 @@
 12	mori	mori	NOUN	n	_	13	obj	_	_
 13	tawuje	tawuje	VERB	vt	Number=Sing|Person=3	8	xcomp	_	_
 14	oino	oino	ADV	adv	_	13	advmod	_	_
-15	?	?	PUNCT	punct	_	13	punct	punct	_
+15	?	?	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = 985-5
 # text = Inagore Pemo koia .
@@ -163192,7 +163192,7 @@
 # text = awu raro carure .
 # text_por = esta folha esfarela: está tão seca que esfarela, esmigalha.
 # text_eng = 
-1	awu	awu	DET	dem	Deixis=Prox	2	det	Deixis=Prox	_
+1	awu	awu	DET	dem	Deixis=Prox	2	det	_	_
 2	raro	raro	NOUN	n	_	3	nsubj	_	_
 3	carure	caru	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -163954,7 +163954,7 @@
 # text = ie .
 # text_por = meu rosto.
 # text_eng = 
-1	ie	je	NOUN	n	Number=Sing|Person=1	0	root	_	_
+1	ie	ie	NOUN	n	Number=Sing|Person=1	0	root	_	_
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0414
@@ -164118,7 +164118,7 @@
 4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0440
-# text = iegarere ai . 
+# text = iegarere ai .
 # text_por = me alegro em você, por você.
 # text_eng = 
 1	iegarere	egare	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
@@ -165348,7 +165348,7 @@
 # text = jorudure iiure boe maku .
 # text_por = ele viu que eu estava dando algo.
 # text_eng = 
-1	jorudure	joruru	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
+1	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 2	iiure	i	PRON	bi	Number=Sing|Person=1	4	nsubj	_	_
 3	boe	boe	NOUN	n	Number=Sing	4	obj	_	_
 4	maku	maku	VERB	vt	Number=Sing|Person=3	1	ccomp	_	Morph=0-maku
@@ -165691,7 +165691,7 @@
 # text_por = eu vou socar arroz.
 # text_eng =
 1	ikidadumode	idadu	VERB	v	Mood=Ind|Number=Sing|Person=S|Status=Irr	0	root	_	_
-2	aroe	AROE	NOUN	n	Number=Sing|Person=3	1	obl	_	_
+2	aroe	aroe	NOUN	n	Number=Sing|Person=3	1	obl	_	_
 3	ji	ji	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-ji
 4	.	.	PUNCT	punct	_	1	punct	_	_
 
@@ -167193,7 +167193,7 @@
 1	Roia	roia	NOUN	n	_	0	root	_	_
 2	mugurewu	mugu	NOUN	n	Mood=Ind|Nomzr=Rel	1	nmod	_	_
 3	meri	meri	NOUN	n	_	1	obl	_	_
-4	jiwu	meri	ADP	posp	Nomzr=Rel	3	case	_	_
+4	jiwu	ji	ADP	posp	Nomzr=Rel	3	case	_	_
 5	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_1151
@@ -168549,8 +168549,8 @@
 # text = barogwa to akaeiadodumode .
 # text_por = amanhã você será tonsurado.
 # text_eng =
-1	barogwa	barogwato	NOUN	n	_	3	obl	_	_
-2	to	barogwato	ADP	posp	Number=Sing|Person=3	1	case	_	Morph=0-to
+1	barogwa	barogwa	NOUN	n	_	3	obl	_	_
+2	to	to	ADP	posp	Number=Sing|Person=3	1	case	_	Morph=0-to
 3	akaeiadodumode	aeia	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr|Voice=CPass	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
@@ -168598,7 +168598,7 @@
 # text = ai boe maku .
 # text_por = você dando algo.
 # text_eng = 
-1	ai	a	PRON	bi	Number=Sing|Person=2|VerbForm=Ger	3	nsubj	_	_
+1	ai	ji	ADP	posp	Number=Sing|Person=2	3	nsubj	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	obj	_	_
 3	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-maku
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -168607,7 +168607,7 @@
 # text = ai imaragodudo .
 # text_por = você me fazendo trabalhar.
 # text_eng = 
-1	ai	a	PRON	bi	Number=Sing|Person=2|VerbForm=Ger	2	nsubj	_	_
+1	ai	ji	ADP	posp	Number=Sing|Person=2	2	nsubj	_	_
 2	imaragodudo	maragodu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -168615,7 +168615,7 @@
 # text = ai amagu .
 # text_por = você se entregando.
 # text_eng = 
-1	ai	a	PRON	bi	Number=Sing|Person=2|VerbForm=Ger	2	nsubj	_	_
+1	ai	ji	ADP	posp	Number=Sing|Person=2	2	nsubj	_	_
 2	amagu	maku	VERB	v	Number=Sing|Person=2	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -168623,7 +168623,7 @@
 # text = ai akeragu boe ji .
 # text_por = você pegando algo.
 # text_eng = 
-1	ai	a	PRON	bi	Number=Sing|Person=2|VerbForm=Ger	2	nsubj	_	_
+1	ai	ji	ADP	posp	Number=Sing|Person=2	2	nsubj	_	_
 2	akeragu	eragu	VERB	v	Number=Sing|Person=2	0	root	_	_
 3	boe	boe	NOUN	n	Number=Sing	2	obl	_	_
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-ji
@@ -169678,7 +169678,7 @@
 # text_eng = 
 1	iwarugodunure	barugodu	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	jorubo	jorubo	NOUN	n	_	1	obl	_	_
-3	ai	ai	ADP	posp	Number=Sing|Person=3	2	case	_	_
+3	ai	ji	ADP	posp	Number=Sing|Person=3	2	case	_	_
 4	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0236
@@ -170058,7 +170058,7 @@
 # text = ei boe maku .
 # text_por = eles dando algo.
 # text_eng =
-1	ei	e	PRON	bi	Number=Plur|Person=3|VerbForm=Ger	3	nsubj	_	_
+1	ei	ji	ADP	posp	Number=Plur|Person=3	3	nsubj	_	_
 2	boe	boe	NOUN	n	Number=Sing	3	obj	_	_
 3	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-maku
 4	.	.	PUNCT	punct	_	3	punct	_	_
@@ -170067,7 +170067,7 @@
 # text = ei imaragodudo .
 # text_por = eles me fazendo trabalhar.
 # text_eng =
-1	ei	e	PRON	bi	Number=Plur|Person=3|VerbForm=Ger	2	nsubj	_	_
+1	ei	ji	ADP	posp	Number=Plur|Person=3	2	nsubj	_	_
 2	imaragodudo	maragodu	VERB	vt	Number=Sing|Person=1|Voice=Cau	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -170075,7 +170075,7 @@
 # text = ei tumagu .
 # text_por = eles se entregando.
 # text_eng =
-1	ei	e	PRON	bi	Number=Plur|Person=3|VerbForm=Ger	2	nsubj	_	_
+1	ei	ji	ADP	posp	Number=Plur|Person=3	2	nsubj	_	_
 2	tumagu	maku	VERB	v	Person=3|Reflex=Yes	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -170083,7 +170083,7 @@
 # text = ei tugeragu boe ji .
 # text_por = eles pegando algo.
 # text_eng =
-1	ei	e	PRON	bi	Number=Plur|Person=3|VerbForm=Ger	2	nsubj	_	_
+1	ei	ji	ADP	posp	Number=Plur|Person=3	2	nsubj	_	_
 2	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	0	root	_	_
 3	boe	boe	NOUN	n	Number=Sing	2	obl	_	_
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-ji
@@ -170847,7 +170847,7 @@
 2	boe	boe	NOUN	n	Number=Sing	4	obj	_	_
 3	jamedu	jamedu	PRON	adv	_	2	flat	_	_
 4	ko	ko	VERB	vt	Number=Sing|Person=3	0	root	_	_
-5	ao	o	NOUN	n	Number=Sing|Person=2	4	obl	_	_
+5	ao	ao	NOUN	n	Number=Sing|Person=2	4	obl	_	_
 6	ai	ji	ADP	posp	Number=Sing|Person=2	5	case	_	_
 7	.	.	PUNCT	punct	_	4	punct	_	_
 
@@ -172302,7 +172302,7 @@
 14	kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Rel	13	nmod	_	_
 15	iei	ie	NOUN	n	_	13	nmod	_	_
 16	Nazaré	Nazaré	PROPN	_	_	15	nmod	_	_
-17	cedu	cedu	PRON	bi	Clusivity=Ex|Number=Plur|Person=1	16	dep	_	Auto=upos+xpos+feats
+17	cedu	tu	PRON	bi	Clusivity=Ex|Number=Plur|Person=1	16	dep	_	Auto=upos+xpos+feats
 18	piji	piji	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-piji
 19	,	,	PUNCT	punct	_	9	punct	_	_
 20	icare	icare	ADV	adv	_	22	advmod	_	_
@@ -172511,7 +172511,7 @@
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Tumerui	umeru	VERB	v	Number=Sing|Person=1|VerbForm=Ger	0	root	_	_
-2	Galiléia	Galiléia	PRON	_	_	1	nsubj	_	Auto=lemma+head+deprel
+2	Galiléia	Galiléia	PROPN	propn	_	1	nsubj	_	Auto=lemma+head+deprel
 3	kejewu	keje	ADP	posp	Nomzr=Rel|Number=Sing|Person=3	2	nmod	_	_
 4	kuruga	kuruga	NOUN	n	_	1	obl	_	_
 5	kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Sing	4	nmod	_	Auto=lemma+head+deprel
@@ -172524,7 +172524,7 @@
 12	ji	ji	ADP	posp	Number=Sing|Person=3	11	case	_	Morph=0-ji
 13	,	,	PUNCT	punct	_	10	punct	_	_
 14	uwie	bie	NOUN	n	Number=Sing|Person=3	15	nmod	_	_
-15	André	André	PRON	_	_	20	nsubj	_	_
+15	André	André	PROPN	propn	_	20	nsubj	_	_
 16	ji	ji	ADP	posp	Number=Sing|Person=3	15	case	_	Morph=0-ji
 17	,	,	PUNCT	punct	_	15	punct	_	_
 18	ei	ji	ADP	posp	Number=Plur|Person=3	15	case	_	Morph=e=ji
@@ -172913,7 +172913,7 @@
 15	nowu	nowu	DET	dem	Deixis=Med	16	det	_	_
 16	Simão	simão	NOUN	n	_	2	parataxis	_	_
 17	,	,	PUNCT	punct	_	16	punct	_	_
-18	André	André	PRON	_	_	20	nsubj	_	Auto=lemma+upos+head+deprel
+18	André	André	PROPN	propn	_	20	nsubj	_	Auto=lemma+upos+head+deprel
 19	mage	mage	NOUN	n	Number=Plur	20	nmod	_	_
 20	ewai	bai	NOUN	n	Number=Plur|Person=3	16	parataxis	_	_
 21	kae	kae	ADP	posp	Number=Sing|Person=3	20	case	_	Morph=0-kae
@@ -173256,7 +173256,7 @@
 # auto_tokens = 1/4
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Kode	Kode	ADV	adv	_	3	advmod	_	_
+1	Kode	kode	ADV	adv	_	3	advmod	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	apemegago	pemega	VERB	vt	Number=Sing|Person=2|Voice=CauInc	0	root	_	_
 4	!	!	PUNCT	punct	_	3	punct	_	_
@@ -174777,7 +174777,7 @@
 # auto_tokens = 18/18
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	André	André	PRON	_	_	9	nsubj	_	_
+1	André	André	PROPN	propn	_	9	nsubj	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Filipe	Filipe	PROPN	propn	_	1	dep	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
@@ -181637,7 +181637,7 @@
 13	Pedro	Pedro	PROPN	propn	_	12	appos	_	_
 14	ji	ji	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-ji
 15	,	,	PUNCT	punct	_	12	punct	_	_
-16	João	João	NOUN	n	_	12	obl	_	_
+16	João	João	PROPN	propn	_	12	obl	_	_
 17	ji	ji	ADP	posp	Number=Sing|Person=3	16	case	_	Morph=0-ji
 18	,	,	PUNCT	punct	_	12	punct	_	_
 19	Tiagoji	Tiagoji	PROPN	propn	_	23	nsubj	_	_
@@ -181685,7 +181685,7 @@
 # auto_tokens = 12/12
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Elias	Elias	NOUN	n	Person=3	6	obl:agent	_	_
+1	Elias	Elias	PROPN	propn	Person=3	6	obl:agent	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	Moisés	Moisés	PROPN	_	_	1	conj	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
@@ -181728,7 +181728,7 @@
 23	uwaimode	uwai	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	17	parataxis	_	_
 24	ia	ia	DET	det	Definite=Ind|PronType=Art	23	obl	_	_
 25	,	,	PUNCT	punct	_	23	punct	_	_
-26	Elias	Elias	NOUN	n	Person=3	27	nsubj	_	_
+26	Elias	Elias	PROPN	propn	Person=3	27	nsubj	_	_
 27	uwaimode	uwai	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	23	parataxis	_	_
 28	ia	ia	DET	det	Definite=Ind|PronType=Art	27	obl	_	_
 29	.	.	PUNCT	punct	_	27	punct	_	_
@@ -181894,7 +181894,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	ei	ji	ADP	posp	Number=Plur|Person=3	1	ccomp	_	Morph=e=ji
-3	Elias	Elias	NOUN	n	Person=3	4	nsubj	_	_
+3	Elias	Elias	PROPN	propn	Person=3	4	nsubj	_	_
 4	aregodumode	aregodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	ccomp	_	_
 5	boeto	boeto	NOUN	n	_	4	obl	_	_
 6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
@@ -181932,7 +181932,7 @@
 3	oino	oino	ADV	adv	_	2	advmod	_	_
 4	tai	ai	ADP	posp	Number=Plur|Person=2	2	obl	_	_
 5	jamedu	jamedu	ADV	adv	_	2	advmod	_	_
-6	Elias	Elias	NOUN	n	Person=3	7	nsubj	_	_
+6	Elias	Elias	PROPN	propn	Person=3	7	nsubj	_	_
 7	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0=are-godu=re
 8	marigudu	marigudu	ADV	adv	_	7	advmod	_	_
 9	,	,	PUNCT	punct	_	7	punct	_	_
@@ -182676,7 +182676,7 @@
 # auto_tokens = 24/24
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	João	João	NOUN	n	_	2	nsubj	_	_
+1	João	João	PROPN	propn	_	2	nsubj	_	_
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 3	ji	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=0-ji
 4	cegimejera	imejera	PROPN	propn	Clusivity=In|Number=Plur	2	ccomp	_	_
@@ -184300,7 +184300,7 @@
 11	ekorigodure	ekorkodu	VERB	v	Mood=Ind	1	parataxis	_	_
 12	Tiagoji	Tiagoji	PROPN	propn	_	11	nsubj	_	_
 13	,	,	PUNCT	punct	_	11	punct	_	_
-14	João	João	NOUN	n	_	11	obl	_	_
+14	João	João	PROPN	propn	_	11	obl	_	_
 15	ji	ji	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-ji
 16	.	.	PUNCT	punct	_	11	punct	_	_
 
@@ -187306,7 +187306,7 @@
 16	,	,	PUNCT	punct	_	15	punct	_	_
 17	João	João	PROPN	propn	_	15	flat	_	_
 18	,	,	PUNCT	punct	_	17	punct	_	_
-19	André	André	PRON	_	_	15	conj	_	_
+19	André	André	PROPN	propn	_	15	conj	_	_
 20	,	,	PUNCT	punct	_	19	punct	_	_
 21	enoragodure	enora	VERB	v	Mood=Ind	11	parataxis	_	_
 22	ji	ji	ADP	posp	Number=Sing|Person=3	21	obl	_	Morph=0-ji
@@ -193625,7 +193625,7 @@
 # auto_tokens = 4/4
 1	imearudu	mearudu	NOUN	n	Number=Sing|Person=1	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	kurimodukare	kurimodu	NOUN	n	Mood=Ind|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	ai	ai	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	ai	ji	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-03-09-04m.11
@@ -196247,7 +196247,7 @@
 2	kare	karo	NOUN	n	Number=Plur	3	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	emagu	maku	VERB	v	Number=Plur|Person=3	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	Enawureudo	Enawureu	VERB	v	Number=Plur|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-5	ai	ai	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	ai	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-05-09-04t.7
 # text = iorudure are bitowu imeduji.
@@ -198564,7 +198564,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
-1	Filomena	Filomena	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Filomena	Filomena	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	amirewu	amirewu	NOUN	n	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-maku
@@ -198581,7 +198581,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
-1	Filomena	Filomena	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Filomena	Filomena	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	amirewu	amirewu	NOUN	n	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-maku
@@ -198626,7 +198626,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ekure	eku	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-06-12-04.33
@@ -198715,7 +198715,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Filomena	Filomena	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Filomena	Filomena	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	Rafael	Rafael	PROPN	propn	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	ukudugo	ukudugo	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -198730,7 +198730,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Filomena	Filomena	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Filomena	Filomena	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	Rafael	Rafael	PROPN	propn	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	kududo	kudu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -198770,7 +198770,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Dario	Dario	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	arigao	arigao	NOUN	n	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	reko	reko	VERB	vt	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -198906,7 +198906,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	Dario	Dario	PROPN	propn	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	aredo	are	VERB	v	Number=Sing|Person=3|Voice=Cau	5	obj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -199024,7 +199024,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	Dario	Dario	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	taredo	tare	VERB	v	Number=Plur|Person=2|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -199191,7 +199191,7 @@
 2	karo	karo	NOUN	n	Number=Sing	3	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-maku
 4	Filomena	Filomena	PROPN	propn	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-5	ai	ai	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	ai	ji	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-07-12-04.42
 # text = Filomena rakudu Rafael rakudu emode nowu karo maku
@@ -199203,7 +199203,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 8/8
-1	Filomena	Filomena	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Filomena	Filomena	PROPN	propn	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	rakudu	rakudu	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Rafael	Rafael	PROPN	propn	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	rakudu	rakudu	NOUN	n	_	5	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199245,7 +199245,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ricore	rico	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-07-12-04.45
@@ -199258,7 +199258,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Filomena	Filomena	PROPN	propn	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	kori	kori	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199275,7 +199275,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ricokodure	ricokodu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	Filomena	Filomena	PROPN	propn	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	kori	kori	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199290,7 +199290,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ricokodure	ricokodu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	Filomena	Filomena	PROPN	propn	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	Dario	Dario	PROPN	propn	_	3	flat	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -199306,7 +199306,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ricojokodukare	ricojokodu	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	Filomena	Filomena	PROPN	propn	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	kori	kori	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199383,7 +199383,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ricore	rico	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Filomena	Filomena	PROPN	propn	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	kori	kori	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199398,7 +199398,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
-1	Dario	Dario	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ricoraire	ricorai	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
 # sent_id = nonato2008-a2-07-12-04.57
@@ -199411,7 +199411,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	Dario	Dario	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ricorai	ricorai	NOUN	n	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	remawunure	rema	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -199516,7 +199516,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Dario	Dario	NOUN	n	Clusivity=Ex|Number=Plur	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	Clusivity=Ex|Number=Plur	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	uwai	bai	NOUN	n	Number=Sing|Person=3	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	kaworurewu	kaworu	NOUN	n	Mood=Ind|Nomzr=Rel	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	kowudure	kowudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199838,7 +199838,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	tutarego	tutarego	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
@@ -199865,7 +199865,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	Filomenado	Filomena	PROPN	propn	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	taredo	tare	VERB	v	Number=Plur|Person=2|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199880,7 +199880,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	Filomena	Filomena	PROPN	propn	_	4	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u-do
@@ -199896,7 +199896,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Dario	Dario	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	mea	mea	NOUN	n	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	arego	arego	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -200015,7 +200015,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	Dario	Dario	PROPN	propn	_	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	aregodumodedudo	aregodumodedu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -201468,7 +201468,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Dario	Dario	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	ioruduiwado	joruduiwa	VERB	v	Number=Sing|Person=1|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	boe	boe	NOUN	n	Number=Sing	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -202682,7 +202682,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
-1	João	João	NOUN	n	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	João	João	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	utunure	utu	VERB	vi	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Zé	Zé	PROPN	propn	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	uwaika	uwaika	NOUN	n	Number=Sing|Person=3	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -202699,7 +202699,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
-1	João	João	NOUN	n	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	João	João	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	utunure	utu	VERB	vi	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Zé	Zé	PROPN	propn	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	uwaika	uwaika	NOUN	n	Number=Sing|Person=3	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -202745,7 +202745,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
-1	Dario	Dario	NOUN	n	Clusivity=Ex|Number=Plur	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	Clusivity=Ex|Number=Plur	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	iedure	jetu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=jetu=re
 
 # sent_id = nonato2008-a2-16-08-05.39
@@ -202758,7 +202758,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	Dario	Dario	NOUN	n	Clusivity=Ex|Number=Plur	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	Clusivity=Ex|Number=Plur	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	iedure	jetu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=jetu=re
 3	tarigaji	tarigaji	ADP	posp	Number=Plur	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -202800,7 +202800,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Darioji	Darioji	PROPN	propn	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	tuwieji	tuwieji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -202815,7 +202815,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Darioji	Darioji	PROPN	propn	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	uwieji	uwieji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -203498,7 +203498,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Dario	Dario	NOUN	n	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Dario	Dario	PROPN	propn	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 3	ewadaru	bataru	NOUN	n	Number=Plur|Person=3	4	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	kaido	kai	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -204455,7 +204455,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Rafael	Rafael	PRON	bi	Number=Sing|Person=1	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+1	Rafael	Rafael	PROPN	propn	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 2	boe	boe	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	korire	kori	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ji
@@ -205423,7 +205423,7 @@
 2	eko	eko	VERB	v	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	re	re	X	x	_	2	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	i	i	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	ai	ai	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	ai	ji	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-19-08-05m.86
 # text = imearudaere bokwa
@@ -206417,7 +206417,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
 1	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-mako=re
-2	baruto	baruto	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	baruto	baru	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-19-08-05t.68
 # text = makonure baruto
@@ -207329,7 +207329,7 @@
 1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
 2	ino	o	NOUN	n	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ika	ika	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	to	barogwato	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-to
+4	to	to	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-to
 
 # sent_id = nonato2008-a2-20-08-05m.33
 # text = ire ino to jamedu
@@ -207528,7 +207528,7 @@
 1	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=re
 2	iremo	remo	VERB	v	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	unemate	unemate	NOUN	v	Number=Plur	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	to	barogwato	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-to
+4	to	to	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-to
 
 # sent_id = nonato2008-a2-20-08-05m.48
 # text = ire iremo moto kuda
@@ -209227,7 +209227,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu) com primeiras correções de FFG (17/12/2026); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
-1	ie	je	NOUN	n	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	ie	ie	NOUN	n	Number=Sing|Person=1	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	atugore	atugo	VERB	v	Mood=Ind|Number=Sing|Person=2	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-20-08-05t.1.62
@@ -210473,7 +210473,7 @@
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
 2	pudumi	pudumi	ADV	adv	_	1	advmod	_	_
 3	puduie	pudu	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+deprel
-4	iorudure	iorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_
+4	iorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	ccomp	_	_
 
 # sent_id = nonato2008-a2-05-12-07.s25
 # text = akore pudaboie iture
@@ -210736,7 +210736,7 @@
 1	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-bu
 2	baku	baku	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	keje	keje	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-keje
-4	inai	inai	ADP	posp	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	inai	ai	ADP	posp	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = nonato2008-a2-07-12-07.s23
 # text = ure pariko towuje ikimoce
@@ -211544,7 +211544,7 @@
 # auto_tokens = 13/13
 1	mare	mare	CCONJ	cconj	_	10	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	care	care	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	tapiradoge	tapiradoge	NOUN	n	Number=Plur	10	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	tapiradoge	tapira	NOUN	n	Number=Plur	10	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	eigoiare	eigoia	ADP	posp	Mood=Ind|Number=Plur|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	10	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=re
 6	boe	boe	NOUN	n	Number=Sing	10	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
