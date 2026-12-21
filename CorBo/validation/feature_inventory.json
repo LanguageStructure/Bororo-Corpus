@@ -189,7 +189,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 14030,
+          "count": 14031,
           "description": "plural",
           "origin": "UD"
         },
@@ -199,7 +199,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28287,
+          "count": 28271,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,7 +222,7 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10282,
+          "count": 10267,
           "description": "primeira pessoa",
           "origin": "UD"
         },
@@ -237,7 +237,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25764,
+          "count": 25763,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -350,7 +350,7 @@
     "VerbForm": {
       "values": {
         "Ger": {
-          "count": 356,
+          "count": 348,
           "description": "gerúndio/forma adverbial (a confirmar)",
           "origin": "UD"
         }
