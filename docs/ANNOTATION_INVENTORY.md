@@ -10,11 +10,11 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 22045 |
 | `VERB` | verbo | 19542 |
-| `NOUN` | substantivo | 18963 |
+| `NOUN` | substantivo | 18957 |
 | `ADV` | advérbio | 12311 |
 | `ADP` | posposição | 9647 |
 | `PRON` | pronome | 7138 |
-| `PROPN` | nome próprio | 3820 |
+| `PROPN` | nome próprio | 3826 |
 | `DET` | determinante/artigo/demonstrativo | 3251 |
 | `X` | outro / não classificado | 1836 |
 | `AUX` | auxiliar | 698 |
@@ -30,12 +30,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (22045) |
-| `n` | `NOUN` (18884), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (18878), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15111), `NOUN` (56), `ADV` (8) |
 | `adv` | `ADV` (12255), `X` (1), `NOUN` (1), `VERB` (1), `PRON` (1) |
 | `posp` | `ADP` (9639), `ADV` (4), `NOUN` (2) |
 | `bi` | `PRON` (5961), `PROPN` (1) |
-| `propn` | `PROPN` (3769) |
+| `propn` | `PROPN` (3775) |
 | `vt` | `VERB` (2600) |
 | `dem` | `DET` (2475) |
 | `x` | `X` (1826), `AUX` (9), `SCONJ` (2), `ADV` (1) |
