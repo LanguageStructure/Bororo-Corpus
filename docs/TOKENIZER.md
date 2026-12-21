@@ -94,6 +94,11 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   palavras (variantes gráficas): *bakaruji* → *bakaru ji*, *paoji* → *pao ji*, *jituji* → *jitu ji*, *egoino* → *ego oino*
   (*e=ako oino*). Em aberto: *nouia*, *padui* (sem análise); *emearutoruwo*, *turagojedo*, *utugarege* (fronteira sem
   tipo). Cobertura confirmada: 69,1% → 70,5%.
+- Fronteiras decididas depois (21/12/2026): *turagojedo* `tu=rakoje-do`, *emearutoruwo* `e=mearutoru-wo`, *akedudo*
+  `akedu-do`, *boekare* `boe-ka=re` (NOUN ou VERB, tanto faz), *jodo* indivisível (VERB), *ko* `0-ko` (VERB),
+  *tudawuje* `tu=tawuje` (VERB), *tagaba* `ta=kaba` (PRON, lema *bi*), *tonaregedu* `t=onarege=du` (NOUN). Ainda em
+  aberto: *dure*, *nakore*, *nouia*, *padui* (sem análise); *utugarege* (fronteira sem tipo);
+  *dumogadure*, *joruduwadowugebo* (possíveis erros de grafia).
 
 ## Composição e linha de análise (15/12/2026)
 
