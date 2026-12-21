@@ -1,0 +1,10 @@
+sent_id	token	forma	misc_antes	misc_depois
+269-1	6	m	Auto=lemma+upos+xpos	_
+597-14	1	Mako	Auto=lemma+upos+xpos	_
+597-14	3	Inhe	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes	_
+597-14	5	inhe	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes	_
+627-3	2	ce	Auto=deprel+head	_
+627-3	3	,	Auto=head+deprel	_
+837-4	1	Ekudugodure	Auto=lemma+deprel+head	_
+837-4	2	ka	Auto=lemma+upos+xpos+deprel+head	_
+837-4	3	,	Auto=head	_
