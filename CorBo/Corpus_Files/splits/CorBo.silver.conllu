@@ -19042,7 +19042,7 @@
 # auto_tokens = 5/6
 1	Akera	era	NOUN	n	Number=Sing|Person=2	2	nsubj	_	_
 2	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-bu
-3	ecerae	Ecerae	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+deprel+head
+3	ecerae	Ecerae	PROPN	propn	_	4	nmod	_	Auto=lemma+upos+xpos+deprel+head
 4	etao	ao	NOUN	n	Number=Plur|Person=3	2	obl	_	_
 5	keje	keje	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-keje|Auto=deprel+head
 6	.	.	PUNCT	punct	_	2	punct	_	Auto=head
@@ -19159,7 +19159,7 @@
 4	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Morph=u=re|Auto=head
 5	tugera	era	NOUN	n	Person=3|Reflex=Yes	6	obj	_	Auto=deprel+head
 6	bu	bu	VERB	vt	Number=Sing|Person=3	11	parataxis	_	Morph=0-bu|Auto=head
-7	ecerae	Ecerae	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+deprel+head
+7	ecerae	Ecerae	PROPN	propn	_	8	nmod	_	Auto=lemma+upos+xpos+deprel+head
 8	etao	ao	NOUN	n	Number=Plur|Person=3	6	obl	_	_
 9	keje	keje	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-keje|Auto=deprel+head
 10	,	,	PUNCT	punct	_	6	punct	_	Auto=head
@@ -19225,7 +19225,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
 # orig_ids = 1 2 5 6 7 8
-1	Ecerae	Ecerae	NOUN	n	Number=Plur|Person=3	2	nsubj	_	_
+1	Ecerae	Ecerae	PROPN	propn	Number=Plur|Person=3	2	nsubj	_	_
 2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
 3	Hm	hm	X	x	_	2	ccomp	_	Auto=lemma+upos+xpos+deprel+head
 4	hm	hm	X	x	_	3	flat	_	Auto=lemma+upos+xpos+deprel+head
@@ -19240,7 +19240,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 11/11
 # orig_ids = 1 2 5 6 7 8 9 10 11 12 13
-1	Ecerae	Ecerae	NOUN	n	Number=Plur|Person=3	2	nsubj	_	_
+1	Ecerae	Ecerae	PROPN	propn	Number=Plur|Person=3	2	nsubj	_	_
 2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
 3	Tamagowo	mako	PROPN	propn	Mood=Sub|Number=Plur	2	ccomp	_	AutoLowConf=Yes
 4	pawiemagei	pawi	ADP	posp	Clusivity=In|Number=Plur|Person=1	2	obl	_	AutoLowConf=Yes
@@ -19793,7 +19793,7 @@
 2	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	4	nsubj	_	Morph=e=re|Auto=head
 3	aijedoge	aije	NOUN	n	Number=Plur	4	obj	_	Auto=lemma+deprel+head|AutoLowConf=Yes
 4	emagu	maku	VERB	v	Number=Plur|Person=3	0	root	_	_
-5	ecerae	Ecerae	NOUN	n	Number=Plur	4	obl	_	_
+5	ecerae	Ecerae	PROPN	propn	Number=Plur	4	obl	_	_
 6	etae	ae	ADP	posp	Number=Plur|Person=3	5	case	_	Auto=deprel+head
 7	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
