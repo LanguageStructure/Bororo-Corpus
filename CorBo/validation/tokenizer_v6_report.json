@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-21",
  "frequency_review": {
-  "decisions": 382,
-  "applied": 382,
+  "decisions": 423,
+  "applied": 423,
   "not_applied": []
  },
  "conllu_morph": {
@@ -43,10 +43,10 @@
   "tokens_with_auto_morph_ignored": 869
  },
  "closed_class": {
-  "rows": 219,
+  "rows": 215,
   "suggestions": {
-   "revisar: índice pessoal + base": 127,
-   "revisar: base + =re": 60,
+   "revisar: índice pessoal + base": 125,
+   "revisar: base + =re": 58,
    "remover": 12,
    "revisar": 20
   },
@@ -59,10 +59,10 @@
   "proposed_low_support": 148
  },
  "review_status_counts_v6": {
-  "confirmed": 516,
-  "proposed": 1754,
-  "proposed_low_support": 145,
-  "unanalysed": 21556
+  "confirmed": 557,
+  "proposed": 2038,
+  "proposed_low_support": 144,
+  "unanalysed": 21232
  },
  "graphic_variants": [
   {
@@ -134,10 +134,30 @@
    "variante": "pemegarewuji",
    "forma_padrao": "pemegarewu ji",
    "estado": "unanalysed"
+  },
+  {
+   "variante": "bakaruji",
+   "forma_padrao": "bakaru ji",
+   "estado": "unanalysed"
+  },
+  {
+   "variante": "paoji",
+   "forma_padrao": "pao ji",
+   "estado": "unanalysed"
+  },
+  {
+   "variante": "jituji",
+   "forma_padrao": "jitu ji",
+   "estado": "unanalysed"
+  },
+  {
+   "variante": "egoino",
+   "forma_padrao": "ego oino",
+   "estado": "unanalysed"
   }
  ],
  "composition": {
-  "hosts": 452,
+  "hosts": 495,
   "suffixes": {
    "aku": "=",
    "do": "-",
@@ -147,22 +167,23 @@
    "godu": "-",
    "ka": "-",
    "kodi": "-",
+   "mode": "=",
    "modu": "-",
    "re": "=",
    "rogu": "=",
    "wo": "=",
    "wu": "-"
   },
-  "forms_proposed": 1229
+  "forms_proposed": 1518
  },
  "documentary_corpus": {
-  "forms_added_unanalysed": 16982,
+  "forms_added_unanalysed": 16979,
   "tokens_by_status": {
-   "confirmed": 403294,
-   "unanalysed": 158585,
-   "proposed": 19537,
-   "proposed_low_support": 2479
+   "confirmed": 411570,
+   "unanalysed": 147088,
+   "proposed": 22957,
+   "proposed_low_support": 2280
   },
-  "confirmed_token_share": 0.6907
+  "confirmed_token_share": 0.7049
  }
 }
