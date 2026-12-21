@@ -5,6 +5,11 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+- Nova coleção **Pajé Maria Pedrosa** (a onça e o tamanduá): narrativa colhida, transcrita e traduzida por Fabrício
+  Ferraz Gerardi e Mariel Kujibo Ekurewu; 68 unidades paralelas Bororo–Português (`BOR-CORBO-PMP-001` a `-068`),
+  com leitor próprio (`docs/paje-maria-pedrosa.html`). Ortografia: todo *y* da fonte é *u* (FFG). Fonte e extração em
+  `CorBo_vNext/texts/paje-maria-pedrosa/fonte/`; montagem por `scripts/build_paje_maria_pedrosa.py`.
+
 - Metadados por texto: `CorBo_vNext/metadata/texts.tsv`, uma linha por texto (207 textos: 153 só no corpus
   documental, 14 nos dois, 39 só na camada anotada, 1 preparado e ainda fora do site), gerada por
   `scripts/build_text_inventory.py`. O script recalcula as contagens e mantém os campos preenchidos à mão
