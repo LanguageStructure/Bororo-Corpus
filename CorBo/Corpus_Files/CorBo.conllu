@@ -173908,7 +173908,7 @@
 20	,	,	PUNCT	punct	_	13	punct	_	_
 21	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	13	parataxis	_	Morph=e=ako=re
 22	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	23	nsubj	_	Morph=u=re
-23	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	21	ccomp	_	_
+23	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	21	ccomp	_	Morph=joruduwa-do-wu-ge
 24	ei	ji	ADP	posp	Number=Plur|Person=3	23	case	_	Morph=e=ji
 25	Kodi	kodi	ADV	adv	_	32	advmod	_	_
 26	icare	icare	ADV	adv	_	25	advmod	_	_
@@ -173973,7 +173973,7 @@
 5	,	,	PUNCT	punct	_	2	punct	_	_
 6	João	João	PROPN	propn	_	7	dep	_	_
 7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	8	nsubj	_	Morph=u=re
-8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	11	nsubj	_	_
+8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	11	nsubj	_	Morph=joruduwa-do-wu-ge
 9	mare	mare	CCONJ	cconj	_	11	cc	_	_
 10	fariseudoge	fariseu	NOUN	n	Number=Plur	11	nsubj	_	_
 11	etodoroganure	etodoroga	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	2	parataxis	_	_
@@ -173990,14 +173990,14 @@
 22	Kodiba	kodiba	ADV	adv	PronType=Int	35	advmod	_	_
 23	João	João	PROPN	propn	_	24	dep	_	_
 24	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	25	nsubj	_	Morph=u=re
-25	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	35	nsubj	_	_
+25	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	35	nsubj	_	Morph=joruduwa-do-wu-ge
 26	mare	mare	CCONJ	cconj	_	25	cc	_	_
 27	fariseudoge	fariseu	NOUN	n	Number=Plur	28	nmod	_	_
 28	etodorogare	etodoroga	NOUN	n	Mood=Ind	26	flat	_	_
 29	pudui	pudui	ADV	adv	_	28	advmod	_	_
 30	,	,	PUNCT	punct	_	28	punct	_	_
 31	are	a	PRON	bi	Number=Sing|Person=2	32	nsubj	_	_
-32	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	25	parataxis	_	_
+32	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	25	parataxis	_	Morph=joruduwa-do-wu-ge
 33	rema	rema	AUX	aux	_	32	aux	_	_
 34	,	,	PUNCT	punct	_	32	punct	_	_
 35	etodorogakare	etodoroga	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	21	parataxis	_	_
@@ -174170,7 +174170,7 @@
 13	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	7	parataxis	_	_
 14	apowu	apo	ADP	posp	Nomzr=Rel|Number=Sing|Person=1	13	obl	_	_
 15	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	18	nsubj	_	Morph=u=re
-16	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	18	obj	_	_
+16	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	18	obj	_	Morph=joruduwa-do-wu-ge
 17	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	18	nsubj	_	Morph=e=re
 18	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	13	parataxis	_	_
 19	ia	ia	DET	det	Definite=Ind|PronType=Art	20	det	_	_
@@ -174493,7 +174493,7 @@
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Morph=u=re
 3	tudawuje	tudawuje	VERB	v	Person=3|Reflex=Yes	0	root	_	_
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	3	xcomp	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	ccomp	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	ccomp	_	Morph=joruduwa-do-wu-ge
 6	ebo	apo	ADP	posp	Number=Plur|Person=3	5	case	_	_
 7	nowu	nowu	DET	dem	Deixis=Med	8	det	_	_
 8	kuruga	kuruga	NOUN	n	_	4	obl	_	_
@@ -174555,7 +174555,7 @@
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	0	root	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	nmod	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	nmod	_	Morph=joruduwa-do-wu-ge
 6	eiagu	e	PRON	bi	Number=Plur|Person=3|Speech=Quo	10	nsubj	_	_
 7	ika	ika	NOUN	n	Number=Sing	8	nmod	_	_
 8	kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Rel	10	advmod	_	_
@@ -174647,7 +174647,7 @@
 2	ui	u	PRON	bi	Number=Sing|Person=3|VerbForm=Ger	3	nsubj	_	_
 3	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	4	nsubj	_	_
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	0	root	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	8	nsubj	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	8	nsubj	_	Morph=joruduwa-do-wu-ge
 6	ei	ji	ADP	posp	Number=Plur|Person=3	5	case	_	Morph=e=ji
 7	pagera	pagera	NOUN	n	Clusivity=In|Number=Plur|Person=1	8	obj	_	_
 8	pudogidure	pudogidu	VERB	v	Mood=Ind|Person=3	4	ccomp	_	_
@@ -175516,7 +175516,7 @@
 11	,	,	PUNCT	punct	_	9	punct	_	_
 12	mare	mare	CCONJ	cconj	_	15	cc	_	_
 13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	15	nsubj	_	Morph=u=re
-14	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	15	nsubj	_	_
+14	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	15	nsubj	_	Morph=joruduwa-do-wu-ge
 15	enoragodure	enora	VERB	v	Mood=Ind	4	parataxis	_	_
 16	ji	ji	ADP	posp	Number=Sing|Person=3	15	obl	_	Morph=0-ji
 17	inoba	inoba	PRON	pron	PronType=Int	19	nsubj	_	_
@@ -176199,7 +176199,7 @@
 9	Mare	mare	CCONJ	cconj	_	4	cc	_	_
 10	nowu	nowu	DET	dem	Deixis=Med	11	det	_	_
 11	ture	tu	VERB	vi	Mood=Ind|Person=3	9	appos	_	_
-12	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	11	ccomp	_	_
+12	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	11	ccomp	_	Morph=joruduwa-do-wu-ge
 13	ei	ji	ADP	posp	Number=Plur|Person=3	12	case	_	Morph=e=ji
 14	,	,	PUNCT	punct	_	11	punct	_	_
 15	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	21	nsubj	_	Morph=u=re
@@ -177250,7 +177250,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
-3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	_
+3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	Morph=joruduwa-do-wu-ge
 4	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	Morph=0-ji
 6	Aerudunure	Aerudunure	PROPN	propn	_	4	ccomp	_	_
@@ -177648,7 +177648,7 @@
 7	kae	kae	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-kae
 8	,	,	PUNCT	punct	_	2	punct	_	_
 9	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	11	nsubj	_	Morph=u=re
-10	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	11	nsubj	_	_
+10	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	11	nsubj	_	Morph=joruduwa-do-wu-ge
 11	ekodure	kodu	VERB	v	Mood=Ind|Number=Plur|Person=3	2	parataxis	_	_
 12	apo	apo	ADP	posp	Number=Sing|Person=3	11	obl	_	Morph=0-apo
 13	.	.	PUNCT	punct	_	11	punct	_	_
@@ -178462,7 +178462,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
 2	Joãore	Joãore	PROPN	propn	_	3	nmod	_	_
-3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	_
+3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	Morph=joruduwa-do-wu-ge
 4	emearudure	mearudu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 5	inodu	inodu	NOUN	n	_	4	obl	_	_
 6	akaruji	akaruji	ADP	posp	Number=Plur|Person=3	5	case	_	_
@@ -178669,7 +178669,7 @@
 5	,	,	PUNCT	punct	_	2	punct	_	_
 6	nowu	nowu	DET	dem	Deixis=Med	7	det	_	_
 7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	9	nsubj	_	Morph=u=re
-8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	nsubj	_	_
+8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	nsubj	_	Morph=joruduwa-do-wu-ge
 9	etaregodure	aregodu	VERB	vi	Mood=Ind|Number=Plur|Person=3	2	parataxis	_	_
 10	ae	ae	ADP	posp	Number=Sing|Person=3	9	obl	_	Morph=0-ae
 11	,	,	PUNCT	punct	_	9	punct	_	_
@@ -178867,7 +178867,7 @@
 39	maku	maku	VERB	vt	Number=Sing|Person=3	34	parataxis	_	Morph=0-maku
 40	nowu	nowu	DET	dem	Deixis=Med	41	det	_	_
 41	ture	tu	VERB	vi	Mood=Ind|Person=3	39	parataxis	_	_
-42	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	41	ccomp	_	_
+42	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	41	ccomp	_	Morph=joruduwa-do-wu-ge
 43	etai	ai	ADP	posp	Number=Plur|Person=3	42	case	_	_
 44	ewo	e	PRON	bi	Mood=Sub|Number=Plur|Person=3	45	nsubj	_	_
 45	pedo	pe	VERB	vt	Number=Sing|Person=3|Voice=Cau	41	parataxis	_	_
@@ -178972,7 +178972,7 @@
 8	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	9	nsubj	_	Morph=u=re
 9	cewu	cewu	DET	dem	Deixis=Med	10	det	_	_
 10	ture	tu	VERB	vi	Mood=Ind|Person=3	13	parataxis	_	_
-11	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	12	nmod	_	_
+11	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	12	nmod	_	Morph=joruduwa-do-wu-ge
 12	edo	e	PRON	bi	Number=Plur|Person=3|Voice=Cau	13	nsubj	_	Morph=e-do
 13	taredo	tare	VERB	v	Number=Plur|Person=2|Voice=Cau	3	parataxis	_	_
 14	kuri	kuri	ADV	adv	_	13	advmod	_	_
@@ -179365,7 +179365,7 @@
 1	Eerudure	jorudu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	dep	_	_
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Morph=u=re
-4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	3	dep	_	_
+4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	3	dep	_	Morph=joruduwa-do-wu-ge
 5	ei	ji	ADP	posp	Number=Plur|Person=3	4	case	_	Morph=e=ji
 6	amirewu	amirewu	NOUN	n	_	7	obj	_	_
 7	kowuje	kowuje	VERB	vt	Number=Sing|Person=3	1	parataxis	_	Morph=0-kowuje
@@ -179461,7 +179461,7 @@
 9	Kodiba	kodiba	ADV	adv	PronType=Int	13	advmod	_	_
 10	awu	awu	DET	dem	Deixis=Prox	11	det	_	_
 11	are	a	PRON	bi	Number=Sing|Person=2	13	nsubj	_	_
-12	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	13	nsubj	_	_
+12	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	13	nsubj	_	Morph=joruduwa-do-wu-ge
 13	ekedukare	e	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	8	parataxis	_	_
 14	mariguduwuge	marigudu	ADV	adv	Nomzr=Rel|Number=Plur	13	advmod	_	_
 15	eroji	eroji	ADP	posp	Number=Plur|Person=3	13	obl	_	_
@@ -179764,7 +179764,7 @@
 15	Dukeje	dukeje	ADV	adv	_	12	advmod	_	_
 16	nowu	nowu	DET	dem	Deixis=Med	17	det	_	_
 17	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	19	nsubj	_	Morph=u=re
-18	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	19	nsubj	_	_
+18	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	19	nsubj	_	Morph=joruduwa-do-wu-ge
 19	enoragodure	enora	VERB	v	Mood=Ind	7	parataxis	_	_
 20	ji	ji	ADP	posp	Number=Sing|Person=3	19	obl	_	Morph=0-ji
 21	inobadu	inobadu	NOUN	n	Number=Plur|Person=3	19	obl	_	_
@@ -180451,7 +180451,7 @@
 20	Jesus	Jesus	PROPN	propn	_	21	nsubj	_	_
 21	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	14	parataxis	_	Morph=0-mako=re
 22	ture	tu	VERB	vi	Mood=Ind|Person=3	21	ccomp	_	_
-23	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	22	ccomp	_	_
+23	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	22	ccomp	_	Morph=joruduwa-do-wu-ge
 24	ewogai	bogai	ADP	posp	Number=Plur|Person=3	23	case	_	_
 25	,	,	PUNCT	punct	_	22	punct	_	_
 26	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
@@ -180520,7 +180520,7 @@
 1	Icare	icare	ADV	adv	_	5	advmod	_	_
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re
-4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	nsubj	_	_
+4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	nsubj	_	Morph=joruduwa-do-wu-ge
 5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 6	ji	ji	ADP	posp	Number=Sing|Person=3	5	obl	_	Morph=0-ji
 7	Kode	kode	ADV	adv	_	5	advmod	_	_
@@ -180599,7 +180599,7 @@
 29	toro	toro	ADV	adv	_	28	advmod	_	_
 30	nowu	nowu	DET	dem	Deixis=Med	31	det	_	_
 31	ture	tu	VERB	vi	Mood=Ind|Person=3	28	parataxis	_	_
-32	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	31	ccomp	_	_
+32	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	31	ccomp	_	Morph=joruduwa-do-wu-ge
 33	etai	ai	ADP	posp	Number=Plur|Person=3	32	case	_	_
 34	,	,	PUNCT	punct	_	31	punct	_	_
 35	emagewo	okwage	VERB	v	Mood=Sub|Number=Sing|Person=2	37	nsubj	_	_
@@ -180702,7 +180702,7 @@
 7	to	to	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-to
 8	nowu	nowu	DET	dem	Deixis=Med	9	det	_	_
 9	ture	tu	VERB	vi	Mood=Ind|Person=3	4	parataxis	_	_
-10	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	ccomp	_	_
+10	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	ccomp	_	Morph=joruduwa-do-wu-ge
 11	ebo	apo	ADP	posp	Number=Plur|Person=3	10	case	_	_
 12	,	,	PUNCT	punct	_	9	punct	_	_
 13	uture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	4	parataxis	_	_
@@ -181191,7 +181191,7 @@
 1	Jesus	Jesus	PROPN	propn	_	2	nsubj	_	_
 2	uture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 3	ture	tu	VERB	vi	Mood=Ind|Person=3	2	ccomp	_	_
-4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	3	ccomp	_	_
+4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	3	ccomp	_	Morph=joruduwa-do-wu-ge
 5	ebo	apo	ADP	posp	Number=Plur|Person=3	4	case	_	_
 6	toro	toro	ADV	adv	_	3	advmod	_	_
 7	Cesaria	Cesaria	PROPN	propn	_	9	nmod	_	_
@@ -181220,7 +181220,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
-3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	_
+3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	Morph=joruduwa-do-wu-ge
 4	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	Morph=0-ji
 6	Iage	ia	DET	art	Definite=Ind|PronType=Art	7	nsubj	_	_
@@ -181440,7 +181440,7 @@
 9	,	,	PUNCT	punct	_	7	punct	_	_
 10	nowu	nowu	DET	dem	Deixis=Med	11	det	_	_
 11	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	12	nsubj	_	Morph=u=re
-12	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	16	nsubj	_	_
+12	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	16	nsubj	_	Morph=joruduwa-do-wu-ge
 13	ebo	apo	ADP	posp	Number=Plur|Person=3	12	case	_	_
 14	.	.	PUNCT	punct	_	12	punct	_	_
 15	Icare	icare	ADV	adv	_	16	advmod	_	_
@@ -182093,7 +182093,7 @@
 26	Imagore	mako	VERB	v	Mood=Ind|Number=Sing|Person=1	24	xcomp	_	_
 27	awu	awu	DET	dem	Deixis=Prox	28	det	_	_
 28	are	a	PRON	bi	Number=Sing|Person=2	32	nsubj	_	_
-29	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	32	obj	_	_
+29	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	32	obj	_	Morph=joruduwa-do-wu-ge
 30	ei	ji	ADP	posp	Number=Plur|Person=3	29	case	_	Morph=e=ji
 31	ewo	e	PRON	bi	Mood=Sub|Number=Plur|Person=3	32	nsubj	_	_
 32	barigu	barigu	VERB	vt	Number=Sing|Person=3	26	parataxis	_	_
@@ -182375,7 +182375,7 @@
 5	,	,	PUNCT	punct	_	3	punct	_	_
 6	nowu	nowu	DET	dem	Deixis=Med	7	det	_	_
 7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	9	nsubj	_	Morph=u=re
-8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	nsubj	_	_
+8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	nsubj	_	Morph=joruduwa-do-wu-ge
 9	enoragodure	enora	VERB	v	Mood=Ind	2	parataxis	_	_
 10	ji	ji	ADP	posp	Number=Sing|Person=3	9	obl	_	Morph=0-ji
 11	tuginoi	tuginoi	ADV	adv	_	9	advmod	_	_
@@ -182459,7 +182459,7 @@
 1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Morph=u=re
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
 3	ture	tu	VERB	vi	Mood=Ind|Person=3	0	root	_	_
-4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	obj	_	_
+4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	obj	_	Morph=joruduwa-do-wu-ge
 5	eruduwado	joruduwa	VERB	vt	Number=Plur|Person=3|Voice=Cau	3	ccomp	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0-ako=re
@@ -183259,7 +183259,7 @@
 5	nowu	nowu	DET	dem	Deixis=Med	6	det	_	_
 6	Jesus	Jesus	PROPN	propn	_	7	dep	_	_
 7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	8	nsubj	_	Morph=u=re
-8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	nmod	_	_
+8	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	9	nmod	_	Morph=joruduwa-do-wu-ge
 9	enorare	enora	NOUN	n	Mood=Ind	1	vocative	_	_
 10	ji	ji	ADP	posp	Number=Sing|Person=3	9	case	_	Morph=0-ji
 11	inobadu	inobadu	NOUN	n	Number=Plur|Person=3	9	obl	_	_
@@ -183354,7 +183354,7 @@
 17	mare	mare	CCONJ	cconj	_	22	cc	_	_
 18	nowu	nowu	DET	dem	Deixis=Med	19	det	_	_
 19	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	20	nsubj	_	Morph=u=re
-20	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	21	nmod	_	_
+20	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	21	nmod	_	Morph=joruduwa-do-wu-ge
 21	enogwa	okwa	NOUN	n	Number=Plur|Person=3	22	nsubj	_	_
 22	korire	kori	VERB	v	Mood=Ind|Number=Sing|Person=3	7	parataxis	_	_
 23	nowu	nowu	DET	dem	Deixis=Med	24	det	_	_
@@ -183718,7 +183718,7 @@
 1	Icare	icare	ADV	adv	_	5	advmod	_	_
 2	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
-4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	nsubj	_	_
+4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	nsubj	_	Morph=joruduwa-do-wu-ge
 5	epagudugodure	pagudu	VERB	v	Aspect=Inc|Mood=Ind|Number=Plur|Person=3	0	root	_	_
 6	tu	tu	ADV	adv	_	5	advmod	_	_
 7	,	,	PUNCT	punct	_	5	punct	_	_
@@ -184045,7 +184045,7 @@
 18	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	20	nsubj	_	Morph=u=re
 19	nowu	nowu	DET	dem	Deixis=Med	20	det	_	_
 20	ture	tu	VERB	vi	Mood=Ind|Person=3	12	parataxis	_	_
-21	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	20	ccomp	_	_
+21	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	20	ccomp	_	Morph=joruduwa-do-wu-ge
 22	edo	e	PRON	bi	Number=Plur|Person=3|Voice=Cau	23	nsubj	_	Morph=e-do
 23	tudo	to	ADP	posp	Person=3|Reflex=Yes	20	case	_	_
 24	pui	pui	PRON	pron	PronType=Rcp	26	nsubj	_	_
@@ -184443,7 +184443,7 @@
 13	piji	piji	ADP	posp	Number=Sing|Person=3	12	obl	_	Morph=0-piji
 14	nowu	nowu	DET	dem	Deixis=Med	15	det	_	_
 15	ture	tu	VERB	vi	Mood=Ind|Person=3	10	parataxis	_	_
-16	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	15	ccomp	_	_
+16	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	15	ccomp	_	Morph=joruduwa-do-wu-ge
 17	ebo	apo	ADP	posp	Number=Plur|Person=3	16	case	_	_
 18	,	,	PUNCT	punct	_	15	punct	_	_
 19	ia	ia	DET	det	Definite=Ind|PronType=Art	21	det	_	_
@@ -184675,7 +184675,7 @@
 1	Jesus	Jesus	PROPN	propn	_	3	nsubj	_	_
 2	mare	mare	CCONJ	cconj	_	3	cc	_	_
 3	ture	tu	VERB	vi	Mood=Ind|Person=3	7	parataxis	_	_
-4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	3	ccomp	_	_
+4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	3	ccomp	_	Morph=joruduwa-do-wu-ge
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	icai	icai	ADV	adv	_	7	advmod	_	_
 7	tuburedo	bure	VERB	v	Number=Sing|Person=3|Reflex=Yes	0	root	_	_
@@ -184701,7 +184701,7 @@
 27	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	26	nsubj	_	Morph=u=re
 28	nowu	nowu	DET	dem	Deixis=Med	29	det	_	_
 29	ture	tu	VERB	vi	Mood=Ind|Person=3	26	parataxis	_	_
-30	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	29	ccomp	_	_
+30	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	29	ccomp	_	Morph=joruduwa-do-wu-ge
 31	ei	ji	ADP	posp	Number=Plur|Person=3	30	case	_	Morph=e=ji
 32	pobe	pobe	NUM	num	_	35	obj	_	_
 33	tu	tu	ADV	adv	_	32	advmod	_	_
@@ -185021,7 +185021,7 @@
 33	kae	kae	ADP	posp	Number=Sing|Person=3	32	case	_	Morph=0-kae
 34	nowu	nowu	DET	dem	Deixis=Med	35	det	_	_
 35	ture	tu	VERB	vi	Mood=Ind|Person=3	31	parataxis	_	_
-36	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	35	ccomp	_	_
+36	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	35	ccomp	_	Morph=joruduwa-do-wu-ge
 37	ebo	apo	ADP	posp	Number=Plur|Person=3	36	case	_	_
 38	.	.	PUNCT	punct	_	35	punct	_	_
 
@@ -185123,7 +185123,7 @@
 13	.	.	PUNCT	punct	_	10	punct	_	_
 14	Nowu	nowu	DET	dem	Deixis=Med	16	det	_	_
 15	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	16	nsubj	_	Morph=u=re
-16	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	17	nsubj	_	_
+16	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	17	nsubj	_	Morph=joruduwa-do-wu-ge
 17	emearudure	mearudu	VERB	v	Mood=Ind|Number=Plur|Person=3	6	parataxis	_	_
 18	nowu	nowu	DET	dem	Deixis=Med	19	det	_	_
 19	ui	u	PRON	bi	Number=Sing|Person=3|VerbForm=Ger	21	nsubj	_	_
@@ -185289,7 +185289,7 @@
 10	bakurirewu	bakurirewu	NOUN	n	Mood=Ind|Nomzr=Rel	9	obl	_	_
 11	piji	piji	ADP	posp	Number=Sing|Person=3	10	obl	_	Morph=0-piji
 12	ture	tu	VERB	vi	Mood=Ind|Person=3	9	parataxis	_	_
-13	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	12	ccomp	_	_
+13	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	12	ccomp	_	Morph=joruduwa-do-wu-ge
 14	ebo	apo	ADP	posp	Number=Plur|Person=3	13	case	_	_
 15	.	.	PUNCT	punct	_	12	punct	_	_
 
@@ -185534,7 +185534,7 @@
 2	Jesus	Jesus	PROPN	propn	_	7	nsubj	_	_
 3	mare	mare	CCONJ	cconj	_	7	cc	_	_
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	7	parataxis	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	dep	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	dep	_	Morph=joruduwa-do-wu-ge
 6	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	7	nsubj	_	Morph=e=re
 7	tugirimi	kirimi	VERB	v	Person=3|Reflex=Yes	0	root	_	_
 8	Jerusalém	Jerusalém	PROPN	propn	_	7	ccomp	_	_
@@ -187146,7 +187146,7 @@
 2	Jesus	Jesus	PROPN	propn	_	3	nsubj	_	_
 3	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-mako=re
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	3	ccomp	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	ccomp	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	ccomp	_	Morph=joruduwa-do-wu-ge
 6	ewogai	bogai	ADP	posp	Number=Plur|Person=3	5	case	_	_
 7	,	,	PUNCT	punct	_	4	punct	_	_
 8	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0-ako=re
@@ -187239,7 +187239,7 @@
 6	,	,	PUNCT	punct	_	4	punct	_	_
 7	dukeje	dukeje	ADV	adv	_	2	advmod	_	_
 8	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	11	nsubj	_	Morph=u=re
-9	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	10	nmod	_	_
+9	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	10	nmod	_	Morph=joruduwa-do-wu-ge
 10	ia	ia	DET	det	Definite=Ind|PronType=Art	11	nsubj	_	_
 11	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-mako=re
 12	Jesus	Jesus	PROPN	propn	_	11	ccomp	_	_
@@ -188544,7 +188544,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Morph=u=re
-3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	nsubj	_	_
+3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	5	nsubj	_	Morph=joruduwa-do-wu-ge
 4	iai	iai	ADP	posp	Number=Sing|Person=3	3	case	_	_
 5	mito	mito	NUM	num	_	0	root	_	_
 6	tu	tu	ADV	adv	_	5	advmod	_	_
@@ -188624,7 +188624,7 @@
 6	meri	meri	NOUN	n	_	9	nmod	_	_
 7	nowu	nowu	DET	dem	Deixis=Med	8	det	_	_
 8	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	9	nsubj	_	Morph=u=re
-9	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	10	nsubj	_	_
+9	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	10	nsubj	_	Morph=joruduwa-do-wu-ge
 10	enoragodure	enora	VERB	v	Mood=Ind	0	root	_	_
 11	ji	ji	ADP	posp	Number=Sing|Person=3	10	obl	_	Morph=0-ji
 12	:	:	PUNCT	punct	_	10	punct	_	_
@@ -188647,7 +188647,7 @@
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	0	root	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	7	nsubj	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	7	nsubj	_	Morph=joruduwa-do-wu-ge
 6	edo	e	PRON	bi	Number=Plur|Person=3|Voice=Cau	7	iobj:agent	_	Morph=e-do
 7	pobe	pobe	NUM	num	_	8	obj	_	_
 8	tagoi	ako	VERB	_	Number=Sing|Person=3|Reflex=Yes|VerbForm=Ger	4	parataxis	_	_
@@ -188699,7 +188699,7 @@
 20	tadaba	ta	VERB	v	Mood=Imp|Number=Sing|Person=2	10	parataxis	_	_
 21	inogwagemode	inokwari	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	20	ccomp	_	_
 22	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	23	nsubj	_	Morph=i=re
-23	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	21	obl	_	_
+23	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	21	obl	_	Morph=joruduwa-do-wu-ge
 24	ebo	apo	ADP	posp	Number=Plur|Person=3	23	case	_	_
 25	Pascoaji	Pascoaji	PROPN	propn	_	23	case	_	_
 26	?	?	PUNCT	punct	_	10	punct	_	_
@@ -188738,7 +188738,7 @@
 1	Icare	icare	ADV	adv	_	7	advmod	_	_
 2	cewu	cewu	DET	dem	Deixis=Med	3	det	_	_
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
-4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	nmod	_	_
+4	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	nmod	_	Morph=joruduwa-do-wu-ge
 5	ei	ji	ADP	posp	Number=Plur|Person=3	4	case	_	Morph=e=ji
 6	pobedu	pobedu	NOUN	n	_	7	obj	_	_
 7	eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=tu=re
@@ -188776,7 +188776,7 @@
 6	toro	toro	ADV	adv	_	5	advmod	_	_
 7	nowu	nowu	DET	dem	Deixis=Med	8	det	_	_
 8	ture	tu	VERB	vi	Mood=Ind|Person=3	5	parataxis	_	_
-9	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	8	ccomp	_	_
+9	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	8	ccomp	_	Morph=joruduwa-do-wu-ge
 10	eiamedu	jamedu	PRON	pron	Number=Plur|Person=3|PronType=Tot	8	nsubj	_	_
 11	apo	apo	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-apo
 12	.	.	PUNCT	punct	_	8	punct	_	_
@@ -189352,7 +189352,7 @@
 2	uture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	2	parataxis	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	ccomp	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	ccomp	_	Morph=joruduwa-do-wu-ge
 6	etae	ae	ADP	posp	Number=Plur|Person=3	5	case	_	_
 7	,	,	PUNCT	punct	_	4	punct	_	_
 8	boekarema	boekarema	PROPN	propn	_	9	nsubj	_	_
@@ -192083,7 +192083,7 @@
 2	ui	u	PRON	bi	Number=Sing|Person=3|VerbForm=Ger	3	nsubj	_	_
 3	towadudo	towadu	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	_
 4	ture	tu	VERB	vi	Mood=Ind|Person=3	3	parataxis	_	_
-5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	nsubj	_	_
+5	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	6	nsubj	_	Morph=joruduwa-do-wu-ge
 6	etaidu	aidu	VERB	v	Number=Plur|Person=3	4	xcomp	_	_
 7	.	.	PUNCT	punct	_	6	punct	_	_
 
@@ -192143,7 +192143,7 @@
 3	towadudo	towadu	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	_
 4	nowu	nowu	DET	dem	Deixis=Med	5	det	_	_
 5	ture	tu	VERB	vi	Mood=Ind|Person=3	6	nmod	_	_
-6	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	7	nmod	_	_
+6	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	7	nmod	_	Morph=joruduwa-do-wu-ge
 7	eiamedu	jamedu	PRON	pron	Number=Plur|Person=3|PronType=Tot	8	nsubj	_	_
 8	jekai	jekai	ADP	posp	Number=Sing|Person=3	3	obl	_	_
 9	,	,	PUNCT	punct	_	3	punct	_	_
@@ -192331,7 +192331,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
-3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	_
+3	joruduwadowuge	joruduwadowu	NOUN	n	Nomzr=Rel|Number=Plur	4	nsubj	_	Morph=joruduwa-do-wu-ge
 4	eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=tu=re
 5	tuwadodui	uwadodu	VERB	v	Number=Sing|Person=1|VerbForm=Ger	4	xcomp	_	_
 6	boe	boe	NOUN	n	Number=Sing	8	nmod	_	_
