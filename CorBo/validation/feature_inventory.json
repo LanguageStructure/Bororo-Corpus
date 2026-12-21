@@ -136,7 +136,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 18864,
+          "count": 18865,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -199,7 +199,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28282,
+          "count": 28287,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,12 +222,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10281,
+          "count": 10282,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 2553,
+          "count": 2554,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -237,7 +237,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25762,
+          "count": 25764,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -265,7 +265,7 @@
     "Polarity": {
       "values": {
         "Neg": {
-          "count": 1535,
+          "count": 1536,
           "description": "negativo",
           "origin": "UD"
         }
@@ -364,7 +364,7 @@
           "origin": "CorBo"
         },
         "Cau": {
-          "count": 2330,
+          "count": 2331,
           "description": "causativo",
           "origin": "UD"
         },
