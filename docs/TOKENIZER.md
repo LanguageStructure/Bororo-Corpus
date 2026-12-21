@@ -77,6 +77,19 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   sentido quando a planilha é gerada de novo); linhas decididas de formas que saíram do corpus (*aino*) ficam no fim;
   a cobertura acumulada não conta duas vezes as formas já confirmadas.
 
+## Revisão por frequência, 2ª rodada (21/12/2026)
+
+- Lote 1: 52 formas (2,2% dos tokens), gerado com `prepare_tokenizer_frequency_review.py --n 300 --apply`. Atenção: `--n`
+  conta também as linhas já decididas da planilha, que sempre ficam; para acrescentar formas novas, `--n` precisa ser
+  maior que o número de linhas decididas.
+- FFG decidiu 39 formas (32 `ok`, 7 análises próprias: *ewiaga* `e=biaga`, *tamearutorure* `ta=mearutoru=re`,
+  *tuginaiwuge* `tu=inoi-wu-ge` (posposição nominalizada), *uo* `u=o`, *emogadure* `e=mogadu=re`, *eda* e *pudabo*
+  indivisíveis; *pudabo* talvez ADP recíproca). Cobertura confirmada: 67,4% → 69,1% dos tokens.
+- *pegarewuji* e *pemegarewuji* são duas palavras (*pegarewu ji*, *pemegarewu ji*): entram em
+  `tokenizer_variantes_graficas.tsv`.
+- Em aberto (`pular`): *ko*, *dure*, *tudawuje*, *tagaba*, *nakore*, *tonaregedu* (sem análise); *jodo*, *boekare*,
+  *akedudo* (fronteira sem tipo); *dumogadure* e *joruduwadowugebo* (possíveis erros de grafia nos textos).
+
 ## Composição e linha de análise (15/12/2026)
 
 - **Propostas por composição** (`python/corbo_tokenizer/compose.py`): uma forma sem análise é dividida em uma
