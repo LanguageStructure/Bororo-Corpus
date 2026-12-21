@@ -1,0 +1,5 @@
+sent_id	token	forma	regra	antes	depois
+1-4	6	.	DEPS repetia outra coluna	FEATS _ | DEPS 4	FEATS _ | DEPS _
+514-3	10	eto	traços em DEPS vão para FEATS	FEATS Number=Sing|Person=3 | DEPS Number=Plur|Person=3	FEATS Number=Plur|Person=3 | DEPS _
+985-4	15	?	DEPS repetia outra coluna	FEATS _ | DEPS punct	FEATS _ | DEPS _
+dic_0296	1	awu	DEPS repetia outra coluna	FEATS Deixis=Prox | DEPS Deixis=Prox	FEATS Deixis=Prox | DEPS _
