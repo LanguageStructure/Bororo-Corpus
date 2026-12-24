@@ -91,7 +91,7 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   *akedudo* (fronteira sem tipo); *dumogadure* e *joruduwadowugebo* (possíveis erros de grafia nos textos).
 - Lote 2 (50 formas, 1,7% dos tokens): 34 `ok` e 6 análises de FFG (*taruduwado* `ta=joruduwa-do`, *ewogai* `e=bogai`,
   *itaregodure* `i=aregodu=re`, *makareuge* `maka=re=wu-ge`, *tuibagi* `tu=jipagi`, *tagae* `ta=0-ae`; *pagi* indivisível, PRON). Duas
-  palavras (variantes gráficas): *bakaruji* → *bakaru ji*, *paoji* → *pao ji*, *jituji* → *jitu ji*, *egoino* → *ego oino*
+  palavras (variantes gráficas): *bakaruji* → *bakaru ji*, *paoji* → *pao ji*, *jituji* → *ji tuji* (FFG, 24/12/2026; antes *jitu ji*), *egoino* → *ego oino*
   (*e=ako oino*). Em aberto: *nouia*, *padui* (sem análise); *emearutoruwo*, *turagojedo*, *utugarege* (fronteira sem
   tipo). Cobertura confirmada: 69,1% → 70,5%.
 - Fronteiras decididas depois (21/12/2026): *turagojedo* `tu=rakoje-do`, *emearutoruwo* `e=mearutoru-wo`, *akedudo*
@@ -100,6 +100,10 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   aberto: *dure*, *nakore*, *nouia*, *padui* (sem análise); *utugarege* (fronteira sem tipo);
   *dumogadure* (possível erro de grafia). *joruduwadowugebo* são duas palavras, *joruduwadowuge ebo* (NOUN ADP;
   FFG: `joruduwa-do-wu-ge` + *ebo*), variante gráfica; *joruduwadowuge* passa de `joruduwadowu-ge` a `joruduwa-do-wu-ge`.
+
+- *jituji* (24/12/2026): FFG corrige para *ji tuji*. Os textos-fonte (cerca de 400 ocorrências, quase todas nas
+  traduções bíblicas publicadas) ficam com a grafia original; tokenizador, busca e índice leem *ji tuji*. Os 11 tokens
+  *jituji* do CoNLL-U ficam para FFG corrigir no editor.
 
 ## Composição e linha de análise (15/12/2026)
 
