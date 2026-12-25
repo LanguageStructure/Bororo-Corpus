@@ -66,12 +66,12 @@
     "Deixis": {
       "values": {
         "Dist": {
-          "count": 11,
+          "count": 232,
           "description": "distal",
           "origin": "UD"
         },
         "Med": {
-          "count": 1847,
+          "count": 1626,
           "description": "medial",
           "origin": "UD"
         },
@@ -199,7 +199,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28280,
+          "count": 28275,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,7 +222,7 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10270,
+          "count": 10266,
           "description": "primeira pessoa",
           "origin": "UD"
         },

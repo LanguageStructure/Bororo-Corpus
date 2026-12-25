@@ -269,9 +269,9 @@
  ],
  "conllu": {
   "sentences": 13972,
-  "tokens": 101338,
-  "gold_sentences": 2071,
-  "silver_sentences": 11269,
+  "tokens": 101319,
+  "gold_sentences": 2072,
+  "silver_sentences": 11268,
   "review_sentences": 632,
   "pending_tokenization": 259,
   "pct_tokens_automatic": 75.1
@@ -283,7 +283,7 @@
   ],
   [
    "NOUN",
-   18962
+   18936
   ],
   [
    "ADV",
@@ -295,11 +295,11 @@
   ],
   [
    "PRON",
-   7138
+   7134
   ],
   [
    "PROPN",
-   3821
+   3819
   ],
   [
    "DET",
@@ -307,7 +307,7 @@
   ],
   [
    "X",
-   1838
+   1837
   ],
   [
    "AUX",
@@ -315,7 +315,7 @@
   ],
   [
    "PART",
-   564
+   562
   ],
   [
    "CCONJ",
