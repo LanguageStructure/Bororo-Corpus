@@ -669,4 +669,13 @@ Decisões de FFG no mesmo dia (`scripts/apply_marcos_decisoes_20261225.py`, regi
 - *kiarigodure*, *ekiarigodu* etc.: lema *kiari* no corpus todo (antes também *kiarigo*, *kiarigodu*, *ikkiari*; o Bororo não tem *kk*).
 - *Akurodumodukare*, *Tagurodudo* VERB; *tabaru* NOUN (Mc 14.38-2, 14.38-3).
 - O Bororo não usa travessão: retirados os que restavam em Mc 2.10, 8.5 e 8.19.
+- 14.39 corrigida por FFG (`CorBo_vNext/annotations/correcoes/NT-OCH-Mc-14.39_20261225.conllu`): *tumagoi* `xcomp`, *cewu* `Deixis=Dist`; vai ao gold.
 - 24 frases de Marcos, revisadas por inteiro por FFG, passam ao gold. 14.35 e 14.37 ficam no silver até a árvore ser completada.
+
+## *cewu* = `Deixis=Dist`; travessões fora de Marcos (25/12/2026)
+
+Decisões de FFG, por `scripts/apply_cewu_travessao_20261225.py` (registro `CorBo/validation/cewu_travessao_20261225.tsv`):
+- *cewu* é distal: `Deixis=Dist` em todo o corpus (antes, quase sempre `Med`).
+- O Bororo não usa travessão: o sinal sai do `# text` e dos tokens (o texto anterior fica em `# text_source`). Em 447-1,
+  uma lista, vira vírgula. Onde o travessão era a raiz, ela passou à primeira palavra que pendia dele (conferir). Ficam por decidir 469-7, 526-5 e 542-4.
+- *akiarikaba*, *akiarigodu*: lema *kiari* (*a-* é o índice de 2SG). O Bororo não tem *kk*.
