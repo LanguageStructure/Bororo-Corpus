@@ -652,3 +652,21 @@ Correções mecânicas autorizadas por FFG (lemas e formato), por regra e sem `A
   lema *joruduwadowu* que não tinham `Morph=` (49 frases, nenhuma gold). Registro em
   `CorBo/validation/morph_joruduwadowuge_20261221.tsv`. Validação: 307 erros (sem mudança).
 - *joruduwadowugebo* são duas palavras, *joruduwadowuge ebo* (NOUN ADP): variante gráfica no tokenizador.
+
+## Marcos: revisão de FFG devolvida em 25/12/2026
+
+`scripts/merge_marcos_ffg_20261225.py`: FFG editou a cópia anterior à integração de 28/11; a mescla em três vias traz só
+o que ele mudou e mantém as regras aplicadas depois (`Morph=`, XPOS `cconj`, *Boe*/*boe*).
+- Travessão de fala depois de `:` retirado do `# text` e dos tokens (49 tokens, 48 frases); o texto anterior fica em
+  `# text_source`. Em 5.7, 5.35, 6.23, 9.33, 11.2 e 12.16 uma palavra pendia do travessão e passou ao núcleo dele (conferir).
+- *kiarigodure*: lema *kiari* (3.5, 6.26, 10.22, 14.33, 14.34). *cinco* = NUM (6.44).
+- 14.31, 14.32 e 14.38 divididas (`-2`, `-3`); 6.45-tit, 14.32-tit, 14.33, 14.34 e 14.36 reanotadas.
+- 14.35 e 14.37 só receberam `# text_por`: a árvore devolvida está incompleta.
+Registro: `CorBo/validation/marcos_20261225_revisao_ffg.tsv`.
+
+Decisões de FFG no mesmo dia (`scripts/apply_marcos_decisoes_20261225.py`, registro
+`CorBo/validation/marcos_20261225_decisoes.tsv`):
+- *kiarigodure*, *ekiarigodu* etc.: lema *kiari* no corpus todo (antes também *kiarigo*, *kiarigodu*, *ikkiari*; o Bororo não tem *kk*).
+- *Akurodumodukare*, *Tagurodudo* VERB; *tabaru* NOUN (Mc 14.38-2, 14.38-3).
+- O Bororo não usa travessão: retirados os que restavam em Mc 2.10, 8.5 e 8.19.
+- 24 frases de Marcos, revisadas por inteiro por FFG, passam ao gold. 14.35 e 14.37 ficam no silver até a árvore ser completada.
