@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "license": "CC BY 4.0",
  "doi": "10.5281/zenodo.12110451",
  "repository_zip": "https://github.com/LanguageStructure/Bororo-Corpus/archive/refs/heads/main.zip",
@@ -34,11 +34,11 @@
    "path": "CorBo/Corpus_Files/CorBo.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/CorBo.conllu",
    "format": "CoNLL-U",
-   "bytes": 9770190,
+   "bytes": 9777016,
    "pt": "Arquivo canônico de anotação (lemas, classes, traços, dependências), incluindo anotação automática marcada com Auto=.",
    "en": "Canonical annotation file (lemmas, POS, features, dependencies), including automatic annotation marked with Auto=.",
-   "counts_pt": "14.227 sentenças · 101.386 tokens",
-   "counts_en": "14,227 sentences · 101,386 tokens"
+   "counts_pt": "14.231 sentenças · 101.338 tokens",
+   "counts_en": "14,231 sentences · 101,338 tokens"
   },
   {
    "group": "anotacao",
@@ -46,11 +46,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "format": "CoNLL-U",
-   "bytes": 764962,
+   "bytes": 789729,
    "pt": "Camada gold: só anotação manual, sintaxe completa, sem erros estruturais.",
    "en": "Gold layer: manual annotation only, complete syntax, no structural errors.",
-   "counts_pt": "2.047 sentenças · 10.716 tokens",
-   "counts_en": "2,047 sentences · 10,716 tokens"
+   "counts_pt": "2.071 sentenças · 11.064 tokens",
+   "counts_en": "2,071 sentences · 11,064 tokens"
   },
   {
    "group": "anotacao",
@@ -58,11 +58,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "format": "CoNLL-U",
-   "bytes": 8433429,
+   "bytes": 8415490,
    "pt": "Camada silver: estruturalmente válida, com anotação automática.",
    "en": "Silver layer: structurally valid, includes automatic annotation.",
-   "counts_pt": "11.289 sentenças · 83.794 tokens",
-   "counts_en": "11,289 sentences · 83,794 tokens"
+   "counts_pt": "11.269 sentenças · 83.398 tokens",
+   "counts_en": "11,269 sentences · 83,398 tokens"
   },
   {
    "group": "anotacao",
@@ -118,7 +118,7 @@
    "path": "docs/ANNOTATION_GUIDE.md",
    "url": "https://github.com/LanguageStructure/Bororo-Corpus/blob/main/docs/ANNOTATION_GUIDE.md",
    "format": "Markdown",
-   "bytes": 51188,
+   "bytes": 52602,
    "pt": "Guia de anotação do CoNLL-U.",
    "en": "CoNLL-U annotation guide (Portuguese).",
    "counts_pt": "",

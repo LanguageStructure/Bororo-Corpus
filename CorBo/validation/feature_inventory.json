@@ -10,7 +10,7 @@
           "origin": "CorBo"
         },
         "IncProg": {
-          "count": 7,
+          "count": 8,
           "description": "incoativo-progressivo (-godu- + -nu-)",
           "origin": "CorBo"
         },
@@ -131,12 +131,12 @@
     "Mood": {
       "values": {
         "Imp": {
-          "count": 280,
+          "count": 284,
           "description": "imperativo",
           "origin": "UD"
         },
         "Ind": {
-          "count": 18865,
+          "count": 18867,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -189,7 +189,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 14031,
+          "count": 14032,
           "description": "plural",
           "origin": "UD"
         },
@@ -199,7 +199,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28271,
+          "count": 28280,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,12 +222,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10267,
+          "count": 10270,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 2554,
+          "count": 2556,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -237,7 +237,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25763,
+          "count": 25768,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -265,7 +265,7 @@
     "Polarity": {
       "values": {
         "Neg": {
-          "count": 1536,
+          "count": 1539,
           "description": "negativo",
           "origin": "UD"
         }
@@ -313,7 +313,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 1862,
+          "count": 1864,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }
@@ -341,7 +341,7 @@
     "Status": {
       "values": {
         "Irr": {
-          "count": 1471,
+          "count": 1473,
           "description": "irrealis (a confirmar)",
           "origin": "CorBo"
         }
@@ -350,7 +350,7 @@
     "VerbForm": {
       "values": {
         "Ger": {
-          "count": 348,
+          "count": 351,
           "description": "gerúndio/forma adverbial (a confirmar)",
           "origin": "UD"
         }
@@ -379,7 +379,7 @@
           "origin": "CorBo"
         },
         "Pass": {
-          "count": 84,
+          "count": 85,
           "description": "passivo",
           "origin": "UD"
         }
