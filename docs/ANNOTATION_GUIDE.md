@@ -679,3 +679,18 @@ Decisões de FFG, por `scripts/apply_cewu_travessao_20261225.py` (registro `CorB
 - O Bororo não usa travessão: o sinal sai do `# text` e dos tokens (o texto anterior fica em `# text_source`). Em 447-1,
   uma lista, vira vírgula. Onde o travessão era a raiz, ela passou à primeira palavra que pendia dele (conferir). Ficam por decidir 469-7, 526-5 e 542-4.
 - *akiarikaba*, *akiarigodu*: lema *kiari* (*a-* é o índice de 2SG). O Bororo não tem *kk*.
+
+## Marcos: 2ª revisão de FFG de 25/12/2026
+
+`scripts/merge_marcos_ffg_20261225b.py`, base = a cópia da manhã (`CorBo/validation/revisao_ffg/marcos_20261225_ffg.conllu`);
+registro `CorBo/validation/marcos_20261225b_revisao_ffg.tsv`.
+- 14.64, 15.2 e 16.20 divididas (`-2`, `-3`); 14.39, 14.42, 14.43-tit, 14.50, 14.51, 14.57, 14.59, 14.66-tit, 14.69, 15.1-tit e
+  15.3 reanotadas; novas traduções; 19 frases ao gold.
+- Léxico: *Cristo* com lema; *ewimodukare*, *bitumodukare* lema *bitu*, `Status=Irr`; *Amagomodukare* VERB, lema *mako*;
+  *Pagimejera* NOUN em 2.23 e 16.19.
+- 16.20-2: *ierabararere* (a fonte traz *ierabrarere*) é correção de FFG.
+
+Decisões gerais do mesmo dia (`scripts/apply_jitu_pagimejera_20261225.py`, registro `CorBo/validation/jitu_pagimejera_20261225.tsv`):
+- *jitu* → *ji tu*, duas palavras, em todo o corpus: *ji* ADP herda a posição de *jitu* na árvore; *tu* X, `case` se *ji* é `case`,
+  senão `dep`. *jituji*, *jitudu* e outras formas compostas não foram tocadas.
+- *Pagimejera* é sempre NOUN. *uu* "sim" (Mc 15.2-2) é INTJ.
