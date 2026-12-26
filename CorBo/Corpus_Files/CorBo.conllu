@@ -2691,14 +2691,14 @@
 2	egomode	ego	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	0	root	_	_
 3	ah	ah	X	x	_	6	discourse	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	6	nsubj	_	_
+5	jewure	jewu	PRON	pron	Deixis=Nvis|Mood=Ind|PronType=Dem	6	nsubj	_	_
 6	pemegare	pemega	NOUN	n	Mood=Ind	2	ccomp	_	_
 7	,	,	PUNCT	punct	_	6	punct	_	_
-8	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	9	nsubj	_	_
+8	jewure	jewu	PRON	pron	Deixis=Nvis|Mood=Ind|PronType=Dem	9	nsubj	_	_
 9	ro	ro	VERB	v	Number=Sing|Person=3	6	parataxis	_	_
 10	pemegare	pemega	ADV	adv	Mood=Ind	9	advmod	_	_
 11	,	,	PUNCT	punct	_	9	punct	_	_
-12	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	13	nsubj	_	_
+12	jewure	jewu	PRON	pron	Deixis=Nvis|Mood=Ind|PronType=Dem	13	nsubj	_	_
 13	bataru	bataru	NOUN	n	_	6	parataxis	_	_
 14	pemegare	pemega	NOUN	n	Mood=Ind	13	parataxis	_	_
 15	,	,	PUNCT	punct	_	13	punct	_	_
@@ -3625,7 +3625,7 @@
 28	joru	joru	NOUN	n	_	29	nsubj	_	Auto=deprel+head
 29	biture	bitu	VERB	vi	Mood=Ind|Number=Sing|Person=3	18	parataxis	_	_
 30	,	,	PUNCT	punct	_	29	punct	_	Auto=head
-31	jewu	jewu	NOUN	n	Deixis=Nvis	32	nmod	_	Auto=lemma+upos+xpos+deprel+head
+31	jewu	jewu	DET	dem	Deixis=Nvis	32	det	_	Auto=lemma+upos+xpos+deprel+head
 32	meiaoborireuji	meiaobor	NOUN	n	_	29	conj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 33	,	,	PUNCT	punct	_	32	punct	_	Auto=head
 34	mare	mare	CCONJ	cconj	_	36	cc	_	Auto=lemma+upos+xpos+deprel+head
@@ -5071,7 +5071,7 @@
 9	:	:	PUNCT	punct	_	28	punct	_	Auto=head+deprel
 10	"	"	PUNCT	punct	_	28	punct	_	Auto=head+deprel
 11	Arego	arego	PROPN	propn	_	12	nmod	_	Auto=lemma+upos+xpos+deprel+head
-12	jewu	jewu	NOUN	n	Deixis=Nvis	1	obl	_	Auto=lemma+upos+xpos+deprel+head
+12	jewu	jewu	PRON	pron	Deixis=Nvis|PronType=Dem	1	obl	_	Auto=lemma+upos+xpos+deprel+head
 13	kae	kae	ADP	posp	Number=Sing|Person=3	12	case	_	Morph=0-kae|Auto=head
 14	,	,	PUNCT	punct	_	12	punct	_	Auto=head
 15	arego	arego	VERB	v	Mood=Imp|Number=Sing|Person=2	1	parataxis	_	_
@@ -6777,13 +6777,13 @@
 # auto_tokens = 13/13
 # orig_ids = 2 3 4 5 6 7 8 9 10 11 12 13 14
 1	"	"	PUNCT	punct	_	2	punct	_	Auto=head+deprel
-2	Jewu	jewu	NOUN	n	Deixis=Nvis	0	root	_	Auto=lemma+upos+xpos+deprel+head
+2	Jewu	jewu	PRON	pron	Deixis=Nvis|PronType=Dem	0	root	_	Auto=lemma+upos+xpos+deprel+head
 3	rema	rema	AUX	aux	_	2	aux	_	Auto=lemma+upos+xpos+deprel+head
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 5	jewu	jewu	DET	dem	Deixis=Nvis	6	det	_	Auto=lemma+upos+xpos+deprel+head
 6	pegare	pega	NOUN	n	Mood=Ind	2	parataxis	_	_
 7	.	.	PUNCT	punct	_	6	punct	_	Auto=head
-8	Jewu	jewu	PROPN	propn	Deixis=Nvis	9	nmod	_	Auto=lemma+upos+xpos+deprel+head
+8	Jewu	jewu	PRON	pron	Deixis=Nvis|PronType=Dem	9	nsubj	_	Auto=lemma+upos+xpos+deprel+head
 9	kugu	kugu	NOUN	n	_	10	nmod	_	Auto=lemma+upos+xpos+deprel+head
 10	rice	rice	NOUN	n	_	6	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 11	,	,	PUNCT	punct	_	10	punct	_	Auto=head
@@ -66185,7 +66185,7 @@
 7	eimejeraji	erekodaji	ADP	posp	Number=Plur|Person=3	6	case	_	AutoLowConf=Yes
 8	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 9	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-10	jewu	jewu	PROPN	propn	Deixis=Nvis	11	nmod	_	Auto=lemma+upos+xpos+deprel+head
+10	jewu	jewu	DET	dem	Deixis=Nvis	11	det	_	Auto=lemma+upos+xpos+deprel+head
 11	bai	bai	NOUN	n	Number=Sing	13	obl	_	Auto=deprel+head
 12	tadare	tada	ADP	posp	Number=Sing|Person=3	11	case	_	_
 13	taedure	taedu	VERB	v	Mood=Ind|Number=Plur|Person=2	2	parataxis	_	AutoLowConf=Yes
@@ -74508,7 +74508,7 @@
 13	oino	oino	ADV	adv	_	14	advmod	_	_
 14	pobe	pobe	NUM	num	_	11	ccomp	_	Auto=xpos
 15	ma	ma	X	x	_	14	flat	_	_
-16	jewu	jewu	X	x	Deixis=Nvis	14	flat	_	_
+16	jewu	jewu	DET	dem	Deixis=Nvis	17	det	_	_
 17	metuia	metuia	NOUN	n	_	14	flat	_	_
 18	bokware	bokwa	X	x	Mood=Ind	14	flat	_	_
 19	kaiamodoge	kaiamo	NOUN	n	Number=Plur	11	ccomp	_	_
@@ -92675,7 +92675,7 @@
 2	ceguri	ceguri	NOUN	n	Clusivity=Ex|Number=Plur|Person=1	3	nsubj	_	AutoLowConf=Yes
 3	rore	ro	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=deprel+head
 4	u	u	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-5	jewu	jewu	NOUN	n	Deixis=Nvis	3	obl	_	Auto=lemma+upos+xpos+deprel+head
+5	jewu	jewu	PRON	pron	Deixis=Nvis|PronType=Dem	3	obl	_	Auto=lemma+upos+xpos+deprel+head
 6	bokware	bokwa	AUX	aux	Polarity=Neg	5	aux	_	Auto=deprel+head
 7	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 

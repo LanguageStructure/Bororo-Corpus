@@ -445,14 +445,14 @@
 2	egomode	ego	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	0	root	_	_
 3	ah	ah	X	x	_	6	discourse	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	6	nsubj	_	_
+5	jewure	jewu	PRON	pron	Deixis=Nvis|Mood=Ind|PronType=Dem	6	nsubj	_	_
 6	pemegare	pemega	NOUN	n	Mood=Ind	2	ccomp	_	_
 7	,	,	PUNCT	punct	_	6	punct	_	_
-8	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	9	nsubj	_	_
+8	jewure	jewu	PRON	pron	Deixis=Nvis|Mood=Ind|PronType=Dem	9	nsubj	_	_
 9	ro	ro	VERB	v	Number=Sing|Person=3	6	parataxis	_	_
 10	pemegare	pemega	ADV	adv	Mood=Ind	9	advmod	_	_
 11	,	,	PUNCT	punct	_	9	punct	_	_
-12	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	13	nsubj	_	_
+12	jewure	jewu	PRON	pron	Deixis=Nvis|Mood=Ind|PronType=Dem	13	nsubj	_	_
 13	bataru	bataru	NOUN	n	_	6	parataxis	_	_
 14	pemegare	pemega	NOUN	n	Mood=Ind	13	parataxis	_	_
 15	,	,	PUNCT	punct	_	13	punct	_	_

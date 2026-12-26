@@ -10,13 +10,13 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 22002 |
 | `VERB` | verbo | 19544 |
-| `NOUN` | substantivo | 18935 |
+| `NOUN` | substantivo | 18928 |
 | `ADV` | advérbio | 12312 |
 | `ADP` | posposição | 9672 |
-| `PRON` | pronome | 7165 |
-| `PROPN` | nome próprio | 3809 |
-| `DET` | determinante/artigo/demonstrativo | 3231 |
-| `X` | outro / não classificado | 1923 |
+| `PRON` | pronome | 7172 |
+| `PROPN` | nome próprio | 3807 |
+| `DET` | determinante/artigo/demonstrativo | 3234 |
+| `X` | outro / não classificado | 1922 |
 | `AUX` | auxiliar | 697 |
 | `PART` | partícula | 562 |
 | `CCONJ` | conjunção coordenativa | 482 |
@@ -30,17 +30,17 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (22002) |
-| `n` | `NOUN` (18855), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (18848), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15115), `NOUN` (57), `ADV` (8) |
 | `adv` | `ADV` (12256), `X` (1), `NOUN` (1), `VERB` (1), `PRON` (1) |
 | `posp` | `ADP` (9664), `ADV` (4), `NOUN` (2) |
 | `bi` | `PRON` (5957), `PROPN` (1) |
-| `propn` | `PROPN` (3761) |
+| `propn` | `PROPN` (3759) |
 | `vt` | `VERB` (2600) |
-| `dem` | `DET` (2455) |
-| `x` | `X` (1912), `AUX` (9), `SCONJ` (2), `ADV` (1) |
+| `dem` | `DET` (2458) |
+| `x` | `X` (1911), `AUX` (9), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1763), `X` (1) |
-| `pron` | `PRON` (1194), `PROPN` (2) |
+| `pron` | `PRON` (1201), `PROPN` (2) |
 | `aux` | `AUX` (688) |
 | `det` | `DET` (663) |
 | `prcl` | `PART` (559) |
@@ -71,18 +71,18 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---:|
 | `punct` | 21854 |
 | `root` | 13634 |
-| `nsubj` | 11765 |
+| `nsubj` | 11766 |
 | `advmod` | 11332 |
 | `obl` | 8969 |
 | `parataxis` | 5532 |
-| `nmod` | 5304 |
+| `nmod` | 5301 |
 | `case` | 5203 |
 | `_` | 3305 |
 | `ccomp` | 3240 |
-| `det` | 2761 |
+| `det` | 2764 |
 | `obj` | 2712 |
 | `dep` | 1432 |
-| `flat` | 1265 |
+| `flat` | 1264 |
 | `conj` | 918 |
 | `aux` | 629 |
 | `cc` | 467 |
@@ -146,7 +146,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
 | `Polarity` | `Neg` | UD | negativo | 1541 |
 | `PronType` | `Art` | UD | artigo | 777 |
-| `PronType` | `Dem` | UD | demonstrativo | 132 |
+| `PronType` | `Dem` | UD | demonstrativo | 139 |
 | `PronType` | `Ind` | UD | indefinido | 79 |
 | `PronType` | `Int` | UD | interrogativo | 231 |
 | `PronType` | `Prs` | UD | pessoal | 494 |

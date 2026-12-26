@@ -735,3 +735,6 @@ boe_ero_03_06: revisada por inteiro por FFG; vai ao gold (`scripts/promote_revie
 Decisão de FFG: o demonstrativo sozinho e anteposto (foco), como em *nowu ure boe ekuno*, é PRON com `PronType=Dem`, não DET
 (`scripts/apply_demonstrativo_foco_20261226.py`; boe_ero_03_08, 03_13, Mc 9.41). Quando um pronome o
 retoma (*ure*, *ere*…), a relação é `dislocated`, no predicado; sem pronome que o retome (03_13), fica `nsubj`.
+
+*jewu* segue a mesma divisão de *nowu*: DET com nome, PRON sem nome (*jewure*, *jewu kae*, *Jewu rema*), por
+`scripts/apply_jewu_det_pron_20261226.py`.
