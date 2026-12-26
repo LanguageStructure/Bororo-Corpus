@@ -148167,7 +148167,7 @@
 # auto_tokens = 21/21
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Cewu	cewu	DET	dem	Deixis=Remt	4	dislocated	_	_
+1	Cewu	cewu	PRON	pron	Deixis=Remt|PronType=Dem	4	dislocated	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Morph=u=re
 3	pobo	pobo	NOUN	n	_	4	obj	_	_
 4	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-maku

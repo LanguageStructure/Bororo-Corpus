@@ -13,9 +13,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `NOUN` | substantivo | 18935 |
 | `ADV` | advérbio | 12312 |
 | `ADP` | posposição | 9672 |
-| `PRON` | pronome | 7162 |
+| `PRON` | pronome | 7165 |
 | `PROPN` | nome próprio | 3809 |
-| `DET` | determinante/artigo/demonstrativo | 3234 |
+| `DET` | determinante/artigo/demonstrativo | 3231 |
 | `X` | outro / não classificado | 1923 |
 | `AUX` | auxiliar | 697 |
 | `PART` | partícula | 562 |
@@ -37,10 +37,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `bi` | `PRON` (5957), `PROPN` (1) |
 | `propn` | `PROPN` (3761) |
 | `vt` | `VERB` (2600) |
-| `dem` | `DET` (2458) |
+| `dem` | `DET` (2455) |
 | `x` | `X` (1912), `AUX` (9), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1763), `X` (1) |
-| `pron` | `PRON` (1191), `PROPN` (2) |
+| `pron` | `PRON` (1194), `PROPN` (2) |
 | `aux` | `AUX` (688) |
 | `det` | `DET` (663) |
 | `prcl` | `PART` (559) |
@@ -86,7 +86,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `conj` | 918 |
 | `aux` | 629 |
 | `cc` | 467 |
-| `discourse` | 394 |
+| `discourse` | 393 |
 | `xcomp` | 217 |
 | `mark` | 127 |
 | `appos` | 112 |
@@ -94,7 +94,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `iobj:agent` | 59 |
 | `vocative` | 45 |
 | `obl:agent` | 33 |
-| `dislocated` | 29 |
+| `dislocated` | 30 |
 | `iobj` | 12 |
 | `acl` | 5 |
 | `nummod` | 3 |
@@ -146,7 +146,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
 | `Polarity` | `Neg` | UD | negativo | 1541 |
 | `PronType` | `Art` | UD | artigo | 777 |
-| `PronType` | `Dem` | UD | demonstrativo | 129 |
+| `PronType` | `Dem` | UD | demonstrativo | 132 |
 | `PronType` | `Ind` | UD | indefinido | 79 |
 | `PronType` | `Int` | UD | interrogativo | 231 |
 | `PronType` | `Prs` | UD | pessoal | 494 |

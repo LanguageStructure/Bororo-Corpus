@@ -456,7 +456,7 @@
 13	bataru	bataru	NOUN	n	_	6	parataxis	_	_
 14	pemegare	pemega	NOUN	n	Mood=Ind	13	parataxis	_	_
 15	,	,	PUNCT	punct	_	13	punct	_	_
-16	nowu	nowu	DET	dem	Deixis=Med	19	discourse	_	_
+16	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	19	dislocated	_	_
 17	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	19	nsubj	_	Morph=u=re
 18	boe	boe	NOUN	n	Number=Sing	19	obj	_	_
 19	ekuno	kuno	VERB	vt	Number=Plur|Person=3	6	parataxis	_	_
@@ -539,7 +539,7 @@
 8	joruduware	joruduwa	VERB	v	Mood=Ind|Number=Sing|Person=3	4	parataxis	_	_
 9	rugadu	rugadu	ADV	adv	_	8	advmod	_	_
 10	,	,	PUNCT	punct	_	8	punct	_	_
-11	awu	awu	DET	dem	Deixis=Prox	12	nsubj	_	_
+11	awu	awu	PRON	pron	Deixis=Prox|PronType=Dem	12	nsubj	_	_
 12	okudure	okudu	VERB	v	Mood=Ind|Number=Sing|Person=3	8	obl	_	_
 13	boe	boe	NOUN	n	Number=Sing	12	obl	_	_
 14	ebo	apo	ADP	posp	Number=Plur|Person=3	13	case	_	_

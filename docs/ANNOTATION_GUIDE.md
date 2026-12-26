@@ -729,3 +729,9 @@ Decisão de FFG, por `scripts/apply_jewu_nvis_20261226.py` (registro `CorBo/vali
 são `Deixis=Nvis` (não visível), não `Remt`.
 
 boe_ero_03_06: revisada por inteiro por FFG; vai ao gold (`scripts/promote_reviewed_ffg.py`, tag `boe_ero_03_06_20261226`).
+
+## Demonstrativo em foco = PRON (26/12/2026)
+
+Decisão de FFG: o demonstrativo sozinho e anteposto (foco), como em *nowu ure boe ekuno*, é PRON com `PronType=Dem`, não DET
+(`scripts/apply_demonstrativo_foco_20261226.py`; boe_ero_03_08, 03_13, Mc 9.41). Quando um pronome o
+retoma (*ure*, *ere*…), a relação é `dislocated`, no predicado; sem pronome que o retome (03_13), fica `nsubj`.
