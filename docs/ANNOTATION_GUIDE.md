@@ -706,3 +706,5 @@ passa a `Deixis=Med`, como os outros.
 *nowu* não recebe `Mood`, `Number` nem `Person` (`scripts/clean_nowu_feats_20261226.py`).
 O plural (*nowuge*, *nowugere*) é PRON, não DET, com lema *nowu* e `Deixis=Med|Number=Plur|PronType=Dem`
 (`scripts/apply_nowuge_pron_20261226.py`). No singular, *nowu* pode ser DET (com nome) ou PRON (sem nome).
+Por `scripts/apply_demonstrativos_pron_20261226.py`: 15 *nowu* sem nome passam de DET a PRON; *nowugere* (389-6, 448-1),
+*nowugerema* e *nowugeraduie* são PRON plural; *cewuge* é PRON plural com `Deixis=Remt`.

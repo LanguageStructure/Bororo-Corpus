@@ -7706,7 +7706,7 @@
 13	iwo	i	PRON	bi	Mood=Sub|Number=Sing|Person=1	15	nsubj	_	_
 14	ikera	era	NOUN	n	Number=Sing|Person=1	15	obj	_	_
 15	bararedo	barare	VERB	vt	Number=Sing|Person=3|Voice=Cau	4	parataxis	_	_
-16	nowu	nowu	DET	dem	Deixis=Med	15	advmod	_	_
+16	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	15	advmod	_	_
 17	,	,	PUNCT	punct	_	15	punct	_	Auto=head
 18	nowu	nowu	DET	dem	Deixis=Med	19	det	_	_
 19	boe	boe	NOUN	n	Number=Sing	15	obl	_	_
@@ -20348,7 +20348,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 4/4
-1	Nowu	nowu	DET	dem	Deixis=Med	2	nsubj	_	Auto=deprel+head
+1	Nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	2	nsubj	_	Auto=deprel+head
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
 3	Hm	hm	PROPN	propn	_	2	ccomp	_	Auto=lemma+upos+xpos+deprel+head
 4	!	!	PUNCT	punct	_	2	punct	_	Auto=head
@@ -28246,7 +28246,7 @@
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=deprel+head
 2	metuia	metuia	NOUN	n	_	3	nsubj	_	Auto=deprel+head
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-4	Nowu	nowu	DET	dem	Deixis=Med	3	ccomp	_	Auto=deprel+head
+4	Nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	3	ccomp	_	Auto=deprel+head
 5	!	!	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 215-2
@@ -32497,7 +32497,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 8/8
-1	Nowu	nowu	DET	dem	Deixis=Med	4	obl	_	Auto=deprel+head
+1	Nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	4	obl	_	Auto=deprel+head
 2	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=1	1	case	_	Auto=deprel+head
 3	boe	boe	NOUN	n	Number=Sing	4	nsubj	_	Auto=deprel+head
 4	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
@@ -33720,7 +33720,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 1/8
-1	Nowu	nowu	DET	dem	Deixis=Med	6	dislocated	_	_
+1	Nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	6	dislocated	_	_
 2	kaere	kae	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	_
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
 4	aroe	aroe	NOUN	n	Number=Plur	6	nsubj	_	_
@@ -39575,12 +39575,12 @@
 6	nowu	nowu	DET	dem	Deixis=Med	7	det	_	Auto=deprel+head
 7	morire	mori	NOUN	n	Mood=Ind|Number=Sing	8	nmod	_	AutoLowConf=Yes
 8	barogo	barogo	NOUN	n	Number=Sing	9	nmod	_	Auto=deprel+head
-9	cewuge	cewu	NOUN	n	Nomzr=Rel|Number=Plur	3	parataxis	_	AutoLowConf=Yes
+9	cewuge	cewu	PRON	pron	Deixis=Remt|Number=Plur|PronType=Dem	3	parataxis	_	AutoLowConf=Yes
 10	,	,	PUNCT	punct	_	9	punct	_	Auto=head
 11	nowu	nowu	DET	dem	Deixis=Med	12	det	_	Auto=deprel+head
 12	ukudawure	ukuda	NOUN	n	Mood=Ind|Number=Sing|Person=3	18	obj	_	AutoLowConf=Yes
 13	barogo	barogo	NOUN	n	Number=Sing	14	nmod	_	Auto=deprel+head
-14	cewuge	cewu	NOUN	n	Number=Plur	12	nmod	_	AutoLowConf=Yes
+14	cewuge	cewu	PRON	pron	Deixis=Remt|Number=Plur|PronType=Dem	12	nmod	_	AutoLowConf=Yes
 15	emagere	ema	PRON	pron	Mood=Ind|Number=Plur|Person=3	18	obj	_	_
 16	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	18	nsubj	_	Morph=e=re|Auto=head
 17	nonogo	nonogo	NOUN	n	_	18	obj	_	Auto=lemma+upos+xpos+deprel+head
@@ -43773,7 +43773,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Nowugere	nowuge	ADV	adv	Mood=Ind	4	advmod	_	AutoLowConf=Yes
+1	Nowugere	nowu	PRON	pron	Deixis=Med|Mood=Ind|Number=Plur|PronType=Dem	4	nsubj	_	AutoLowConf=Yes
 2	icare	icare	ADV	adv	_	4	advmod	_	Auto=head
 3	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	4	nsubj	_	Morph=e=re|Auto=head
 4	iedadudo	edadu	VERB	v	Number=Sing|Person=1|Voice=Cau	0	root	_	_
@@ -50528,7 +50528,7 @@
 # auto_fields = lemma,head,deprel
 # auto_tokens = 4/4
 1	Ikiarigodure	kiari	VERB	v	Mood=Ind	0	root	_	Auto=lemma
-2	nowu	nowu	DET	dem	Deixis=Med	1	obl	_	Auto=deprel+head
+2	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	1	obl	_	Auto=deprel+head
 3	keje	keje	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-keje|Auto=deprel+head
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -52277,7 +52277,7 @@
 3	mai	mai	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 4	oinowuge	oinowu	ADV	adv	Nomzr=Rel	0	root	_	AutoLowConf=Yes
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=head
-6	nowugere	nowuge	ADV	adv	Mood=Ind	8	advmod	_	AutoLowConf=Yes
+6	nowugere	nowu	PRON	pron	Deixis=Med|Mood=Ind|Number=Plur|PronType=Dem	8	nsubj	_	AutoLowConf=Yes
 7	icare	icare	ADV	adv	_	8	advmod	_	Auto=head
 8	emearudaere	emearudu	VERB	v	Mood=Ind|Number=Plur|Person=3	4	parataxis	_	AutoLowConf=Yes
 9	tuginoi	tuginoi	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
@@ -54057,7 +54057,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/7
 1	Itaregodure	aregodu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
-2	nowu	nowu	DET	dem	Deixis=Med	3	nsubj	_	Auto=deprel+head
+2	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	3	nsubj	_	Auto=deprel+head
 3	ro	ro	VERB	v	Number=Sing|Person=3	1	ccomp	_	_
 4	oino	oino	ADV	adv	_	3	advmod	_	Auto=head
 5	jiwu	ji	NOUN	n	Nomzr=Rel	3	obl	_	_
@@ -58820,7 +58820,7 @@
 15	jiboe	jiboe	NOUN	n	_	14	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 16	keje	keje	ADP	posp	Number=Sing|Person=3	15	case	_	Morph=0-keje|Auto=deprel+head
 17	,	,	PUNCT	punct	_	14	punct	_	Auto=head
-18	nowugerema	nowugerema	NOUN	n	_	2	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+18	nowugerema	nowu	PRON	pron	Deixis=Med|Number=Plur|PronType=Dem	2	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 19	,	,	PUNCT	punct	_	18	punct	_	Auto=head
 20	eegarekare	eegare	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	2	parataxis	_	AutoLowConf=Yes
 21	;	;	PUNCT	punct	_	20	punct	_	Auto=lemma+upos+xpos+deprel+head
@@ -64483,7 +64483,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
 1	Cenogwarinure	okwage	VERB	v	Aspect=Prog|Mood=Ind|Number=Plur	0	root	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-2	nowu	nowu	DET	dem	Deixis=Med	1	obl	_	Auto=deprel+head
+2	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	1	obl	_	Auto=deprel+head
 3	koraoji	koraoji	ADP	posp	Number=Sing|Person=3	2	case	_	AutoLowConf=Yes
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -82843,7 +82843,7 @@
 4	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=deprel+head
 5	cawidiji	cawidiji	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 6	,	,	PUNCT	punct	_	5	punct	_	Auto=head
-7	nowu	nowu	DET	dem	Deixis=Med	3	obl	_	Auto=deprel+head
+7	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	3	obl	_	Auto=deprel+head
 8	picediji	picediji	ADP	posp	Number=Sing|Person=3	7	case	_	AutoLowConf=Yes
 9	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
@@ -89199,7 +89199,7 @@
 5	nono	nono	ADV	adv	_	7	advmod	_	Auto=head
 6	icare	icare	ADV	adv	_	7	advmod	_	Auto=head
 7	eregodure	rekodu	VERB	v	Mood=Ind	2	parataxis	_	Auto=lemma+deprel+head
-8	nowu	nowu	DET	dem	Deixis=Med	7	obl	_	Auto=deprel+head
+8	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	7	obl	_	Auto=deprel+head
 9	to	to	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-to|Auto=deprel+head
 10	ipo	ipo	NOUN	n	_	7	obl	_	Auto=deprel+head
 11	bogai	bogai	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-bogai|Auto=deprel+head
@@ -103284,7 +103284,7 @@
 # auto_tokens = 9/9
 1	Makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-mako=re|Auto=deprel+head
 2	tu	tu	ADV	adv	_	1	advmod	_	Auto=head
-3	nowu	nowu	DET	dem	Deixis=Med	1	obl	_	Auto=deprel+head
+3	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	1	obl	_	Auto=deprel+head
 4	paduraji	paduraji	ADP	posp	Clusivity=In|Number=Plur|Person=1	3	case	_	AutoLowConf=Yes
 5	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 6	parinaji	parinaji	ADP	posp	Number=Plur|Person=1	1	obl	_	AutoLowConf=Yes
@@ -123525,7 +123525,7 @@
 # auto_tokens = 6/7
 1	Icare	icare	ADV	adv	_	4	advmod	_	Auto=head
 2	cere	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	4	nsubj	_	Morph=ce=re|Auto=head
-3	cewuge	cewu	NOUN	n	Clusivity=Ex|Number=Plur	4	obj	_	AutoLowConf=Yes
+3	cewuge	cewu	PRON	pron	Deixis=Remt|Number=Plur|PronType=Dem	4	obj	_	AutoLowConf=Yes
 4	ewarigu	barigu	VERB	vt	Number=Plur|Person=3	0	root	_	_
 5	nono	nono	ADV	adv	_	4	advmod	_	Auto=head
 6	caminhãoto	caminhãoto	VERB	v	_	4	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
@@ -124291,7 +124291,7 @@
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=deprel+head
 3	caminhão	caminhão	NOUN	n	_	4	obj	_	Auto=lemma+upos+xpos+deprel+head
 4	mugudo	mugu	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=deprel+head
-5	nowu	nowu	DET	dem	Deixis=Med	4	obl	_	Auto=deprel+head
+5	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	4	obl	_	Auto=deprel+head
 6	apo	apo	ADP	posp	Number=Sing|Person=3	5	obl	_	Morph=0-apo|Auto=head
 7	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
@@ -127946,7 +127946,7 @@
 3	jordiwarewu	jordiwa	NOUN	n	Mood=Ind|Nomzr=Rel	4	nmod	_	AutoLowConf=Yes
 4	ime	ime	NOUN	n	Number=Plur	5	nsubj	_	_
 5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
-6	nowugeraduie	nowuge	NOUN	n	_	7	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+6	nowugeraduie	nowu	PRON	pron	Deixis=Med|Number=Plur|PronType=Dem	7	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 7	emaragodu	emaragodu	VERB	v	Number=Sing|Person=3	5	ccomp	_	AutoLowConf=Yes
 8	rakare	raka	ADV	adv	Mood=Ind	7	advmod	_	_
 9	.	.	PUNCT	punct	_	7	punct	_	Auto=head
@@ -142782,7 +142782,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 2/2
-1	Nowu	nowu	DET	dem	Deixis=Med	0	root	_	Auto=deprel+head
+1	Nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 888-14
@@ -147512,7 +147512,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 4 5
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	nowu	nowu	DET	dem	Deixis=Med	1	ccomp	_	Auto=deprel+head
+2	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 909-17
@@ -149747,7 +149747,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 4 5
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	nowu	nowu	DET	dem	Deixis=Med	1	ccomp	_	Auto=deprel+head
+2	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 920-12
@@ -181638,7 +181638,7 @@
 7	,	,	PUNCT	punct	_	5	punct	_	_
 8	awu	awu	DET	dem	Deixis=Prox	9	det	_	_
 9	iwadaru	bataru	NOUN	n	Number=Sing|Person=1	10	nmod	_	_
-10	cewuge	cewu	NOUN	n	Nomzr=Rel|Number=Plur	13	nmod	_	_
+10	cewuge	cewu	PRON	pron	Deixis=Remt|Number=Plur|PronType=Dem	13	nmod	_	_
 11	awu	awu	DET	dem	Deixis=Prox	12	det	_	_
 12	ropegarewu	ropega	NOUN	n	Mood=Ind|Nomzr=Rel	10	nmod	_	_
 13	boe	boe	NOUN	n	Number=Sing	5	parataxis	_	_
@@ -212241,7 +212241,7 @@
 1	apowu	apo	ADP	posp	Nomzr=Rel|Number=Sing|Person=1	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	re	re	X	x	_	8	discourse	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ki	ki	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	cewuge	cewu	NOUN	n	Number=Plur	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	cewuge	cewu	PRON	pron	Deixis=Remt|Number=Plur|PronType=Dem	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	emode	ce	PRON	bi	Mood=Ind|Number=Plur|Person=3|Status=Irr	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	ki	ki	NOUN	n	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	kodu	kodu	NOUN	n	_	8	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
