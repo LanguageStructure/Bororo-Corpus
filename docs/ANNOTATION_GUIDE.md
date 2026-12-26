@@ -738,3 +738,19 @@ retoma (*ure*, *ere*…), a relação é `dislocated`, no predicado; sem pronome
 
 *jewu* segue a mesma divisão de *nowu*: DET com nome, PRON sem nome (*jewure*, *jewu kae*, *Jewu rema*), por
 `scripts/apply_jewu_det_pron_20261226.py`.
+
+## Fila do Editor do CorBo, 1ª integração (26/12/2026)
+
+O Editor do CorBo é uma página privada de FFG; cada correção fica numa fila com o estado anterior e o novo, integrada por
+`scripts/integrar_fila_editor.py` (registro `CorBo/validation/editor_20261226_editor.tsv`; dados da página por
+`scripts/build_editor_data.py`). Nesta fila, 70 frases: aspas retas retiradas (o texto e os tokens), dois-pontos retirados
+depois de *egore* e *akore*, *akoino* → *ako oino*, *oinoduji* → *oino duji*.
+
+Análise das divisões, por decisão de FFG (`scripts/fix_fila_editor_acertos_20261226.py`, registro
+`CorBo/validation/fila_editor_acertos_20261226.tsv`; manual, sem `Auto=`):
+- *ako oino*: *ako* é VERB, lema *ako*, `Number=Sing|Person=3`, e fica com a relação da palavra inteira; *oino* é ADV, `advmod` de *ako*;
+- *ako oinodu*, *ako oinowuge*: *oinodu* e *oinowuge* são ADV, lemas *oinodu* e *oinowu* (`Nomzr=Rel`);
+- *oino duji*: *oino* é ADV, lema *oino*, `advmod`; *duji* é X, lema *duji*, `dep`;
+- *egoino duji* → *ego oino duji* (794-10, 934-18): *ego* é VERB, lema *ako*, `Number=Plur|Person=3`.
+- boe_ero_02_06: *batarure* é VERB, lema *bataru*, `Mood=Ind|Number=Sing|Person=3`; a frase passa ao gold;
+- boe_ero_01_34 e boe_ero_01_42: aspas restantes retiradas.
