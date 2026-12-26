@@ -3873,7 +3873,7 @@
 # text_por = Depois o branco acordou.
 # text_eng =
 1	Dukejere	dukeje	ADV	adv	Mood=Ind	3	advmod	_	Morph=du-keje=re
-2	nowu	nowu	DET	dem	Deixis=Med|Number=Plur	3	det	_	_
+2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
 3	baraedu	barae	NOUN	n	Number=Sgtv	4	nsubj	_	_
 4	jetadure	jetadu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 5	.	.	PUNCT	punct	_	4	punct	_	_
@@ -4033,7 +4033,7 @@
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	dukejere	dukeje	ADV	adv	Mood=Ind	8	advmod	_	Morph=du-keje=re
 5	icare	icare	ADV	adv	_	8	advmod	_	_
-6	nowu	nowu	DET	dem	Deixis=Med|Mood=Ind|Number=Sing|Person=1	7	det	_	_
+6	nowu	nowu	DET	dem	Deixis=Med	7	det	_	_
 7	baraedu	barae	NOUN	n	Number=Sgtv	8	nsubj	_	_
 8	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	1	punct	_	Morph=0-ako=re
 9	tamagodo	mako	VERB	v	Mood=Imp|Number=Plur|Person=2	8	ccomp	_	_
@@ -4105,7 +4105,7 @@
 # text = Nowu baraedu akore tamagodo ji rekodumode rugadu du bogai .
 # text_por = O branco disse: falem para ele se vai mesmo atrás deles.
 # text_eng =
-1	Nowu	nowu	DET	dem	Deixis=Med|Mood=Ind|Number=Sing|Person=1	2	det	_	_
+1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
 2	baraedu	barae	NOUN	n	Number=Sgtv	3	nsubj	_	_
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 4	tamagodo	mako	VERB	v	Number=Plur|Person=2|Voice=Cau	3	ccomp	_	_
@@ -4335,7 +4335,7 @@
 # text_por =
 # text_eng =
 1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	dep	_	Morph=u=re
-2	nowu	nowu	DET	dem	Deixis=Med|Number=Sing|Person=3	3	det	_	_
+2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
 3	barogo	barogo	NOUN	n	Number=Sing	4	nmod	_	_
 4	biri	biri	NOUN	n	_	6	flat	_	_
 5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	punct	_	Morph=u=re
@@ -4773,7 +4773,7 @@
 # text_eng =
 1	Icare	icare	ADV	adv	_	2	advmod	_	_
 2	iture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=tu=re
-3	nowu	nowu	DET	dem	Deixis=Med|Mood=Ind|Number=Sing|Person=1	2	parataxis	_	_
+3	nowu	nowu	DET	dem	Deixis=Med	2	parataxis	_	_
 4	tapira	tapira	NOUN	n	Number=Sing	3	obl	_	_
 5	bogai	bogai	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-bogai
 6	pugeje	pugeje	ADV	adv	_	2	advmod	_	_
@@ -5006,7 +5006,7 @@
 # text_por = E os meus cunhados iam falando os nomes dos lugares.
 # text_eng =
 1	Oinore	oino	ADV	adv	Mood=Ind	4	nsubj	_	Morph=oino=re
-2	nowu	nowu	DET	dem	Deixis=Med|Mood=Ind|Number=Sing|Person=1	3	det	_	_
+2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
 3	iorubodarege	jorubodare	NOUN	n	Number=Plur|Number[psor]=Sing|Person[psor]=1	4	punct	_	_
 4	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 5	nowu	nowu	DET	dem	Deixis=Med	6	det	_	_
