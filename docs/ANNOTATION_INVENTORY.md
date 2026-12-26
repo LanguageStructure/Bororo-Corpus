@@ -114,7 +114,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Degree` | `Aug` | UD | aumentativo | 3 |
 | `Degree` | `Dim` | UD | diminutivo | 588 |
 | `Deixis` | `Med` | UD | medial | 1665 |
-| `Deixis` | `Prox` | UD | proximal | 542 |
+| `Deixis` | `Prox` | UD | proximal | 571 |
 | `Deixis` | `Remt` | UD | distal | 272 |
 | `Dub` | `Yes` | CorBo | (sem descrição) | 8 |
 | `Emph` | `Yes` | UD | enfático (a confirmar) | 41 |
@@ -131,7 +131,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1349 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 14036 |
+| `Number` | `Plur` | UD | plural | 14038 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 434 |
 | `Number` | `Sing` | UD | singular | 28277 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
@@ -145,7 +145,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
 | `Polarity` | `Neg` | UD | negativo | 1541 |
 | `PronType` | `Art` | UD | artigo | 777 |
-| `PronType` | `Dem` | UD | demonstrativo | 127 |
+| `PronType` | `Dem` | UD | demonstrativo | 129 |
 | `PronType` | `Ind` | UD | indefinido | 79 |
 | `PronType` | `Int` | UD | interrogativo | 231 |
 | `PronType` | `Prs` | UD | pessoal | 494 |

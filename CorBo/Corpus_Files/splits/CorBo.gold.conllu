@@ -3408,7 +3408,7 @@
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
 2	icare	icare	ADV	adv	_	3	advmod	_	_
 3	ikodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	1	ccomp	_	_
-4	awuge	awu	PRON	pron	Number=Plur|PronType=Dem	3	obl	_	_
+4	awuge	awu	PRON	pron	Deixis=Prox|Number=Plur|PronType=Dem	3	obl	_	_
 5	ebo	apo	ADP	posp	Number=Plur|Person=3	4	case	_	_
 6	Meruri	Meruri	PROPN	propn	_	3	obl	_	_
 7	to	to	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-to
@@ -10652,7 +10652,7 @@
 2	padre	padre	NOUN	n	_	3	nmod	_	_
 3	inspetor	inspetor	NOUN	n	_	6	vocative	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	awuge	awu	PRON	pron	Number=Plur|PronType=Dem	6	nsubj	_	_
+5	awuge	awu	PRON	pron	Deixis=Prox|Number=Plur|PronType=Dem	6	nsubj	_	_
 6	etoki	oki	NOUN	n	Number=Plur|Person=3	1	ccomp	_	_
 7	maenure	mae	ADV	v	Mood=Ind	6	advmod	_	_
 8	ii	ji	ADP	posp	Number=Sing|Person=1	6	obl	_	Morph=i=ji
@@ -18601,7 +18601,7 @@
 # text = awuge .
 # text_por = estes.
 # text_eng = 
-1	awuge	awu	PRON	pron	Number=Plur|PronType=Dem	0	root	_	_
+1	awuge	awu	PRON	pron	Deixis=Prox|Number=Plur|PronType=Dem	0	root	_	_
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0206
