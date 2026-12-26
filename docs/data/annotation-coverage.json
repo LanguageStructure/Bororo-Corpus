@@ -1,6 +1,6 @@
 {
  "schema": "corbo-annotation-coverage/v1",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "source": "CorBo/Corpus_Files/CorBo.conllu",
  "definitions": {
   "gold": "anotação manual, sintaxe completa, sem erros estruturais",
@@ -54,7 +54,7 @@
    "silver_tokens": 5502,
    "pct_tokens_lemma": 100.0,
    "pct_tokens_upos": 100.0,
-   "pct_tokens_feats": 64.5,
+   "pct_tokens_feats": 64.6,
    "pct_tokens_automatic": 98.5
   },
   "dic": {
@@ -86,7 +86,7 @@
    "silver_tokens": 15124,
    "pct_tokens_lemma": 99.8,
    "pct_tokens_upos": 100.0,
-   "pct_tokens_feats": 57.8,
+   "pct_tokens_feats": 57.9,
    "pct_tokens_automatic": 93.4
   },
   "boe_ero": {
@@ -102,7 +102,7 @@
    "silver_tokens": 3747,
    "pct_tokens_lemma": 99.2,
    "pct_tokens_upos": 99.2,
-   "pct_tokens_feats": 47.5,
+   "pct_tokens_feats": 47.7,
    "pct_tokens_automatic": 70.9
   },
   "AdugoBiri": {

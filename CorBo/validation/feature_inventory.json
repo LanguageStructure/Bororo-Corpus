@@ -65,24 +65,19 @@
     },
     "Deixis": {
       "values": {
-        "Dist": {
-          "count": 232,
-          "description": "distal",
-          "origin": "UD"
-        },
         "Med": {
-          "count": 1626,
+          "count": 1641,
           "description": "medial",
           "origin": "UD"
         },
         "Prox": {
-          "count": 544,
+          "count": 542,
           "description": "proximal",
           "origin": "UD"
         },
         "Remt": {
-          "count": 2,
-          "description": "remoto (a confirmar)",
+          "count": 267,
+          "description": "distal",
           "origin": "UD"
         }
       }
@@ -136,7 +131,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 18868,
+          "count": 18863,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -189,7 +184,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 14033,
+          "count": 14032,
           "description": "plural",
           "origin": "UD"
         },
@@ -199,7 +194,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28286,
+          "count": 28277,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,7 +217,7 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10272,
+          "count": 10266,
           "description": "primeira pessoa",
           "origin": "UD"
         },
@@ -237,7 +232,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25783,
+          "count": 25780,
           "description": "terceira pessoa",
           "origin": "UD"
         }
