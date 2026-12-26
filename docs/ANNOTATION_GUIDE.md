@@ -709,3 +709,10 @@ O plural (*nowuge*, *nowugere*) é PRON, não DET, com lema *nowu* e `Deixis=Med
 Por `scripts/apply_demonstrativos_pron_20261226.py`: 15 *nowu* sem nome passam de DET a PRON; *nowugere* (389-6, 448-1),
 *nowugerema* e *nowugeraduie* são PRON plural; *cewuge* é PRON plural com `Deixis=Remt`.
 *awuge* e *awugere* (PRON plural) têm lema *awu* e `Deixis=Prox` (`scripts/apply_awuge_prox_20261226.py`).
+
+## *boei* = *boe ei* (26/12/2026)
+
+Decisão de FFG, por `scripts/apply_boei_split_20261226.py` (registro `CorBo/validation/boei_divisao_20261226.tsv`): *boei* são duas
+palavras, *boe ei*, e *Boei*, *Boe ei*. *Boe* é PROPN plural, *boe* NOUN singular; *ei* é ADP, lema *ji*, `Number=Plur|Person=3`,
+`case`. *boeji* continua *boe ji*. Fica 293-2 (canto ritual).
+Provisório: em alguns casos *boei* pode ser *boe ji*. FFG vai conferir as 22 frases do registro uma a uma, inclusive a relação de *boe*.
