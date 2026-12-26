@@ -17,7 +17,8 @@ CONLLU = ROOT / "CorBo/Corpus_Files/CorBo.conllu"
 BASE = ROOT / "CorBo/validation/revisao_ffg/boe_ero_03_20261226_base.conllu"
 OUT = ROOT / "CorBo/validation/boe_ero_03_ajustes_20261226.tsv"
 P = "boe_ero_"
-AJUSTE = {("03_08", "10", 4): ("n", "adv"),                       # pemegare ADV
+AJUSTE = {("03_06", "2", 2): ("amago", "mako"), ("03_06", "13", 2): ("epemega", "pemega"),   # lema sem o prefixo
+          ("03_08", "10", 4): ("n", "adv"),                       # pemegare ADV
           ("03_11", "12", 2): ("emmearudu", "mearutoru"),         # como em 03_07
           ("03_13", "8", 2): ("jorduwa", "joruduwa"),             # FORM corrigida por FFG
           ("03_14", "6", 2): ("paimejera", "imejera"),

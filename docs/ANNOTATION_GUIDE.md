@@ -727,3 +727,5 @@ Correções manuais de FFG, por `scripts/merge_ffg_revision.py` (lote `boe_ero_0
 
 Decisão de FFG, por `scripts/apply_jewu_nvis_20261226.py` (registro `CorBo/validation/jewu_nvis_20261226.tsv`): *jewu* e *jewure*
 são `Deixis=Nvis` (não visível), não `Remt`.
+
+boe_ero_03_06: revisada por inteiro por FFG; vai ao gold (`scripts/promote_reviewed_ffg.py`, tag `boe_ero_03_06_20261226`).

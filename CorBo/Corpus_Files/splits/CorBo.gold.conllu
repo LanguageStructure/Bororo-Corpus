@@ -401,6 +401,25 @@
 5	pugeje	pugeje	ADV	adv	_	3	advmod	_	_
 6	.	.	PUNCT	punct	_	3	punct	_	_
 
+# sent_id = boe_ero_03_06
+# text = Mare amago pemegamode, awadaru pemegamode, aro pemegamode dukeje, boe epemegamode ai.
+# text_por = Mas fale bem, fale direito, se você falar bem as pessoas vão falar bem de você.
+1	Mare	mare	CCONJ	cconj	_	3	cc	_	_
+2	amago	mako	NOUN	n	Person=2	3	nsubj	_	_
+3	pemegamode	pemega	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	_
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	awadaru	bataru	NOUN	n	_	6	nsubj	_	_
+6	pemegamode	pemega	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	3	parataxis	_	_
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	aro	ro	NOUN	n	Number=Sing	9	nsubj	_	_
+9	pemegamode	pemega	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	3	advcl	_	_
+10	dukeje	dukeje	SCONJ	sconj	_	9	mark	_	_
+11	,	,	PUNCT	punct	_	9	punct	_	_
+12	boe	boe	NOUN	n	Number=Sing	13	nsubj	_	_
+13	epemegamode	pemega	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	3	parataxis	_	_
+14	ai	ji	ADP	posp	Number=Sing|Person=2	13	obl	_	_
+15	.	.	PUNCT	punct	_	13	punct	_	_
+
 # sent_id = boe_ero_03_07
 # text = Dukeje Boe emearutorumode ai , dukeje Boe emago pemegamode ai .
 # text_por = Aí a gente vai acreditar em você, aí as pessoas vão falar bem de você.
