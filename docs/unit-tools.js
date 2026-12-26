@@ -9,11 +9,11 @@
   const REPO = 'https://github.com/LanguageStructure/Bororo-Corpus/issues/new';
   const style = document.createElement('style');
   style.textContent = `
-  .cb-unit-tools{display:flex;gap:14px;justify-content:flex-end;margin-top:10px;font:13px system-ui,sans-serif;opacity:.55;transition:opacity .15s}
+  .cb-unit-tools{display:flex;gap:14px;justify-content:flex-end;margin-top:10px;font:14.5px var(--interface);opacity:.55;transition:opacity .15s}
   .unit:hover .cb-unit-tools,.cb-unit-tools:focus-within{opacity:1}
-  .cb-unit-tools a,.cb-unit-tools button{color:#527066;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}
+  .cb-unit-tools a,.cb-unit-tools button{color:#0b5fa5;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}
   .cb-unit-tools a:hover,.cb-unit-tools button:hover{text-decoration:underline}
-  .unit.cb-target{outline:2px solid #527066;outline-offset:4px;border-radius:8px}
+  .unit.cb-target{outline:2px solid #0b5fa5;outline-offset:4px;border-radius:8px}
   @media (hover:none){.cb-unit-tools{opacity:1}}`;
   document.head.append(style);
 

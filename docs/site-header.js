@@ -22,7 +22,7 @@
       ['morph-index.html', 'Índice morfológico'],
       ['relations.html', 'Relações linguísticas'],
       ['reviewed-paradigms.html', 'Paradigmas revisados'],
-      ['ud.html', 'Visualizador CoNLL-U'],
+      ['ud.html', 'Árvores sintáticas'],
       ['tokenizer.html', 'Tokenizador'],
       ['generator.html', 'Gerador'],
     ]],
@@ -43,32 +43,6 @@
     ['about.html', 'Sobre'],
   ];
 
-  const css = `
-  .cb-header{background:#fff!important;color:#202624!important;border-bottom:1px solid #e3e7e4;position:sticky;top:0;z-index:2100;padding:0!important;margin:0!important;display:block!important;max-width:none!important;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
-  .cb-header *{box-sizing:border-box}
-  .cb-bar{max-width:1200px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:24px}
-  .cb-brand{color:#202624;text-decoration:none;display:flex;flex-direction:column;line-height:1.1;margin-right:auto}
-  .cb-brand b{font:700 22px Georgia,serif}.cb-brand small{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#6d7672}
-  .cb-nav{display:flex;align-items:center;gap:4px}
-  .cb-nav > a,.cb-group > button{font:inherit;color:#33403a;background:none;border:0;padding:8px 12px;border-radius:8px;cursor:pointer;text-decoration:none;white-space:nowrap}
-  .cb-nav > a:hover,.cb-group > button:hover,.cb-group.open > button{background:#eef3f1}
-  .cb-nav .cb-current{color:#527066;font-weight:600}
-  .cb-group{position:relative}
-  .cb-nav > a.cb-lang{border:1px solid #c9d6cf;font-size:13px;font-weight:600;padding:5px 10px;margin-left:8px;color:#527066}
-  .cb-group > button::after{content:"▾";font-size:11px;margin-left:5px;opacity:.6}
-  .cb-menu{display:none;position:absolute;right:0;top:calc(100% + 6px);min-width:230px;background:#fff;border:1px solid #e3e7e4;border-radius:10px;box-shadow:0 12px 28px rgba(0,0,0,.1);padding:6px}
-  .cb-group.open .cb-menu{display:block}
-  .cb-menu a{display:block;padding:8px 12px;border-radius:7px;color:#202624;text-decoration:none}
-  .cb-menu a:hover{background:#eef3f1}.cb-menu a.cb-current{color:#527066;font-weight:600}
-  .cb-toggle{display:none;font-size:22px;background:none;border:0;cursor:pointer;padding:4px 8px}
-  @media(max-width:820px){
-    .cb-toggle{display:block}.cb-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid #e3e7e4;flex-direction:column;align-items:stretch;padding:8px 16px 14px}
-    .cb-header.open .cb-nav{display:flex}.cb-menu{position:static;box-shadow:none;border:0;padding:0 0 0 12px}.cb-group > button{width:100%;text-align:left}
-  }`;
-  // Texto Bororo: serifada feita para línguas documentadas (diacríticos, IPA). Aplica-se a todo
-  // elemento que contém palavras clicáveis (.word) e ao que estiver marcado com lang="bor".
-  const FONT_CSS = `
-  :is(p,div,span,li,td,blockquote,h3):has(> .word),[lang="bor"],.word{font-family:"Gentium Book Plus","Charis SIL",Georgia,serif}`;
   // Versão em inglês: páginas equivalentes e rótulos do menu.
   const PAIRS = {'index.html': 'en.html', 'about.html': 'about-en.html', 'como-usar.html': 'how-to-use.html', 'downloads.html': 'downloads-en.html'};
   const TO_PT = Object.fromEntries(Object.entries(PAIRS).map(([a, b]) => [b, a]));
@@ -76,10 +50,10 @@
     'Catálogo de textos': 'Text catalogue', 'Textos bíblicos': 'Biblical texts', 'Dicionário': 'Dictionary',
     'Vocabulário temático': 'Thematic vocabulary', 'Busca e concordância': 'Search and concordance', 'Busca de palavras': 'Word search',
     'Análise de formas': 'Form analysis', 'Morfemas': 'Morphemes', 'Índice morfológico': 'Morphological index',
-    'Relações linguísticas': 'Linguistic relations', 'Paradigmas revisados': 'Reviewed paradigms', 'Visualizador CoNLL-U': 'CoNLL-U viewer',
+    'Relações linguísticas': 'Linguistic relations', 'Paradigmas revisados': 'Reviewed paradigms', 'Árvores sintáticas': 'Syntactic trees',
     'Tokenizador': 'Tokenizer', 'Gerador': 'Generator', 'Estatísticas e n-grams': 'Statistics and n-grams',
     'Cobertura da anotação': 'Annotation coverage', 'Palavras-chave': 'Keywords', 'Crescimento lexical': 'Lexical growth',
-    'Aprendizagem': 'Learning', 'Lições': 'Lessons', 'Percurso por complexidade': 'Complexity path', 'Vocabulário (cartões)': 'Vocabulary (flashcards)', 'Exercícios': 'Exercises', 'Como usar o site': 'How to use the site', 'Corpus da Língua Bororo': 'Bororo Language Corpus'};
+    'Aprendizagem': 'Learning', 'Lições': 'Lessons', 'Percurso por complexidade': 'Complexity path', 'Vocabulário (cartões)': 'Vocabulary (flashcards)', 'Exercícios': 'Exercises', 'Como usar o site': 'How to use the site', 'Corpus da Língua Bororo': 'Bororo Language Corpus', 'Sobre o CorBo': 'About CorBo', 'Sistema visual': 'Design system'};
   const page = (location.pathname.split('/').pop() || 'index.html');
   const isEn = document.documentElement.lang.startsWith('en');
   const L = t => isEn ? (EN[t] || t) : t;
@@ -87,11 +61,46 @@
   const isCur = href => H(href).split('#')[0] === page;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+  const BRAND = () => `<a class="cb-brand" href="${isEn ? 'en.html' : './'}"><img src="img/marca.svg" alt="" width="42" height="42"><span><b>CorBo</b><small>${L('Corpus da Língua Bororo')}</small></span></a>`;
+
+  // Faixa de título: o rótulo, o h1 e o parágrafo de abertura saem do <main> para uma faixa de largura total.
+  // Só mexe em textos curtos no começo da página; se houver outra coisa antes do h1, a página fica como está.
+  function headBand() {
+    const main = document.querySelector('main'), h1 = main && main.querySelector('h1');
+    if (!main || !h1 || main.classList.contains('home') || document.querySelector('.cb-head')) return;
+    const box = h1.parentElement;
+    if (box !== main && (box.parentElement !== main || box.previousElementSibling || main.classList.contains('layout'))) return;
+    const short = el => /^(DIV|P)$/.test(el.tagName) && !el.id && el.textContent.length < 420 && !el.querySelector('input,select,button,table,p,div');
+    const before = [];
+    for (let el = h1.previousElementSibling; el; el = el.previousElementSibling) { if (!short(el)) return; before.unshift(el); }
+    const next = h1.nextElementSibling, after = next && next.tagName === 'P' && short(next) ? [next] : [];
+    const band = document.createElement('div');
+    band.className = 'cb-head';
+    band.append(...before, h1, ...after);
+    main.before(band);
+  }
+
+  // Rodapé único: citação, licença e atalhos. Ao lançar uma versão, atualizar VERSION junto com about.html.
+  const VERSION = '0.12.0', DOI = '10.5281/zenodo.12110451';
+  function footer() {
+    const cite = isEn ? `Gerardi, Fabrício Ferraz. 2026. CorBo: Corpus da Língua Bororo (Bororo Language Corpus). Version ${VERSION}. DOI: ${DOI}.`
+      : `GERARDI, Fabrício Ferraz. CorBo: Corpus da Língua Bororo. Versão ${VERSION}. 2026. DOI: ${DOI}.`;
+    const f = document.createElement('footer');
+    f.className = 'cb-foot';
+    const col = (t, items) => `<div><h2>${esc(L(t))}</h2><ul>${items.map(([h, l]) => `<li><a href="${H(h)}">${esc(L(l))}</a></li>`).join('')}</ul></div>`;
+    const pick = (g, hs) => hs.map(h => MENU.find(m => m[0] === g)[1].find(i => i[0] === h));
+    f.innerHTML = `<div>${BRAND()}<p>${esc(cite).replace(DOI, `<a href="https://doi.org/${DOI}">${DOI}</a>`)}</p><p><button type="button">${isEn ? 'Copy citation' : 'Copiar citação'}</button></p>
+      <p>${isEn ? 'Data and content' : 'Dados e conteúdos'}: <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>${isEn ? ', unless otherwise stated.' : ', salvo indicação específica em contrário.'}</p></div>` +
+      col('Corpus', pick('Corpus', ['catalogo.html', 'boe-ero.html', 'dicionario.html', 'downloads.html'])) +
+      col('Ferramentas', pick('Ferramentas', ['search.html', 'ud.html', 'morph-index.html', 'tokenizer.html'])) +
+      col('Sobre', [['about.html', 'Sobre o CorBo'], ['como-usar.html', 'Como usar o site'], ['design.html', 'Sistema visual'], ['https://github.com/LanguageStructure/Bororo-Corpus', 'GitHub']]);
+    f.querySelector('button').addEventListener('click', e => navigator.clipboard.writeText(cite).then(() => { e.target.textContent = isEn ? 'Copied' : 'Copiado'; }));
+    document.querySelectorAll('footer').forEach(o => { if (o.innerHTML.includes(DOI)) o.remove(); });
+    document.body.append(f);
+  }
+
   function build() {
     if (document.querySelector('.cb-header')) return;
-    const style = document.createElement('style');
-    style.textContent = css + FONT_CSS;
-    document.head.append(style);
     if (!document.querySelector('script[data-cb-unit]')) {
       const u = document.createElement('script');
       u.src = 'unit-tools.js';
@@ -103,13 +112,6 @@
       r.src = 'reader-view.js';
       r.dataset.cbReader = '1';
       document.head.append(r);
-    }
-    if (!document.querySelector('link[data-cb-font]')) {
-      const f = document.createElement('link');
-      f.rel = 'stylesheet';
-      f.dataset.cbFont = '1';
-      f.href = 'https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap';
-      document.head.append(f);
     }
     const header = document.createElement('header');
     header.className = 'cb-header';
@@ -125,10 +127,12 @@
     }
     const other = isEn ? (TO_PT[page] || 'index.html') : (PAIRS[page] || 'en.html');
     nav += `<a class="cb-lang" href="${other}" hreflang="${isEn ? 'pt-BR' : 'en'}" title="${isEn ? 'Versão em português' : 'English version'}">${isEn ? 'PT' : 'EN'}</a>`;
-    header.innerHTML = `<div class="cb-bar"><a class="cb-brand" href="${isEn ? 'en.html' : './'}"><b>CorBo</b><small>${L('Corpus da Língua Bororo')}</small></a>` +
-      `<button class="cb-toggle" type="button" aria-label="${isEn ? 'Open menu' : 'Abrir menu'}">☰</button><nav class="cb-nav" aria-label="${isEn ? 'Main navigation' : 'Navegação principal'}">${nav}</nav></div>`;
+    header.innerHTML = `<div class="cb-bar">${BRAND()}` +
+      `<button class="cb-toggle" type="button" aria-expanded="false">Menu</button><nav class="cb-nav" aria-label="${isEn ? 'Main navigation' : 'Navegação principal'}">${nav}</nav></div>`;
     const old = document.body.querySelector(':scope > header');
     if (old) old.replaceWith(header); else document.body.prepend(header);
+    headBand();
+    footer();
 
     const groups = [...header.querySelectorAll('.cb-group')];
     const closeAll = except => groups.forEach(g => { if (g !== except) { g.classList.remove('open'); g.firstElementChild.setAttribute('aria-expanded', 'false'); } });
@@ -139,7 +143,7 @@
       g.classList.toggle('open', open);
       g.firstElementChild.setAttribute('aria-expanded', String(open));
     }));
-    header.querySelector('.cb-toggle').addEventListener('click', () => header.classList.toggle('open'));
+    header.querySelector('.cb-toggle').addEventListener('click', e => e.currentTarget.setAttribute('aria-expanded', String(header.classList.toggle('open'))));
     document.addEventListener('click', () => closeAll());
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
   }

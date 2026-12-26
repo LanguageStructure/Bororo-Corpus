@@ -7,12 +7,12 @@
 <link rel="stylesheet" href="aprendizagem.css">
 <style>
 .tile.locked{opacity:.55}
-.tile .st{float:right;font-size:13px}
+.tile .st{float:right;font-size:14.5px}
 .pager{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:10px}
 </style>
 <script src="site-header.js" defer></script>
 <script src="lexical-panel.js" defer></script>
-</head>
+<link rel="icon" href="img/marca.svg" type="image/svg+xml"><link rel="stylesheet" href="site.css"></head>
 <body>
 <header></header>
 <main>
@@ -153,14 +153,14 @@ function praticar(fs) {
     } else {
       let pergunta, correct, opts, label = v => esc(v), frase = '';
       if (tipo === 'bp') { pergunta = 'Qual é a tradução?'; frase = '<div class="bor">' + L.sentenceHTML(f.t) + '</div>'; correct = f.pt; opts = distratores(f, 'pt', fs); }
-      else if (tipo === 'pb') { pergunta = 'Como se diz em Bororo?'; frase = '<p class="pt" style="font-size:20px">' + esc(f.pt) + '</p>'; correct = f.bo; opts = distratores(f, 'bo', fs); label = v => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(v) + '</span>'; }
+      else if (tipo === 'pb') { pergunta = 'Como se diz em Bororo?'; frase = '<p class="pt" style="font-size:20px">' + esc(f.pt) + '</p>'; correct = f.bo; opts = distratores(f, 'bo', fs); label = v => '<span style="font-family:var(--texto);font-size:18px">' + esc(v) + '</span>'; }
       else {
         const t = f.t[alvo];
         pergunta = 'Qual palavra completa a frase?';
         frase = '<div class="bor">' + L.sentenceHTML(f.t, {lacuna: alvo}) + '</div><p class="pt">' + esc(f.pt) + '</p>';
         correct = t[0];
         opts = shuffle([...(formsByUpos[t[2]] || new Map()).values()].filter(x => x[0].toLowerCase() !== t[0].toLowerCase() && x[1] !== t[1])).slice(0, 3).map(x => x[0]);
-        label = v => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(v) + '</span>';
+        label = v => '<span style="font-family:var(--texto);font-size:18px">' + esc(v) + '</span>';
       }
       box().innerHTML = cab + pergunta + '</p>' + frase + shuffle([correct, ...opts]).map(v => '<button class="option" data-v="' + esc(v) + '">' + label(v) + '</button>').join('') + rodape;
       box().querySelectorAll('.option').forEach(b => b.onclick = () => {

@@ -8,47 +8,47 @@
 
   const css = `
   #corboLexPanel{position:fixed;z-index:2200;right:16px;top:16px;bottom:16px;width:400px;max-width:calc(100vw - 32px);
-    display:flex;flex-direction:column;background:#fff;color:#202624;border:1px solid #dbe3de;border-radius:14px;
-    box-shadow:0 16px 40px rgba(0,0,0,.14);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;box-sizing:border-box;
+    display:flex;flex-direction:column;background:#fff;color:#14213a;border:1px solid #dbe3de;border-radius:14px;
+    box-shadow:0 16px 40px rgba(0,0,0,.14);font:17px/1.55 var(--interface);box-sizing:border-box;
     /* O painel é um <aside>: páginas com regra própria para aside (texts.html: align-self:start) encolhiam o
        painel fixo até a altura do conteúdo. Estas propriedades o mantêm esticado de top a bottom. */
     align-self:stretch;justify-self:auto;height:auto;max-height:none;margin:0}
   #corboLexPanel[hidden]{display:none}
   #corboLexPanel *{box-sizing:border-box}
   #corboLexPanel .lp-head{padding:18px 20px 12px;border-bottom:1px solid #e8ece9;position:relative}
-  #corboLexPanel .lp-form{font:600 28px/1.15 "Charis SIL","Gentium Book Plus",Georgia,serif;margin:0 64px 4px 0;overflow-wrap:anywhere}
-  #corboLexPanel .lp-sub{color:#6d7672;font-size:13px}
+  #corboLexPanel .lp-form{font:600 28px/1.15 "Charis SIL",var(--texto);margin:0 64px 4px 0;overflow-wrap:anywhere}
+  #corboLexPanel .lp-sub{color:#55617a;font-size:14.5px}
   #corboLexPanel .lp-btns{position:absolute;right:12px;top:12px;display:flex;gap:2px}
-  #corboLexPanel .lp-btns button{border:0;background:transparent;font-size:18px;width:32px;height:32px;border-radius:8px;cursor:pointer;color:#4b5450}
-  #corboLexPanel .lp-btns button:hover{background:#eef3f1}
+  #corboLexPanel .lp-btns button{border:0;background:transparent;font-size:18px;width:32px;height:32px;border-radius:8px;cursor:pointer;color:#3f4b63}
+  #corboLexPanel .lp-btns button:hover{background:#e4f1fa}
   #corboLexPanel .lp-body{overflow:auto;padding:6px 20px 20px;flex:1}
-  #corboLexPanel h4{font:600 12px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#527066;margin:20px 0 9px}
+  #corboLexPanel h4{font:600 13.5px/1 var(--interface);letter-spacing:.06em;text-transform:uppercase;color:#0b5fa5;margin:20px 0 9px}
   #corboLexPanel .lp-chips{display:flex;flex-wrap:wrap;gap:6px}
-  #corboLexPanel .chip{background:#eef3f1;border-radius:999px;padding:3px 10px;font-size:13px}
+  #corboLexPanel .chip{background:#e4f1fa;border-radius:999px;padding:3px 10px;font-size:14.5px}
   #corboLexPanel .chip b{font-weight:600}
-  #corboLexPanel .morph{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font:17px "Charis SIL","Gentium Book Plus",Georgia,serif}
-  #corboLexPanel .morph span{border:1px solid #c9d6cf;border-radius:6px;padding:1px 8px;background:#fbfcfb}
-  #corboLexPanel .morph i{color:#8a928e;font-style:normal}
-  #corboLexPanel .st{display:inline-block;font-size:12px;border-radius:5px;padding:1px 7px;margin-left:6px}
+  #corboLexPanel .morph{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font:17px "Charis SIL",var(--texto)}
+  #corboLexPanel .morph span{border:1px solid #a9c3d9;border-radius:6px;padding:1px 8px;background:#ffffff}
+  #corboLexPanel .morph i{color:#6b778e;font-style:normal}
+  #corboLexPanel .st{display:inline-block;font-size:13.5px;border-radius:5px;padding:1px 7px;margin-left:6px}
   #corboLexPanel .st.confirmed{background:#e3f1e8;color:#25613d}#corboLexPanel .st.proposed{background:#fff3d9;color:#7a5600}
   #corboLexPanel .st.low{background:#fde8e4;color:#8a3324}#corboLexPanel .st.unanalysed{background:#eef0ef;color:#5f6763}
-  #corboLexPanel .muted{color:#6d7672;font-size:13px}
-  #corboLexPanel .dict{border-left:3px solid #527066;padding:2px 0 2px 10px;margin:8px 0}
-  #corboLexPanel .dict .ipa{color:#6d7672;font-size:13px;margin-left:6px}
-  #corboLexPanel .dict .pos{font-size:11px;color:#527066;border:1px solid #c9d6cf;border-radius:4px;padding:0 5px;margin-left:6px}
-  #corboLexPanel .dict .reg{font-size:11px;color:#6b3f86;background:#f3ecf7;border:1px solid #dccbe6;border-radius:4px;padding:0 5px;margin-left:6px}
+  #corboLexPanel .muted{color:#55617a;font-size:14.5px}
+  #corboLexPanel .dict{border-left:3px solid #0b5fa5;padding:2px 0 2px 10px;margin:8px 0}
+  #corboLexPanel .dict .ipa{color:#55617a;font-size:14.5px;margin-left:6px}
+  #corboLexPanel .dict .pos{font-size:12.5px;color:#0b5fa5;border:1px solid #a9c3d9;border-radius:4px;padding:0 5px;margin-left:6px}
+  #corboLexPanel .dict .reg{font-size:12.5px;color:#6b3f86;background:#f3ecf7;border:1px solid #dccbe6;border-radius:4px;padding:0 5px;margin-left:6px}
   #corboLexPanel .dict.ritual{border-left-color:#6b3f86}
-  #corboLexPanel .ex{background:#f7f9f8;border-radius:9px;padding:9px 11px;margin:8px 0}
-  #corboLexPanel .ex .b{font:16px/1.5 "Charis SIL","Gentium Book Plus",Georgia,serif}
-  #corboLexPanel .ex mark{background:#dcebe3;border-radius:3px;padding:0 2px}
-  #corboLexPanel .ex .p{color:#4b5450;font-size:14px;margin-top:3px}
-  #corboLexPanel .ex .src{color:#8a928e;font-size:11px;margin-top:4px}
-  #corboLexPanel .bars div{display:grid;grid-template-columns:1fr 46px;gap:8px;align-items:center;font-size:13px;margin:4px 0}
-  #corboLexPanel .bars .t{height:7px;background:#eef3f1;border-radius:4px;overflow:hidden;margin-top:3px}
-  #corboLexPanel .bars .f{height:100%;background:#527066}
+  #corboLexPanel .ex{background:#f3f8fc;border-radius:9px;padding:9px 11px;margin:8px 0}
+  #corboLexPanel .ex .b{font:16px/1.5 "Charis SIL",var(--texto)}
+  #corboLexPanel .ex mark{background:#cfe4f3;border-radius:3px;padding:0 2px}
+  #corboLexPanel .ex .p{color:#3f4b63;font-size:15.5px;margin-top:3px}
+  #corboLexPanel .ex .src{color:#6b778e;font-size:12.5px;margin-top:4px}
+  #corboLexPanel .bars div{display:grid;grid-template-columns:1fr 46px;gap:8px;align-items:center;font-size:14.5px;margin:4px 0}
+  #corboLexPanel .bars .t{height:7px;background:#e4f1fa;border-radius:4px;overflow:hidden;margin-top:3px}
+  #corboLexPanel .bars .f{height:100%;background:#0b5fa5}
   #corboLexPanel .links{display:flex;flex-direction:column;gap:6px;margin-top:6px}
-  #corboLexPanel .links a{color:#527066;text-decoration:none}#corboLexPanel .links a:hover{text-decoration:underline}
-  .word.corbo-lex-active{background:#dcebe3;border-radius:3px;outline:1px solid #9fbfb0}
+  #corboLexPanel .links a{color:#0b5fa5;text-decoration:none}#corboLexPanel .links a:hover{text-decoration:underline}
+  .word.corbo-lex-active{background:#cfe4f3;border-radius:3px;outline:1px solid #9fbfb0}
   @media(min-width:1100px){body.corbo-lex-open{padding-right:432px}}
   @media(max-width:760px){#corboLexPanel{top:auto;left:0;right:0;bottom:0;width:100%;max-width:none;max-height:72vh;border-radius:14px 14px 0 0}}`;
   const style = document.createElement('style');
