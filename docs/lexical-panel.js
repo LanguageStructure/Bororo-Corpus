@@ -91,7 +91,7 @@
     Person:{1:'1ª pessoa',2:'2ª pessoa',3:'3ª pessoa'}, Number:{Sing:'singular',Plur:'plural',Sgtv:'singulativo',Col:'coletivo'},
     Clusivity:{In:'inclusivo',Ex:'exclusivo'}, Mood:{Ind:'indicativo',Sub:'subjuntivo',Imp:'imperativo',Quot:'quotativo',Opt:'optativo'},
     Status:{Irr:'irrealis'}, Nomzr:{Rel:'nominalização relativa',Loc:'nominalização locativa'}, Reflex:{Yes:'reflexivo'},
-    Deixis:{Prox:'proximal',Med:'medial',Dist:'distal',Remt:'remoto'}, Polarity:{Neg:'negativo'},
+    Deixis:{Prox:'proximal',Med:'medial',Remt:'distal'}, Polarity:{Neg:'negativo'},
     Voice:{Cau:'causativo',Pass:'passivo',CauPass:'causativo-passivo',CauInc:'causativo-incoativo'},
     Aspect:{Prog:'progressivo',Inc:'incoativo',IncProg:'incoativo-progressivo'}, Degree:{Dim:'diminutivo',Aug:'aumentativo'},
     Speech:{Quo:'discurso citado',Ind:'discurso indireto'}, Definite:{Ind:'indefinido'}, VerbForm:{Ger:'gerúndio'},

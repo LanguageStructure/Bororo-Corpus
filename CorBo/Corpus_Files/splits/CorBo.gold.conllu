@@ -730,7 +730,7 @@
 1	Deu	Deu	NOUN	n	_	2	dep	_	_
 2	aidu	aidu	VERB	v	Number=Sing|Person=3	0	root	_	_
 3	rakaguragare	raka	ADV	adv	Degree=Aug|Mood=Ind	2	advmod	_	_
-4	cowu	cowu	DET	dem	Deixis=Dist	5	det	_	_
+4	cowu	cowu	DET	dem	Deixis=Remt	5	det	_	_
 5	imedu	ime	NOUN	n	Number=Sgtv	2	obl	_	_
 6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
 7	,	,	PUNCT	punct	_	5	punct	_	_
@@ -3447,7 +3447,7 @@
 1	Cegodure	kodu	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=kodo=re
 2	jii	jii	ADV	adv	_	1	advmod	_	_
 3	,	,	PUNCT	punct	Mood=Ind|Number=Sing|Person=3	1	punct	_	_
-4	cewu	cewu	DET	dem	Deixis=Dist	5	det	_	_
+4	cewu	cewu	DET	dem	Deixis=Remt	5	det	_	_
 5	imarido	marido	NOUN	n	Number=Sing|Person=1	1	obl	_	_
 6	tabo	tabo	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-tabo
 7	,	,	PUNCT	punct	_	5	punct	_	_
@@ -4463,7 +4463,7 @@
 # text_por = Os macauãs estavam gritando muito: kauã, kauã, kauã, kauã!
 # text_eng =
 1	Oinore	oino	ADV	adv	Mood=Ind	4	advmod	_	Morph=oino=re
-2	cewu	cewu	DET	dem	Deixis=Dist	3	det	_	_
+2	cewu	cewu	DET	dem	Deixis=Remt	3	det	_	_
 3	makaoe	makao	NOUN	n	Number=Sing|Person=1	4	nmod	_	_
 4	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 5	kowa	kowa	X	x	_	4	ccomp	_	_
@@ -4795,7 +4795,7 @@
 # text_por = Fui no lugar onde estavam os outros.
 # text_eng =
 1	Ikodure	kodu	VERB	v	Mood=Ind|Number=Plur|Person=1	0	root	_	_
-2	cewu	cewu	DET	dem	Deixis=Dist	1	flat	_	_
+2	cewu	cewu	DET	dem	Deixis=Remt	1	flat	_	_
 3	metage	meduia	NOUN	n	Number=Plur	1	obl	_	_
 4	eeda	eda	NOUN	n	Number=Plur|Person=3	3	nmod	_	_
 5	kae	kae	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-kae
@@ -5513,7 +5513,7 @@
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	iorubodare	iorubodare	NOUN	n	Number=Sing|Person=1	5	vocative	_	_
 3	,	,	PUNCT	punct	_	2	punct	_	_
-4	cewu	cewu	DET	dem	Deixis=Dist	5	det	_	_
+4	cewu	cewu	DET	dem	Deixis=Remt	5	det	_	_
 5	Butuie	Butuie	PROPN	propn	_	1	ccomp	_	_
 6	reo	reo	AUX	aux	_	5	aux	_	_
 7	!	!	PUNCT	punct	_	5	punct	_	_
@@ -5758,7 +5758,7 @@
 # text = Cewu maga kurodu kejegodu itaregodure woe .
 # text_por = Bem no meio do tempo das mangas maduras.
 # text_eng =
-1	Cewu	cewu	DET	dem	Deixis=Dist	3	det	_	_
+1	Cewu	cewu	DET	dem	Deixis=Remt	3	det	_	_
 2	maga	maga	NOUN	n	_	3	nmod	_	_
 3	kurodu	kurodu	NOUN	n	_	5	obl	_	_
 4	kejegodu	keje	ADP	posp	Aspect=Inc	3	case	_	_
@@ -6460,7 +6460,7 @@
 # text_eng =
 1	Icare	icare	ADV	adv	_	2	advmod	_	_
 2	itumode	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	_
-3	cewu	cewu	DET	dem	Deixis=Dist	5	det	_	_
+3	cewu	cewu	DET	dem	Deixis=Remt	5	det	_	_
 4	birewu	bi	NOUN	n	Mood=Ind|Nomzr=Rel	5	nmod	_	_
 5	paobe	obe	NOUN	n	Clusivity=In|Number=Plur|Person=1	2	obl	_	_
 6	bogai	bogai	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-bogai
@@ -9299,7 +9299,7 @@
 # text_por = Ele disse O mesmo que você já fez.
 # text_eng =
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	cewu	cewu	DET	dem	Deixis=Dist	3	det	_	_
+2	cewu	cewu	DET	dem	Deixis=Remt	3	det	_	_
 3	aroia	aroia	NOUN	n	Number=Sing|Person=2	1	ccomp	_	_
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-ji
 5	.	.	PUNCT	punct	_	1	punct	_	_
@@ -10228,7 +10228,7 @@
 # text_eng =
 1	Dukeje	dukeje	ADV	adv	_	2	advmod	_	_
 2	iture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=tu=re
-3	cewu	cewu	DET	dem	Deixis=Dist	4	det	_	_
+3	cewu	cewu	DET	dem	Deixis=Remt	4	det	_	_
 4	kare	karo	NOUN	n	Number=Plur	2	obl	_	_
 5	etae	ae	ADP	posp	Number=Plur|Person=3	4	case	_	_
 6	pugeje	pugeje	ADV	adv	_	2	advmod	_	_
@@ -11140,7 +11140,7 @@
 # text_eng =
 1	Dukeje	dukeje	ADV	adv	_	6	advmod	_	_
 2	icare	icare	ADV	adv	_	6	advmod	_	_
-3	cewu	cewu	DET	dem	Deixis=Dist	4	det	_	_
+3	cewu	cewu	DET	dem	Deixis=Remt	4	det	_	_
 4	baraedu	barae	NOUN	n	Number=Sgtv	5	dep	_	_
 5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Morph=u=re
 6	to	to	ADP	posp	Number=Sing|Person=3	0	root	_	Morph=0-to
@@ -11619,7 +11619,7 @@
 # text = Cewu barae etorere kare ewuodo rawuje .
 # text_por = As meninas filhas dos brancos limparam os peixes. E logo que acabaram, os colocaram em cordas, em paus e no telhado da casa.
 # text_eng =
-1	Cewu	cewu	DET	dem	Deixis=Dist	3	det	_	_
+1	Cewu	cewu	DET	dem	Deixis=Remt	3	det	_	_
 2	barae	barae	NOUN	n	Number=Plur	3	nmod	_	_
 3	etorere	etore	NOUN	n	Number=Plur|Person=3	6	nsubj	_	_
 4	kare	karo	NOUN	n	Number=Plur	5	nmod	_	_
@@ -12103,7 +12103,7 @@
 # text = Nowu mestre uture cebiji caminhão bogai .
 # text_por = O Mestre foi embora de nós a procura do caminhão.
 # text_eng =
-1	Nowu	nowu	DET	dem	Deixis=Dist	2	det	_	_
+1	Nowu	nowu	DET	dem	Deixis=Remt	2	det	_	_
 2	mestre	mestre	NOUN	n	_	3	nsubj	_	_
 3	uture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 4	cebiji	piji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	3	obl	_	_
@@ -12372,7 +12372,7 @@
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-ji
 6	jice	jice	ADV	adv	_	3	advmod	_	_
 7	,	,	PUNCT	punct	_	3	punct	_	_
-8	cewu	cewu	PRON	pron	Deixis=Dist|PronType=Dem	9	dislocated	_	_
+8	cewu	cewu	PRON	pron	Deixis=Remt|PronType=Dem	9	dislocated	_	_
 9	paerudure	jorudu	VERB	v	Clusivity=In|Mood=Ind|Number=Plur|Person=1	3	parataxis	_	_
 10	jiwu	ji	ADP	posp	Nomzr=Rel	9	obl	_	_
 11	jari	jari	NOUN	n	_	9	obl	_	_
@@ -13387,7 +13387,7 @@
 1	Icare	icare	ADV	adv	_	3	advmod	_	_
 2	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	3	nsubj	_	Morph=i=re
 3	irawuje	rawuje	VERB	v	Number=Sing|Person=1	0	root	_	_
-4	cewu	cewu	DET	det	Deixis=Dist	5	det	_	_
+4	cewu	cewu	DET	det	Deixis=Remt	5	det	_	_
 5	inoe	o	NOUN	n	Number=Plur|Number[psor]=Sing|Person[psor]=1	3	obl	_	_
 6	kae	kae	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-kae
 7	.	.	PUNCT	punct	_	3	punct	_	_
@@ -21173,7 +21173,7 @@
 10	pugeje	pugeje	ADV	adv	_	7	advmod	_	_
 11	,	,	PUNCT	punct	_	7	punct	_	_
 12	tumagoi	mako	VERB	v	Person=3|Reflex=Yes|VerbForm=Ger	7	xcomp	_	_
-13	cewu	cewu	DET	dem	Deixis=Dist	14	det	_	_
+13	cewu	cewu	DET	dem	Deixis=Remt	14	det	_	_
 14	tuwadaru	bataru	NOUN	n	Person=3|Reflex=Yes	15	nmod	_	_
 15	mitodu	mitodu	NOUN	n	_	12	obl	_	_
 16	ji	ji	ADP	posp	Number=Sing|Person=3	15	case	_	Morph=0-ji
@@ -21191,7 +21191,7 @@
 3	marigu	marigu	ADV	adv	_	4	advmod	_	_
 4	paduwo	tu	VERB	vi	Clusivity=In|Mood=Sub|Number=Plur|Person=1	1	parataxis	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
-6	cewu	cewu	DET	dem	Deixis=Dist	7	det	_	_
+6	cewu	cewu	DET	dem	Deixis=Remt	7	det	_	_
 7	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	9	nsubj	_	_
 8	imaguwu	maku	NOUN	n	Nomzr=Rel|Number=Sing|Person=1	7	nmod	_	_
 9	puredugodure	puredu	VERB	v	Aspect=Inc|Mood=Ind	4	parataxis	_	_
@@ -21345,7 +21345,7 @@
 # text_por = E a criada, vendo-o outra vez, começou a dizer aos que ali estavam: Este é um dos tais.
 # text_source = Cewu jorudure jiwu aredu akore nonowugei Awu meture ecewuge etada.
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-1	Cewu	cewu	PRON	pron	Deixis=Dist|PronType=Dem	4	det	_	_
+1	Cewu	cewu	PRON	pron	Deixis=Remt|PronType=Dem	4	det	_	_
 2	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	4	nmod	_	_
 3	jiwu	ji	ADP	posp	Nomzr=Rel	2	case	_	_
 4	aredu	are	NOUN	n	Number=Sgtv	5	nsubj	_	_

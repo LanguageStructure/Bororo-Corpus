@@ -113,10 +113,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Definite` | `Ind` | UD | indefinido | 779 |
 | `Degree` | `Aug` | UD | aumentativo | 3 |
 | `Degree` | `Dim` | UD | diminutivo | 588 |
-| `Deixis` | `Dist` | UD | distal | 232 |
 | `Deixis` | `Med` | UD | medial | 1626 |
 | `Deixis` | `Prox` | UD | proximal | 544 |
-| `Deixis` | `Remt` | UD | remoto (a confirmar) | 2 |
+| `Deixis` | `Remt` | UD | distal | 234 |
 | `Dub` | `Yes` | CorBo | (sem descrição) | 8 |
 | `Emph` | `Yes` | UD | enfático (a confirmar) | 41 |
 | `Gender` | `Fem` | UD | feminino (empréstimos?) | 7 |
