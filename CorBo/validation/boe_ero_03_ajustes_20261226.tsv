@@ -1,0 +1,28 @@
+sent_id	tipo	antes	depois
+boe_ero_03_08	Morph	17 ure	Morph=u=re
+boe_ero_03_08	Morph	21 ure	Morph=u=re
+boe_ero_03_08	ajuste	10 pemegare: n	adv
+boe_ero_03_08	Auto	15 , Auto=head	_
+boe_ero_03_08	Auto	20 , Auto=head	_
+boe_ero_03_08	comentário		"# text_source = Boe egomode: ""Ah! jewure pemegare, jewure ro pemegare, jewure bataru pemegare, nowu ure boe ekuno, ure boe enogwagedo."
+boe_ero_03_08	comentário		# section = 3
+boe_ero_03_08	comentário		# source_unit = 08
+boe_ero_03_09	Morph	1 Ure	Morph=u=re
+boe_ero_03_09	Morph	9 ure	Morph=u=re
+boe_ero_03_09	Morph	10 maku	Morph=0-maku
+boe_ero_03_09	Morph	14 ure	Morph=u=re
+boe_ero_03_09	texto	"# text = Ure ia toro ia toro, ia tuge ure maku Boe etai, ure boe ekuno""."	# text = Ure ia toro ia toro, ia tuge ure maku Boe etai, ure boe ekuno.
+boe_ero_03_09	comentário		"# text_source = Ure ia toro ia toro, ia tuge ure maku Boe etai, ure boe ekuno""."
+boe_ero_03_09	comentário		# section = 3
+boe_ero_03_09	comentário		# source_unit = 09
+boe_ero_03_11	ajuste	12 emearutoruwo: emmearudu	mearutoru
+boe_ero_03_12	comentário		# text_source = Boe egomode:
+boe_ero_03_13	ajuste	8 joruduware: jorduwa	joruduwa
+boe_ero_03_13	comentário		"# text_source = ""Ah!! Awu pemegare rugadu, awu jorduware rugadu, awu okudure boe ebo rugadu."
+boe_ero_03_14	Morph	7 ema	Morph=ema
+boe_ero_03_14	Morph	10 ema	Morph=ema
+boe_ero_03_14	ajuste	3 pagimejeramode: Clusivity=In|Mood=Sub|Number=Plur|Person=1|Status=Irr	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Status=Irr
+boe_ero_03_14	ajuste	6 pagimejerawo: paimejera	imejera
+boe_ero_03_14	comentário		# text_source = Uh! Pagimejera mode ema, pagimejerawo ema, pagimejeranure ema.
+boe_ero_03_06	ajuste	2 amago: amago	mako
+boe_ero_03_06	ajuste	13 epemegamode: epemega	pemega

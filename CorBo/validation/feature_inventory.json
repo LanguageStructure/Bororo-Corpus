@@ -24,7 +24,7 @@
     "Clusivity": {
       "values": {
         "Ex": {
-          "count": 2770,
+          "count": 2769,
           "description": "exclusivo",
           "origin": "UD"
         },
@@ -66,17 +66,22 @@
     "Deixis": {
       "values": {
         "Med": {
-          "count": 1641,
+          "count": 1665,
           "description": "medial",
           "origin": "UD"
         },
+        "Nvis": {
+          "count": 47,
+          "description": "não visível",
+          "origin": "UD"
+        },
         "Prox": {
-          "count": 542,
+          "count": 571,
           "description": "proximal",
           "origin": "UD"
         },
         "Remt": {
-          "count": 267,
+          "count": 235,
           "description": "distal",
           "origin": "UD"
         }
@@ -165,7 +170,7 @@
           "origin": "CorBo"
         },
         "Rel": {
-          "count": 1351,
+          "count": 1349,
           "description": "nominalização relativa (a confirmar)",
           "origin": "CorBo"
         },
@@ -184,7 +189,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 14032,
+          "count": 14081,
           "description": "plural",
           "origin": "UD"
         },
@@ -194,7 +199,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28277,
+          "count": 28279,
           "description": "singular",
           "origin": "UD"
         }
@@ -232,7 +237,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25780,
+          "count": 25804,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -274,7 +279,7 @@
           "origin": "UD"
         },
         "Dem": {
-          "count": 97,
+          "count": 139,
           "description": "demonstrativo",
           "origin": "UD"
         },

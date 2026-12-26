@@ -101,7 +101,7 @@ Traços universais conforme o UD; os específicos do Bororo estão marcados como
 | `Status=Irr` | — | irrealis (*CorBo*) |
 | `Nomzr` | Rel, Loc | nominalizador (*CorBo*) |
 | `Reflex=Yes` | — | prefixo correferente *t-* |
-| `Deixis` | Prox, Med, Remt | `Remt` = distal (ex.: *cewu*); não usar `Dist` |
+| `Deixis` | Prox, Med, Remt, Nvis | *awu* Prox, *nowu* Med, *cewu* Remt (distal), *jewu* Nvis (não visível); não usar `Dist` |
 | `Voice` | Cau, Pass, CauPass, CauInc | `CauInc` = causativo-incoativo, sufixo *-go* (`CauI` e `IncCau` unificados em 21/11/2026); **[DECIDIR]** `CPass` (3 tokens) |
 | `Aspect` | Prog, Inc, IncProg | `IncProg` = incoativo-progressivo (*-godu-* + *-nu-*, ex.: *paburedugodunure*); `IProg` corrigido para `IncProg` em 21/11/2026 |
 | `Speech` | Ind, Quo, IndTrans | `Speech=Quo` licencia a evidência de *-iagu* (ver MORPHOLOGY_ANNOTATION.md) |
@@ -700,7 +700,41 @@ Decisões gerais do mesmo dia (`scripts/apply_jitu_pagimejera_20261225.py`, regi
 Decisão de FFG, por `scripts/apply_deixis_remt_20261226.py` (registro `CorBo/validation/deixis_remt_20261226.tsv`): o distal é
 `Deixis=Remt`, o valor do UD, em todo o corpus. `Dist` deixa de ser usado; nas entradas anteriores deste guia, leia-se `Remt`.
 
-No mesmo dia (`scripts/apply_deixis_nowu_jewu_20261226.py`): *jewu* DET recebe `Deixis=Remt` onde o traço faltava; *nowu* em 862-5
+No mesmo dia (`scripts/apply_deixis_nowu_jewu_20261226.py`): *jewu* DET recebe `Deixis=Remt` onde o traço faltava (depois trocado por `Nvis`, ver abaixo); *nowu* em 862-5
 passa a `Deixis=Med`, como os outros.
 *nowu* é sempre `Deixis=Med` (`scripts/apply_deixis_nowu_20261226.py`).
 *nowu* não recebe `Mood`, `Number` nem `Person` (`scripts/clean_nowu_feats_20261226.py`).
+O plural (*nowuge*, *nowugere*) é PRON, não DET, com lema *nowu* e `Deixis=Med|Number=Plur|PronType=Dem`
+(`scripts/apply_nowuge_pron_20261226.py`). No singular, *nowu* pode ser DET (com nome) ou PRON (sem nome).
+Por `scripts/apply_demonstrativos_pron_20261226.py`: 15 *nowu* sem nome passam de DET a PRON; *nowugere* (389-6, 448-1),
+*nowugerema* e *nowugeraduie* são PRON plural; *cewuge* é PRON plural com `Deixis=Remt`.
+*awuge* e *awugere* (PRON plural) têm lema *awu* e `Deixis=Prox` (`scripts/apply_awuge_prox_20261226.py`).
+
+## *boei* = *boe ei* (26/12/2026)
+
+Decisão de FFG, por `scripts/apply_boei_split_20261226.py` (registro `CorBo/validation/boei_divisao_20261226.tsv`): *boei* são duas
+palavras, *boe ei*, e *Boei*, *Boe ei*. *Boe* é PROPN plural, *boe* NOUN singular; *ei* é ADP, lema *ji*, `Number=Plur|Person=3`,
+`case`. *boeji* continua *boe ji*. Fica 293-2 (canto ritual).
+Provisório: em alguns casos *boei* pode ser *boe ji*. FFG vai conferir as 22 frases do registro uma a uma, inclusive a relação de *boe*.
+
+## *Boe Ero* 03_06 a 03_14: revisão de FFG (26/12/2026)
+
+Correções manuais de FFG, por `scripts/merge_ffg_revision.py` (lote `boe_ero_03_20261226`, base de 20/12) e
+`scripts/apply_boe_ero_03_ajustes_20261226.py` (volta de `Morph=` e da fonte, e deslizes; registro
+`CorBo/validation/boe_ero_03_ajustes_20261226.tsv`). *ekuno*: lema *kuno*; *ia* DET: lema *ia*; *pagimejeramode* é uma palavra.
+
+## *jewu* = `Deixis=Nvis` (26/12/2026)
+
+Decisão de FFG, por `scripts/apply_jewu_nvis_20261226.py` (registro `CorBo/validation/jewu_nvis_20261226.tsv`): *jewu* e *jewure*
+são `Deixis=Nvis` (não visível), não `Remt`.
+
+boe_ero_03_06: revisada por inteiro por FFG; vai ao gold (`scripts/promote_reviewed_ffg.py`, tag `boe_ero_03_06_20261226`).
+
+## Demonstrativo em foco = PRON (26/12/2026)
+
+Decisão de FFG: o demonstrativo sozinho e anteposto (foco), como em *nowu ure boe ekuno*, é PRON com `PronType=Dem`, não DET
+(`scripts/apply_demonstrativo_foco_20261226.py`; boe_ero_03_08, 03_13, Mc 9.41). Quando um pronome o
+retoma (*ure*, *ere*…), a relação é `dislocated`, no predicado; sem pronome que o retome (03_13), fica `nsubj`.
+
+*jewu* segue a mesma divisão de *nowu*: DET com nome, PRON sem nome (*jewure*, *jewu kae*, *Jewu rema*), por
+`scripts/apply_jewu_det_pron_20261226.py`.
