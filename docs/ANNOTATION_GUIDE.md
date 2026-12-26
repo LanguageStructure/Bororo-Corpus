@@ -699,3 +699,6 @@ Decisões gerais do mesmo dia (`scripts/apply_jitu_pagimejera_20261225.py`, regi
 
 Decisão de FFG, por `scripts/apply_deixis_remt_20261226.py` (registro `CorBo/validation/deixis_remt_20261226.tsv`): o distal é
 `Deixis=Remt`, o valor do UD, em todo o corpus. `Dist` deixa de ser usado; nas entradas anteriores deste guia, leia-se `Remt`.
+
+No mesmo dia (`scripts/apply_deixis_nowu_jewu_20261226.py`): *jewu* DET recebe `Deixis=Remt` onde o traço faltava; *nowu* em 862-5
+passa a `Deixis=Med`, como os outros.

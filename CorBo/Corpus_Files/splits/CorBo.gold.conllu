@@ -7049,7 +7049,7 @@
 1	Biegare	biega	VERB	v	Mood=Ind|Number=Sing|Person=3	6	obj	_	_
 2	tu	tu	ADV	adv	_	1	advmod	_	_
 3	tu	tu	ADV	adv	_	2	discourse	_	_
-4	jewu	jewu	DET	dem	_	1	nmod	_	_
+4	jewu	jewu	DET	dem	Deixis=Remt	1	nmod	_	_
 5	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	6	nsubj	_	_
 6	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_
 7	baku	baku	NOUN	n	_	6	obl	_	_
@@ -12103,7 +12103,7 @@
 # text = Nowu mestre uture cebiji caminhão bogai .
 # text_por = O Mestre foi embora de nós a procura do caminhão.
 # text_eng =
-1	Nowu	nowu	DET	dem	Deixis=Remt	2	det	_	_
+1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
 2	mestre	mestre	NOUN	n	_	3	nsubj	_	_
 3	uture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 4	cebiji	piji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	3	obl	_	_
