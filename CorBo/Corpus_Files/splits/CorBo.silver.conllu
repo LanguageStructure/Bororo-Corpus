@@ -7996,12 +7996,12 @@
 # auto_tokens = 2/17
 1	Boekare	boe	X	x	Mood=Ind|Polarity=Neg	5	discourse	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
-3	nowu	nowu	DET	dem	Mood=Ind|Number=Sing|Person=3	4	det	_	_
+3	nowu	nowu	DET	dem	Deixis=Med|Mood=Ind|Number=Sing|Person=3	4	det	_	_
 4	imedage	metuia	NOUN	n	Number=Plur|Number[psor]=Sing|Person[psor]=1	5	nsubj	_	_
 5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=head
 6	uu	uu	PART	prcl	_	12	discourse	_	_
 7	,	,	PUNCT	punct	_	6	punct	_	_
-8	nowu	nowu	DET	dem	Number=Sing|Person=1	9	det	_	_
+8	nowu	nowu	DET	dem	Deixis=Med|Number=Sing|Person=1	9	det	_	_
 9	itura	itura	NOUN	n	Number=Sing|Person=3	12	dislocated	_	_
 10	jire	ji	ADV	adv	Mood=Ind|Number=Sing|Person=3	9	obl	_	_
 11	Boe	Boe	PROPN	propn	Number=Plur	12	nsubj	_	_
@@ -8145,7 +8145,7 @@
 # auto_fields = lemma,head
 # auto_tokens = 2/11
 1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re
-2	nowu	nowu	DET	dem	Number=Sing|Person=1	3	nmod	_	_
+2	nowu	nowu	DET	dem	Deixis=Med|Number=Sing|Person=1	3	nmod	_	_
 3	baiga	baiga	NOUN	n	Number=Sing|Person=3	5	obj	_	Auto=lemma
 4	koborigodu	koborigodu	NOUN	n	_	3	nmod	_	_
 5	jodo	jo	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=head
@@ -8250,7 +8250,7 @@
 # auto_tokens = 1/11
 1	Nonore	nono	ADV	adv	Mood=Ind	4	advmod	_	_
 2	icare	icare	ADV	adv	_	4	advmod	_	_
-3	nowu	nowu	DET	dem	Number=Sing|Person=3	4	det	_	_
+3	nowu	nowu	DET	dem	Deixis=Med|Number=Sing|Person=3	4	det	_	_
 4	baraedu	barae	NOUN	n	Number=Sgtv	5	nsubj	_	_
 5	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
 6	nowu	nowu	DET	dem	Deixis=Med	9	det	_	_

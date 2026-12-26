@@ -702,3 +702,4 @@ Decisão de FFG, por `scripts/apply_deixis_remt_20261226.py` (registro `CorBo/va
 
 No mesmo dia (`scripts/apply_deixis_nowu_jewu_20261226.py`): *jewu* DET recebe `Deixis=Remt` onde o traço faltava; *nowu* em 862-5
 passa a `Deixis=Med`, como os outros.
+*nowu* é sempre `Deixis=Med` (`scripts/apply_deixis_nowu_20261226.py`).
