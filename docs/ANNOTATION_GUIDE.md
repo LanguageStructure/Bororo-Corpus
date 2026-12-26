@@ -704,3 +704,5 @@ No mesmo dia (`scripts/apply_deixis_nowu_jewu_20261226.py`): *jewu* DET recebe `
 passa a `Deixis=Med`, como os outros.
 *nowu* é sempre `Deixis=Med` (`scripts/apply_deixis_nowu_20261226.py`).
 *nowu* não recebe `Mood`, `Number` nem `Person` (`scripts/clean_nowu_feats_20261226.py`).
+O plural (*nowuge*, *nowugere*) é PRON, não DET, com lema *nowu* e `Deixis=Med|Number=Plur|PronType=Dem`
+(`scripts/apply_nowuge_pron_20261226.py`). No singular, *nowu* pode ser DET (com nome) ou PRON (sem nome).

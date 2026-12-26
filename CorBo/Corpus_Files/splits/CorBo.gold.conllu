@@ -6490,7 +6490,7 @@
 # text = Nowuge emagaguragare nono .
 # text_por = Eles são muitos.
 # text_eng =
-1	Nowuge	nowu	PRON	pron	Number=Plur	2	nsubj	_	_
+1	Nowuge	nowu	PRON	pron	Deixis=Med|Number=Plur|PronType=Dem	2	nsubj	_	_
 2	emagaguragare	emaga	NOUN	n	Mood=Ind|Number=Plur	0	root	_	_
 3	nono	nono	ADV	adv	_	2	advmod	_	_
 4	.	.	PUNCT	punct	_	2	punct	_	_
@@ -10305,7 +10305,7 @@
 # text_por = Naquele dia fomos para o nosso trabalho.
 # text_eng =
 1	Mare	mare	CCONJ	cconj	_	4	conj	_	_
-2	nowu	nowu	PRON	pron	Deixis=Med|PronType=Med	4	obl	_	_
+2	nowu	nowu	PRON	pron	Deixis=Med|PronType=Dem	4	obl	_	_
 3	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	_
 4	cedure	tu	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=tu=re
 5	cemaragodae	maragodae	NOUN	n	Clusivity=Ex|Number=Plur|Person=1	4	obl	_	_
@@ -11837,7 +11837,7 @@
 # text = Nowuge emaragodure Boe eke ji .
 # text_por = Eles preparavam a comida para os Bororo.
 # text_eng =
-1	Nowuge	nowu	PRON	pron	Number=Plur|PronType=Dem	2	nsubj	_	_
+1	Nowuge	nowu	PRON	pron	Deixis=Med|Number=Plur|PronType=Dem	2	nsubj	_	_
 2	emaragodure	maragodu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 3	Boe	Boe	PROPN	propn	Number=Plur	4	nmod	_	_
 4	eke	ke	NOUN	n	Number=Plur|Person=3	2	obl	_	_
@@ -12020,7 +12020,7 @@
 # text = Nowuge eire cerugodure tariga tabo .
 # text_por = Com estes nós lutamos de facão.
 # text_eng =
-1	Nowuge	nowu	PRON	pron	Number=Plur|PronType=Dem	3	obl	_	_
+1	Nowuge	nowu	PRON	pron	Deixis=Med|Number=Plur|PronType=Dem	3	obl	_	_
 2	eire	ji	ADP	posp	Mood=Ind|Number=Plur|Person=3	1	case	_	_
 3	cerugodure	rugodu	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	_
 4	tariga	tariga	NOUN	n	_	3	obl	_	_
@@ -12084,7 +12084,7 @@
 # text = Nowuge etadare koge bakororodoge emedure .
 # text_por = Entre eles tinha uma espécie de dourado pequeno.
 # text_eng =
-1	Nowuge	nowu	PRON	pron	Number=Plur|PronType=Dem	5	obl	_	_
+1	Nowuge	nowu	PRON	pron	Deixis=Med|Number=Plur|PronType=Dem	5	obl	_	_
 2	etadare	tada	ADP	posp	Mood=Ind|Number=Plur|Person=3	1	case	_	_
 3	koge	koge	NOUN	n	_	5	nsubj	_	_
 4	bakororodoge	bakororo	NOUN	n	Number=Plur	5	nmod	_	_

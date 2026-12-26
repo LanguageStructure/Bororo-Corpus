@@ -10,10 +10,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 22006 |
 | `VERB` | verbo | 19545 |
-| `NOUN` | substantivo | 18940 |
+| `NOUN` | substantivo | 18939 |
 | `ADV` | advérbio | 12313 |
 | `ADP` | posposição | 9651 |
-| `PRON` | pronome | 7137 |
+| `PRON` | pronome | 7138 |
 | `PROPN` | nome próprio | 3809 |
 | `DET` | determinante/artigo/demonstrativo | 3249 |
 | `X` | outro / não classificado | 1923 |
@@ -30,7 +30,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (22006) |
-| `n` | `NOUN` (18860), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (18859), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15115), `NOUN` (57), `ADV` (8) |
 | `adv` | `ADV` (12257), `X` (1), `NOUN` (1), `VERB` (1), `PRON` (1) |
 | `posp` | `ADP` (9643), `ADV` (4), `NOUN` (2) |
@@ -40,7 +40,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `dem` | `DET` (2473) |
 | `x` | `X` (1912), `AUX` (9), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1764), `X` (1) |
-| `pron` | `PRON` (1166), `PROPN` (2) |
+| `pron` | `PRON` (1167), `PROPN` (2) |
 | `aux` | `AUX` (688) |
 | `det` | `DET` (663) |
 | `prcl` | `PART` (559) |
@@ -113,7 +113,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Definite` | `Ind` | UD | indefinido | 779 |
 | `Degree` | `Aug` | UD | aumentativo | 3 |
 | `Degree` | `Dim` | UD | diminutivo | 588 |
-| `Deixis` | `Med` | UD | medial | 1641 |
+| `Deixis` | `Med` | UD | medial | 1661 |
 | `Deixis` | `Prox` | UD | proximal | 542 |
 | `Deixis` | `Remt` | UD | distal | 267 |
 | `Dub` | `Yes` | CorBo | (sem descrição) | 8 |
@@ -145,7 +145,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
 | `Polarity` | `Neg` | UD | negativo | 1541 |
 | `PronType` | `Art` | UD | artigo | 777 |
-| `PronType` | `Dem` | UD | demonstrativo | 97 |
+| `PronType` | `Dem` | UD | demonstrativo | 103 |
 | `PronType` | `Ind` | UD | indefinido | 79 |
 | `PronType` | `Int` | UD | interrogativo | 231 |
 | `PronType` | `Prs` | UD | pessoal | 494 |
@@ -179,7 +179,6 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Person` | `S` | 1 |
 | `Plur` | `3` | 1 |
 | `PronType` | `Adv` | 1 |
-| `PronType` | `Med` | 1 |
 | `PronType` | `Plur` | 1 |
 | `Voice` | `CauPas` | 2 |
 | `Voice` | `ICau` | 2 |
