@@ -269,9 +269,9 @@
  ],
  "conllu": {
   "sentences": 13976,
-  "tokens": 101426,
-  "gold_sentences": 2098,
-  "silver_sentences": 11246,
+  "tokens": 101309,
+  "gold_sentences": 2099,
+  "silver_sentences": 11245,
   "review_sentences": 632,
   "pending_tokenization": 259,
   "pct_tokens_automatic": 74.8
@@ -279,19 +279,19 @@
  "upos": [
   [
    "VERB",
-   19544
+   19549
   ],
   [
    "NOUN",
-   18928
+   18923
   ],
   [
    "ADV",
-   12312
+   12324
   ],
   [
    "ADP",
-   9672
+   9666
   ],
   [
    "PRON",
@@ -307,7 +307,7 @@
   ],
   [
    "X",
-   1922
+   1933
   ],
   [
    "AUX",
