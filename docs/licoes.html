@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="aprendizagem.css">
 <script src="site-header.js" defer></script>
 <script src="lexical-panel.js" defer></script>
-</head>
+<link rel="icon" href="img/marca.svg" type="image/svg+xml"><link rel="stylesheet" href="site.css"></head>
 <body>
 <header></header>
 <main>
@@ -48,7 +48,7 @@ function show(id) {
   let h = '<div class="card" id="topo"><h2>' + esc(l.titulo) + ' <span class="badge">' + NIVEL[l.nivel] + '</span></h2>';
   if (l.rascunho) h += '<div class="notice">Rascunho: o texto desta lição foi montado a partir das definições do dicionário e das anotações gold e ainda aguarda revisão.</div>';
   h += l.texto.map(p => '<p>' + esc(p) + '</p>').join('');
-  if (l.dicionario.length) h += '<div class="explica"><b class="small">No dicionário</b>' + l.dicionario.map(d => '<div style="margin-top:6px"><b style="font-family:Georgia,serif">' + esc(d.bo) + '</b> <span class="badge">' + esc(L.dictPos(d.pos)) + '</span> ' + esc(d.pt) + (d.ex ? '<div class="small muted">' + esc(d.ex) + '</div>' : '') + '</div>').join('') + '</div>';
+  if (l.dicionario.length) h += '<div class="explica"><b class="small">No dicionário</b>' + l.dicionario.map(d => '<div style="margin-top:6px"><b style="font-family:var(--texto)">' + esc(d.bo) + '</b> <span class="badge">' + esc(L.dictPos(d.pos)) + '</span> ' + esc(d.pt) + (d.ex ? '<div class="small muted">' + esc(d.ex) + '</div>' : '') + '</div>').join('') + '</div>';
   h += '</div>';
   l.grupos.forEach((g, gi) => {
     h += '<div class="card"><h3>' + (l.agrupar ? esc(keyLabel(l, g.chave)) : 'Exemplos') + ' <span class="muted small">' + g.total + ' no gold</span></h3><table class="ex" id="g' + gi + '">' + g.exemplos.map(exRow).join('') + '</table>' +

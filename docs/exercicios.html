@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="aprendizagem.css">
 <script src="site-header.js" defer></script>
 <script src="lexical-panel.js" defer></script>
-</head>
+<link rel="icon" href="img/marca.svg" type="image/svg+xml"><link rel="stylesheet" href="site.css"></head>
 <body>
 <header></header>
 <main>
@@ -205,12 +205,12 @@ function render() {
     correct = dir === 'bp' ? f.pt : f.bo;
     opts = translationDistractors(f);
     h += dir === 'bp' ? '<div class="bor">' + L.sentenceHTML(f.t) + '</div>' : '<p class="pt" style="font-size:20px">' + esc(q) + '</p>';
-    label = dir === 'bp' ? (x => esc(x)) : (x => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(x) + '</span>');
+    label = dir === 'bp' ? (x => esc(x)) : (x => '<span style="font-family:var(--texto);font-size:18px">' + esc(x) + '</span>');
   } else if (tipo === 'lacuna') {
     const forms = [...(formsByUpos[t[2]] || new Map()).values()].filter(x => x[0].toLowerCase() !== t[0].toLowerCase() && x[1] !== t[1]);
     correct = t[0]; opts = shuffle(forms).slice(0, 3).map(x => x[0]);
     h += '<div class="bor">' + L.sentenceHTML(f.t, {lacuna: it.alvo}) + '</div><p class="pt">' + esc(f.pt) + '</p>';
-    label = x => '<span style="font-family:Georgia,serif;font-size:18px">' + esc(x) + '</span>';
+    label = x => '<span style="font-family:var(--texto);font-size:18px">' + esc(x) + '</span>';
   } else if (tipo === 'classe') {
     const all = Object.keys(L.UPOS).filter(u => u !== 'PUNCT' && u !== 'X' && u !== t[2] && formsByUpos[u]);
     correct = t[2]; opts = shuffle(all).slice(0, 3); label = x => esc(L.upos(x));

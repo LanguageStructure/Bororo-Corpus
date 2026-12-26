@@ -6,7 +6,7 @@
 <title>Vocabulário · Aprendizagem CorBo</title>
 <link rel="stylesheet" href="aprendizagem.css">
 <script src="site-header.js" defer></script>
-</head>
+<link rel="icon" href="img/marca.svg" type="image/svg+xml"><link rel="stylesheet" href="site.css"></head>
 <body>
 <header></header>
 <main>
@@ -126,14 +126,14 @@ function quiz() {
   const all = shuffle([e, ...opts]);
   $('area').innerHTML = '<div class="card"><p class="muted small" style="margin-top:0">' + (dir === 'bp' ? 'O que significa esta palavra?' : 'Como se diz em Bororo?') + '</p>' +
     (dir === 'bp' ? '<div class="bor">' + head(e) + '</div>' + (e.ipa ? '<div class="ipa">[' + esc(e.ipa) + ']</div>' : '') : '<p style="font-size:22px">' + esc(e.pt) + '</p>') +
-    all.map((x, i) => '<button class="option" data-ok="' + (x === e) + '"><span class="muted small">' + (i + 1) + '</span>  ' + (dir === 'bp' ? esc(x.pt) : '<span style="font-family:Georgia,serif;font-size:18px">' + head(x) + '</span>') + '</button>').join('') +
+    all.map((x, i) => '<button class="option" data-ok="' + (x === e) + '"><span class="muted small">' + (i + 1) + '</span>  ' + (dir === 'bp' ? esc(x.pt) : '<span style="font-family:var(--texto);font-size:18px">' + head(x) + '</span>') + '</button>').join('') +
     '<div class="feedback" id="fb"></div><div id="exp"></div><div class="row"><button id="prox" class="primary">Próxima ›</button></div></div>';
   $('area').querySelectorAll('.option').forEach(b => b.onclick = () => {
     if (b.disabled) return;
     const ok = b.dataset.ok === 'true';
     $('area').querySelectorAll('.option').forEach(x => { x.disabled = true; if (x.dataset.ok === 'true') x.classList.add('correct'); else if (x === b) x.classList.add('wrong'); });
     $('fb').className = 'feedback ' + (ok ? 'ok' : 'bad'); $('fb').textContent = ok ? 'Correto.' : 'A resposta certa está em verde.';
-    $('exp').innerHTML = '<div class="explica"><b style="font-family:Georgia,serif;font-size:20px">' + head(e) + '</b>' + (e.ipa ? ' <span class="ipa">[' + esc(e.ipa) + ']</span>' : '') + back(e) + '</div>';
+    $('exp').innerHTML = '<div class="explica"><b style="font-family:var(--texto);font-size:20px">' + head(e) + '</b>' + (e.ipa ? ' <span class="ipa">[' + esc(e.ipa) + ']</span>' : '') + back(e) + '</div>';
     const sc = L.get('vocab-quiz', {ok: 0, n: 0}); sc.n++; if (ok) sc.ok++; L.set('vocab-quiz', sc);
     $('stats').innerHTML = '<span>Exercício, no total: <b>' + sc.ok + '</b> de ' + sc.n + '</span>';
   });
