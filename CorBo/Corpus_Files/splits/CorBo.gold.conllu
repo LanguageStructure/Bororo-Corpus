@@ -426,10 +426,10 @@
 2	egomode	ego	VERB	v	Mood=Ind|Number=Plur|Person=3|Status=Irr	0	root	_	_
 3	ah	ah	X	x	_	6	discourse	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
-5	jewure	jewu	NOUN	n	Mood=Ind	6	nsubj	_	_
+5	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	6	nsubj	_	_
 6	pemegare	pemega	NOUN	n	Mood=Ind	2	ccomp	_	_
 7	,	,	PUNCT	punct	_	6	punct	_	_
-8	jewure	jewu	NOUN	n	Mood=Ind	9	nsubj	_	_
+8	jewure	jewu	NOUN	n	Deixis=Nvis|Mood=Ind	9	nsubj	_	_
 9	ro	ro	VERB	v	Number=Sing|Person=3	6	parataxis	_	_
 10	pemegare	pemega	ADV	adv	Mood=Ind	9	advmod	_	_
 11	,	,	PUNCT	punct	_	9	punct	_	_
@@ -4017,7 +4017,7 @@
 1	Icare	icare	ADV	adv	Number=Sing|Person=1	2	advmod	_	_
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 3	tamagodo	mako	VERB	v	Mood=Imp|Number=Plur|Person=2	2	ccomp	_	_
-4	jewu	jewu	DET	dem	Deixis=Remt	5	det	_	_
+4	jewu	jewu	DET	dem	Deixis=Nvis	5	det	_	_
 5	índio	índio	NOUN	n	_	3	obl	_	_
 6	ae	ae	ADP	posp	_	5	case	_	Morph=0-ae
 7	.	.	PUNCT	punct	_	5	punct	_	_
@@ -7168,7 +7168,7 @@
 1	Biegare	biega	VERB	v	Mood=Ind|Number=Sing|Person=3	6	obj	_	_
 2	tu	tu	ADV	adv	_	1	advmod	_	_
 3	tu	tu	ADV	adv	_	2	discourse	_	_
-4	jewu	jewu	DET	dem	Deixis=Remt	1	nmod	_	_
+4	jewu	jewu	DET	dem	Deixis=Nvis	1	nmod	_	_
 5	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	6	nsubj	_	_
 6	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	_
 7	baku	baku	NOUN	n	_	6	obl	_	_

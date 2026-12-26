@@ -70,13 +70,18 @@
           "description": "medial",
           "origin": "UD"
         },
+        "Nvis": {
+          "count": 47,
+          "description": "não visível",
+          "origin": "UD"
+        },
         "Prox": {
           "count": 571,
           "description": "proximal",
           "origin": "UD"
         },
         "Remt": {
-          "count": 272,
+          "count": 235,
           "description": "distal",
           "origin": "UD"
         }

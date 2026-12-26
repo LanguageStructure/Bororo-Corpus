@@ -33,7 +33,7 @@ DESCRIPTIONS = {
               "CauPass": ("causativo-passivo (a confirmar)", "CorBo"),
               "CauInc": ("causativo-incoativo, sufixo -go (ex.: epemegago, itaidugo)", "CorBo")},
     "Deixis": {"Prox": ("proximal", "UD"), "Med": ("medial", "UD"),
-               "Remt": ("distal", "UD")},
+               "Remt": ("distal", "UD"), "Nvis": ("não visível", "UD")},
     "Reflex": {"Yes": ("reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)", "UD")},
     "PronType": {"Art": ("artigo", "UD"), "Prs": ("pessoal", "UD"), "Int": ("interrogativo", "UD"),
                  "Dem": ("demonstrativo", "UD"), "Rcp": ("recíproco", "UD"), "Tot": ("total/coletivo", "UD"),

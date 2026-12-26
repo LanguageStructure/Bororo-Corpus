@@ -114,8 +114,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Degree` | `Aug` | UD | aumentativo | 3 |
 | `Degree` | `Dim` | UD | diminutivo | 588 |
 | `Deixis` | `Med` | UD | medial | 1665 |
+| `Deixis` | `Nvis` | UD | não visível | 47 |
 | `Deixis` | `Prox` | UD | proximal | 571 |
-| `Deixis` | `Remt` | UD | distal | 272 |
+| `Deixis` | `Remt` | UD | distal | 235 |
 | `Dub` | `Yes` | CorBo | (sem descrição) | 8 |
 | `Emph` | `Yes` | UD | enfático (a confirmar) | 41 |
 | `Gender` | `Fem` | UD | feminino (empréstimos?) | 7 |
@@ -169,7 +170,6 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `Aspect` | `CauInc` | 2 |
 | `Clusivity[psor]` | `Ex` | 1 |
-| `Deixis` | `Nvis` | 1 |
 | `Foreign` | `Yes` | 1 |
 | `Mod` | `Imp` | 2 |
 | `Mod` | `Ind` | 2 |

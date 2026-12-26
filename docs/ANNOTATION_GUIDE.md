@@ -101,7 +101,7 @@ Traços universais conforme o UD; os específicos do Bororo estão marcados como
 | `Status=Irr` | — | irrealis (*CorBo*) |
 | `Nomzr` | Rel, Loc | nominalizador (*CorBo*) |
 | `Reflex=Yes` | — | prefixo correferente *t-* |
-| `Deixis` | Prox, Med, Remt | `Remt` = distal (ex.: *cewu*); não usar `Dist` |
+| `Deixis` | Prox, Med, Remt, Nvis | *awu* Prox, *nowu* Med, *cewu* Remt (distal), *jewu* Nvis (não visível); não usar `Dist` |
 | `Voice` | Cau, Pass, CauPass, CauInc | `CauInc` = causativo-incoativo, sufixo *-go* (`CauI` e `IncCau` unificados em 21/11/2026); **[DECIDIR]** `CPass` (3 tokens) |
 | `Aspect` | Prog, Inc, IncProg | `IncProg` = incoativo-progressivo (*-godu-* + *-nu-*, ex.: *paburedugodunure*); `IProg` corrigido para `IncProg` em 21/11/2026 |
 | `Speech` | Ind, Quo, IndTrans | `Speech=Quo` licencia a evidência de *-iagu* (ver MORPHOLOGY_ANNOTATION.md) |
@@ -700,7 +700,7 @@ Decisões gerais do mesmo dia (`scripts/apply_jitu_pagimejera_20261225.py`, regi
 Decisão de FFG, por `scripts/apply_deixis_remt_20261226.py` (registro `CorBo/validation/deixis_remt_20261226.tsv`): o distal é
 `Deixis=Remt`, o valor do UD, em todo o corpus. `Dist` deixa de ser usado; nas entradas anteriores deste guia, leia-se `Remt`.
 
-No mesmo dia (`scripts/apply_deixis_nowu_jewu_20261226.py`): *jewu* DET recebe `Deixis=Remt` onde o traço faltava; *nowu* em 862-5
+No mesmo dia (`scripts/apply_deixis_nowu_jewu_20261226.py`): *jewu* DET recebe `Deixis=Remt` onde o traço faltava (depois trocado por `Nvis`, ver abaixo); *nowu* em 862-5
 passa a `Deixis=Med`, como os outros.
 *nowu* é sempre `Deixis=Med` (`scripts/apply_deixis_nowu_20261226.py`).
 *nowu* não recebe `Mood`, `Number` nem `Person` (`scripts/clean_nowu_feats_20261226.py`).
@@ -722,3 +722,8 @@ Provisório: em alguns casos *boei* pode ser *boe ji*. FFG vai conferir as 22 fr
 Correções manuais de FFG, por `scripts/merge_ffg_revision.py` (lote `boe_ero_03_20261226`, base de 20/12) e
 `scripts/apply_boe_ero_03_ajustes_20261226.py` (volta de `Morph=` e da fonte, e deslizes; registro
 `CorBo/validation/boe_ero_03_ajustes_20261226.tsv`). *ekuno*: lema *kuno*; *ia* DET: lema *ia*; *pagimejeramode* é uma palavra.
+
+## *jewu* = `Deixis=Nvis` (26/12/2026)
+
+Decisão de FFG, por `scripts/apply_jewu_nvis_20261226.py` (registro `CorBo/validation/jewu_nvis_20261226.tsv`): *jewu* e *jewure*
+são `Deixis=Nvis` (não visível), não `Remt`.
