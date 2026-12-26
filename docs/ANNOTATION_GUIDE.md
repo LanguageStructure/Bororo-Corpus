@@ -716,3 +716,9 @@ Decisão de FFG, por `scripts/apply_boei_split_20261226.py` (registro `CorBo/val
 palavras, *boe ei*, e *Boei*, *Boe ei*. *Boe* é PROPN plural, *boe* NOUN singular; *ei* é ADP, lema *ji*, `Number=Plur|Person=3`,
 `case`. *boeji* continua *boe ji*. Fica 293-2 (canto ritual).
 Provisório: em alguns casos *boei* pode ser *boe ji*. FFG vai conferir as 22 frases do registro uma a uma, inclusive a relação de *boe*.
+
+## *Boe Ero* 03_06 a 03_14: revisão de FFG (26/12/2026)
+
+Correções manuais de FFG, por `scripts/merge_ffg_revision.py` (lote `boe_ero_03_20261226`, base de 20/12) e
+`scripts/apply_boe_ero_03_ajustes_20261226.py` (volta de `Morph=` e da fonte, e deslizes; registro
+`CorBo/validation/boe_ero_03_ajustes_20261226.tsv`). *ekuno*: lema *kuno*; *ia* DET: lema *ia*; *pagimejeramode* é uma palavra.
