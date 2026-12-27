@@ -42,7 +42,7 @@
 9	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = boe_ero_01_04-2
-# text = Boere iedo taci , icare ie akedure , icare Boere rogu bu .
+# text = Boere iedo taci , icare ie akedure , icare Boererogu bu .
 # text_por = Logo dão o nome e quando termina, o deitam.
 1	Boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	2	nsubj	_	_
 2	iedo	ie	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_
@@ -52,11 +52,10 @@
 6	ie	ie	NOUN	n	Number=Sing|Person=3	7	nsubj	_	_
 7	akedure	akedu	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	_
 8	,	,	PUNCT	punct	_	7	punct	_	_
-9	icare	icare	ADV	adv	_	12	advmod	_	_
-10	Boere	Boe	PROPN	propn	Mood=Ind|Number=Plur	12	nsubj	_	_
-11	rogu	rogu	X	x	_	12	discourse	_	_
-12	bu	bu	VERB	v	_	2	parataxis	_	Morph=0-bu
-13	.	.	PUNCT	punct	_	12	punct	_	_
+9	icare	icare	ADV	adv	_	11	advmod	_	_
+10	Boererogu	Boe	PROPN	propn	Degree=Dim|Mood=Ind|Number=Plur	11	nsubj	_	_
+11	bu	bu	VERB	v	_	2	parataxis	_	Morph=0-bu
+12	.	.	PUNCT	punct	_	11	punct	_	_
 
 # sent_id = boe_ero_01_05
 # text = Icare merure , merugodure , batarugodure .

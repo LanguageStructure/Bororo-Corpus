@@ -807,3 +807,15 @@ Análise das divisões (`scripts/fix_fila_editor_divisoes_20261227.py`, registro
 `CorBo/validation/fila_editor_divisoes_20261227.tsv`), com a regra da 2ª integração: a primeira parte é NOUN e fica com a relação
 da palavra inteira; *ji* é ADP, `case`, `Morph=0-ji`. *iwadaru*, *ewadaru*, *awadaru* e *cewadaru* têm lema *bataru*; *imedu* e
 *aredu* seguem a análise mais comum no corpus (`Number=Sgtv`, lemas *imedu* e *are*).
+
+## Fila do Editor do CorBo, 6ª integração (27/12/2026)
+
+342 unidades, 27 frases anotadas e 315 textos documentais (registro `CorBo/validation/editor_20261227e_editor.tsv`): *rogu*
+ligado à palavra anterior (*jumento rogu* → *jumentorogu*), também a pronomes e verbos (*iworogu*, *urerogu*, *pijirerogu*).
+Análise e acertos, por decisão de FFG (`scripts/fix_fila_editor_rogu_20261227.py`, registro
+`CorBo/validation/fila_editor_rogu_20261227.tsv`):
+- a palavra ligada fica com lema, UPOS e traços da palavra principal, mais `Degree=Dim`, e com a relação que o conjunto tinha;
+  com *-rogure*, também `Mood=Ind`; um nome que receberia `advmod` de *rogure* fica `obl`;
+- as marcas `Auto=` das colunas herdadas são mantidas;
+- a posposição fica separada: *kururogu ji*, *kururogu to*, *kururogu ce*;
+- *rogu* não se liga à pontuação.
