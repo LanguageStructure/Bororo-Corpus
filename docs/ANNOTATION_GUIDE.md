@@ -796,3 +796,14 @@ anotados):
 - *mak'inai*, *makinai* → *maku inai*; *mak'akai*, *makakai* → *maku akai*: *maku* é VERB; *inai* é ADP, lema *ai*, 1ª pessoa,
   `obl` de *maku*; *akai* é ADP, lema *a*, 2ª pessoa, `obl` de *maku*;
 - *Bopejao* → *Bope Jao*, nome próprio (PROPN + PROPN `flat`).
+
+## Fila do Editor do CorBo, 5ª integração (27/12/2026)
+
+997 unidades, 43 frases anotadas e 954 textos documentais (registro `CorBo/validation/editor_20261227d_editor.tsv`), parte delas
+já corrigida na 4ª integração: *aerduwa* → *aeruduwa*, *brae* → *barae* (também *baraere*, *baraedu*…), *braeduji* → *baraedu ji*,
+*wadaruji* → *wadaru ji*, *bataruji* → *bataru ji*, *meriji* → *meri ji*, *imeduji* → *imedu ji*, *areduji* → *aredu ji*.
+
+Análise das divisões (`scripts/fix_fila_editor_divisoes_20261227.py`, registro
+`CorBo/validation/fila_editor_divisoes_20261227.tsv`), com a regra da 2ª integração: a primeira parte é NOUN e fica com a relação
+da palavra inteira; *ji* é ADP, `case`, `Morph=0-ji`. *iwadaru*, *ewadaru*, *awadaru* e *cewadaru* têm lema *bataru*; *imedu* e
+*aredu* seguem a análise mais comum no corpus (`Number=Sgtv`, lemas *imedu* e *are*).
