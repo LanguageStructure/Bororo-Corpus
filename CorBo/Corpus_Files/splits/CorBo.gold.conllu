@@ -1725,7 +1725,7 @@
 15	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = AdugoBiri-2.10-24
-# text = Ure ca , dukeje icare eregodure ae , marenaruie keje pugeje : marenaruie , marenaruie , eigoia .. .
+# text = Ure ca , dukeje icare eregodure ae , marenaruie keje pugeje : marenaruie , marenaruie , eigoia ...
 # text_por = Aí então eles correm no rumo dele, na hora do canto de Marenaruie: Mare... na... ru... ie... mare... na... ru... ie... ei... go... ia...
 # text_eng =
 1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	discourse	_	Morph=u=re
@@ -2185,13 +2185,12 @@
 5	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 7-2
-# text = Cegodure jii .. .
+# text = Cegodure jii ...
 # text_por = Fomos até Kuruie Emerao Os rapazes costumavam ir lá pegar coco de buriti, por isso se chama assim Kuruie Emarao.
 # text_eng =
 1	Cegodure	kodu	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=kodo=re
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 7-3
 # text = Kuruie Emerao to , maridoguru .
@@ -3025,13 +3024,12 @@
 4	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 29-3
-# text = Ikodo jii .. .
+# text = Ikodo jii ...
 # text_por = E andei muito (longe) .
 # text_eng =
 1	Ikodo	kodo	NOUN	n	Number=Sing|Person=1	0	root	_	_
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 29-4
 # text = itaregodure Po Corewu to pugeje .
@@ -3754,14 +3752,13 @@
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 51-8
-# text = Cemerure rugadu jii .. .
+# text = Cemerure rugadu jii ...
 # text_por = Continuamos andando até...
 # text_eng =
 1	Cemerure	meru	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	_
 2	rugadu	rugadu	ADV	adv	_	1	advmod	_	_
 3	jii	jii	ADV	adv	_	1	advmod	_	_
-4	..	..	PUNCT	punct	_	1	punct	_	_
-5	.	.	PUNCT	punct	_	1	punct	_	_
+4	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 52-1
 # text = Itaiwore kuri ia itura kae .
@@ -3807,13 +3804,12 @@
 5	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 53-3
-# text = Itaiwore tu .. .
+# text = Itaiwore tu ...
 # text_por = Eu observei...
 # text_eng =
 1	Itaiwore	aiwo	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	tu	tu	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	2	punct	_	_
-4	.	.	PUNCT	punct	_	2	punct	_	_
+3	...	...	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 53-6
 # text = Itura moture .
@@ -3976,7 +3972,7 @@
 7	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = 57-4
-# text = Iedadure boe co oia keje , iwiapagare tu .. .
+# text = Iedadure boe co oia keje , iwiapagare tu ...
 # text_por = No meio da noite eu acordei. Fiquei escutando...
 # text_eng =
 1	Iedadure	jetadu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
@@ -3987,8 +3983,7 @@
 6	,	,	PUNCT	punct	_	1	punct	_	_
 7	iwiapagare	biapaga	VERB	v	Mood=Ind|Number=Plur|Person=3	1	parataxis	_	_
 8	tu	tu	ADV	adv	_	7	advmod	_	_
-9	..	..	PUNCT	punct	_	2	punct	_	_
-10	.	.	PUNCT	punct	_	2	punct	_	_
+9	...	...	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 57-6
 # text =  Makao akore kowa kowa kowa kowa !
@@ -4147,13 +4142,12 @@
 5	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 62-2
-# text = Ikodo kuri .. .
+# text = Ikodo kuri ...
 # text_por = Fui logo e disse Bom dia! Eles responderam Bom dia!
 # text_eng =
 1	Ikodo	kodo	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	kuri	kuri	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 62-3
 # text = inagore madia , egore madia , egore pobo corewurogu reo , aku !
@@ -4451,13 +4445,12 @@
 8	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 68-1
-# text = Itaiwore tu .. .
+# text = Itaiwore tu ...
 # text_por = Estava observando.
 # text_eng =
 1	Itaiwore	aiwo	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	tu	tu	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 68-3
 # text = Ure atu tugu to , ure okorawu atu tabo .
@@ -4607,13 +4600,12 @@
 7	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 73-5
-# text = Ikodo eregodaji .. .
+# text = Ikodo eregodaji ...
 # text_por = Continuei no rasto deles...
 # text_eng =
 1	Ikodo	ikodo	VERB	v	Number=Sing|Person=1	0	root	_	_
 2	eregodaji	rekodaji	ADP	posp	Number=Plur|Person=3	1	obl	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 74-2
 # text = Oinore cewu makaoe egore kowa , kowa , kawa , kawa !
@@ -4985,7 +4977,7 @@
 12	.	.	PUNCT	punct	_	11	punct	_	_
 
 # sent_id = 82-5
-# text = Ikodure , nowu tapiradoge epa piji gu .. .
+# text = Ikodure , nowu tapiradoge epa piji gu ...
 # text_por = Fui... e passei por onde os bois tinham pousado.
 # text_eng =
 1	Ikodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
@@ -4995,8 +4987,7 @@
 5	epa	pa	NOUN	n	Number=Plur|Person=3	1	obl	_	_
 6	piji	piji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-piji
 7	gu	gu	X	x	_	1	dep	_	_
-8	..	..	PUNCT	punct	_	1	punct	_	_
-9	.	.	PUNCT	punct	_	1	punct	_	_
+8	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 82-6
 # text = iwo itaiado oino , dukeje icare kawaru pagudugodure , akore kwarr !
@@ -5216,13 +5207,12 @@
 9	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 87-1
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Andamos bastante.
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 87-2a
 # text = Akore awu jire barae egore cachoeira , cachoeira ino .
@@ -5256,13 +5246,12 @@
 11	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 87-3
-# text = Ikodo jii .. .
+# text = Ikodo jii ...
 # text_por = Continuei andando
 # text_eng =
 1	Ikodo	kodo	VERB	v	Number=Sing|Person=1	0	root	_	_
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 87-4
 # text = Akore iorubodare, awu itoguru jire boe egore ato itoguru ino .
@@ -5409,7 +5398,7 @@
 6	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 90-5
-# text = Ire ike okwaru kowu , ire bo gorido tu , ire kagirido tu .. .
+# text = Ire ike okwaru kowu , ire bo gorido tu , ire kagirido tu ...
 # text_por = Eu assei meu tatu, sapequei o casco dele, o esquartejei.
 # text_eng =
 1	Ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Morph=i=re
@@ -5425,8 +5414,7 @@
 11	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	12	nsubj	_	Morph=i=re
 12	kagirido	kagiri	VERB	v	Mood=Ind|Number=Sing|Person=3	8	parataxis	_	_
 13	tu	tu	ADV	adv	_	12	advmod	_	_
-14	..	..	PUNCT	punct	_	12	punct	_	_
-15	.	.	PUNCT	punct	_	12	punct	_	_
+14	...	...	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = 90-6
 # text = Icare ire ta tugu to .
@@ -5650,7 +5638,7 @@
 9	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 95-3
-# text = Icare cedure , cewarudure , cegodo jii .. .
+# text = Icare cedure , cewarudure , cegodo jii ...
 # text_por = Aí fomos embora, partimos, fomos andando..
 # text_eng =
 1	Icare	icare	ADV	adv	_	2	advmod	_	_
@@ -5660,8 +5648,7 @@
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	2	parataxis	_	Morph=ce=kodo
 7	jii	jii	ADV	adv	_	6	advmod	_	_
-8	..	..	PUNCT	punct	_	6	punct	_	_
-9	.	.	PUNCT	punct	_	6	punct	_	_
+8	...	...	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 95-4
 # text = Akore iorubodare , cewu Butuie reo !
@@ -5710,7 +5697,7 @@
 8	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 96-2
-# text = Cedure pugeje, cegodo jii .. .
+# text = Cedure pugeje, cegodo jii ...
 # text_por = Partimos de novo, fomos andando e chegamos de novo.
 # text_eng =
 1	Cedure	tu	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Morph=ce=tu=re
@@ -5718,8 +5705,7 @@
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	1	parataxis	_	Morph=ce=kodo
 5	jii	jii	ADV	adv	_	4	advmod	_	_
-6	..	..	PUNCT	punct	_	4	punct	_	_
-7	.	.	PUNCT	punct	_	4	punct	_	_
+6	...	...	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 96-3
 # text = cedaregodure pugeje .
@@ -6788,13 +6774,12 @@
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 158-2
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Fomos andando e depois anoiteceu.Eu disse O!
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 159-2
 # text = Awiapagado !
@@ -6903,13 +6888,12 @@
 6	?	?	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 169-2
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Fomos andando...
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 178-6
 # text = Ceboere !
@@ -7551,7 +7535,7 @@
 14	.	.	PUNCT	punct	_	11	punct	_	_
 
 # sent_id = 278-8
-# text = Ere nowu cibae ewari akodo re re re re re re .. .
+# text = Ere nowu cibae ewari akodo re re re re re re ...
 # text_por = Eles tocaram as cabacinhas (assim) re re re re re...
 # text_eng =
 1	Ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	5	nsubj	_	Morph=e=re
@@ -7565,11 +7549,10 @@
 9	re	re	X	x	_	5	conj	_	_
 10	re	re	X	x	_	5	conj	_	_
 11	re	re	X	x	_	5	conj	_	_
-12	..	..	PUNCT	punct	_	5	punct	_	_
-13	.	.	PUNCT	punct	_	5	punct	_	_
+12	...	...	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = 278-10
-# text = Ere nowu parira akodo ji ji ji ji ji .. .
+# text = Ere nowu parira akodo ji ji ji ji ji ...
 # text_por = Eles tocaram as flautas ji ji ji ji ji ...
 # text_eng =
 1	Ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	4	nsubj	_	Morph=e=re
@@ -7581,8 +7564,7 @@
 7	ji	ji	ADP	posp	Number=Sing|Person=3	4	conj	_	Morph=0-ji
 8	ji	ji	ADP	posp	Number=Sing|Person=3	4	conj	_	Morph=0-ji
 9	ji	ji	ADP	posp	Number=Sing|Person=3	4	conj	_	Morph=0-ji
-10	..	..	PUNCT	punct	_	4	punct	_	_
-11	.	.	PUNCT	punct	_	4	punct	_	_
+10	...	...	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 279-4
 # text = Nowu aroe maiwu utumode mato .
@@ -7709,7 +7691,7 @@
 5	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 297-1
-# text = Icare oinore rore ji, oinore rore ji.. .
+# text = Icare oinore rore ji, oinore rore ji...
 # text_por = Então ele foi mexendo, mexendo...
 # text_eng =
 1	Icare	icare	ADV	adv	_	3	advmod	_	_
@@ -7720,8 +7702,7 @@
 6	oinore	oino	ADV	adv	Mood=Ind	7	advmod	_	Morph=oino=re
 7	rore	ro	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	_
 8	ji	ji	ADP	posp	Number=Sing|Person=3	7	obl	_	Morph=0-ji
-9	..	..	PUNCT	punct	_	7	punct	_	_
-10	.	.	PUNCT	punct	_	7	punct	_	_
+9	...	...	PUNCT	punct	_	7	punct	_	_
 
 # sent_id = 297-5
 # text = Akore ioguduba ro oino tagabo ?
@@ -8248,13 +8229,12 @@
 3	!	!	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 370-2
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Andamos bastante.
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 370-5
 # text = Cedaregodure ia itura ao kae pugeje , inagore kajao !
@@ -8790,13 +8770,12 @@
 3	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 406-5
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Outros disseram Os lambaris ficam aí embaixo da ponte.
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 407-6
 # text = Marigu, marigu, marigu !
@@ -8810,31 +8789,28 @@
 6	!	!	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 407-11
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por =
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 408-1
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Andamos bastante e chegamos na estrada de rodagem.
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 408-3
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Disseram Sim!
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 411-7
 # text = Icare cedure .
@@ -8861,13 +8837,12 @@
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 412-9
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por =
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 413-5
 # text = Cemaragodunure .
@@ -8897,13 +8872,12 @@
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 416-2
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Andamos bastante até lá onde eles costumam ficar, Barreiro abaixo.,Ali pulamos na água, com as almas.
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 417-4
 # text = Ere po rurudo tu tu tu .
@@ -9012,13 +8986,12 @@
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 434-5
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = 170 Disseram Aqui que os bororos enterraram os finados dos Xavantes Eu fiquei triste com aquilo.
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 449-3
 # text = iorudure mariguduwuge ji .
@@ -9121,15 +9094,14 @@
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 458-4
-# text = Icare inudure woe tu .. .
+# text = Icare inudure woe tu ...
 # text_por = Eles diziam Meu filho, menino, meu primo, agora você me fez ficar com medo.
 # text_eng =
 1	Icare	icare	ADV	adv	_	2	advmod	_	_
 2	inudure	nudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 3	woe	woe	ADV	adv	_	2	advmod	_	_
 4	tu	tu	ADV	adv	_	2	advmod	_	_
-5	..	..	PUNCT	punct	_	2	punct	_	_
-6	.	.	PUNCT	punct	_	2	punct	_	_
+5	...	...	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 458-13
 # text = Ema rugadu .
@@ -9982,13 +9954,12 @@
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 536-1
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = Andamos bastante e pousamos na beira do córrego Pae Eiao.
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 536-13
 # text = Icare cedure .
@@ -11835,13 +11806,12 @@
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 783-1
-# text = Cegodo jii .. .
+# text = Cegodo jii ...
 # text_por = ???
 # text_eng =
 1	Cegodo	kodo	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	Morph=ce=kodo
 2	jii	jii	ADV	adv	_	1	advmod	_	_
-3	..	..	PUNCT	punct	_	1	punct	_	_
-4	.	.	PUNCT	punct	_	1	punct	_	_
+3	...	...	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 789-20
 # text = Boe awadugodure .
@@ -12971,7 +12941,7 @@
 5	!	!	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 895-8
-# text = Icare ure caminhão reko rugadu m .. .
+# text = Icare ure caminhão reko rugadu m ...
 # text_por = Aí ele acelerou o caminhão m...
 # text_eng =
 1	Icare	icare	ADV	adv	_	4	advmod	_	_
@@ -12980,8 +12950,7 @@
 4	reko	reko	VERB	v	Number=Sing|Person=3	0	root	_	_
 5	rugadu	rugadu	ADV	adv	_	4	advmod	_	_
 6	m	m	X	x	_	4	dep	_	_
-7	..	..	PUNCT	punct	_	4	punct	_	_
-8	.	.	PUNCT	punct	_	4	punct	_	_
+7	...	...	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 896-1
 # text = Icare cedaregodure woe .

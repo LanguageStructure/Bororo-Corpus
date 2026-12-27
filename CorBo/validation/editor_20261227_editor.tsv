@@ -1,0 +1,981 @@
+camada	id	decisao	gold_antes	correcao	antes	depois
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)	# text = Kode awiapagado baraedu okwa bataruji tu arijodumode du otodai.	# text = Kode awiapagado baraedu okwa bataru ji tu arijodumode du otodai.
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)	"5	bataruji	bataruji	ADP	posp	Number=Sing|Person=3	4	case	_	AutoLowConf=Yes"	"5	bataru	bataruji	ADP	posp	Number=Sing|Person=3	4	case	_	AutoLowConf=Yes"
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)	"6	tu	tu	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+deprel+head"	"6	ji	_	_	_	_	_	_	_	_"
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)	"7	arijodumode	arijodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	obl	_	AutoLowConf=Yes"	"7	tu	tu	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+deprel+head"
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)	"8	du	du	X	x	_	7	dep	_	Auto=lemma+upos+xpos+deprel+head"	"8	arijodumode	arijodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	obl	_	AutoLowConf=Yes"
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)	"9	otodai	otodai	ADP	posp	Number=Sing|Person=3	7	case	_	AutoLowConf=Yes"	"9	du	du	X	x	_	8	dep	_	Auto=lemma+upos+xpos+deprel+head"
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)	"10	.	.	PUNCT	punct	_	2	punct	_	Auto=head"	"10	otodai	otodai	ADP	posp	Number=Sing|Person=3	8	case	_	AutoLowConf=Yes"
+frase	boe_ero_08_16	FFG		“bataruji” → “bataru ji” (2 ocorrências)		"11	.	.	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	nonato2008-a3-pesq-ZePesq.10	FFG		“bataruji” → “bataru ji” (2 ocorrências)	# text = awu itore kugure eruduiwamode baraedu bataruji	# text = awu itore kugure eruduiwamode baraedu bataru ji
+frase	nonato2008-a3-pesq-ZePesq.10	FFG		“bataruji” → “bataru ji” (2 ocorrências)	"6	bataruji	bataruji	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	bataru	bataruji	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a3-pesq-ZePesq.10	FFG		“bataruji” → “bataru ji” (2 ocorrências)		"7	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.42	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = iwogure jawu meriji.	# text = iwogure jawu meri ji.
+frase	nonato2008-a2-03-09-04m.42	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	meriji	meriji	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	meri	meriji	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.42	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.42	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"5	.	.	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.43	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = iwogure awu meriji.	# text = iwogure awu meri ji.
+frase	nonato2008-a2-03-09-04m.43	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	meriji	meriji	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	meri	meriji	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.43	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.43	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"5	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.45	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = iwogure jawu jawu meriji.	# text = iwogure jawu jawu meri ji.
+frase	nonato2008-a2-03-09-04m.45	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	meriji	meriji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	meri	meriji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.45	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.45	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"6	.	.	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.47	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = awu merijire iwogumode.	# text = awu meri jire iwogumode.
+frase	nonato2008-a2-03-09-04m.47	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	merijire	meriji	ADP	posp	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"2	meri	meriji	ADP	posp	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.47	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	iwogumode	iwogu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	jire	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.47	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	iwogumode	iwogu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.47	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.48	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = awu merijire iwogumodukare.	# text = awu meri jire iwogumodukare.
+frase	nonato2008-a2-03-09-04m.48	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	merijire	meriji	ADP	posp	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"2	meri	meriji	ADP	posp	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.48	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	iwogumodukare	iwogu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	jire	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.48	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	iwogumodukare	iwogu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.48	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.49	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = awu meriji iwoguka.	# text = awu meri ji iwoguka.
+frase	nonato2008-a2-03-09-04m.49	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.49	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	iwoguka	wogu	VERB	v	Number=Sing|Person=1|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.49	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	iwoguka	wogu	VERB	v	Number=Sing|Person=1|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.49	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.50	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = awu meriji iwogumoduka.	# text = awu meri ji iwogumoduka.
+frase	nonato2008-a2-03-09-04m.50	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.50	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	iwogumoduka	iwogumoduka	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.50	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	iwogumoduka	iwogumoduka	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.50	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.51	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = awu meriji iwogumodukare.	# text = awu meri ji iwogumodukare.
+frase	nonato2008-a2-03-09-04m.51	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.51	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	iwogumodukare	iwogu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.51	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	iwogumodukare	iwogu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.51	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.62	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = itunure awu meriji iwaika.	# text = itunure awu meri ji iwaika.
+frase	nonato2008-a2-03-09-04m.62	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	meriji	meriji	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	meri	meriji	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.62	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	iwaika	iwaika	NOUN	n	Number=Sing	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"4	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.62	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	iwaika	iwaika	NOUN	n	Number=Sing	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.62	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"6	.	.	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.65	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = awu meriji itumode iwaika.	# text = awu meri ji itumode iwaika.
+frase	nonato2008-a2-03-09-04m.65	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.65	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	itumode	tu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.65	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	iwaika	iwaika	NOUN	n	Number=Sing	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"4	itumode	tu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.65	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	iwaika	iwaika	NOUN	n	Number=Sing	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.65	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"6	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.66	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = awu meriji re itumode iwaika.	# text = awu meri ji re itumode iwaika.
+frase	nonato2008-a2-03-09-04m.66	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.66	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	re	re	X	x	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-03-09-04m.66	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	itumode	tu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	re	re	X	x	_	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.66	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	iwaika	iwaika	NOUN	n	Number=Sing	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"5	itumode	tu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-03-09-04m.66	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	iwaika	iwaika	NOUN	n	Number=Sing	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-03-09-04m.66	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	.	.	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.1	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = itunure iwaikae guru guru tabo awu meriji iwaiga bagai	# text = itunure iwaikae guru guru tabo awu meri ji iwaiga bagai
+frase	nonato2008-a2-05-12-04m.1	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	meriji	meriji	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"7	meri	meriji	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.1	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"8	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.1	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	bagai	bogai	ADP	posp	Number=Sing|Person=3	8	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"	"9	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.1	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"10	bagai	bogai	ADP	posp	Number=Sing|Person=3	9	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"
+frase	nonato2008-a2-05-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = itunure guru guru tabo iwaikae awu meriji iwaiga bagai	# text = itunure guru guru tabo iwaikae awu meri ji iwaiga bagai
+frase	nonato2008-a2-05-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	iwaikae	iwai	PRON	bi	Number=Sing|Person=1|Polarity=Neg|Speech=Ind	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"5	iwaikae	iwai	PRON	bi	Number=Sing|Person=1|Polarity=Neg|Speech=Ind	9	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-05-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	meriji	meriji	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"7	meri	meriji	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"8	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	bagai	bogai	ADP	posp	Number=Sing|Person=3	8	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"	"9	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"10	bagai	bogai	ADP	posp	Number=Sing|Person=3	9	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"
+frase	nonato2008-a2-05-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = itunure guru guru tabo iwaikae iwaiga bagai awu meriji	# text = itunure guru guru tabo iwaikae iwaiga bagai awu meri ji
+frase	nonato2008-a2-05-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	meriji	meriji	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"9	meri	meriji	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"10	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = itunure guru guru tabo awu meriji iwaiga bagai iwaikae	# text = itunure guru guru tabo awu meri ji iwaiga bagai iwaikae
+frase	nonato2008-a2-05-12-04m.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	meriji	meriji	NOUN	n	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	meri	meriji	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"7	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	bagai	bogai	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"	"8	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	iwaikae	iwai	PRON	bi	Number=Sing|Person=1|Polarity=Neg|Speech=Ind	1	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"9	bagai	bogai	ADP	posp	Number=Sing|Person=3	8	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"
+frase	nonato2008-a2-05-12-04m.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"10	iwaikae	iwai	PRON	bi	Number=Sing|Person=1|Polarity=Neg|Speech=Ind	1	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = itunure awu meriji iwaikae iwaiga bagai guru guru tabo	# text = itunure awu meri ji iwaikae iwaiga bagai guru guru tabo
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	meriji	meriji	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	meri	meriji	NOUN	n	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	iwaikae	iwai	PRON	bi	Number=Sing|Person=1|Polarity=Neg|Speech=Ind	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"4	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	iwaikae	iwai	PRON	bi	Number=Sing|Person=1|Polarity=Neg|Speech=Ind	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	bagai	bogai	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"	"6	iwaiga	iwaiga	NOUN	n	Number=Sing|Person=1	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	guru	guru	X	x	_	1	dep	_	Auto=lemma+upos+xpos+feats+head+deprel"	"7	bagai	bogai	ADP	posp	Number=Sing|Person=3	6	case	_	Auto=lemma+upos+xpos+feats+head+deprel|LookupForm=bogai"
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	tabo	tabo	ADP	posp	Number=Sing|Person=3	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo"	"9	guru	guru	X	x	_	1	dep	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.6	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"10	tabo	tabo	ADP	posp	Number=Sing|Person=3	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo"
+frase	nonato2008-a2-05-12-04m.7	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jawu merijire iture	# text = jawu meri jire iture
+frase	nonato2008-a2-05-12-04m.7	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"1	jawu	jawu	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"1	jawu	jawu	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.7	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	merijire	meriji	ADV	adv	Mood=Ind	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"2	meri	meriji	ADV	adv	Mood=Ind	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-05-12-04m.7	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	iture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=tu=re"	"3	jire	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.7	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"4	iture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=i=tu=re"
+frase	nonato2008-a2-05-12-04m.8	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jawu meriji kaiba ture?	# text = jawu meri ji kaiba ture?
+frase	nonato2008-a2-05-12-04m.8	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.8	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	kaiba	kaiba	PRON	pron	PronType=Int	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.8	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	ture	tu	PRON	bi	Mood=Ind|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	kaiba	kaiba	PRON	pron	PronType=Int	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.8	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	?	?	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	ture	tu	PRON	bi	Mood=Ind|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.8	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"6	?	?	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.10	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jorudure adugoji jawu meriji pobo okwai	# text = jorudure adugoji jawu meri ji pobo okwai
+frase	nonato2008-a2-05-12-04m.10	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	meriji	meriji	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	meri	meriji	NOUN	n	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.10	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	pobo	pobo	NOUN	n	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.10	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	okwai	okwai	NOUN	n	_	1	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	pobo	pobo	NOUN	n	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.10	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	okwai	okwai	NOUN	n	_	1	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.11	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jorudure jawu meriji adugoji pobo okwai	# text = jorudure jawu meri ji adugoji pobo okwai
+frase	nonato2008-a2-05-12-04m.11	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	meriji	meriji	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	meri	meriji	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.11	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	adugoji	adugoji	ADP	posp	Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"4	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.11	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	pobo	pobo	NOUN	n	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	adugoji	adugoji	ADP	posp	Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-05-12-04m.11	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	okwai	okwai	NOUN	n	_	1	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	pobo	pobo	NOUN	n	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.11	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	okwai	okwai	NOUN	n	_	1	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jorudure pobo okwai adugoji jawu meriji	# text = jorudure pobo okwai adugoji jawu meri ji
+frase	nonato2008-a2-05-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	meriji	meriji	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	meri	meriji	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jorudure pobo okwai jawu meriji adugoji	# text = jorudure pobo okwai jawu meri ji adugoji
+frase	nonato2008-a2-05-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	meriji	meriji	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	meri	meriji	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	adugoji	duko	ADP	posp	Number=Sing|Person=2	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"6	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	adugoji	duko	ADP	posp	Number=Sing|Person=2	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-05-12-04m.15	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = pobo okwai jawu meriji jorudure adugoji.	# text = pobo okwai jawu meri ji jorudure adugoji.
+frase	nonato2008-a2-05-12-04m.15	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	meriji	meriji	NOUN	n	_	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	meri	meriji	NOUN	n	_	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.15	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.15	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	adugoji	duko	ADP	posp	Number=Sing|Person=2	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"6	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.15	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	.	.	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"7	adugoji	duko	ADP	posp	Number=Sing|Person=2	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-05-12-04m.15	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"8	.	.	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.16	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = imedu ure karo bito pobo tada jawu meriji buodo tabo	# text = imedu ure karo bito pobo tada jawu meri ji buodo tabo
+frase	nonato2008-a2-05-12-04m.16	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	meriji	meriji	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"8	meri	meriji	NOUN	n	_	10	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.16	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	buodo	buodo	NOUN	n	_	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"9	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.16	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"10	tabo	tabo	ADP	posp	Number=Sing|Person=3	9	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo"	"10	buodo	buodo	NOUN	n	_	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.16	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"11	tabo	tabo	ADP	posp	Number=Sing|Person=3	10	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo"
+frase	nonato2008-a2-05-12-04m.17	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = pobo tada imedu ure karo bito jawu meriji buodo tabo.	# text = pobo tada imedu ure karo bito jawu meri ji buodo tabo.
+frase	nonato2008-a2-05-12-04m.17	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	jawu	jawu	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"7	jawu	jawu	NOUN	n	_	10	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.17	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	meriji	meriji	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"8	meri	meriji	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.17	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	buodo	buodo	NOUN	n	_	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"9	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.17	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"10	tabo	tabo	ADP	posp	Number=Sing|Person=3	9	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo"	"10	buodo	buodo	NOUN	n	_	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.17	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"11	.	.	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"11	tabo	tabo	ADP	posp	Number=Sing|Person=3	10	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo"
+frase	nonato2008-a2-05-12-04m.17	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"12	.	.	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.18	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = imedu ure pobo tadakaro bito jawu meriji pobo tada	# text = imedu ure pobo tadakaro bito jawu meri ji pobo tada
+frase	nonato2008-a2-05-12-04m.18	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	meriji	meriji	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"7	meri	meriji	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.18	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	pobo	pobo	NOUN	n	_	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"8	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-05-12-04m.18	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	tada	tada	ADP	posp	Number=Sing|Person=3	8	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"9	pobo	pobo	NOUN	n	_	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.18	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"10	tada	tada	ADP	posp	Number=Sing|Person=3	9	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.19	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = imedu ure pobo tadakaro bito pobo tada jawu meriji	# text = imedu ure pobo tadakaro bito pobo tada jawu meri ji
+frase	nonato2008-a2-05-12-04m.19	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	meriji	meriji	ADP	posp	Number=Sing|Person=3	8	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"9	meri	meriji	ADP	posp	Number=Sing|Person=3	8	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-05-12-04m.19	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"10	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-09-12-04m.2	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jawu meriji Filomena ure kare ewido	# text = jawu meri ji Filomena ure kare ewido
+frase	nonato2008-a2-09-12-04m.2	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	4	dep	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	5	dep	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.2	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	Filomena	Filomena	PROPN	propn	_	2	flat	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-09-12-04m.2	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re"	"4	Filomena	Filomena	PROPN	propn	_	2	flat	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.2	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	kare	karo	NOUN	n	Number=Plur	6	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re"
+frase	nonato2008-a2-09-12-04m.2	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"	"6	kare	karo	NOUN	n	Number=Plur	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.2	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = kaiba, jawu meriji, Filomena ure kare ewido?	# text = kaiba, jawu meri ji, Filomena ure kare ewido?
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	meriji	meriji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	meri	meriji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	,	,	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	Filomena	Filomena	PROPN	propn	_	7	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"6	,	,	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	9	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re"	"7	Filomena	Filomena	PROPN	propn	_	8	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	kare	karo	NOUN	n	Number=Plur	9	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"8	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	10	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"9	ewido	bito	VERB	vt	Number=Plur|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"	"9	kare	karo	NOUN	n	Number=Plur	10	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"10	?	?	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"	"10	ewido	bito	VERB	vt	Number=Plur|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"
+frase	nonato2008-a2-09-12-04m.3	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"11	?	?	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = jawu meriji kaiba Filomenare kare ewido	# text = jawu meri ji kaiba Filomenare kare ewido
+frase	nonato2008-a2-09-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	meriji	meriji	NOUN	n	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	meri	meriji	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	kaiba	kaiba	PRON	pron	PronType=Int	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-09-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	Filomenare	Filomenare	PROPN	propn	_	3	flat	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"4	kaiba	kaiba	PRON	pron	PronType=Int	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	kare	karo	NOUN	n	Number=Plur	6	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	Filomenare	Filomenare	PROPN	propn	_	4	flat	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"	"6	kare	karo	NOUN	n	Number=Plur	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.4	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	ewido	bito	VERB	vt	Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"
+frase	nonato2008-a2-09-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = joruduiwakare jawu merijire Filomenare kare ewido	# text = joruduiwakare jawu meri jire Filomenare kare ewido
+frase	nonato2008-a2-09-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	merijire	meriji	VERB	v	Mood=Ind|Number=Sing|Person=3	6	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	meri	meriji	VERB	v	Mood=Ind|Number=Sing|Person=3	7	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	Filomenare	Filomenare	PROPN	propn	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"4	jire	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-09-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	kare	karo	NOUN	n	Number=Plur	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	Filomenare	Filomenare	PROPN	propn	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	ewido	bito	VERB	vt	Number=Plur|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"	"6	kare	karo	NOUN	n	Number=Plur	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.12	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	ewido	bito	VERB	vt	Number=Plur|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"
+frase	nonato2008-a2-09-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = joruduiwakare jawu meriji kaiba Filomenare kare ewido	# text = joruduiwakare jawu meri ji kaiba Filomenare kare ewido
+frase	nonato2008-a2-09-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	meriji	meriji	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel"	"3	meri	meriji	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	kaiba	kaiba	PRON	pron	PronType=Int	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-09-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	Filomenare	Filomenare	PROPN	propn	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"5	kaiba	kaiba	PRON	pron	PronType=Int	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	kare	karo	NOUN	n	Number=Plur	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	Filomenare	Filomenare	PROPN	propn	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	ewido	bito	VERB	vt	Number=Plur|Person=3	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"	"7	kare	karo	NOUN	n	Number=Plur	8	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.13	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"8	ewido	bito	VERB	vt	Number=Plur|Person=3	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = joruduiwakare jawu merijire kaiba Filomenare kare ewido	# text = joruduiwakare jawu meri jire kaiba Filomenare kare ewido
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"2	jawu	jawu	ADV	adv	_	7	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel"	"2	jawu	jawu	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"3	merijire	meriji	ADV	posp	Mood=Ind|Number=Sing|Person=3	7	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"3	meri	meriji	ADV	posp	Mood=Ind|Number=Sing|Person=3	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"4	kaiba	kaiba	PRON	pron	PronType=Int	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"4	jire	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	Filomenare	Filomenare	PROPN	propn	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"5	kaiba	kaiba	PRON	pron	PronType=Int	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	kare	karo	NOUN	n	Number=Plur	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"	"6	Filomenare	Filomenare	PROPN	propn	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"7	ewido	bito	VERB	vt	Number=Plur|Person=3	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"	"7	kare	karo	NOUN	n	Number=Plur	8	obj	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-09-12-04m.14	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"8	ewido	bito	VERB	vt	Number=Plur|Person=3	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=bito"
+frase	nonato2008-a2-20-08-05m.129	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = ino joru buture awu meriji	# text = ino joru buture awu meri ji
+frase	nonato2008-a2-20-08-05m.129	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	meriji	meriji	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	meri	meriji	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-20-08-05m.129	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"6	ji	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-x10-05.20	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = arudure boe ewogui pobuji awu merijituduji	# text = arudure boe ewogui pobuji awu meri jituduji
+frase	nonato2008-a2-x10-05.20	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"5	awu	awu	DET	dem	Deixis=Prox	6	det	_	Auto=lemma+upos+xpos+feats+head+deprel"	"5	awu	awu	DET	dem	Deixis=Prox	7	det	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a2-x10-05.20	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"6	merijituduji	merijituduji	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"	"6	meri	_	_	_	_	_	_	_	_"
+frase	nonato2008-a2-x10-05.20	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"7	jituduji	merijituduji	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes"
+frase	nonato2008-a3-anta-ZeAnta.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	# text = aroe ekee pobo butumode baito jii awu meriji	# text = aroe ekee pobo butumode baito jii awu meri ji
+frase	nonato2008-a3-anta-ZeAnta.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)	"8	meriji	meriji	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"	"8	meri	meriji	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel"
+frase	nonato2008-a3-anta-ZeAnta.5	FFG		“awu meriji” → “awu meri ji” (36 ocorrências)		"9	ji	_	_	_	_	_	_	_	_"
+frase	161-4	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Egore awuji .	# text = Egore awu ji .
+frase	161-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"2	awuji	awuji	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes"	"2	awu	awuji	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes"
+frase	161-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	Auto=head"	"3	ji	_	_	_	_	_	_	_	_"
+frase	161-4	FFG		“awuji” → “awu ji” (11 ocorrências)		"4	.	.	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	295-4	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Ikodo toro jii ...awuji jice .	# text = Ikodo toro jii ...awu ji jice .
+frase	295-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"5	awuji	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"	"5	awu	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"
+frase	295-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"6	jice	jice	ADV	adv	_	1	advmod	_	Auto=head"	"6	ji	_	_	_	_	_	_	_	_"
+frase	295-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"7	.	.	PUNCT	punct	_	1	punct	_	Auto=head"	"7	jice	jice	ADV	adv	_	1	advmod	_	Auto=head"
+frase	295-4	FFG		“awuji” → “awu ji” (11 ocorrências)		"8	.	.	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	306-3	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Akore awu jire are buodo barigu awuji jicegodu .	# text = Akore awu jire are buodo barigu awu ji jicegodu .
+frase	306-3	FFG		“awuji” → “awu ji” (11 ocorrências)	"7	awuji	awuji	ADP	posp	Number=Sing	6	obl	_	AutoLowConf=Yes"	"7	awu	awuji	ADP	posp	Number=Sing	6	obl	_	AutoLowConf=Yes"
+frase	306-3	FFG		“awuji” → “awu ji” (11 ocorrências)	"8	jicegodu	jicegodu	VERB	v	Number=Sing|Person=3	6	xcomp	_	AutoLowConf=Yes"	"8	ji	_	_	_	_	_	_	_	_"
+frase	306-3	FFG		“awuji” → “awu ji” (11 ocorrências)	"9	.	.	PUNCT	punct	_	6	punct	_	Auto=head"	"9	jicegodu	jicegodu	VERB	v	Number=Sing|Person=3	6	xcomp	_	AutoLowConf=Yes"
+frase	306-3	FFG		“awuji” → “awu ji” (11 ocorrências)		"10	.	.	PUNCT	punct	_	6	punct	_	Auto=head"
+frase	467-8	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Kodo awuji woe. .	# text = Kodo awu ji woe. .
+frase	467-8	FFG		“awuji” → “awu ji” (11 ocorrências)	"2	awuji	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"	"2	awu	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"
+frase	467-8	FFG		“awuji” → “awu ji” (11 ocorrências)	"3	woe	woe	ADV	adv	_	1	advmod	_	Auto=head"	"3	ji	_	_	_	_	_	_	_	_"
+frase	467-8	FFG		“awuji” → “awu ji” (11 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	Auto=head"	"4	woe	woe	ADV	adv	_	1	advmod	_	Auto=head"
+frase	467-8	FFG		“awuji” → “awu ji” (11 ocorrências)		"6	.	.	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	519-8	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Ere roiwado, ere jordiwado, egore awuji, awuji .	# text = Ere roiwado, ere jordiwado, egore awu ji, awu ji .
+frase	519-8	FFG		“awuji” → “awu ji” (11 ocorrências)	"8	awuji	awuji	ADP	posp	Number=Sing|Person=2	7	obl	_	AutoLowConf=Yes"	"8	awu	awuji	ADP	posp	Number=Sing|Person=2	7	obl	_	AutoLowConf=Yes"
+frase	519-8	FFG		“awuji” → “awu ji” (11 ocorrências)	"9	,	,	PUNCT	punct	_	7	punct	_	Auto=head"	"9	ji	_	_	_	_	_	_	_	_"
+frase	519-8	FFG		“awuji” → “awu ji” (11 ocorrências)	"10	awuji	awuji	ADP	posp	Number=Sing|Person=2	2	parataxis	_	AutoLowConf=Yes"	"10	,	,	PUNCT	punct	_	7	punct	_	Auto=head"
+frase	519-8	FFG		“awuji” → “awu ji” (11 ocorrências)	"11	.	.	PUNCT	punct	_	10	punct	_	Auto=head"	"11	awu	awuji	ADP	posp	Number=Sing|Person=2	2	parataxis	_	AutoLowConf=Yes"
+frase	519-8	FFG		“awuji” → “awu ji” (11 ocorrências)		"12	ji	_	_	_	_	_	_	_	_"
+frase	519-8	FFG		“awuji” → “awu ji” (11 ocorrências)		"13	.	.	PUNCT	punct	_	11	punct	_	Auto=head"
+frase	574-11	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Ekare tuwa butudo awuji .	# text = Ekare tuwa butudo awu ji .
+frase	574-11	FFG		“awuji” → “awu ji” (11 ocorrências)	"4	awuji	awuji	ADP	posp	Number=Sing|Person=2	3	obl	_	AutoLowConf=Yes"	"4	awu	awuji	ADP	posp	Number=Sing|Person=2	3	obl	_	AutoLowConf=Yes"
+frase	574-11	FFG		“awuji” → “awu ji” (11 ocorrências)	"5	.	.	PUNCT	punct	_	3	punct	_	Auto=head"	"5	ji	_	_	_	_	_	_	_	_"
+frase	574-11	FFG		“awuji” → “awu ji” (11 ocorrências)		"6	.	.	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	690-10	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Icare amagore boe remawuji .	# text = Icare amagore boe remawu ji .
+frase	690-10	FFG		“awuji” → “awu ji” (11 ocorrências)	"4	remawuji	remawuji	ADP	posp	Number=Sing|Person=3	3	case	_	AutoLowConf=Yes"	"4	remawu	remawuji	ADP	posp	Number=Sing|Person=3	3	case	_	AutoLowConf=Yes"
+frase	690-10	FFG		“awuji” → “awu ji” (11 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	Auto=head"	"5	ji	_	_	_	_	_	_	_	_"
+frase	690-10	FFG		“awuji” → “awu ji” (11 ocorrências)		"6	.	.	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	720-2	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Inagore awuji ikudumode .	# text = Inagore awu ji ikudumode .
+frase	720-2	FFG		“awuji” → “awu ji” (11 ocorrências)	"2	awuji	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"	"2	awu	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"
+frase	720-2	FFG		“awuji” → “awu ji” (11 ocorrências)	"3	ikudumode	kudu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	1	ccomp	_	Auto=lemma+deprel+head"	"3	ji	_	_	_	_	_	_	_	_"
+frase	720-2	FFG		“awuji” → “awu ji” (11 ocorrências)	"4	.	.	PUNCT	punct	_	3	punct	_	Auto=head"	"4	ikudumode	kudu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	1	ccomp	_	Auto=lemma+deprel+head"
+frase	720-2	FFG		“awuji” → “awu ji” (11 ocorrências)		"5	.	.	PUNCT	punct	_	4	punct	_	Auto=head"
+frase	744-4	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Kodo woe awuji rugadu .	# text = Kodo woe awu ji rugadu .
+frase	744-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"3	awuji	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"	"3	awu	awuji	ADP	posp	Number=Sing|Person=2	1	obl	_	AutoLowConf=Yes"
+frase	744-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"4	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head"	"4	ji	_	_	_	_	_	_	_	_"
+frase	744-4	FFG		“awuji” → “awu ji” (11 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	Auto=head"	"5	rugadu	rugadu	ADV	adv	_	1	advmod	_	Auto=head"
+frase	744-4	FFG		“awuji” → “awu ji” (11 ocorrências)		"6	.	.	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	928-11	FFG		“awuji” → “awu ji” (11 ocorrências)	# text = Egore taemarumodukare sal bogai pugeje, nowu sal pemega karaduie, rakaie, mare nowu sal bokware duie rakakaie, barigoduie, nonoie icare boe togwamearuduie boe roji, boe ro remawuji, tuiamedu tabo .	# text = Egore taemarumodukare sal bogai pugeje, nowu sal pemega karaduie, rakaie, mare nowu sal bokware duie rakakaie, barigoduie, nonoie icare boe togwamearuduie boe roji, boe ro remawu ji, tuiamedu tabo .
+frase	928-11	FFG		“awuji” → “awu ji” (11 ocorrências)	"33	remawuji	remawuji	ADV	adv	_	32	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes"	"33	remawu	remawuji	ADV	adv	_	32	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes"
+frase	928-11	FFG		“awuji” → “awu ji” (11 ocorrências)	"34	,	,	PUNCT	punct	_	32	punct	_	Auto=head"	"34	ji	_	_	_	_	_	_	_	_"
+frase	928-11	FFG		“awuji” → “awu ji” (11 ocorrências)	"35	tuiamedu	tuiamedu	NOUN	n	Reflex=Yes	32	obl	_	AutoLowConf=Yes"	"35	,	,	PUNCT	punct	_	32	punct	_	Auto=head"
+frase	928-11	FFG		“awuji” → “awu ji” (11 ocorrências)	"36	tabo	tabo	ADP	posp	Number=Sing|Person=3	35	case	_	Morph=0-tabo|Auto=deprel+head"	"36	tuiamedu	tuiamedu	NOUN	n	Reflex=Yes	32	obl	_	AutoLowConf=Yes"
+frase	928-11	FFG		“awuji” → “awu ji” (11 ocorrências)	"37	.	.	PUNCT	punct	_	35	punct	_	Auto=head"	"37	tabo	tabo	ADP	posp	Number=Sing|Person=3	36	case	_	Morph=0-tabo|Auto=deprel+head"
+frase	928-11	FFG		“awuji” → “awu ji” (11 ocorrências)		"38	.	.	PUNCT	punct	_	36	punct	_	Auto=head"
+frase	AdugoBiri-2.10-24	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ure ca , dukeje icare eregodure ae , marenaruie keje pugeje : marenaruie , marenaruie , eigoia .. .	# text = Ure ca , dukeje icare eregodure ae , marenaruie keje pugeje : marenaruie , marenaruie , eigoia ...
+frase	AdugoBiri-2.10-25	FFG		“.. .” → “...” (244 ocorrências)	# text = Eregodure toro ae , egore waaa , waaa , waaa .. .	# text = Eregodure toro ae , egore waaa , waaa , waaa ...
+frase	7-2	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodure jii .. .	# text = Cegodure jii ...
+frase	7-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	7-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	29-3	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ikodo jii .. .	# text = Ikodo jii ...
+frase	29-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	29-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	51-8	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cemerure rugadu jii .. .	# text = Cemerure rugadu jii ...
+frase	51-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	_"	"4	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	51-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	53-3	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Itaiwore tu .. .	# text = Itaiwore tu ...
+frase	53-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	2	punct	_	_"	"3	...	...	PUNCT	punct	_	2	punct	_	_"
+frase	53-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	57-4	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Iedadure boe co oia keje , iwiapagare tu .. .	# text = Iedadure boe co oia keje , iwiapagare tu ...
+frase	57-4	FFG	sim	“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	2	punct	_	_"	"9	...	...	PUNCT	punct	_	2	punct	_	_"
+frase	57-4	FFG	sim	“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	61-8	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ire iwure tugu .. .	# text = Ire iwure tugu ...
+frase	61-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	_"	"4	...	...	PUNCT	punct	_	2	punct	_	_"
+frase	61-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	62-2	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ikodo kuri .. .	# text = Ikodo kuri ...
+frase	62-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	62-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	68-1	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Itaiwore tu .. .	# text = Itaiwore tu ...
+frase	68-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	68-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	73-5	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ikodo eregodaji .. .	# text = Ikodo eregodaji ...
+frase	73-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	73-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	82-5	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ikodure , nowu tapiradoge epa piji gu .. .	# text = Ikodure , nowu tapiradoge epa piji gu ...
+frase	82-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	1	punct	_	_"	"8	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	82-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	87-1	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	87-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	87-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	87-3	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ikodo jii .. .	# text = Ikodo jii ...
+frase	87-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	87-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	90-5	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ire ike okwaru kowu , ire bo gorido tu , ire kagirido tu .. .	# text = Ire ike okwaru kowu , ire bo gorido tu , ire kagirido tu ...
+frase	90-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"14	..	..	PUNCT	punct	_	12	punct	_	_"	"14	...	...	PUNCT	punct	_	12	punct	_	_"
+frase	90-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"15	.	.	PUNCT	punct	_	12	punct	_	_"	
+frase	95-3	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Icare cedure , cewarudure , cegodo jii .. .	# text = Icare cedure , cewarudure , cegodo jii ...
+frase	95-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	6	punct	_	_"	"8	...	...	PUNCT	punct	_	6	punct	_	_"
+frase	95-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	6	punct	_	_"	
+frase	96-2	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cedure pugeje, cegodo jii .. .	# text = Cedure pugeje, cegodo jii ...
+frase	96-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	4	punct	_	_"	"6	...	...	PUNCT	punct	_	4	punct	_	_"
+frase	96-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	4	punct	_	_"	
+frase	99-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore tu.. .	# text = Itaiwore tu...
+frase	99-3	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	2	punct	_	_"	"3	...	...	PUNCT	punct	_	2	punct	_	_"
+frase	99-3	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	104-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikodure ae kuri tu.. .	# text = Ikodure ae kuri tu...
+frase	104-1	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	_"	"5	...	...	PUNCT	punct	_	3	punct	_	_"
+frase	104-1	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	136-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Cenagore ji boe boe boe.. .	# text = Cenagore ji boe boe boe...
+frase	136-7	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	136-7	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	138-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikodure tabo jii .. .	# text = Ikodure tabo jii ...
+frase	138-6	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	138-6	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	142-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Cegodu tabo...cedaregodure tabo tu.. .	# text = Cegodu tabo...cedaregodure tabo tu...
+frase	142-11	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	_	_	_"	"7	...	...	PUNCT	punct	_	_	_	_	_"
+frase	142-11	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	145-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Inudure jii .. .	# text = Inudure jii ...
+frase	145-3	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	145-3	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	145-4	FFG		“.. .” → “...” (244 ocorrências)	# text = ioku rore pa Iwiapagare tu.. .	# text = ioku rore pa Iwiapagare tu...
+frase	145-4	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	145-4	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	154-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Padure oino tu.. .	# text = Padure oino tu...
+frase	154-9	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	154-9	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	158-2	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	158-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	158-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	169-2	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	169-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	169-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	169-3	FFG		“.. .” → “...” (244 ocorrências)	# text = boe motunure!..Cere pagado pagarogu boe kajeje tai tai tai jii .. .	# text = boe motunure!..Cere pagado pagarogu boe kajeje tai tai tai jii ...
+frase	169-3	FFG		“.. .” → “...” (244 ocorrências)	"14	..	..	PUNCT	punct	_	_	_	_	_"	"14	...	...	PUNCT	punct	_	_	_	_	_"
+frase	169-3	FFG		“.. .” → “...” (244 ocorrências)	"15	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	169-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore tu.. .	# text = Itaiwore tu...
+frase	169-6	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	169-6	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	175-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare imaragodure jii .. .	# text = Icare imaragodure jii ...
+frase	175-1	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	175-1	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	180-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure kuiada kururogu maku inai tu.. .	# text = Ure kuiada kururogu maku inai tu...
+frase	180-2	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	180-2	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	180-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikudure ce ta.. .	# text = Ikudure ce ta...
+frase	180-4	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	180-4	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	180-5	FFG		“.. .” → “...” (244 ocorrências)	# text = ire iemaedo tu...Itaiwore woje, awu Meruri kae tu.. .	# text = ire iemaedo tu...Itaiwore woje, awu Meruri kae tu...
+frase	180-5	FFG		“.. .” → “...” (244 ocorrências)	"12	..	..	PUNCT	punct	_	_	_	_	_"	"12	...	...	PUNCT	punct	_	_	_	_	_"
+frase	180-5	FFG		“.. .” → “...” (244 ocorrências)	"13	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	181-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Inagore Wo!..Itaiwore awu Meruri ji tu.. .	# text = Inagore Wo!..Itaiwore awu Meruri ji tu...
+frase	181-1	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	181-1	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	182-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Iture toro apo jii ...Itaiwore tu.. .	# text = Iture toro apo jii ...Itaiwore tu...
+frase	182-4	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	182-4	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	184-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaregodure cewu akudo paruto tu.. .	# text = Itaregodure cewu akudo paruto tu...
+frase	184-5	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	184-5	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	184-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaregodure cewu ikoda oto kae tu...Icare ire ecewu ino pa bu tu.. .	# text = Itaregodure cewu ikoda oto kae tu...Icare ire ecewu ino pa bu tu...
+frase	184-7	FFG		“.. .” → “...” (244 ocorrências)	"15	..	..	PUNCT	punct	_	_	_	_	_"	"15	...	...	PUNCT	punct	_	_	_	_	_"
+frase	184-7	FFG		“.. .” → “...” (244 ocorrências)	"16	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	190-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Eegarenure!..Icare ere parudo ta...jii ...Oinore egore roiaoji jii .. .	# text = Eegarenure!..Icare ere parudo ta...jii ...Oinore egore roiaoji jii ...
+frase	190-1	FFG		“.. .” → “...” (244 ocorrências)	"15	..	..	PUNCT	punct	_	_	_	_	_"	"15	...	...	PUNCT	punct	_	_	_	_	_"
+frase	190-1	FFG		“.. .” → “...” (244 ocorrências)	"16	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	191-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ere jetorodo oino tu...tu...tu.. .	# text = Ere jetorodo oino tu...tu...tu...
+frase	191-2	FFG		“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	191-2	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	202-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure tugeragu ji.. .	# text = Ure tugeragu ji...
+frase	202-5	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	202-5	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	214-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Akado tu.. .	# text = Akado tu...
+frase	214-3	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	214-3	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	229-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure maku ai tu.. .	# text = Ure maku ai tu...
+frase	229-4	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	229-4	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	239-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Wa wo o, wa wo.. .	# text = Wa wo o, wa wo...
+frase	239-5	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	239-5	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	239-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Oinore akore tumugui tu.. .	# text = Oinore akore tumugui tu...
+frase	239-6	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	239-6	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	242-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Kugarubo piji... .	# text = Kugarubo piji....
+frase	242-3	FFG		“.. .” → “...” (244 ocorrências)	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"	"3	....	....	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	242-3	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	Auto=head"	
+frase	246-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Egore m.. .	# text = Egore m...
+frase	246-2	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	246-2	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	246-3	FFG		“.. .” → “...” (244 ocorrências)	# text = m.. .	# text = m...
+frase	246-3	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	246-3	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	249-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare makore Aroe Enogwariji..Akore Hu...hu.. .	# text = Icare makore Aroe Enogwariji..Akore Hu...hu...
+frase	249-1	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	249-1	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	250-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Akedukeje, Roia Mugurewu pugeje. Akore ekoda karega ba kaie.. .	# text = Akedukeje, Roia Mugurewu pugeje. Akore ekoda karega ba kaie...
+frase	250-1	FFG		“.. .” → “...” (244 ocorrências)	"12	..	..	PUNCT	punct	_	_	_	_	_"	"12	...	...	PUNCT	punct	_	_	_	_	_"
+frase	250-1	FFG		“.. .” → “...” (244 ocorrências)	"13	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	250-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ekoda karega ba kaie.. .	# text = Ekoda karega ba kaie...
+frase	250-2	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	250-2	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	257-15	FFG		“.. .” → “...” (244 ocorrências)	# text = Ere ika akodo do do do do do.. .	# text = Ere ika akodo do do do do do...
+frase	257-15	FFG		“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	257-15	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	257-16	FFG		“.. .” → “...” (244 ocorrências)	# text = Ere pana akodo gu gu gu gu gu... .	# text = Ere pana akodo gu gu gu gu gu....
+frase	257-16	FFG		“.. .” → “...” (244 ocorrências)	"9	...	...	PUNCT	punct	_	_	_	_	_"	"9	....	....	PUNCT	punct	_	_	_	_	_"
+frase	257-16	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	258-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ere ciemagu nowu tuiadu apo gu gu gu gu gu.. .	# text = Ere ciemagu nowu tuiadu apo gu gu gu gu gu...
+frase	258-2	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	258-2	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	267-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Ca, nowu akedukeje icare egore oinoHu hu u.. .	# text = Ca, nowu akedukeje icare egore oinoHu hu u...
+frase	267-1	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	"10	...	...	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"
+frase	267-1	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	267-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Io.. .	# text = Io...
+frase	267-2	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	267-2	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	267-3	FFG		“.. .” → “...” (244 ocorrências)	# text = ho o... .	# text = ho o....
+frase	267-3	FFG		“.. .” → “...” (244 ocorrências)	"3	...	...	PUNCT	punct	_	2	punct	_	Auto=head"	"3	....	....	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	267-3	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	Auto=head"	
+frase	267-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Io.. .	# text = Io...
+frase	267-4	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	267-4	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	267-5	FFG		“.. .” → “...” (244 ocorrências)	# text = ho o.. .	# text = ho o...
+frase	267-5	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	267-5	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	267-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Io.. .	# text = Io...
+frase	267-6	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	267-6	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	267-7	FFG		“.. .” → “...” (244 ocorrências)	# text = ho o.. .	# text = ho o...
+frase	267-7	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	267-7	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	268-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Egore i.. .	# text = Egore i...
+frase	268-11	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	268-11	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	278-8	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ere nowu cibae ewari akodo re re re re re re .. .	# text = Ere nowu cibae ewari akodo re re re re re re ...
+frase	278-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"12	..	..	PUNCT	punct	_	5	punct	_	_"	"12	...	...	PUNCT	punct	_	5	punct	_	_"
+frase	278-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"13	.	.	PUNCT	punct	_	5	punct	_	_"	
+frase	278-10	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ere nowu parira akodo ji ji ji ji ji .. .	# text = Ere nowu parira akodo ji ji ji ji ji ...
+frase	278-10	FFG	sim	“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	4	punct	_	_"	"10	...	...	PUNCT	punct	_	4	punct	_	_"
+frase	278-10	FFG	sim	“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	4	punct	_	_"	
+frase	279-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Nowu aroe maiwu biapagamode tu .. .	# text = Nowu aroe maiwu biapagamode tu ...
+frase	279-7	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	4	punct	_	_"	"6	...	...	PUNCT	punct	_	4	punct	_	_"
+frase	279-7	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	4	punct	_	_"	
+frase	280-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Aroe etawarare akore go go go .. .	# text = Aroe etawarare akore go go go ...
+frase	280-1	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	6	punct	_	Auto=head+deprel"	"7	...	...	PUNCT	punct	_	6	punct	_	Auto=head+deprel"
+frase	280-1	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	285-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare uture pugeje Roia Kurirewuji: :,akore O!..io.. .	# text = Icare uture pugeje Roia Kurirewuji: :,akore O!..io...
+frase	285-6	FFG		“.. .” → “...” (244 ocorrências)	"14	..	..	PUNCT	punct	_	_	_	_	_"	"14	...	...	PUNCT	punct	_	_	_	_	_"
+frase	285-6	FFG		“.. .” → “...” (244 ocorrências)	"15	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	285-7	FFG		“.. .” → “...” (244 ocorrências)	# text = O!..io.. .	# text = O!..io...
+frase	285-7	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	_	punct	_	_"	"5	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	285-7	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	291-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare uture tabo, akore Marena...ruie...e marena...ruie ei...goia...mai...dodo jetuia...rega... Akore, ecewu kodo tabo toro bato, kodure bororo ji jii .. .	# text = Icare uture tabo, akore Marena...ruie...e marena...ruie ei...goia...mai...dodo jetuia...rega... Akore, ecewu kodo tabo toro bato, kodure bororo ji jii ...
+frase	291-1	FFG		“.. .” → “...” (244 ocorrências)	"37	..	..	PUNCT	punct	_	_	_	_	_"	"37	...	...	PUNCT	punct	_	_	_	_	_"
+frase	291-1	FFG		“.. .” → “...” (244 ocorrências)	"38	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	291-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure mugudo tu.. .	# text = Ure mugudo tu...
+frase	291-3	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	291-3	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	297-1	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Icare oinore rore ji, oinore rore ji.. .	# text = Icare oinore rore ji, oinore rore ji...
+frase	297-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	7	punct	_	_"	"9	...	...	PUNCT	punct	_	7	punct	_	_"
+frase	297-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	7	punct	_	_"	
+frase	300-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire ikeragu iaji ta, itaiwore ji tu...itugugodure ji...inagore A!..Cewu boe egore Birikigadurewu, Birikigadurewu ino jiboe kana?.. .	# text = Ire ikeragu iaji ta, itaiwore ji tu...itugugodure ji...inagore A!..Cewu boe egore Birikigadurewu, Birikigadurewu ino jiboe kana?...
+frase	300-2	FFG		“.. .” → “...” (244 ocorrências)	"27	..	..	PUNCT	punct	_	_	_	_	_"	"27	...	...	PUNCT	punct	_	_	_	_	_"
+frase	300-2	FFG		“.. .” → “...” (244 ocorrências)	"28	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	305-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ire iemaedo tu.. .	# text = Icare ire iemaedo tu...
+frase	305-3	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	305-3	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	305-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore noidoiaji tu.. .	# text = Itaiwore noidoiaji tu...
+frase	305-6	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	305-6	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	306-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire iwuodo barigu.. .	# text = Ire iwuodo barigu...
+frase	306-5	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	306-5	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	306-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire imugudo tu.. .	# text = Ire imugudo tu...
+frase	306-12	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	306-12	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	309-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure tumugudo iwugeje jii .. .	# text = Ure tumugudo iwugeje jii ...
+frase	309-3	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	309-3	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	309-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire imugudo keje jii .. .	# text = Ire imugudo keje jii ...
+frase	309-4	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	309-4	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	311-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire bito tu.. .	# text = Ire bito tu...
+frase	311-4	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	311-4	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	331-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Aroe Bataro...Aroe Ikuie.. .	# text = Aroe Bataro...Aroe Ikuie...
+frase	331-3	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	_	_	_"	"6	...	...	PUNCT	punct	_	_	_	_	_"
+frase	331-3	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	331-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Aroe Meriri...Aroe Butore.. .	# text = Aroe Meriri...Aroe Butore...
+frase	331-5	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	_	_	_"	"6	...	...	PUNCT	punct	_	_	_	_	_"
+frase	331-5	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	331-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Cibae Etada, atawuje mato.. .	# text = Cibae Etada, atawuje mato...
+frase	331-8	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	331-8	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	332-2	FFG		“.. .” → “...” (244 ocorrências)	# text = No...no no hu...hu hu.. .	# text = No...no no hu...hu hu...
+frase	332-2	FFG		“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	332-2	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	340-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Enure tugera oto roto taci ji rugadu, ca.. .	# text = Enure tugera oto roto taci ji rugadu, ca...
+frase	340-7	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	340-7	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	358-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Bakoro.. .	# text = Bakoro...
+frase	358-2	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	358-2	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	370-2	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	370-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	370-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	385-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Iture goro goro goro...ikodo jii ...itaregodure tu.. .	# text = Iture goro goro goro...ikodo jii ...itaregodure tu...
+frase	385-4	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	385-4	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	386-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Imugure...imugure...icare boe erore ja.. .	# text = Imugure...imugure...icare boe erore ja...
+frase	386-4	FFG		“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	386-4	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	390-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Ekodo ikori taci.. .	# text = Ekodo ikori taci...
+frase	390-6	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	390-6	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	391-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire iwu tu...moto keje, ire itaiwodo oino.. .	# text = Ire iwu tu...moto keje, ire itaiwodo oino...
+frase	391-7	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	391-7	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	397-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Iwiapagare tu.. .	# text = Iwiapagare tu...
+frase	397-6	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	397-6	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	398-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire ikeragu iwaigaji.. .	# text = Ire ikeragu iwaigaji...
+frase	398-2	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	398-2	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	398-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire iragojedo rugadu.. .	# text = Ire iragojedo rugadu...
+frase	398-4	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	398-4	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	398-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire baiga jodo iwugeje tu.. .	# text = Ire baiga jodo iwugeje tu...
+frase	398-11	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	398-11	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	403-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Cedure, cegodo jii .. .	# text = Cedure, cegodo jii ...
+frase	403-4	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	403-4	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	405-10	FFG		“.. .” → “...” (244 ocorrências)	# text = Buke aregodumode nono, apogo aregodumode nono, cochiworodoge emode paedadudo, emode pado paragojedo ja.. .	# text = Buke aregodumode nono, apogo aregodumode nono, cochiworodoge emode paedadudo, emode pado paragojedo ja...
+frase	405-10	FFG		“.. .” → “...” (244 ocorrências)	"17	..	..	PUNCT	punct	_	_	_	_	_"	"17	...	...	PUNCT	punct	_	_	_	_	_"
+frase	405-10	FFG		“.. .” → “...” (244 ocorrências)	"18	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	406-5	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	406-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	406-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	406-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Egore nowu tubore eparewu padure jice.. .	# text = Egore nowu tubore eparewu padure jice...
+frase	406-9	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	_	_	_"	"7	...	...	PUNCT	punct	_	_	_	_	_"
+frase	406-9	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	407-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Cenudure jii .. .	# text = Cenudure jii ...
+frase	407-2	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	407-2	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	407-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Care cerore ta.. .	# text = Care cerore ta...
+frase	407-9	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	407-9	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	407-11	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	407-11	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	407-11	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	408-1	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	408-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	408-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	408-3	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	408-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	408-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	409-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cegodo jii .. .	# text = Icare cegodo jii ...
+frase	409-6	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	409-6	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	409-7	FFG		“.. .” → “...” (244 ocorrências)	# text = cedaregodure woe baato tu.. .	# text = cedaregodure woe baato tu...
+frase	409-7	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	409-7	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	412-9	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	412-9	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	412-9	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	416-2	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	416-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	416-2	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	418-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ere buke okwa bu puwugeje, ere tagodu cu.. .	# text = Icare ere buke okwa bu puwugeje, ere tagodu cu...
+frase	418-5	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	418-5	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	421-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Ere boe bado ekuda, ere raru bado ekuda ere ewu keje tu.. .	# text = Ere boe bado ekuda, ere raru bado ekuda ere ewu keje tu...
+frase	421-6	FFG		“.. .” → “...” (244 ocorrências)	"14	..	..	PUNCT	punct	_	_	_	_	_"	"14	...	...	PUNCT	punct	_	_	_	_	_"
+frase	421-6	FFG		“.. .” → “...” (244 ocorrências)	"15	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	429-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikodo etododai hum m .. .	# text = Ikodo etododai hum m ...
+frase	429-2	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	1	punct	_	_"	"5	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	429-2	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	430-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire tori to aoraji...to, akurure kuri.. .	# text = Ire tori to aoraji...to, akurure kuri...
+frase	430-12	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	430-12	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	431-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare imugo tu.. .	# text = Icare imugo tu...
+frase	431-2	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	431-2	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	431-21	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire iragojedo pugeje, ca.. .	# text = Ire iragojedo pugeje, ca...
+frase	431-21	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	431-21	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	434-5	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	434-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	434-5	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	435-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Cedaregodure bato tu.. .	# text = Cedaregodure bato tu...
+frase	435-1	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	435-1	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	440-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare uragodure Ure bapo bu nowu jugo kaguru, kuru, toboe bukeje. Akore cireruia...cireruia.. .	# text = Icare uragodure Ure bapo bu nowu jugo kaguru, kuru, toboe bukeje. Akore cireruia...cireruia...
+frase	440-1	FFG		“.. .” → “...” (244 ocorrências)	"19	..	..	PUNCT	punct	_	_	_	_	_"	"19	...	...	PUNCT	punct	_	_	_	_	_"
+frase	440-1	FFG		“.. .” → “...” (244 ocorrências)	"20	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	441-4	FFG		“.. .” → “...” (244 ocorrências)	# text = m.. .	# text = m...
+frase	441-4	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	441-4	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	451-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Inagore M!..m!..ie!.ie!..Kaiba akago ino ji?.. .	# text = Inagore M!..m!..ie!.ie!..Kaiba akago ino ji?...
+frase	451-7	FFG		“.. .” → “...” (244 ocorrências)	"19	..	..	PUNCT	punct	_	_	_	_	_"	"19	...	...	PUNCT	punct	_	_	_	_	_"
+frase	451-7	FFG		“.. .” → “...” (244 ocorrências)	"20	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	452-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Ipadu pegare.. .	# text = Ipadu pegare...
+frase	452-6	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	452-6	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	458-4	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Icare inudure woe tu .. .	# text = Icare inudure woe tu ...
+frase	458-4	FFG	sim	“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	_"	"5	...	...	PUNCT	punct	_	2	punct	_	_"
+frase	458-4	FFG	sim	“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	458-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Dukeje icare boere tudo pui ta.. .	# text = Dukeje icare boere tudo pui ta...
+frase	458-5	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	458-5	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	459-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire ipujodo, ire iragojedo, ire imugudo tu.. .	# text = Ire ipujodo, ire iragojedo, ire imugudo tu...
+frase	459-7	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	459-7	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	459-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore tu...ire iemaedo tu.. .	# text = Itaiwore tu...ire iemaedo tu...
+frase	459-8	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	1	punct	_	Auto=head+deprel"	"7	...	...	PUNCT	punct	_	1	punct	_	Auto=head+deprel"
+frase	459-8	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	465-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Aiwore itogi tu...Ure tugerado oino itae tu.. .	# text = Aiwore itogi tu...Ure tugerado oino itae tu...
+frase	465-6	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	1	punct	_	Auto=head+deprel"	"10	...	...	PUNCT	punct	_	1	punct	_	Auto=head+deprel"
+frase	465-6	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	468-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare uture woje pugeje jii ... .	# text = Icare uture woje pugeje jii ....
+frase	468-11	FFG		“.. .” → “...” (244 ocorrências)	"6	...	...	PUNCT	punct	_	_	punct	_	_"	"6	....	....	PUNCT	punct	_	_	punct	_	_"
+frase	468-11	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	469-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Okware toro jii .. .	# text = Okware toro jii ...
+frase	469-1	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	469-1	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	469-19	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ire itaimo tu.. .	# text = Icare ire itaimo tu...
+frase	469-19	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	469-19	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	469-21	FFG		“.. .” → “...” (244 ocorrências)	# text = Rakojere nono nowu kuga keje tu.. .	# text = Rakojere nono nowu kuga keje tu...
+frase	469-21	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	469-21	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	470-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Imugure nono tu.. .	# text = Imugure nono tu...
+frase	470-4	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	470-4	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	470-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Etaiwore itae tu.. .	# text = Etaiwore itae tu...
+frase	470-9	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	470-9	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	479-15	FFG		“.. .” → “...” (244 ocorrências)	# text = Du inodure itaidudo awu Domingo aregoduwo kuri, kuri, kuri, kuri je ma, iwo Aroe Eimejera mugudo iwabo tada jii .. .	# text = Du inodure itaidudo awu Domingo aregoduwo kuri, kuri, kuri, kuri je ma, iwo Aroe Eimejera mugudo iwabo tada jii ...
+frase	479-15	FFG		“.. .” → “...” (244 ocorrências)	"24	..	..	PUNCT	punct	_	_	_	_	_"	"24	...	...	PUNCT	punct	_	_	_	_	_"
+frase	479-15	FFG		“.. .” → “...” (244 ocorrências)	"25	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	482-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire itugu nowu ino apogoji taci, ikodure apo ce.. .	# text = Ire itugu nowu ino apogoji taci, ikodure apo ce...
+frase	482-12	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	482-12	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	489-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ire iremo toro Igrejato jii ...ire imugudo tu.. .	# text = Icare ire iremo toro Igrejato jii ...ire imugudo tu...
+frase	489-3	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	489-3	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	489-4	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Dukeje icare makore nono, makore nono, makore, makore, makore.. .	# text = Dukeje icare makore nono, makore nono, makore, makore, makore...
+frase	489-4	FFG	sim	“.. .” → “...” (244 ocorrências)	"14	..	..	PUNCT	punct	_	_	_	_	_"	"14	...	...	PUNCT	punct	_	_	_	_	_"
+frase	489-4	FFG	sim	“.. .” → “...” (244 ocorrências)	"15	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	496-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore pobo ji tu.. .	# text = Itaiwore pobo ji tu...
+frase	496-8	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	496-8	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	498-17	FFG		“.. .” → “...” (244 ocorrências)	# text = Tadare ceedure, cere cege pemegado tu.. .	# text = Tadare ceedure, cere cege pemegado tu...
+frase	498-17	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	498-17	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	506-10	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare inojagodure, inagore je je je je.. .	# text = Icare inojagodure, inagore je je je je...
+frase	506-10	FFG		“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	506-10	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	507-13	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikodo apo jii .. .	# text = Ikodo apo jii ...
+frase	507-13	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	507-13	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	509-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikodure etae kuri.. .	# text = Ikodure etae kuri...
+frase	509-1	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	509-1	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	518-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore tu .. .	# text = Itaiwore tu ...
+frase	518-11	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	518-11	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	522-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Ere tugera bu Buturegadu ao keje, Egore tamigi.. .	# text = Ere tugera bu Buturegadu ao keje, Egore tamigi...
+frase	522-6	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	522-6	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	522-7	FFG		“.. .” → “...” (244 ocorrências)	# text = U.. .	# text = U...
+frase	522-7	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	522-7	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	526-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Akedure dukeje icare akogodure, akore pr...pr...pr.. .	# text = Akedure dukeje icare akogodure, akore pr...pr...pr...
+frase	526-6	FFG		“.. .” → “...” (244 ocorrências)	"12	..	..	PUNCT	punct	_	_	_	_	_"	"12	...	...	PUNCT	punct	_	_	_	_	_"
+frase	526-6	FFG		“.. .” → “...” (244 ocorrências)	"13	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	532-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure agulha bu perarogu kajeje je.. .	# text = Ure agulha bu perarogu kajeje je...
+frase	532-8	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	532-8	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	534-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Cedure pugeje jii .. .	# text = Cedure pugeje jii ...
+frase	534-9	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	534-9	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	535-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Cerore ta.. .	# text = Cerore ta...
+frase	535-6	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	535-6	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	536-1	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	536-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	536-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	536-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire peguru tawuje tu.. .	# text = Ire peguru tawuje tu...
+frase	536-12	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	536-12	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	536-15	FFG		“.. .” → “...” (244 ocorrências)	# text = Cere jorugo ta.. .	# text = Cere jorugo ta...
+frase	536-15	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	536-15	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	537-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Pitorire oino tu.. .	# text = Pitorire oino tu...
+frase	537-3	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	537-3	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	537-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ire itamudo tu.. .	# text = Icare ire itamudo tu...
+frase	537-6	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	537-6	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	540-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Dukeje icare ure maku Joku Joru ai ,Akore m.. .	# text = Dukeje icare ure maku Joku Joru ai ,Akore m...
+frase	540-5	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	540-5	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	540-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Inagore No...no no hu...hu hu.. .	# text = Inagore No...no no hu...hu hu...
+frase	540-11	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	540-11	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	548-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikudure kuruce tu.. .	# text = Ikudure kuruce tu...
+frase	548-11	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	548-11	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	551-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Cegodure ebo jii .. .	# text = Cegodure ebo jii ...
+frase	551-2	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	551-2	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	554-14	FFG		“.. .” → “...” (244 ocorrências)	# text = icare cegodure jii ...boeco ji ta.. .	# text = icare cegodure jii ...boeco ji ta...
+frase	554-14	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	2	punct	_	Auto=head+deprel"	"8	...	...	PUNCT	punct	_	2	punct	_	Auto=head+deprel"
+frase	554-14	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	5	punct	_	_"	
+frase	555-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Egore ra...ra...ra...ra.. .	# text = Egore ra...ra...ra...ra...
+frase	555-7	FFG		“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	555-7	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	557-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare makore toro ia tonarege ewogai rabodu.Akore We...we...we.. .	# text = Icare makore toro ia tonarege ewogai rabodu.Akore We...we...we...
+frase	557-2	FFG		“.. .” → “...” (244 ocorrências)	"15	..	..	PUNCT	punct	_	9	punct	_	Auto=head+deprel"	"15	...	...	PUNCT	punct	_	9	punct	_	Auto=head+deprel"
+frase	557-2	FFG		“.. .” → “...” (244 ocorrências)	"16	.	.	PUNCT	punct	_	9	punct	_	_"	
+frase	573-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Uu!..Cere ceiodo ika keje.. .	# text = Uu!..Cere ceiodo ika keje...
+frase	573-11	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	573-11	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	573-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Motor redo ji krrrr.. .	# text = Motor redo ji krrrr...
+frase	573-12	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	573-12	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	573-20	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cedo piji rugadu ta.. .	# text = Icare cedo piji rugadu ta...
+frase	573-20	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	573-20	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	574-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Cere nowu ika bu tu.. .	# text = Cere nowu ika bu tu...
+frase	574-5	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	574-5	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	575-18	FFG		“.. .” → “...” (244 ocorrências)	# text = Padure pobo kajeje pugeje ta.. .	# text = Padure pobo kajeje pugeje ta...
+frase	575-18	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	575-18	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	577-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Cedo pobo to , cere cedaimo tu .. .	# text = Cedo pobo to , cere cedaimo tu ...
+frase	577-1	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	577-1	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	577-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cere farina tugu to Ca.. .	# text = Icare cere farina tugu to Ca...
+frase	577-7	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	577-7	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	578-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Uu!:.. .	# text = Uu!:...
+frase	578-9	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	578-9	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	585-14	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure nowu eka, nowu epeguru, ure jetu pemegado tu.. .	# text = Ure nowu eka, nowu epeguru, ure jetu pemegado tu...
+frase	585-14	FFG		“.. .” → “...” (244 ocorrências)	"12	..	..	PUNCT	punct	_	_	_	_	_"	"12	...	...	PUNCT	punct	_	_	_	_	_"
+frase	585-14	FFG		“.. .” → “...” (244 ocorrências)	"13	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	598-13	FFG		“.. .” → “...” (244 ocorrências)	# text = Inagore iagei tuiedui toro...Pobore keje.. .	# text = Inagore iagei tuiedui toro...Pobore keje...
+frase	598-13	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	598-13	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	598-14	FFG		“.. .” → “...” (244 ocorrências)	# text = Inagore Wo!..Tadarimana kejewugei tuiedui toro.. .	# text = Inagore Wo!..Tadarimana kejewugei tuiedui toro...
+frase	598-14	FFG		“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	598-14	FFG		“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	600-10	FFG		“.. .” → “...” (244 ocorrências)	# text = Jii.. .	# text = Jii...
+frase	600-10	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	600-10	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	605-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Cere jorugo tu.. .	# text = Cere jorugo tu...
+frase	605-9	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	605-9	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	615-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Cere ekowuje parina kudu tabo, jii .. .	# text = Cere ekowuje parina kudu tabo, jii ...
+frase	615-11	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	615-11	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	616-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaore tu je ma, ecewu kaiamo padu tu.. .	# text = Itaore tu je ma, ecewu kaiamo padu tu...
+frase	616-3	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	2	punct	_	Auto=head+deprel"	"10	...	...	PUNCT	punct	_	2	punct	_	Auto=head+deprel"
+frase	616-3	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	616-19	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cenogwagere tu.. .	# text = Icare cenogwagere tu...
+frase	616-19	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	616-19	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	622-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Dukeje icare ure ewadararodugo puwogai We we we we.. .	# text = Dukeje icare ure ewadararodugo puwogai We we we we...
+frase	622-7	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	622-7	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	625-17	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Icare cere boe bu ora paru kae tu.. .	# text = Icare cere boe bu ora paru kae tu...
+frase	625-17	FFG	sim	“.. .” → “...” (244 ocorrências)	"9	..	..	PUNCT	punct	_	_	_	_	_"	"9	...	...	PUNCT	punct	_	_	_	_	_"
+frase	625-17	FFG	sim	“.. .” → “...” (244 ocorrências)	"10	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	629-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Cegodure.. .	# text = Cegodure...
+frase	629-2	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	629-2	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	633-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Care ceiore pamaragodae pegarewu todu reno.. .	# text = Care ceiore pamaragodae pegarewu todu reno...
+frase	633-5	FFG		“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	633-5	FFG		“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	655-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cenudure tu.. .	# text = Icare cenudure tu...
+frase	655-2	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	655-2	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	658-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Emode pagerare, pawurere, pagerare, pawurere Cererugodure, oinore ekure cei tu.. .	# text = Emode pagerare, pawurere, pagerare, pawurere Cererugodure, oinore ekure cei tu...
+frase	658-6	FFG		“.. .” → “...” (244 ocorrências)	"15	..	..	PUNCT	punct	_	_	_	_	_"	"15	...	...	PUNCT	punct	_	_	_	_	_"
+frase	658-6	FFG		“.. .” → “...” (244 ocorrências)	"16	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	663-17	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure redo to joo.. .	# text = Ure redo to joo...
+frase	663-17	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	663-17	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	665-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Kodure cedabo jii .. .	# text = Kodure cedabo jii ...
+frase	665-5	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	665-5	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	674-14	FFG		“.. .” → “...” (244 ocorrências)	# text = Cegodo.. .	# text = Cegodo...
+frase	674-14	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	674-14	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	675-24	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaregodure bato tu.. .	# text = Itaregodure bato tu...
+frase	675-24	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	675-24	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	677-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare inudure jii .. .	# text = Icare inudure jii ...
+frase	677-2	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	677-2	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	677-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore oino tu.. .	# text = Itaiwore oino tu...
+frase	677-6	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	677-6	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	677-20	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire imearudaedo jii je.. .	# text = Ire imearudaedo jii je...
+frase	677-20	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	677-20	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	678-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Irerogu ko tu.. .	# text = Irerogu ko tu...
+frase	678-3	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	678-3	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	681-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ere tugana aogado oino.. .	# text = Icare ere tugana aogado oino...
+frase	681-9	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	681-9	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	681-23	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare boecodure tu.. .	# text = Icare boecodure tu...
+frase	681-23	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	681-23	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	686-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cere cee kabi tu .. .	# text = Icare cere cee kabi tu ...
+frase	686-1	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	686-1	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	691-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure nowu motor jarurugo tr.. .	# text = Ure nowu motor jarurugo tr...
+frase	691-11	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	691-11	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	692-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ceedu pagare tu.. .	# text = Icare ceedu pagare tu...
+frase	692-3	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	692-3	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	692-16	FFG		“.. .” → “...” (244 ocorrências)	# text = Cedaore ji tu.. .	# text = Cedaore ji tu...
+frase	692-16	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	692-16	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	692-18	FFG		“.. .” → “...” (244 ocorrências)	# text = Ceedo woe tu.. .	# text = Ceedo woe tu...
+frase	692-18	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	692-18	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	693-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Cedao paganure ji tu.. .	# text = Cedao paganure ji tu...
+frase	693-12	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	693-12	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	698-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Cenudure jii .. .	# text = Cenudure jii ...
+frase	698-12	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	698-12	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	700-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Cere nowu ika bu tu.. .	# text = Cere nowu ika bu tu...
+frase	700-8	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	700-8	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	701-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cere nowu apu gigudurogu kowuje, parina kudu tabo tu.. .	# text = Icare cere nowu apu gigudurogu kowuje, parina kudu tabo tu...
+frase	701-1	FFG		“.. .” → “...” (244 ocorrências)	"12	..	..	PUNCT	punct	_	_	_	_	_"	"12	...	...	PUNCT	punct	_	_	_	_	_"
+frase	701-1	FFG		“.. .” → “...” (244 ocorrências)	"13	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	709-14	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Iture epiji nowu imedage ewogai.. .	# text = Iture epiji nowu imedage ewogai...
+frase	724-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Dukeje nowu finado João Garimpeiro ure turagojedo, kodo toro.. .	# text = Dukeje nowu finado João Garimpeiro ure turagojedo, kodo toro...
+frase	724-2	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	724-2	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	724-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Mekire.. .	# text = Mekire...
+frase	724-8	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	724-8	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	742-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cere tawuje nowu caminhão piji, kuri je ere taredo caminhão to ceibagi, ere jarurudo rugadu Uuuu.. .	# text = Icare cere tawuje nowu caminhão piji, kuri je ere taredo caminhão to ceibagi, ere jarurudo rugadu Uuuu...
+frase	742-2	FFG		“.. .” → “...” (244 ocorrências)	"20	..	..	PUNCT	punct	_	_	_	_	_"	"20	...	...	PUNCT	punct	_	_	_	_	_"
+frase	742-2	FFG		“.. .” → “...” (244 ocorrências)	"21	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	751-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Egore : Fs fs fs.. .	# text = Egore : Fs fs fs...
+frase	751-8	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	_"	"6	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	751-8	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	752-17	FFG		“.. .” → “...” (244 ocorrências)	# text = Ire bito tu.. .	# text = Ire bito tu...
+frase	752-17	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	752-17	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	755-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Ere mugudo tu.. .	# text = Ere mugudo tu...
+frase	755-5	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	755-5	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	770-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore tu.. .	# text = Itaiwore tu...
+frase	770-7	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	770-7	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	776-3	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Ire aroe kugu bu keje tu.. .	# text = Ire aroe kugu bu keje tu...
+frase	776-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	_	punct	_	_"	"7	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	776-3	FFG	sim	“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	776-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ire ikuredudo tu.. .	# text = Icare ire ikuredudo tu...
+frase	776-8	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	776-8	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	777-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Pobo akore Co.. .	# text = Pobo akore Co...
+frase	777-8	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	777-8	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	781-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore ji tu.. .	# text = Itaiwore ji tu...
+frase	781-7	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	781-7	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	783-1	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Cegodo jii .. .	# text = Cegodo jii ...
+frase	783-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	_"	"3	...	...	PUNCT	punct	_	1	punct	_	_"
+frase	783-1	FFG	sim	“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	784-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Cere cedamudo tu.. .	# text = Cere cedamudo tu...
+frase	784-6	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	784-6	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	786-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cerugodure ei, mare cekare ewidodu kuricigodo: cere ewidodu awarodo tu je.. .	# text = Icare cerugodure ei, mare cekare ewidodu kuricigodo: cere ewidodu awarodo tu je...
+frase	786-3	FFG		“.. .” → “...” (244 ocorrências)	"15	..	..	PUNCT	punct	_	13	punct	_	Auto=head+deprel"	"15	...	...	PUNCT	punct	_	13	punct	_	Auto=head+deprel"
+frase	786-3	FFG		“.. .” → “...” (244 ocorrências)	"16	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	786-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Uu!..Oinore nowu kare kigadurewuge ere tu.. .	# text = Uu!..Oinore nowu kare kigadurewuge ere tu...
+frase	786-5	FFG		“.. .” → “...” (244 ocorrências)	"10	..	..	PUNCT	punct	_	_	_	_	_"	"10	...	...	PUNCT	punct	_	_	_	_	_"
+frase	786-5	FFG		“.. .” → “...” (244 ocorrências)	"11	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	787-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Cererogu kowuje tu.. .	# text = Cererogu kowuje tu...
+frase	787-7	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	787-7	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	800-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare iregodure eregodaji tai tai tai’ Iwiapagare: carro kodure woe awu toridoge ewugeje: m.. .	# text = Icare iregodure eregodaji tai tai tai’ Iwiapagare: carro kodure woe awu toridoge ewugeje: m...
+frase	800-2	FFG		“.. .” → “...” (244 ocorrências)	"18	..	..	PUNCT	punct	_	_	_	_	_"	"18	...	...	PUNCT	punct	_	_	_	_	_"
+frase	800-2	FFG		“.. .” → “...” (244 ocorrências)	"19	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	807-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare Padre Salvador rekodure, ure taredo.. .	# text = Icare Padre Salvador rekodure, ure taredo...
+frase	807-9	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	807-9	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	820-4	FFG		“.. .” → “...” (244 ocorrências)	# text = Cegudure ka.. .	# text = Cegudure ka...
+frase	820-4	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	820-4	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	833-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ere akedudo.. .	# text = Icare ere akedudo...
+frase	833-12	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	833-12	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	835-8	FFG		“.. .” → “...” (244 ocorrências)	# text = Boe erore rugadu tu.. .	# text = Boe erore rugadu tu...
+frase	835-8	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	835-8	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	837-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure togwa kurido Boe etai, Pao Pemo bogai, ure bie ierabrarewo Boe ei.. .	# text = Ure togwa kurido Boe etai, Pao Pemo bogai, ure bie ierabrarewo Boe ei...
+frase	837-7	FFG		“.. .” → “...” (244 ocorrências)	"16	..	..	PUNCT	punct	_	_	_	_	_"	"16	...	...	PUNCT	punct	_	_	_	_	_"
+frase	837-7	FFG		“.. .” → “...” (244 ocorrências)	"17	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	860-11	FFG		“.. .” → “...” (244 ocorrências)	# text = Cedaregodo paru kae tu.. .	# text = Cedaregodo paru kae tu...
+frase	860-11	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	860-11	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	864-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Cegodure jii ...cedaregodure woe bato tu.. .	# text = Cegodure jii ...cedaregodure woe bato tu...
+frase	864-12	FFG		“.. .” → “...” (244 ocorrências)	"8	..	..	PUNCT	punct	_	_	_	_	_"	"8	...	...	PUNCT	punct	_	_	_	_	_"
+frase	864-12	FFG		“.. .” → “...” (244 ocorrências)	"9	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	882-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cenudure tu.. .	# text = Icare cenudure tu...
+frase	882-1	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	882-1	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	883-16	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare cererogu ko tu.. .	# text = Icare cererogu ko tu...
+frase	883-16	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	883-16	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	884-18	FFG		“.. .” → “...” (244 ocorrências)	# text = Boe erore ta.. .	# text = Boe erore ta...
+frase	884-18	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	884-18	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	895-8	FFG	sim	“.. .” → “...” (244 ocorrências)	# text = Icare ure caminhão reko rugadu m .. .	# text = Icare ure caminhão reko rugadu m ...
+frase	895-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"7	..	..	PUNCT	punct	_	4	punct	_	_"	"7	...	...	PUNCT	punct	_	4	punct	_	_"
+frase	895-8	FFG	sim	“.. .” → “...” (244 ocorrências)	"8	.	.	PUNCT	punct	_	4	punct	_	_"	
+frase	905-8	FFG		“.. .” → “...” (244 ocorrências)	# text = No...nono hu.. .	# text = No...nono hu...
+frase	905-8	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	_	punct	_	_"	"5	...	...	PUNCT	punct	_	_	punct	_	_"
+frase	905-8	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	905-9	FFG		“.. .” → “...” (244 ocorrências)	# text = hu.. .	# text = hu...
+frase	905-9	FFG		“.. .” → “...” (244 ocorrências)	"2	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"2	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	905-9	FFG		“.. .” → “...” (244 ocorrências)	"3	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	906-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure tugeragu ji toredu piji.. .	# text = Ure tugeragu ji toredu piji...
+frase	906-3	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	906-3	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	906-9	FFG		“.. .” → “...” (244 ocorrências)	# text = Eroia ino pugeje.. .	# text = Eroia ino pugeje...
+frase	906-9	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	906-9	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	916-20	FFG		“.. .” → “...” (244 ocorrências)	# text = Care cenogwagere tu.. .	# text = Care cenogwagere tu...
+frase	916-20	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	916-20	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	918-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Dukeje icare aije akogodure tb!..tb...tb.. .	# text = Dukeje icare aije akogodure tb!..tb...tb...
+frase	918-5	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	4	punct	_	Auto=head+deprel"	"11	...	...	PUNCT	punct	_	4	punct	_	Auto=head+deprel"
+frase	918-5	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	922-17	FFG		“.. .” → “...” (244 ocorrências)	# text = Ure tumugudo ewugeje.. .	# text = Ure tumugudo ewugeje...
+frase	922-17	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	922-17	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	
+frase	925-19	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare ere mugudo tu.. .	# text = Icare ere mugudo tu...
+frase	925-19	FFG		“.. .” → “...” (244 ocorrências)	"5	..	..	PUNCT	punct	_	3	punct	_	Auto=head"	"5	...	...	PUNCT	punct	_	3	punct	_	Auto=head"
+frase	925-19	FFG		“.. .” → “...” (244 ocorrências)	"6	.	.	PUNCT	punct	_	3	punct	_	_"	
+frase	926-15	FFG		“.. .” → “...” (244 ocorrências)	# text = Nowu caminhão kudugodure jamedu, akore piii...piii...piii.. .	# text = Nowu caminhão kudugodure jamedu, akore piii...piii...piii...
+frase	926-15	FFG		“.. .” → “...” (244 ocorrências)	"12	..	..	PUNCT	punct	_	_	_	_	_"	"12	...	...	PUNCT	punct	_	_	_	_	_"
+frase	926-15	FFG		“.. .” → “...” (244 ocorrências)	"13	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	932-5	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaiwore ji tu.. .	# text = Itaiwore ji tu...
+frase	932-5	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	932-5	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	932-10	FFG		“.. .” → “...” (244 ocorrências)	# text = Itaore tu.. .	# text = Itaore tu...
+frase	932-10	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	932-10	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	934-7	FFG		“.. .” → “...” (244 ocorrências)	# text = Ipuredugodukejere icare meriri kudure kuri...kuri...kur i.. .	# text = Ipuredugodukejere icare meriri kudure kuri...kuri...kur i...
+frase	934-7	FFG		“.. .” → “...” (244 ocorrências)	"11	..	..	PUNCT	punct	_	_	_	_	_"	"11	...	...	PUNCT	punct	_	_	_	_	_"
+frase	934-7	FFG		“.. .” → “...” (244 ocorrências)	"12	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	944-3	FFG		“.. .” → “...” (244 ocorrências)	# text = Tamigi...tamigi...tamigi.. .	# text = Tamigi...tamigi...tamigi...
+frase	944-3	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	_	_	_"	"6	...	...	PUNCT	punct	_	_	_	_	_"
+frase	944-3	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	punct	_	_"	
+frase	946-12	FFG		“.. .” → “...” (244 ocorrências)	# text = Boe etaidure turagoduwo, Boe eture boeco ji bakujebiji, awu birewuge enoroe tabo, ekudawurogu tabo.. .	# text = Boe etaidure turagoduwo, Boe eture boeco ji bakujebiji, awu birewuge enoroe tabo, ekudawurogu tabo...
+frase	946-12	FFG		“.. .” → “...” (244 ocorrências)	"18	..	..	PUNCT	punct	_	_	_	_	_"	"18	...	...	PUNCT	punct	_	_	_	_	_"
+frase	946-12	FFG		“.. .” → “...” (244 ocorrências)	"19	.	.	PUNCT	punct	_	_	_	_	_"	
+frase	954-2	FFG		“.. .” → “...” (244 ocorrências)	# text = Ikodure jii .. .	# text = Ikodure jii ...
+frase	954-2	FFG		“.. .” → “...” (244 ocorrências)	"3	..	..	PUNCT	punct	_	1	punct	_	Auto=head"	"3	...	...	PUNCT	punct	_	1	punct	_	Auto=head"
+frase	954-2	FFG		“.. .” → “...” (244 ocorrências)	"4	.	.	PUNCT	punct	_	1	punct	_	_"	
+frase	954-6	FFG		“.. .” → “...” (244 ocorrências)	# text = Ike okwarurogu ire kowuje tu.. .	# text = Ike okwarurogu ire kowuje tu...
+frase	954-6	FFG		“.. .” → “...” (244 ocorrências)	"6	..	..	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"	"6	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats"
+frase	954-6	FFG		“.. .” → “...” (244 ocorrências)	"7	.	.	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats"	
+frase	966-1	FFG		“.. .” → “...” (244 ocorrências)	# text = Icare boecodure tu.. .	# text = Icare boecodure tu...
+frase	966-1	FFG		“.. .” → “...” (244 ocorrências)	"4	..	..	PUNCT	punct	_	2	punct	_	Auto=head"	"4	...	...	PUNCT	punct	_	2	punct	_	Auto=head"
+frase	966-1	FFG		“.. .” → “...” (244 ocorrências)	"5	.	.	PUNCT	punct	_	2	punct	_	_"	

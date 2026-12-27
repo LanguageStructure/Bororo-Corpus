@@ -1,6 +1,6 @@
 {
  "schema": "corbo-annotation-coverage/v1",
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "source": "CorBo/Corpus_Files/CorBo.conllu",
  "definitions": {
   "gold": "anotação manual, sintaxe completa, sem erros estruturais",
@@ -12,50 +12,50 @@
   "units": 14235,
   "pending_tokenization": 259,
   "sentences": 13976,
-  "tokens": 101309,
+  "tokens": 101117,
   "sentences_full_syntax": 13396,
   "gold_sentences": 2099,
   "silver_sentences": 11245,
   "review_sentences": 632,
-  "gold_tokens": 11374,
-  "silver_tokens": 83093,
+  "gold_tokens": 11343,
+  "silver_tokens": 83029,
   "pct_tokens_lemma": 99.7,
   "pct_tokens_upos": 99.8,
-  "pct_tokens_feats": 52.7,
-  "pct_tokens_automatic": 74.8
+  "pct_tokens_feats": 52.8,
+  "pct_tokens_automatic": 74.9
  },
  "groups": {
   "numérico (NNN-N)": {
    "units": 10590,
    "pending_tokenization": 236,
    "sentences": 10354,
-   "tokens": 69772,
+   "tokens": 69542,
    "sentences_full_syntax": 9805,
    "gold_sentences": 1102,
    "silver_sentences": 8657,
    "review_sentences": 595,
-   "gold_tokens": 6349,
-   "silver_tokens": 57327,
+   "gold_tokens": 6318,
+   "silver_tokens": 57225,
    "pct_tokens_lemma": 99.7,
    "pct_tokens_upos": 99.7,
-   "pct_tokens_feats": 50.1,
-   "pct_tokens_automatic": 74.4
+   "pct_tokens_feats": 50.3,
+   "pct_tokens_automatic": 74.6
   },
   "nonato": {
    "units": 1458,
    "pending_tokenization": 0,
    "sentences": 1458,
-   "tokens": 5500,
+   "tokens": 5537,
    "sentences_full_syntax": 1458,
    "gold_sentences": 0,
    "silver_sentences": 1458,
    "review_sentences": 0,
    "gold_tokens": 0,
-   "silver_tokens": 5500,
+   "silver_tokens": 5537,
    "pct_tokens_lemma": 100.0,
    "pct_tokens_upos": 100.0,
    "pct_tokens_feats": 64.6,
-   "pct_tokens_automatic": 98.5
+   "pct_tokens_automatic": 97.0
   },
   "dic": {
    "units": 972,
@@ -93,17 +93,17 @@
    "units": 288,
    "pending_tokenization": 2,
    "sentences": 286,
-   "tokens": 4604,
+   "tokens": 4605,
    "sentences_full_syntax": 270,
    "gold_sentences": 51,
    "silver_sentences": 214,
    "review_sentences": 21,
    "gold_tokens": 528,
-   "silver_tokens": 3536,
+   "silver_tokens": 3537,
    "pct_tokens_lemma": 99.2,
    "pct_tokens_upos": 99.2,
    "pct_tokens_feats": 49.2,
-   "pct_tokens_automatic": 68.9
+   "pct_tokens_automatic": 68.8
   },
   "AdugoBiri": {
    "units": 82,

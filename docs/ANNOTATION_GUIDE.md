@@ -754,3 +754,17 @@ Análise das divisões, por decisão de FFG (`scripts/fix_fila_editor_acertos_20
 - *egoino duji* → *ego oino duji* (794-10, 934-18): *ego* é VERB, lema *ako*, `Number=Plur|Person=3`.
 - boe_ero_02_06: *batarure* é VERB, lema *bataru*, `Mood=Ind|Number=Sing|Person=3`; a frase passa ao gold;
 - boe_ero_01_34 e boe_ero_01_42: aspas restantes retiradas.
+
+## Fila do Editor do CorBo, 2ª integração (27/12/2026)
+
+292 frases (registro `CorBo/validation/editor_20261227_editor.tsv`): reticências `.. .` → `...` (244, um token só);
+*bataruji* → *bataru ji* (2), *awu meriji* → *awu meri ji* (36, com *jawu* e *jire*), *awuji* → *awu ji* (11, inclusive
+*remawuji* → *remawu ji* em 690-10 e 928-11).
+
+Análise das divisões, por decisão de FFG (`scripts/fix_fila_editor_ji_20261227.py`, registro
+`CorBo/validation/fila_editor_ji_20261227.tsv`; sem `Auto=` nos tokens acertados):
+- *ji*: ADP, lema *ji*, `Number=Sing|Person=3`, `Morph=0-ji`, `case` da palavra anterior; *jire* é *ji* com indicativo (`Mood=Ind`);
+- *meri*, *bataru*: NOUN; *awu* sem nome: PRON, `Deixis=Prox|PronType=Dem`; *awu*/*jawu* antes de *meri*: DET, `det`;
+- a palavra inteira passa a sua relação à primeira parte; se era `case` do nome anterior (*jawu* + *meriji*), o nome novo
+  toma o lugar dele na árvore;
+- *awu merijituduji* → *awu meri jituduji* (nonato2008-a2-x10-05.20): *jituduji* ADP, `case`, como nas outras frases.
