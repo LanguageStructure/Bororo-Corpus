@@ -819,3 +819,12 @@ Análise e acertos, por decisão de FFG (`scripts/fix_fila_editor_rogu_20261227.
 - as marcas `Auto=` das colunas herdadas são mantidas;
 - a posposição fica separada: *kururogu ji*, *kururogu to*, *kururogu ce*;
 - *rogu* não se liga à pontuação.
+
+## Fila do Editor do CorBo, 7ª integração (27/12/2026)
+
+*roguji* → *rogu ji* onde já estava ligado (*tugeroguji* → *tugerogu ji*; registro
+`CorBo/validation/editor_20261227f_editor.tsv`; 104 unidades na fila, 71 já corrigidas na 6ª integração). Acertos por decisão de
+FFG (`scripts/fix_fila_editor_roguji_20261227.py`, registro `CorBo/validation/fila_editor_roguji_20261227.tsv`):
+- *ikerogu ji* (nonato2008-a2-19-08-05m.37): *ikerogu* é NOUN, lema *ke*, 1ª pessoa, `Degree=Dim`; *ji* é ADP, `case`;
+- *dierurogu jire ji* (nonato2008-a3-anta-ZeAnta.60): *dierurogu* é NOUN, `Degree=Dim`, raiz; *jire* é *ji* com `Mood=Ind`, `case`;
+- nos textos documentais, *-roguto* e *-roguce* também se separam (*baporogu to*, *koborogu ce*), e *tudurogujii* → *tudurogu jii*.
