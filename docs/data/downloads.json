@@ -10,7 +10,7 @@
    "path": "docs/downloads/corbo-parallel.tsv",
    "url": "downloads/corbo-parallel.tsv",
    "format": "TSV (UTF-8)",
-   "bytes": 3786118,
+   "bytes": 3785637,
    "pt": "Todas as unidades documentais publicadas, com coleção, estado editorial, texto Bororo e tradução portuguesa quando existe.",
    "en": "All published documentary units, with collection, editorial status, Bororo text and Portuguese translation when available.",
    "counts_pt": "15.821 unidades · 6.572 com tradução",
@@ -22,7 +22,7 @@
    "path": "docs/downloads/pao-kurirewu-bataru.tsv",
    "url": "downloads/pao-kurirewu-bataru.tsv",
    "format": "TSV (UTF-8)",
-   "bytes": 2311420,
+   "bytes": 2311402,
    "pt": "Novo Testamento Pao Kurirewu Bataru Kurirewu (© 2019 Wycliffe Bible Translators), ortografia adaptada ao CorBo. Licença própria: CC BY-NC-ND 4.0 (uso não comercial), não CC BY 4.0.",
    "en": "New Testament Pao Kurirewu Bataru Kurirewu (© 2019 Wycliffe Bible Translators), orthography adapted to CorBo. Separate license: CC BY-NC-ND 4.0 (non-commercial), not CC BY 4.0.",
    "counts_pt": "8.281 unidades",
@@ -34,11 +34,11 @@
    "path": "CorBo/Corpus_Files/CorBo.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/CorBo.conllu",
    "format": "CoNLL-U",
-   "bytes": 9781276,
+   "bytes": 9779315,
    "pt": "Arquivo canônico de anotação (lemas, classes, traços, dependências), incluindo anotação automática marcada com Auto=.",
    "en": "Canonical annotation file (lemmas, POS, features, dependencies), including automatic annotation marked with Auto=.",
-   "counts_pt": "14.235 sentenças · 101.157 tokens",
-   "counts_en": "14,235 sentences · 101,157 tokens"
+   "counts_pt": "14.235 sentenças · 101.118 tokens",
+   "counts_en": "14,235 sentences · 101,118 tokens"
   },
   {
    "group": "anotacao",
@@ -46,11 +46,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.gold.conllu",
    "format": "CoNLL-U",
-   "bytes": 812491,
+   "bytes": 812469,
    "pt": "Camada gold: só anotação manual, sintaxe completa, sem erros estruturais.",
    "en": "Gold layer: manual annotation only, complete syntax, no structural errors.",
-   "counts_pt": "2.099 sentenças · 11.344 tokens",
-   "counts_en": "2,099 sentences · 11,344 tokens"
+   "counts_pt": "2.099 sentenças · 11.343 tokens",
+   "counts_en": "2,099 sentences · 11,343 tokens"
   },
   {
    "group": "anotacao",
@@ -58,11 +58,11 @@
    "path": "CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "url": "https://raw.githubusercontent.com/LanguageStructure/Bororo-Corpus/main/CorBo/Corpus_Files/splits/CorBo.silver.conllu",
    "format": "CoNLL-U",
-   "bytes": 8400733,
+   "bytes": 8398959,
    "pt": "Camada silver: estruturalmente válida, com anotação automática.",
    "en": "Silver layer: structurally valid, includes automatic annotation.",
-   "counts_pt": "11.245 sentenças · 83.064 tokens",
-   "counts_en": "11,245 sentences · 83,064 tokens"
+   "counts_pt": "11.245 sentenças · 83.032 tokens",
+   "counts_en": "11,245 sentences · 83,032 tokens"
   },
   {
    "group": "anotacao",
@@ -118,7 +118,7 @@
    "path": "docs/ANNOTATION_GUIDE.md",
    "url": "https://github.com/LanguageStructure/Bororo-Corpus/blob/main/docs/ANNOTATION_GUIDE.md",
    "format": "Markdown",
-   "bytes": 62945,
+   "bytes": 63796,
    "pt": "Guia de anotação do CoNLL-U.",
    "en": "CoNLL-U annotation guide (Portuguese).",
    "counts_pt": "",

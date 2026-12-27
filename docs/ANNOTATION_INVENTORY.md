@@ -10,19 +10,19 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 21605 |
 | `VERB` | verbo | 19550 |
-| `NOUN` | substantivo | 18946 |
-| `ADV` | advérbio | 12319 |
+| `NOUN` | substantivo | 18925 |
+| `ADV` | advérbio | 12314 |
 | `ADP` | posposição | 9737 |
 | `PRON` | pronome | 7181 |
 | `PROPN` | nome próprio | 3807 |
 | `DET` | determinante/artigo/demonstrativo | 3246 |
-| `X` | outro / não classificado | 1933 |
+| `X` | outro / não classificado | 1925 |
 | `AUX` | auxiliar | 697 |
-| `PART` | partícula | 562 |
+| `PART` | partícula | 561 |
 | `CCONJ` | conjunção coordenativa | 482 |
 | `INTJ` | interjeição | 456 |
 | `SCONJ` | conjunção subordinativa | 244 |
-| `_` | **fora do UD — revisar** | 231 |
+| `_` | **fora do UD — revisar** | 227 |
 | `NUM` | numeral | 161 |
 
 ## XPOS (rótulos do projeto) → UPOS
@@ -30,23 +30,23 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (21605) |
-| `n` | `NOUN` (18866), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (18845), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15119), `NOUN` (57), `ADV` (8) |
-| `adv` | `ADV` (12264), `X` (1), `NOUN` (1), `VERB` (1), `PRON` (1) |
+| `adv` | `ADV` (12259), `NOUN` (1), `VERB` (1), `PRON` (1) |
 | `posp` | `ADP` (9729), `ADV` (3), `NOUN` (2) |
 | `bi` | `PRON` (5957), `PROPN` (1) |
 | `propn` | `PROPN` (3759) |
 | `vt` | `VERB` (2602) |
 | `dem` | `DET` (2470) |
-| `x` | `X` (1922), `AUX` (9), `SCONJ` (2), `ADV` (1) |
+| `x` | `X` (1915), `AUX` (9), `SCONJ` (2), `ADV` (1) |
 | `vi` | `VERB` (1763), `X` (1) |
 | `pron` | `PRON` (1210), `PROPN` (2) |
 | `aux` | `AUX` (688) |
 | `det` | `DET` (663) |
-| `prcl` | `PART` (559) |
+| `prcl` | `PART` (558) |
 | `cconj` | `CCONJ` (480) |
 | `intj` | `INTJ` (456) |
-| `_` | `_` (231), `PROPN` (40), `VERB` (32), `NOUN` (19), `ADV` (6), `PART` (3), `PRON` (2), `ADP` (1), `X` (1) |
+| `_` | `_` (227), `PROPN` (40), `VERB` (32), `NOUN` (19), `ADV` (6), `PART` (3), `PRON` (2), `ADP` (1), `X` (1) |
 | `sconj` | `SCONJ` (242), `ADV` (1) |
 | `num` | `NUM` (160) |
 | `art` | `DET` (112) |
@@ -71,22 +71,22 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---:|
 | `punct` | 21570 |
 | `root` | 13634 |
-| `nsubj` | 11765 |
-| `advmod` | 11341 |
+| `nsubj` | 11762 |
+| `advmod` | 11336 |
 | `obl` | 8969 |
 | `parataxis` | 5532 |
-| `nmod` | 5309 |
+| `nmod` | 5291 |
 | `case` | 5288 |
 | `ccomp` | 3242 |
-| `_` | 3193 |
+| `_` | 3189 |
 | `det` | 2776 |
 | `obj` | 2713 |
-| `dep` | 1443 |
-| `flat` | 1265 |
+| `dep` | 1438 |
+| `flat` | 1262 |
 | `conj` | 918 |
 | `aux` | 629 |
 | `cc` | 467 |
-| `discourse` | 393 |
+| `discourse` | 392 |
 | `xcomp` | 217 |
 | `mark` | 127 |
 | `appos` | 112 |
@@ -112,7 +112,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Clusivity` | `Ind` | CorBo | (sem descrição) | 3 |
 | `Definite` | `Ind` | UD | indefinido | 779 |
 | `Degree` | `Aug` | UD | aumentativo | 3 |
-| `Degree` | `Dim` | UD | diminutivo | 588 |
+| `Degree` | `Dim` | UD | diminutivo | 612 |
 | `Deixis` | `Med` | UD | medial | 1665 |
 | `Deixis` | `Nvis` | UD | não visível | 47 |
 | `Deixis` | `Prox` | UD | proximal | 580 |
@@ -123,7 +123,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Gender` | `Masc` | UD | masculino (empréstimos?) | 2 |
 | `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 31 |
 | `Mood` | `Imp` | UD | imperativo | 284 |
-| `Mood` | `Ind` | UD | indicativo | 18863 |
+| `Mood` | `Ind` | UD | indicativo | 18864 |
 | `Mood` | `Opt` | UD | optativo | 40 |
 | `Mood` | `Qop` | CorBo | (sem descrição) | 3 |
 | `Mood` | `Quot` | UD | quotativo (a confirmar) | 91 |
