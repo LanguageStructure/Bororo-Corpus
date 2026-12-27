@@ -846,3 +846,8 @@ Decisões de FFG na mesma data (`scripts/apply_uradu_jugo_kaba_20261227.py`, reg
 - *radu* é a única partícula que entra entre o pronome (bi) e o indicativo: *uradure* = PRON, lema *u*,
   `Intens=Yes|Mood=Ind|Number=Sing|Person=3` (3 ocorrências). Outras pessoas (*iradure*, *pagaradure*…) e *radure* em aberto;
 - *jugorewu* "porco": lema *jugo*, `Mood=Ind|Nomzr=Rel`.
+
+*-roguto* e *-roguce* na camada anotada (`scripts/fix_rogu_to_ce_20261227.py`, registro
+`CorBo/validation/rogu_to_ce_20261227.tsv`), por decisão de FFG: *bakurirewuroguto* → *ba kurirewurogu to* (Mc 8.26, com a árvore
+de Mc 1.9), *riruroguto* → *rirurogu to* (dic_0838), *awuroguce* → *awurogu ce* (843-2). *awurogu* é PRON, lema *awu*: *awu*
+pode ser DET ou PRON, nunca NOUN. À espera de FFG: *boturoguto* (Mc 11.2) e *akeroguto to* (888-8).
