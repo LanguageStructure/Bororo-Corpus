@@ -768,3 +768,19 @@ Análise das divisões, por decisão de FFG (`scripts/fix_fila_editor_ji_2026122
 - a palavra inteira passa a sua relação à primeira parte; se era `case` do nome anterior (*jawu* + *meriji*), o nome novo
   toma o lugar dele na árvore;
 - *awu merijituduji* → *awu meri jituduji* (nonato2008-a2-x10-05.20): *jituduji* ADP, `case`, como nas outras frases.
+
+## Fila do Editor do CorBo, 3ª integração (27/12/2026)
+
+593 unidades, 36 frases anotadas e 557 textos documentais (registro `CorBo/validation/editor_20261227b_editor.tsv`):
+*baruto* → *baru to* (também *urubaru to*, *orebaru to*, *baru towu*, *baru todu*), *mototo* → *moto to*, *U!* → *Uu!*,
+dois-pontos retirados depois de *Egore*.
+
+- Análise (`scripts/fix_fila_editor_to_20261227.py`, registro `CorBo/validation/fila_editor_to_20261227.tsv`; sem `Auto=`):
+  *to* é ADP, lema *to*, `Number=Sing|Person=3`, `Morph=0-to`, `case`; *baru*, *moto*, *urubaru* são NOUN, com a relação
+  da palavra inteira.
+- **Sem dois-pontos depois de *ako(re)* "dizer" e de *mako* "falar"**, em todas as formas (*inagore*, *akagodo*, *akomode*,
+  *cenagore*, *tagoi*, *egomode*, *imagore*, *cemagore*, *makore*…), nos textos documentais e nas frases anotadas
+  (`scripts/apply_dois_pontos_fala_20261227.py`, registro `CorBo/validation/dois_pontos_fala_20261227.tsv`); o travessão ou
+  hífen de fala logo depois sai junto. Ficam *akogodure* "latiu" e o nome do canto *Jure ika ako*. As fontes ficam como
+  impressas. Rodar de novo depois de um importador que regrave as tabelas (Enciclopédia II, Catecismo 1919, Pajé Maria
+  Pedrosa).
