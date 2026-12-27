@@ -110057,7 +110057,7 @@
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 843-2
-# text = Tagu awuroguce.Akore ino karega .
+# text = Tagu awurogu ce.Akore ino karega .
 # text_source = - Tagu awuroguce.Akore ino karega .
 # text_por = - Isto não é meu, não é minha cabeça, não é meu coração.
 # text_eng =
@@ -110065,13 +110065,14 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 7/8
 # orig_ids = 1 2 3 4 5 6 9 10 11
-1	Tagu	tagu	PROPN	propn	Number=Plur|Person=2	4	nsubj	_	AutoLowConf=Yes
-2	awuroguce	roguce	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-3	.	.	PUNCT	punct	_	2	punct	_	Auto=head
-4	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-5	ino	o	PROPN	propn	Number=Plur|Person=1	4	ccomp	_	_
-6	karega	karega	AUX	aux	Polarity=Neg	5	aux	_	Auto=deprel+head
-7	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+1	Tagu	tagu	PROPN	propn	Number=Plur|Person=2	5	nsubj	_	AutoLowConf=Yes
+2	awurogu	awu	PRON	pron	Degree=Dim|PronType=Dem	1	obl	_	Auto=deprel+head
+3	ce	ce	ADP	posp	Number=Sing|Person=3	2	case	_	_
+4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
+5	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
+6	ino	o	PROPN	propn	Number=Plur|Person=1	5	ccomp	_	_
+7	karega	karega	AUX	aux	Polarity=Neg	6	aux	_	Auto=deprel+head
+8	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 843-3
 # text = Itaora karega .
@@ -136081,8 +136082,9 @@
 2	tugera	kera	NOUN	n	Person=3|Reflex=Yes	3	nmod	_	Auto=deprel+head
 3	kagu	kagu	NOUN	n	_	5	obj	_	Auto=deprel+head|AutoLowConf=Yes
 4	to	to	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-to|Auto=deprel+head
-5	riruroguto	riru	VERB	v	Degree=Dim	0	root	_	Auto=deprel+head|AutoLowConf=Yes
-6	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+5	rirurogu	riru	NOUN	n	Degree=Dim	0	root	_	Auto=deprel+head
+6	to	to	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-to
+7	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 
 # sent_id = dic_0930
 # text = aki nao ?
@@ -146336,7 +146338,7 @@
 23	.	.	PUNCT	punct	_	22	punct	_	_
 
 # sent_id = NT-OCH-Mc-8.26
-# text = Ure utudo toro tuwai kae, tagoi oino ji dutabo: Akaba aremo bakurirewuroguto.
+# text = Ure utudo toro tuwai kae, tagoi oino ji dutabo: Akaba aremo ba kurirewurogu to.
 # text_source = Ure utudo toro tuwai kae, tagoi oino ji dutabo: - Akaba aremo bakurirewuroguto.
 # auto_tokens = 16/16
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
@@ -146353,9 +146355,11 @@
 10	dutabo	dutabo	SCONJ	sconj	_	7	mark	_	_
 11	:	:	PUNCT	punct	_	7	punct	_	_
 12	Akaba	a	VERB	v	Mood=Imp|Number=Sing|Person=2	13	nsubj	_	_
-13	aremo	aremo	VERB	v	Number=Sing	14	nsubj	_	_
-14	bakurirewuroguto	bakurirewuroguto	VERB	v	Number=Sing|Person=3	2	parataxis	_	_
-15	.	.	PUNCT	punct	_	14	punct	_	_
+13	aremo	aremo	VERB	v	Number=Sing	2	parataxis	_	_
+14	ba	ba	NOUN	n	_	13	obl	_	_
+15	kurirewurogu	kuri	NOUN	n	Degree=Dim|Mood=Ind|Nomzr=Rel	14	nmod	_	_
+16	to	to	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-to
+17	.	.	PUNCT	punct	_	14	punct	_	_
 
 # sent_id = NT-OCH-Mc-8.27-tit
 # text = Pedro meartorae.
