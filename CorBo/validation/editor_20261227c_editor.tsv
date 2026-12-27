@@ -1,0 +1,107 @@
+camada	id	decisao	gold_antes	correcao	antes	depois
+frase	NT-OCH-Mc-6.25	FFG		“makinai” → “maku inai” (1 ocorrência)	# text = Tui turemo kuri je dukeje, ure bie taidure jiboe ji, akore Itaidure kuri je awo João Batista aora makinai.	# text = Tui turemo kuri je dukeje, ure bie taidure jiboe ji, akore Itaidure kuri je awo João Batista aora maku inai.
+frase	NT-OCH-Mc-6.25	FFG		“makinai” → “maku inai” (1 ocorrência)	"21	makinai	kinai	ADP	posp	Number=Sing|Person=1	20	case	_	_"	"21	maku	_	_	_	_	_	_	_	_"
+frase	NT-OCH-Mc-6.25	FFG		“makinai” → “maku inai” (1 ocorrência)	"22	.	.	PUNCT	punct	_	14	punct	_	_"	"22	inai	kinai	ADP	posp	Number=Sing|Person=1	20	case	_	_"
+frase	NT-OCH-Mc-6.25	FFG		“makinai” → “maku inai” (1 ocorrência)		"23	.	.	PUNCT	punct	_	14	punct	_	_"
+frase	6-3	FFG	sim	“Bopejao” → “bope jao” (2 ocorrências)	# text = Adugo Jari pijire cedure Bopejao kae .	# text = Adugo Jari pijire cedure bope jao kae .
+frase	6-3	FFG	sim	“Bopejao” → “bope jao” (2 ocorrências)	"5	Bopejao	Bopejao	PROPN	propn	_	4	obl	_	_"	"5	bope	Bopejao	PROPN	propn	_	4	obl	_	_"
+frase	6-3	FFG	sim	“Bopejao” → “bope jao” (2 ocorrências)	"6	kae	kae	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-kae"	"6	jao	_	_	_	_	_	_	_	_"
+frase	6-3	FFG	sim	“Bopejao” → “bope jao” (2 ocorrências)	"7	.	.	PUNCT	punct	_	4	punct	_	_"	"7	kae	kae	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-kae"
+frase	6-3	FFG	sim	“Bopejao” → “bope jao” (2 ocorrências)		"8	.	.	PUNCT	punct	_	4	punct	_	_"
+frase	337-9	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	# text = Ia kado tawaigace taerduwo .	# text = Ia kado tawaigace taeruduwo .
+frase	337-9	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"4	taerduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	0	root	_	AutoLowConf=Yes"	"4	taeruduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	0	root	_	AutoLowConf=Yes"
+frase	497-17	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	# text = Taerduwo pobo kododuji !	# text = Taeruduwo pobo kododuji !
+frase	497-17	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"1	Taerduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	0	root	_	AutoLowConf=Yes"	"1	Taeruduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	0	root	_	AutoLowConf=Yes"
+frase	571-5	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	# text = Taedadukeje pawoadumode kugaru kae, pawo pageragu upe baji, taerduwo ji. Akore padumode mato dukeje, pawoadumode awu Kaiamodoge ewaiji .	# text = Taedadukeje pawoadumode kugaru kae, pawo pageragu upe baji, taeruduwo ji. Akore padumode mato dukeje, pawoadumode awu Kaiamodoge ewaiji .
+frase	571-5	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"11	taerduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	2	parataxis	_	AutoLowConf=Yes"	"11	taeruduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	2	parataxis	_	AutoLowConf=Yes"
+frase	574-7	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	# text = Pedro akore Marigu paduwo taerduwo nowu upe ewaji .	# text = Pedro akore Marigu paduwo taeruduwo nowu upe ewaji .
+frase	574-7	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"5	taerduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	2	ccomp	_	AutoLowConf=Yes"	"5	taeruduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	2	ccomp	_	AutoLowConf=Yes"
+frase	601-19	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	# text = Taegarewo, taerduwo karei, kare emugure bai tada .	# text = Taegarewo, taeruduwo karei, kare emugure bai tada .
+frase	601-19	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"3	taerduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	1	parataxis	_	AutoLowConf=Yes"	"3	taeruduwo	eurudu	VERB	v	Mood=Sub|Number=Plur|Person=2	1	parataxis	_	AutoLowConf=Yes"
+frase	620-2	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	# text = Arego mato aerduwo .	# text = Arego mato aeruduwo .
+frase	620-2	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"3	aerduwo	aerduwo	VERB	v	Mood=Sub|Number=Sing|Person=2	1	ccomp	_	AutoLowConf=Yes"	"3	aeruduwo	aerduwo	VERB	v	Mood=Sub|Number=Sing|Person=2	1	ccomp	_	AutoLowConf=Yes"
+frase	730-9	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	# text = Toro aerduwo !	# text = Toro aeruduwo !
+frase	730-9	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"2	aerduwo	aerduwo	VERB	v	Mood=Sub|Number=Sing|Person=2	0	root	_	AutoLowConf=Yes"	"2	aeruduwo	aerduwo	VERB	v	Mood=Sub|Number=Sing|Person=2	0	root	_	AutoLowConf=Yes"
+texto	AT_1Reis_093_s01	conflito: o corpus mudou por fora do editor		“mak'inai” → “maku inai” (3 ocorrências)		
+texto	AT_1Reis_162_s01	FFG		“mak'inai” → “maku inai” (3 ocorrências)	"Icare Acab akore oino Nabotji: ""Ako boepa mak'inai, iwo raru, tudureboe, tugu to inai, mugu puredure iwaiji kodi."	"Icare Acab akore oino Nabotji: ""Ako boepa maku inai, iwo raru, tudureboe, tugu to inai, mugu puredure iwaiji kodi."
+texto	AT_1Reis_164_s01	conflito: o corpus mudou por fora do editor		“mak'inai” → “maku inai” (3 ocorrências)		
+texto	BOR-CORBO-COQ-S02-p004	FFG		“Bopejao” → “bope jao” (2 ocorrências)	Dukejere eture mato pugeje. Adugo Jari tada, itura kurirewu, ere bato. Emugu raire. Adugo Jari pijire cedure Bopejao kae. (Chama se assim porque tem kaikaidoge, jiwijiwidoge, makaoe, kue).	Dukejere eture mato pugeje. Adugo Jari tada, itura kurirewu, ere bato. Emugu raire. Adugo Jari pijire cedure bope jao kae. (Chama se assim porque tem kaikaidoge, jiwijiwidoge, makaoe, kue).
+texto	BOR-CORBO-COQ-S04-p007	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Akore itore, itugarege. Akore itaregodumode awu itaregodure oino kejeboe keje pugeje. Tagiwa rakado tajebae okoriji, tagiwa rakado jorubo okoriji, taerduwo itaregodu ji pugeje.	Akore itore, itugarege. Akore itaregodumode awu itaregodure oino kejeboe keje pugeje. Tagiwa rakado tajebae okoriji, tagiwa rakado jorubo okoriji, taeruduwo itaregodu ji pugeje.
+texto	BOR-CORBO-COQ-S05-p001	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Dukeje icare iture mato. Awu Pao Pemore itudo mato. Akore atudo woje, aerduwo ia ime moturewugei, aerduwo ia areme moturewugei. Aerduwo umode aerdiwa pemegadowu imei. Aerduwo umode aerdiwa pemegadowu aremei. Aerduwo umode aedorogodudo iwogaiwu imei, umode aedorogodudo iwogaiwu aremei. Akore ii.	Dukeje icare iture mato. Awu Pao Pemore itudo mato. Akore atudo woje, aeruduwo ia ime moturewugei, aeruduwo ia areme moturewugei. Aerduwo umode aerdiwa pemegadowu imei. Aerduwo umode aerdiwa pemegadowu aremei. Aerduwo umode aedorogodudo iwogaiwu imei, umode aedorogodudo iwogaiwu aremei. Akore ii.
+texto	BOR-CORBO-COQ-S06-p002	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Akore uu! Ema rugadu. Pagimejerare tugerabraredo tai rugadu, tagaregoduwo iwogai, taerduwo ii ma, iegarewo tai tagaregoduji, ma , taegarewo ii tagaregodu tabo.	Akore uu! Ema rugadu. Pagimejerare tugerabraredo tai rugadu, tagaregoduwo iwogai, taeruduwo ii ma, iegarewo tai tagaregoduji, ma , taegarewo ii tagaregodu tabo.
+texto	BOR-CORBO-COQ-S07-p008	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Icare iregodure inoroerogu kae. Inagore icare ikodumode awuge ebo Meruri to. Egore uu! Ako aerduwo Meruri ji, dukeje amode akirimi mato pugeje. Inagore uu! Imode ikirimi mato pugeje.	Icare iregodure inoroerogu kae. Inagore icare ikodumode awuge ebo Meruri to. Egore uu! Ako aeruduwo Meruri ji, dukeje amode akirimi mato pugeje. Inagore uu! Imode ikirimi mato pugeje.
+texto	BOR-CORBO-BM-1TH-001-017	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Cegi, cewiemage, pawogware pubiji biega tu je, mare pawabo tada paedure puapo, pagaidu remawu nure paerduwo pui pugeje kuri je.	Cegi, cewiemage, pawogware pubiji biega tu je, mare pawabo tada paedure puapo, pagaidu remawu nure paeruduwo pui pugeje kuri je.
+texto	BOR-CORBO-BM-1TH-003-006	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Macare Timóteo ure tugirimi tabiji, ure cewiie tameartoraeji, taro tagago pemegai pui duji. Ure cewiie tawiabutui tu tu cewugeje duji, tagaidui taerduwo cei kimo duji: Cegi cedaidure ceerduwo tai jamedu.	Macare Timóteo ure tugirimi tabiji, ure cewiie tameartoraeji, taro tagago pemegai pui duji. Ure cewiie tawiabutui tu tu cewugeje duji, tagaidui taeruduwo cei kimo duji: Cegi cedaidure ceerduwo tai jamedu.
+texto	BOR-CORBO-BM-2CO-013-005	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Tarokogado tai, tadugudo tai, taerduwo tagidaie tai tameartoru keje duji. Taerduwakare Jesus Cristo muguie tadoda duji? Mare tabijidodukare du keje.	Tarokogado tai, tadugudo tai, taeruduwo tagidaie tai tameartoru keje duji. Taerduwakare Jesus Cristo muguie tadoda duji? Mare tabijidodukare du keje.
+texto	BOR-CORBO-BM-ACT-015-036	conflito: o corpus mudou por fora do editor		“aerduwo” → “aeruduwo” (40 ocorrências)		
+texto	BOR-CORBO-BM-ACT-025-026	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Mare iwo bapera atugodo cegimejera kurirewu Roma kejewu bogai tabowu ro pegarewu bokwa. Du kodire ire arego woe taegai, akarureu tagimejera jekai, taerduwo ia ro pegarewuji ma, iwo bapera atugodo ji.	Mare iwo bapera atugodo cegimejera kurirewu Roma kejewu bogai tabowu ro pegarewu bokwa. Du kodire ire arego woe taegai, akarureu tagimejera jekai, taeruduwo ia ro pegarewuji ma, iwo bapera atugodo ji.
+texto	BOR-CORBO-BM-JHN-001-046	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Icare Natanael akore ji: Kode, ia boe pemegarewu aregodumodukana Nazaré piji?  Icare Filipe akore ji: - Mato, aerduwo.	Icare Natanael akore ji: Kode, ia boe pemegarewu aregodumodukana Nazaré piji?  Icare Filipe akore ji: - Mato, aeruduwo.
+texto	BOR-CORBO-BM-JHN-004-029	conflito: o corpus mudou por fora do editor		“aerduwo” → “aeruduwo” (40 ocorrências)		
+texto	BOR-CORBO-BM-JHN-007-052	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Egore ji: - Iarema galileu kana ure aki jamedu? Aerduwa pemegado aerduwo ia profeta aregodumodukai Galiléia pijiduji.	Egore ji: - Iarema galileu kana ure aki jamedu? Aerduwa pemegado aeruduwo ia profeta aregodumodukai Galiléia pijiduji.
+texto	BOR-CORBO-BM-JHN-011-034	conflito: o corpus mudou por fora do editor		“aerduwo” → “aeruduwo” (40 ocorrências)		
+texto	BOR-CORBO-BM-JHN-019-004	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Icare Pilatore tuiebu pugeje, akore judeudogei: - Ica, imode arego woe baawadu kae tagai, duma taerduwo iordukai ia ro pegarewu boe jituji.	Icare Pilatore tuiebu pugeje, akore judeudogei: - Ica, imode arego woe baawadu kae tagai, duma taeruduwo iordukai ia ro pegarewu boe jituji.
+texto	BOR-CORBO-BM-JHN-019-024	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"Du kodi icare egore pui: - Pamodukare bowuje, mare pamode pageragudu caido tabo, paerduwo ioguduba onagodumode jiwu bogai. Awu inodu tabore ure nono bapera atugo reore: “Ere ikudae pedo pui, ikudae kujiagiwure ere tugeragu caireboedo tabo.“  (Sl 21,19). Oinore utorigaraidoge erore.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Jesus uce."	"Du kodi icare egore pui: - Pamodukare bowuje, mare pamode pageragudu caido tabo, paeruduwo ioguduba onagodumode jiwu bogai. Awu inodu tabore ure nono bapera atugo reore: “Ere ikudae pedo pui, ikudae kujiagiwure ere tugeragu caireboedo tabo.“  (Sl 21,19). Oinore utorigaraidoge erore.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Jesus uce."
+texto	BOR-CORBO-BM-LUK-002-015	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Cewu tupadoge eture epiji, ere tugirimi baru to, du kejere icare cewu jeture barege kugure eiwuge emagore pui: - Paduwo jice Belém kae paerduwo inoba boere toro du bogai.	Cewu tupadoge eture epiji, ere tugirimi baru to, du kejere icare cewu jeture barege kugure eiwuge emagore pui: - Paduwo jice Belém kae paeruduwo inoba boere toro du bogai.
+texto	BOR-CORBO-BM-LUK-007-024	conflito: o corpus mudou por fora do editor		“aerduwo” → “aeruduwo” (40 ocorrências)		
+texto	BOR-CORBO-BM-LUK-007-025	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Tadure toro taerduwo kaboba jiba? Taerduwo aroia pemegarewu metui ia imedu ji kana? Mare ukudae motureu meture jiwuge, cewu jetu ocaroreuge, eedure brae eimejerage ewai tada tu rugadu.	Tadure toro taeruduwo kaboba jiba? Taeruduwo aroia pemegarewu metui ia imedu ji kana? Mare ukudae motureu meture jiwuge, cewu jetu ocaroreuge, eedure brae eimejerage ewai tada tu rugadu.
+texto	BOR-CORBO-BM-LUK-007-026	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Kode, kaba jiba taerduwoba tadure toro? Ia profeta ji kana? Uu! Inagomode tai: Kodure profeta koriwuji jamedu.	Kode, kaba jiba taeruduwoba tadure toro? Ia profeta ji kana? Uu! Inagomode tai: Kodure profeta koriwuji jamedu.
+texto	BOR-CORBO-BM-LUK-017-022	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Ia boi pugeje, ure inodu kogado nowu ture joruduwadowuge ewiegai: - Boe aregodumode tagaidumode taerduwo Imedu Onaregedu o meriji, mare taerdumodukare ji.	Ia boi pugeje, ure inodu kogado nowu ture joruduwadowuge ewiegai: - Boe aregodumode tagaidumode taeruduwo Imedu Onaregedu o meriji, mare taerdumodukare ji.
+texto	BOR-CORBO-BM-MRK-008-018	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Taekure taerduwo, mare taerdukare? Tawiajare tamearduwo, mare tameardukare?	Taekure taeruduwo, mare taerdukare? Tawiajare tamearduwo, mare tameardukare?
+texto	BOR-CORBO-BM-MRK-015-032	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"Kode Israeldoge eimejera kurirewu nure ema, kode udo turawuje i piji ma, paerduwo, pameartoruwo. Nowu padure i keje apowuge emago pegare ji jamedu.
+Jesus biredu."	"Kode Israeldoge eimejera kurirewu nure ema, kode udo turawuje i piji ma, paeruduwo, pameartoruwo. Nowu padure i keje apowuge emago pegare ji jamedu.
+Jesus biredu."
+texto	BOR-CORBO-BM-MAT-007-007	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Tagogwamagududo makuduwo tagai; taemarudo boe bogai, taerduwo ji; tagera to toe toe baiporoji, jadoduwo tagai.	Tagogwamagududo makuduwo tagai; taemarudo boe bogai, taeruduwo ji; tagera to toe toe baiporoji, jadoduwo tagai.
+texto	BOR-CORBO-BM-MAT-011-007	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Icare cewu João Batista ure joruduwadowuge eture nowu piji du keje, Jesus makore oino João jiboe ji, nowu makareuge ewiegai: - Tadure João togi boe mataduto de keje, kaba bogaiba tadure togi? Taerduwo bakuru ure amagadudowu kadoji kana?	Icare cewu João Batista ure joruduwadowuge eture nowu piji du keje, Jesus makore oino João jiboe ji, nowu makareuge ewiegai: - Tadure João togi boe mataduto de keje, kaba bogaiba tadure togi? Taeruduwo bakuru ure amagadudowu kadoji kana?
+texto	BOR-CORBO-BM-MAT-011-008	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Taerduwo imedu ukudae pemegai jitu duji kana? Mare nowu ukudae pemegare ino jiwuge eedure boe eimejerage ewai tada.	Taeruduwo imedu ukudae pemegai jitu duji kana? Mare nowu ukudae pemegare ino jiwuge eedure boe eimejerage ewai tada.
+texto	BOR-CORBO-BM-MAT-011-009	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Kode kodiba tadure toro? Taerduwo ia profetaji kana? Uu! Inagomode tai, kodure ia profeta koriwuji.	Kode kodiba tadure toro? Taeruduwo ia profetaji kana? Uu! Inagomode tai, kodure ia profeta koriwuji.
+texto	BOR-CORBO-BM-MAT-028-006	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Mugukare woe: jewodure cewu tagoi du reore. Mato, taerduwo ure tamudowoji.	Mugukare woe: jewodure cewu tagoi du reore. Mato, taeruduwo ure tamudowoji.
+texto	BOR-CORBO-BM-JAS-002-020	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	Imedu mearudae bokwareu, akaidure aerduwo boe emeartorae boe ero pemegarewu bokwa tabowu bie ure duji?	Imedu mearudae bokwareu, akaidure aeruduwo boe emeartorae boe ero pemegarewu bokwa tabowu bie ure duji?
+texto	AT_1Reis_008_s01	FFG		“aerduwo” → “aeruduwo” (40 ocorrências)	"Du kodire Icare Pao akore oino ji: ""Akogwamagudure nowu inodu bogai, akogwa magudukare aragoje raicigowo, akogwa magudukare akoroe kuricigowo du bogai, akogwa magudukare  onare aiwuge eeda kedowo du bogai, mare aerduwo awo boe jetorogodudo du bogai, du kodire imode akogwamagudure bogaiboe maku akai:"	"Du kodire Icare Pao akore oino ji: ""Akogwamagudure nowu inodu bogai, akogwa magudukare aragoje raicigowo, akogwa magudukare akoroe kuricigowo du bogai, akogwa magudukare  onare aiwuge eeda kedowo du bogai, mare aeruduwo awo boe jetorogodudo du bogai, du kodire imode akogwamagudure bogaiboe maku akai:"

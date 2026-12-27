@@ -784,3 +784,26 @@ dois-pontos retirados depois de *Egore*.
   hífen de fala logo depois sai junto. Ficam *akogodure* "latiu" e o nome do canto *Jure ika ako*. As fontes ficam como
   impressas. Rodar de novo depois de um importador que regrave as tabelas (Enciclopédia II, Catecismo 1919, Pajé Maria
   Pedrosa).
+
+## Fila do Editor do CorBo, 4ª integração (27/12/2026)
+
+Fila de 42 unidades (registro `CorBo/validation/editor_20261227c_editor.tsv`), estendida a todo o corpus por decisão de FFG
+(`scripts/apply_aeruduwo_maku_20261227.py`, registro `CorBo/validation/aeruduwo_maku_20261227.tsv`; sem `Auto=` nos tokens
+anotados):
+- *aerduw-*, *taerduw-*, *paerduw-* → *aeruduw-*, *taeruduw-*, *paeruduw-* em todas as formas (*aeruduwa*, *taeruduware*…);
+  *aeruduwo*, *taeruduwo* e *paeruduwo* são VERB, lema *jorudu*; *paeruduwo* é 1ª pessoa do plural inclusiva
+  (`Clusivity=In|Number=Plur|Person=1`);
+- *mak'inai*, *makinai* → *maku inai*; *mak'akai*, *makakai* → *maku akai*: *maku* é VERB; *inai* é ADP, lema *ai*, 1ª pessoa,
+  `obl` de *maku*; *akai* é ADP, lema *a*, 2ª pessoa, `obl` de *maku*;
+- *Bopejao* → *Bope Jao*, nome próprio (PROPN + PROPN `flat`).
+
+## Fila do Editor do CorBo, 5ª integração (27/12/2026)
+
+997 unidades, 43 frases anotadas e 954 textos documentais (registro `CorBo/validation/editor_20261227d_editor.tsv`), parte delas
+já corrigida na 4ª integração: *aerduwa* → *aeruduwa*, *brae* → *barae* (também *baraere*, *baraedu*…), *braeduji* → *baraedu ji*,
+*wadaruji* → *wadaru ji*, *bataruji* → *bataru ji*, *meriji* → *meri ji*, *imeduji* → *imedu ji*, *areduji* → *aredu ji*.
+
+Análise das divisões (`scripts/fix_fila_editor_divisoes_20261227.py`, registro
+`CorBo/validation/fila_editor_divisoes_20261227.tsv`), com a regra da 2ª integração: a primeira parte é NOUN e fica com a relação
+da palavra inteira; *ji* é ADP, `case`, `Morph=0-ji`. *iwadaru*, *ewadaru*, *awadaru* e *cewadaru* têm lema *bataru*; *imedu* e
+*aredu* seguem a análise mais comum no corpus (`Number=Sgtv`, lemas *imedu* e *are*).
