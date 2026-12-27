@@ -1,0 +1,23 @@
+sent_id	regra	antes	depois
+boe_ero_03_04	ajuste	1 Awadararodukana: Awadararodukana	Awadararodukaba
+boe_ero_03_04	head	3 awadaru: 5	4
+boe_ero_03_04	head	4 okwarigudukaba: 8	6
+boe_ero_03_04	head	5 ,: 5	4
+boe_ero_03_04	ajuste	6 akiwogu: akiwogu	akiwogukaba
+boe_ero_03_04	head	7 ,: 8	6
+boe_ero_03_04	head	8 akarodukaba: 8	6
+boe_ero_03_04	head	9 ,: 11	8
+boe_ero_03_04	head	10 akogwarigudukaba: 8	6
+boe_ero_03_04	head	11 .: 14	10
+Jussila-1#6	ajuste	6 ,: _	,
+Jussila-1#6	ajuste	6 ,: _	punct
+Jussila-1#7	ajuste	3 barae: Number=Pur	Number=Plur
+Jussila-1#7	ajuste	4 corewuge: v	n
+Jussila-1#7	comentário		# text_source = Boekimorabodo u(radu)re barae corewuge towuje .
+Jussila-1#8	ajuste	4 nowu: bowu	nowu
+Jussila-1#9	ajuste	11 kuiada: _	n
+Jussila-1#10	ajuste	2 enogwagere: Mood=Ind|Number=Sing|Person=3	Mood=Ind|Number=Plur|Person=3
+Jussila-1#10	ajuste	3 jiboe: _	n
+Jussila-1#10	ajuste	9 .: _	.
+Jussila-1#11	ajuste	6 .: _	.
+Jussila-1#12	ajuste	7 to: _	posp

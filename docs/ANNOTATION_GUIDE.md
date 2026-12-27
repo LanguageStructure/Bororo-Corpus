@@ -100,6 +100,7 @@ Traços universais conforme o UD; os específicos do Bororo estão marcados como
 | `Mood` | Ind, Sub, Imp, Quot, Opt | **[DECIDIR]** `Qop`, `Qot`, `Imd`, `In` (1–3 tokens cada) — em resolução pelo anotador |
 | `Status=Irr` | — | irrealis (*CorBo*) |
 | `Nomzr` | Rel, Loc | nominalizador (*CorBo*) |
+| `Intens` | Yes | pronome (bi) com a partícula *radu* antes do indicativo: *u-radu-re* (*CorBo*) |
 | `Reflex=Yes` | — | prefixo correferente *t-* |
 | `Deixis` | Prox, Med, Remt, Nvis | *awu* Prox, *nowu* Med, *cewu* Remt (distal), *jewu* Nvis (não visível); não usar `Dist` |
 | `Voice` | Cau, Pass, CauPass, CauInc | `CauInc` = causativo-incoativo, sufixo *-go* (`CauI` e `IncCau` unificados em 21/11/2026); **[DECIDIR]** `CPass` (3 tokens) |
@@ -819,3 +820,20 @@ Análise e acertos, por decisão de FFG (`scripts/fix_fila_editor_rogu_20261227.
 - as marcas `Auto=` das colunas herdadas são mantidas;
 - a posposição fica separada: *kururogu ji*, *kururogu to*, *kururogu ce*;
 - *rogu* não se liga à pontuação.
+
+## Jussila-1 e Boe Ero 03, revisão de FFG (27/12/2026)
+
+FFG devolveu o corpus editado sobre a cópia de 20/12; oito frases eram novas (lote `jussila_20261227` em
+`CorBo/validation/revisao_ffg/`, registro `CorBo/validation/jussila_20261227_revisao_ffg.tsv`):
+- Jussila-1#6 a #12, antes sem tokens, com análise completa;
+- boe_ero_03_04: *-kaba* (imperativo negativo) fica ligado ao verbo, com `Mood=Imp|Polarity=Neg`.
+
+Deslizes e HEAD renumerados por `scripts/apply_jussila_ajustes_20261227.py` (registro
+`CorBo/validation/jussila_ajustes_20261227.tsv`), sem mudar a análise.
+
+Decisões de FFG na mesma data (`scripts/apply_uradu_jugo_kaba_20261227.py`, registro
+`CorBo/validation/uradu_jugo_kaba_20261227.tsv`):
+- *okwarigudukaba*, *akiwogukaba* (boe_ero_03_04) são VERB, como os outros imperativos negativos da frase;
+- *radu* é a única partícula que entra entre o pronome (bi) e o indicativo: *uradure* = PRON, lema *u*,
+  `Intens=Yes|Mood=Ind|Number=Sing|Person=3` (3 ocorrências). Outras pessoas (*iradure*, *pagaradure*…) e *radure* em aberto;
+- *jugorewu* "porco": lema *jugo*, `Mood=Ind|Nomzr=Rel`.
