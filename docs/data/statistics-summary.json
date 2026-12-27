@@ -1,23 +1,23 @@
 {
  "generated": "2026-12-27",
  "units": 24102,
- "tokens": 583895,
- "types": 23262,
+ "tokens": 584104,
+ "types": 23258,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   278866
+   278938
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156443
+   156523
   ],
   [
    "Coqueiro",
    872,
-   49838
+   49863
   ],
   [
    "Enciclopédia Bororo II",
@@ -32,7 +32,7 @@
   [
    "Noções de Catecismo",
    484,
-   5667
+   5671
   ],
   [
    "História Mítica",
@@ -42,17 +42,17 @@
   [
    "1 Reis",
    319,
-   4896
+   4899
   ],
   [
    "Saberes Indígenas na Escola",
    318,
-   4757
+   4760
   ],
   [
    "Primeiras Andanças",
    109,
-   4002
+   4004
   ],
   [
    "Boe Ero",
@@ -67,22 +67,22 @@
   [
    "1 Samuel",
    153,
-   3240
+   3242
   ],
   [
    "2 Reis",
    125,
-   3040
+   3043
   ],
   [
    "2 Samuel",
    120,
-   2783
+   2784
   ],
   [
    "Jakomea Jiwu",
    70,
-   2678
+   2680
   ],
   [
    "Etnobotânica",
@@ -92,7 +92,7 @@
   [
    "Bakororodoge",
    64,
-   2304
+   2306
   ],
   [
    "Ipare Ewororo",
@@ -102,7 +102,7 @@
   [
    "Façanha Bakororogode",
    41,
-   2260
+   2261
   ],
   [
    "Josué",
@@ -112,7 +112,7 @@
   [
    "Gêmeos Bakororodoge",
    47,
-   1195
+   1196
   ],
   [
    "Juízes",
@@ -132,7 +132,7 @@
   [
    "Aroeceba",
    44,
-   1089
+   1091
   ],
   [
    "Cirilo Discurso",
@@ -157,22 +157,22 @@
   [
    "1–2 Crônicas",
    34,
-   803
+   804
   ],
   [
    "Pajé Maria Pedrosa",
    68,
-   708
+   710
   ],
   [
    "Esdras",
    20,
-   631
+   632
   ],
   [
    "Rute",
    20,
-   523
+   524
   ],
   [
    "Marigudu",
@@ -217,34 +217,34 @@
   [
    "Judite",
    4,
-   149
+   150
   ]
  ],
  "groups": [
   [
    "Novo Testamento",
    16155,
-   435309
+   435461
   ],
   [
    "Documentary texts",
    6041,
-   102165
+   102199
   ],
   [
    "Antigo Testamento",
    911,
-   18837
+   18850
   ],
   [
    "Archive parallel witnesses",
    305,
-   12045
+   12052
   ],
   [
    "Archive additions",
    226,
-   7801
+   7804
   ],
   [
    "Pemo–Coqueiro",
@@ -269,21 +269,21 @@
  ],
  "conllu": {
   "sentences": 13976,
-  "tokens": 101117,
+  "tokens": 101128,
   "gold_sentences": 2099,
   "silver_sentences": 11245,
   "review_sentences": 632,
   "pending_tokenization": 259,
-  "pct_tokens_automatic": 74.9
+  "pct_tokens_automatic": 74.8
  },
  "upos": [
   [
    "VERB",
-   19548
+   19546
   ],
   [
    "NOUN",
-   18930
+   18932
   ],
   [
    "ADV",
@@ -291,7 +291,7 @@
   ],
   [
    "ADP",
-   9694
+   9727
   ],
   [
    "PRON",
