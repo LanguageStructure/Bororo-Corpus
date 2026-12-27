@@ -9,10 +9,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 21619 |
-| `VERB` | verbo | 19560 |
-| `NOUN` | substantivo | 18940 |
+| `VERB` | verbo | 19559 |
+| `NOUN` | substantivo | 18942 |
 | `ADV` | advérbio | 12320 |
-| `ADP` | posposição | 9745 |
+| `ADP` | posposição | 9746 |
 | `PRON` | pronome | 7191 |
 | `PROPN` | nome próprio | 3807 |
 | `DET` | determinante/artigo/demonstrativo | 3248 |
@@ -30,10 +30,10 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (21619) |
-| `n` | `NOUN` (18860), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (15121), `NOUN` (57), `ADV` (8) |
+| `n` | `NOUN` (18862), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (15120), `NOUN` (57), `ADV` (8) |
 | `adv` | `ADV` (12265), `NOUN` (1), `VERB` (1), `PRON` (1) |
-| `posp` | `ADP` (9737), `ADV` (3), `NOUN` (2) |
+| `posp` | `ADP` (9738), `ADV` (3), `NOUN` (2) |
 | `bi` | `PRON` (5967), `PROPN` (1) |
 | `propn` | `PROPN` (3759) |
 | `vt` | `VERB` (2610) |
@@ -75,11 +75,11 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `advmod` | 11342 |
 | `obl` | 8977 |
 | `parataxis` | 5536 |
-| `case` | 5293 |
+| `case` | 5294 |
 | `nmod` | 5290 |
 | `ccomp` | 3242 |
 | `_` | 3189 |
-| `det` | 2778 |
+| `det` | 2779 |
 | `obj` | 2718 |
 | `dep` | 1437 |
 | `flat` | 1262 |
@@ -112,7 +112,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Clusivity` | `Ind` | CorBo | (sem descrição) | 3 |
 | `Definite` | `Ind` | UD | indefinido | 779 |
 | `Degree` | `Aug` | UD | aumentativo | 3 |
-| `Degree` | `Dim` | UD | diminutivo | 613 |
+| `Degree` | `Dim` | UD | diminutivo | 615 |
 | `Deixis` | `Med` | UD | medial | 1667 |
 | `Deixis` | `Nvis` | UD | não visível | 47 |
 | `Deixis` | `Prox` | UD | proximal | 581 |
@@ -135,13 +135,13 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
 | `Number` | `Plur` | UD | plural | 14084 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 442 |
-| `Number` | `Sing` | UD | singular | 28379 |
+| `Number` | `Sing` | UD | singular | 28380 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 65 |
 | `Person` | `1` | UD | primeira pessoa | 10261 |
 | `Person` | `2` | UD | segunda pessoa | 2553 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 25917 |
+| `Person` | `3` | UD | terceira pessoa | 25918 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 68 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |
