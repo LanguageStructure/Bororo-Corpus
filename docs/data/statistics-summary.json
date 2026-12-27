@@ -1,23 +1,23 @@
 {
  "generated": "2026-12-27",
  "units": 24102,
- "tokens": 584308,
- "types": 23313,
+ "tokens": 584350,
+ "types": 23290,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   279076
+   279079
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156606
+   156620
   ],
   [
    "Coqueiro",
    872,
-   49858
+   49861
   ],
   [
    "Enciclopédia Bororo II",
@@ -42,7 +42,7 @@
   [
    "1 Reis",
    319,
-   4908
+   4909
   ],
   [
    "Saberes Indígenas na Escola",
@@ -52,17 +52,17 @@
   [
    "Primeiras Andanças",
    109,
-   4006
+   4010
   ],
   [
    "Boe Ero",
    276,
-   3401
+   3407
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3283
+   3286
   ],
   [
    "1 Samuel",
@@ -72,7 +72,7 @@
   [
    "2 Reis",
    125,
-   3040
+   3041
   ],
   [
    "2 Samuel",
@@ -97,12 +97,12 @@
   [
    "Ipare Ewororo",
    60,
-   2271
+   2272
   ],
   [
    "Façanha Bakororogode",
    41,
-   2261
+   2262
   ],
   [
    "Josué",
@@ -137,12 +137,12 @@
   [
    "Cirilo Discurso",
    9,
-   1013
+   1015
   ],
   [
    "Nonato 2008",
    155,
-   956
+   958
   ],
   [
    "Jonas",
@@ -172,7 +172,7 @@
   [
    "Rute",
    20,
-   524
+   525
   ],
   [
    "Marigudu",
@@ -224,32 +224,32 @@
   [
    "Novo Testamento",
    16155,
-   435682
+   435699
   ],
   [
    "Documentary texts",
    6041,
-   102177
+   102188
   ],
   [
    "Antigo Testamento",
    911,
-   18863
+   18866
   ],
   [
    "Archive parallel witnesses",
    305,
-   12052
+   12056
   ],
   [
    "Archive additions",
    226,
-   7806
+   7810
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3283
+   3286
   ],
   [
    "Etnobotânica",
@@ -269,7 +269,7 @@
  ],
  "conllu": {
   "sentences": 13976,
-  "tokens": 101118,
+  "tokens": 101120,
   "gold_sentences": 2099,
   "silver_sentences": 11245,
   "review_sentences": 632,
@@ -279,11 +279,11 @@
  "upos": [
   [
    "VERB",
-   19550
+   19549
   ],
   [
    "NOUN",
-   18925
+   18927
   ],
   [
    "ADV",
@@ -291,7 +291,7 @@
   ],
   [
    "ADP",
-   9737
+   9738
   ],
   [
    "PRON",
