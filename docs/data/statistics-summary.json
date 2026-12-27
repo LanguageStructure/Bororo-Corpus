@@ -1,28 +1,28 @@
 {
  "generated": "2026-12-27",
  "units": 24102,
- "tokens": 584104,
- "types": 23258,
+ "tokens": 584570,
+ "types": 23234,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   278938
+   279094
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156523
+   156735
   ],
   [
    "Coqueiro",
    872,
-   49863
+   49880
   ],
   [
    "Enciclopédia Bororo II",
    2452,
-   23700
+   23730
   ],
   [
    "Enciclopédia Bororo III",
@@ -32,7 +32,7 @@
   [
    "Noções de Catecismo",
    484,
-   5671
+   5677
   ],
   [
    "História Mítica",
@@ -42,7 +42,7 @@
   [
    "1 Reis",
    319,
-   4899
+   4913
   ],
   [
    "Saberes Indígenas na Escola",
@@ -52,22 +52,22 @@
   [
    "Primeiras Andanças",
    109,
-   4004
+   4006
   ],
   [
    "Boe Ero",
    276,
-   3419
+   3428
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3282
+   3283
   ],
   [
    "1 Samuel",
    153,
-   3242
+   3249
   ],
   [
    "2 Reis",
@@ -77,7 +77,7 @@
   [
    "2 Samuel",
    120,
-   2784
+   2786
   ],
   [
    "Jakomea Jiwu",
@@ -87,7 +87,7 @@
   [
    "Etnobotânica",
    134,
-   2645
+   2646
   ],
   [
    "Bakororodoge",
@@ -107,7 +107,7 @@
   [
    "Josué",
    53,
-   1203
+   1204
   ],
   [
    "Gêmeos Bakororodoge",
@@ -117,7 +117,7 @@
   [
    "Juízes",
    50,
-   1186
+   1188
   ],
   [
    "Parijura mata o monstro Butoriku",
@@ -142,7 +142,7 @@
   [
    "Nonato 2008",
    155,
-   973
+   977
   ],
   [
    "Jonas",
@@ -157,7 +157,7 @@
   [
    "1–2 Crônicas",
    34,
-   804
+   805
   ],
   [
    "Pajé Maria Pedrosa",
@@ -177,7 +177,7 @@
   [
    "Marigudu",
    28,
-   404
+   405
   ],
   [
    "Ester",
@@ -224,17 +224,17 @@
   [
    "Novo Testamento",
    16155,
-   435461
+   435829
   ],
   [
    "Documentary texts",
    6041,
-   102199
+   102266
   ],
   [
    "Antigo Testamento",
    911,
-   18850
+   18877
   ],
   [
    "Archive parallel witnesses",
@@ -244,17 +244,17 @@
   [
    "Archive additions",
    226,
-   7804
+   7806
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3282
+   3283
   ],
   [
    "Etnobotânica",
    134,
-   2645
+   2646
   ],
   [
    "Textos bíblicos",
@@ -269,7 +269,7 @@
  ],
  "conllu": {
   "sentences": 13976,
-  "tokens": 101128,
+  "tokens": 101157,
   "gold_sentences": 2099,
   "silver_sentences": 11245,
   "review_sentences": 632,
@@ -279,11 +279,11 @@
  "upos": [
   [
    "VERB",
-   19546
+   19550
   ],
   [
    "NOUN",
-   18932
+   18946
   ],
   [
    "ADV",
@@ -291,7 +291,7 @@
   ],
   [
    "ADP",
-   9727
+   9737
   ],
   [
    "PRON",
@@ -299,7 +299,7 @@
   ],
   [
    "PROPN",
-   3806
+   3807
   ],
   [
    "DET",
