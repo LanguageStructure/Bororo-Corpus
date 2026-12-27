@@ -1669,29 +1669,6 @@
 17	ai	ji	ADP	posp	Number=Sing|Person=2	16	obl	_	Auto=deprel+head
 18	.	.	PUNCT	punct	_	16	punct	_	Auto=head
 
-# sent_id = boe_ero_03_04
-# text = Awadararodukaba, awadaru okwarigudukaba, akiwogukaba, akarodukaba, akogwarigudukaba.
-# text_por = Não minta, não fale mentira, não roube, não fuxique, não comente coisas ruins.
-# auto_annotation = pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 16/16
-1	Awadararodu	awada	VERB	v	Number=Sing|Person=2	0	root	_	AutoLowConf=Yes
-2	kaba	kaba	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+deprel+head
-3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	awadaru	bataru	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+deprel+head
-5	okwarigudu	okwarigudu	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-6	kaba	kaba	X	x	Polarity=Neg	5	case	_	_
-7	,	,	PUNCT	punct	_	5	punct	_	Auto=head
-8	akiwogu	aki	NOUN	n	Person=2	1	parataxis	_	AutoLowConf=Yes
-9	kaba	kaba	PRON	pron	PronType=Int	8	nsubj	_	_
-10	,	,	PUNCT	punct	_	8	punct	_	Auto=head
-11	akarodu	aka	VERB	v	Number=Sing|Person=2	8	parataxis	_	AutoLowConf=Yes
-12	kaba	kaba	X	x	_	11	dep	_	Auto=lemma+upos+xpos+deprel+head
-13	,	,	PUNCT	punct	_	11	punct	_	Auto=head
-14	akogwarigudu	akogwa	VERB	v	Number=Sing|Person=2	8	parataxis	_	AutoLowConf=Yes
-15	kaba	kaba	ADV	adv	_	14	advmod	_	Auto=lemma+upos+xpos+deprel+head
-16	.	.	PUNCT	punct	_	14	punct	_	Auto=head
-
 # sent_id = boe_ero_03_05
 # text = Boe ekodu kagirimode ai, boe epegamode ai.
 # text_por = As pessoas vão ficar com raiva de você, as pessoas vão ficar ruins com você.
@@ -64503,7 +64480,7 @@
 5	tapira	tapira	NOUN	n	Number=Sing	6	nsubj	_	Auto=deprel+head
 6	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	2	ccomp	_	Auto=deprel+head
 7	,	,	PUNCT	punct	_	6	punct	_	Auto=head
-8	jugorewu	jugos	NOUN	n	Mood=Ind	9	nsubj	_	_
+8	jugorewu	jugo	NOUN	n	Mood=Ind|Nomzr=Rel	9	nsubj	_	_
 9	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	6	parataxis	_	Auto=deprel+head
 10	,	,	PUNCT	punct	_	9	punct	_	Auto=head
 11	kagariga	kagariga	NOUN	n	_	12	nsubj	_	Auto=lemma+upos+xpos+deprel+head
@@ -68759,10 +68736,10 @@
 1	Boekimo	boekimo	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
 2	rema	rema	AUX	aux	_	1	aux	_	Auto=deprel+head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	uradure	uradu	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	AutoLowConf=Yes
+4	uradure	u	PRON	bi	Intens=Yes|Mood=Ind|Number=Sing|Person=3	7	nsubj	_	_
 5	tuiagu	tu	VERB	v	Mood=Quot	7	nsubj	_	Auto=lemma+deprel+head|AutoLowConf=Yes
 6	tuguri	tuguri	NOUN	n	Reflex=Yes	7	obj	_	AutoLowConf=Yes
-7	butudo	butu	VERB	vt	Number=Sing|Person=3|Voice=Cau	4	ccomp	_	Auto=deprel+head
+7	butudo	butu	VERB	vt	Number=Sing|Person=3|Voice=Cau	1	parataxis	_	_
 8	.	.	PUNCT	punct	_	7	punct	_	Auto=head
 
 # sent_id = 621-4
@@ -70419,7 +70396,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 9/9
-1	Uradure	uradu	VERB	v	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	AutoLowConf=Yes
+1	Uradure	u	PRON	bi	Intens=Yes|Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
 2	tuiagu	tu	VERB	v	Mood=Quot	3	obj	_	Auto=lemma+deprel+head|AutoLowConf=Yes
 3	cewido	bito	VERB	vt	Clusivity=Ex|Number=Plur|Person=1	0	root	_	AutoLowConf=Yes
 4	,	,	PUNCT	punct	_	3	punct	_	Auto=head
@@ -72387,7 +72364,7 @@
 45	,	,	PUNCT	punct	_	43	punct	_	Auto=head
 46	tapirare	tapira	NOUN	n	Number=Plur	41	conj	_	AutoLowConf=Yes
 47	,	,	PUNCT	punct	_	46	punct	_	Auto=head
-48	jugorewure	jugorewu	NOUN	n	Mood=Ind	41	parataxis	_	AutoLowConf=Yes
+48	jugorewure	jugo	NOUN	n	Mood=Ind|Nomzr=Rel	41	parataxis	_	_
 49	,	,	PUNCT	punct	_	48	punct	_	Auto=head
 50	aroe	aroe	NOUN	n	Number=Plur	48	obl	_	Auto=deprel+head
 51	,	,	PUNCT	punct	_	50	punct	_	Auto=head
@@ -81446,7 +81423,7 @@
 2	parina	parina	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+deprel+head
 3	kudu	kudu	NOUN	n	_	7	obj	_	Auto=deprel+head
 4	,	,	PUNCT	punct	_	3	punct	_	Auto=head
-5	jugorewu	jugos	NOUN	n	Mood=Ind|Nomzr=Rel	6	nmod	_	_
+5	jugorewu	jugo	NOUN	n	Mood=Ind|Nomzr=Rel	6	nmod	_	_
 6	kodurogu	kodu	NOUN	n	Degree=Dim	7	obj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 7	ko	ko	VERB	v	Number=Sing|Person=3	0	root	_	Auto=feats+deprel+head
 8	.	.	PUNCT	punct	_	7	punct	_	Auto=head

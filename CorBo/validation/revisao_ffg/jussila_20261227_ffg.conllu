@@ -1,0 +1,125 @@
+# sent_id = boe_ero_03_04
+# text = Awadararodukaba, awadaru okwarigudukaba, akiwogukaba, akarodukaba, akogwarigudukaba.
+# text_por = Não minta, não fale mentira, não roube, não fuxique, não comente coisas ruins.
+1	Awadararodukana	awada	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	0	root	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	awadaru	bataru	NOUN	n	_	5	nmod	_	_
+4	okwarigudukaba	okwarigudu	NOUN	n	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	8	nmod	_	_
+5	,	,	PUNCT	punct	_	5	punct	_	_
+6	akiwogu	iwogu	NOUN	n	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	1	parataxis	_	_
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	akarodukaba	arodu	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	8	parataxis	_	_
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	akogwarigudukaba	okwarigudu	VERB	v	Mood=Imp|Number=Sing|Person=2|Polarity=Neg	8	parataxis	_	_
+11	.	.	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = Jussila-1#6
+# sent_id_original = Jussila-1
+# text = Baregodu tabo ure tugerago ji , ure reko tuwai kae .
+# text_por = Ao amanhecer, ele pegou-o e levou para sua casa.
+# text_eng =
+1	Baregodu	bare	NOUN	n	Aspect=Inc	4	obl	_	_
+2	tabo	tabo	ADP	posp	Number=Sing|Person=3	1	case	_	_
+3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	_
+4	tugerago	erako	VERB	vt	_	0	root	_	_
+5	ji	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	_
+6	,	_	PUNCT	_	_	4	punct	_	_
+7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	8	nsubj	_	_
+8	reko	reko	VERB	vt	Number=Sing|Person=3	4	parataxis	_	_
+9	tuwai	bai	NOUN	n	Person=3|Reflex=Yes	8	obl	_	_
+10	kae	kae	ADP	posp	Number=Sing|Person=3	9	case	_	_
+11	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = Jussila-1#7
+# sent_id_original = Jussila-1
+# text = Boekimorabodo uradure barae corewuge towuje .
+# text_por = E eis que, apareceram pessoas brancas e negras.
+# text_eng =
+1	Boekimorabodo	Boekimo	ADV	adv	_	5	advmod	_	_
+2	uradure	u	PRON	bi	Intens=Yes|Mood=Ind|Number=Sing|Person=3	5	nsubj	_	_
+3	barae	barae	NOUN	n	Number=Pur	5	obj	_	_
+4	corewuge	co	NOUN	v	Nomzr=Rel|Number=Plur	3	nmod	_	_
+5	towuje	towuje	VERB	vt	Number=Sing|Person=3	0	root	_	_
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = Jussila-1#8
+# sent_id_original = Jussila-1
+# text = Ca pugeje ure nowu tubemo to moto to pugeje .
+# text_por = Então de novo ele socou o cajado na terra novamente.
+# text_eng =
+1	Ca	ca	ADV	adv	_	6	advmod	_	_
+2	pugeje	pugeje	ADV	adv	_	6	advmod	_	_
+3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	_
+4	nowu	bowu	DET	dem	Deixis=Med	5	det	_	_
+5	tubemo	pemo	NOUN	n	Person=3|Reflex=Yes	6	obj	_	_
+6	to	to	VERB	vt	Number=Sing|Person=3	0	root	_	_
+7	moto	moto	NOUN	n	_	6	obl	_	_
+8	to	to	ADP	posp	Number=Sing|Person=3	7	case	_	_
+9	pugeje	pugeje	ADV	adv	_	6	advmod	_	_
+10	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = Jussila-1#9
+# sent_id_original = Jussila-1
+# text = Ure ekerogu towuje: aroe , pejo, ju , kuiada , banana .
+# text_por = Ele fez os alimentos: milho, arroz, batata, mandioca, banana.
+# text_eng =
+1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
+2	ekerogu	ke	NOUN	n	Degree=Dim|Number=Plur|Person=3	3	obj	_	_
+3	towuje	towuje	VERB	vt	Number=Sing|Person=3	0	root	_	_
+4	:	:	PUNCT	punct	_	3	punct	_	_
+5	aroe	aroe	NOUN	n	_	3	parataxis	_	_
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	pejo	pejo	NOUN	n	_	5	conj	_	_
+8	,	,	PUNCT	punct	_	7	punct	_	_
+9	ju	ju	NOUN	n	_	5	conj	_	_
+10	,	,	PUNCT	punct	_	9	punct	_	_
+11	kuiada	kuiada	NOUN	_	_	5	conj	_	_
+12	,	,	PUNCT	punct	_	11	punct	_	_
+13	banana	banana	NOUN	n	_	5	conj	_	_
+14	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = Jussila-1#10
+# sent_id_original = Jussila-1
+# text = Awu enogwagere jiboe ji, ure maku etae .
+# text_por = Estes, eles comem essas coisas, ele lhes deu.
+# text_eng =
+1	Awu	awu	PRON	pron	Deixis=Prox|PronType=Dem	2	nsubj	_	_
+2	enogwagere	okwage	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
+3	jiboe	jiboe	NOUN	_	_	2	obl	_	_
+4	ji	ji	ADP	posp	Number=Sing|Person=3	3	case	_	_
+5	,	,	PUNCT	punct	_	2	punct	_	_
+6	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	_
+7	maku	maku	VERB	vt	Number=Sing|Person=3	2	parataxis	_	_
+8	etae	ae	ADP	posp	Number=Plur|Person=3	7	obl	_	_
+9	.	_	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = Jussila-1#11
+# sent_id_original = Jussila-1
+# text = Nono makore tuwo jugorewu towuje .
+# text_por = E disse para eles fazerem o porcão.
+# text_eng =
+1	Nono	nono	ADV	adv	_	2	advmod	_	_
+2	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
+3	tuwo	tu	PRON	bi	Mood=Sub|Person=3|Reflex=Yes	5	nsubj	_	_
+4	jugorewu	jugorewu	NOUN	n	_	5	obj	_	_
+5	towuje	towuje	VERB	vt	Number=Sing|Person=3	2	ccomp	_	_
+6	.	_	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = Jussila-1#12
+# sent_id_original = Jussila-1
+# text = Nono ure nowu tubemo to moto to pugeje ca baregodu tabo .
+# text_por = Assim, ele socou o cajado no chão outra vez. Amanheceu.
+# text_eng =
+1	Nono	nono	ADV	adv	_	5	advmod	_	_
+2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	_
+3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
+4	tubemo	pemo	NOUN	n	Person=3|Reflex=Yes	5	obj	_	_
+5	to	to	VERB	vt	Number=Sing|Person=3	0	root	_	_
+6	moto	moto	NOUN	n	_	5	obl	_	_
+7	to	to	ADP	_	Number=Sing|Person=3	6	case	_	_
+8	pugeje	pugeje	ADV	adv	_	5	advmod	_	_
+9	ca	ca	ADV	adv	_	10	advmod	_	_
+10	baregodu	bare	NOUN	n	Aspect=Inc	5	obl	_	_
+11	tabo	tabo	ADP	posp	Number=Sing|Person=3	10	case	_	_
+12	.	.	PUNCT	punct	_	10	punct	_	_
+

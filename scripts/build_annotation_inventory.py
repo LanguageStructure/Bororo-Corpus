@@ -40,6 +40,7 @@ DESCRIPTIONS = {
                  "Ind": ("indefinido", "UD")},
     "Polarity": {"Neg": ("negativo", "UD")},
     "Status": {"Irr": ("irrealis (a confirmar)", "CorBo")},
+    "Intens": {"Yes": ("partícula radu entre o pronome (bi) e o indicativo: u-radu-re", "CorBo")},
     "Nomzr": {"Rel": ("nominalização relativa (a confirmar)", "CorBo"),
               "Loc": ("nominalização locativa (a confirmar)", "CorBo")},
     "Definite": {"Ind": ("indefinido", "UD")},

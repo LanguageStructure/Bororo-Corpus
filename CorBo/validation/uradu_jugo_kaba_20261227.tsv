@@ -1,0 +1,28 @@
+sent_id	token	forma	coluna	antes	depois	gold
+boe_ero_03_04	3	awadaru	deprel	nmod	nsubj	sim
+boe_ero_03_04	4	okwarigudukaba	upos	NOUN	VERB	sim
+boe_ero_03_04	4	okwarigudukaba	xpos	n	v	sim
+boe_ero_03_04	4	okwarigudukaba	head	6	1	sim
+boe_ero_03_04	4	okwarigudukaba	deprel	nmod	parataxis	sim
+boe_ero_03_04	6	akiwogukaba	upos	NOUN	VERB	sim
+boe_ero_03_04	6	akiwogukaba	xpos	n	v	sim
+Jussila-1#11	4	jugorewu	lemma	jugorewu	jugo	sim
+Jussila-1#11	4	jugorewu	feats	_	Mood=Ind|Nomzr=Rel	sim
+600-5	8	jugorewu	lemma	jugos	jugo	
+600-5	8	jugorewu	feats	Mood=Ind	Mood=Ind|Nomzr=Rel	
+621-3	4	uradure	lemma	uradu	u	
+621-3	4	uradure	upos	VERB	PRON	
+621-3	4	uradure	xpos	v	bi	
+621-3	4	uradure	feats	Mood=Ind|Number=Sing|Person=3	Intens=Yes|Mood=Ind|Number=Sing|Person=3	
+621-3	4	uradure	head	1	7	
+621-3	4	uradure	deprel	parataxis	nsubj	
+621-3	7	butudo	head	4	1	
+621-3	7	butudo	deprel	ccomp	parataxis	
+630-13	1	Uradure	lemma	uradu	u	
+630-13	1	Uradure	upos	VERB	PRON	
+630-13	1	Uradure	xpos	v	bi	
+630-13	1	Uradure	feats	Mood=Ind|Number=Sing|Person=3	Intens=Yes|Mood=Ind|Number=Sing|Person=3	
+640-7	48	jugorewure	lemma	jugorewu	jugo	
+640-7	48	jugorewure	feats	Mood=Ind	Mood=Ind|Nomzr=Rel	
+687-5	5	jugorewu	lemma	jugos	jugo	
+dic_1137	1	jugorewu	lemma	jugos	jugo	sim
