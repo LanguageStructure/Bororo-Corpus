@@ -784,3 +784,15 @@ dois-pontos retirados depois de *Egore*.
   hífen de fala logo depois sai junto. Ficam *akogodure* "latiu" e o nome do canto *Jure ika ako*. As fontes ficam como
   impressas. Rodar de novo depois de um importador que regrave as tabelas (Enciclopédia II, Catecismo 1919, Pajé Maria
   Pedrosa).
+
+## Fila do Editor do CorBo, 4ª integração (27/12/2026)
+
+Fila de 42 unidades (registro `CorBo/validation/editor_20261227c_editor.tsv`), estendida a todo o corpus por decisão de FFG
+(`scripts/apply_aeruduwo_maku_20261227.py`, registro `CorBo/validation/aeruduwo_maku_20261227.tsv`; sem `Auto=` nos tokens
+anotados):
+- *aerduw-*, *taerduw-*, *paerduw-* → *aeruduw-*, *taeruduw-*, *paeruduw-* em todas as formas (*aeruduwa*, *taeruduware*…);
+  *aeruduwo*, *taeruduwo* e *paeruduwo* são VERB, lema *jorudu*; *paeruduwo* é 1ª pessoa do plural inclusiva
+  (`Clusivity=In|Number=Plur|Person=1`);
+- *mak'inai*, *makinai* → *maku inai*; *mak'akai*, *makakai* → *maku akai*: *maku* é VERB; *inai* é ADP, lema *ai*, 1ª pessoa,
+  `obl` de *maku*; *akai* é ADP, lema *a*, 2ª pessoa, `obl` de *maku*;
+- *Bopejao* → *Bope Jao*, nome próprio (PROPN + PROPN `flat`).
