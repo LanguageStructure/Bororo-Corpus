@@ -268,34 +268,34 @@
   ]
  ],
  "conllu": {
-  "sentences": 13976,
-  "tokens": 101120,
-  "gold_sentences": 2099,
-  "silver_sentences": 11245,
+  "sentences": 13983,
+  "tokens": 101183,
+  "gold_sentences": 2107,
+  "silver_sentences": 11244,
   "review_sentences": 632,
-  "pending_tokenization": 259,
-  "pct_tokens_automatic": 74.8
+  "pending_tokenization": 252,
+  "pct_tokens_automatic": 74.7
  },
  "upos": [
   [
    "VERB",
-   19549
+   19559
   ],
   [
    "NOUN",
-   18927
+   18942
   ],
   [
    "ADV",
-   12314
+   12320
   ],
   [
    "ADP",
-   9738
+   9746
   ],
   [
    "PRON",
-   7181
+   7191
   ],
   [
    "PROPN",
@@ -303,11 +303,11 @@
   ],
   [
    "DET",
-   3246
+   3248
   ],
   [
    "X",
-   1925
+   1923
   ],
   [
    "AUX",
