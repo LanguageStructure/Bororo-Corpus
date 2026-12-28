@@ -16,7 +16,7 @@ This directory contains documentary text collections prepared for the next CorBo
 - `coqueiro/` — Frederico Coqueiro material; Bororo-only and Bororo–Portuguese parallel views.
 - `roia-kurirewu/` — numbered Roia Kurirewu text and Portuguese translation where present.
 - `oieigo/` — multiple witnesses/instances of the Oieigo tradition.
-- `ekeroia/` — Ekeroia sets with source text and interpretive material kept distinct.
+- `boe-ekeroia/` — Ekeroia sets with source text and interpretive material kept distinct.
 - `bakarudoge/` — Bakarudoge texts; parallel units only where same-number alignment is structurally supported.
 - `kleber-tiago/` — Tiago and Kleber source materials retained as independent documentary records.
 
