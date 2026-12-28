@@ -5,6 +5,17 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+- Nova coleção **Aroe Etawujedu** (`CorBo_vNext/texts/aroe-etawujedu/`, leitor `docs/aroe-etawujedu.html`): 40 rituais
+  contados em bororo por Frederico Coqueiro ao Pe. Gonçalo Ochoa Camargo (Meruri, 1980–1986), 3.240 parágrafos e versos.
+  Importação por `scripts/build_aroe_etawujedu.py`; IDs `BOR-CORBO-AET-<ritual>-<linha>`; *-reu* → *-rewu*.
+
+- Nova coleção **Boe Eke Roia** (`CorBo_vNext/texts/boe-ekeroia/`, leitor `docs/boe-ekeroia.html`): cantos dos oito clãs
+  bororo, ditados por Frederico Coqueiro (anos 1980), cantados por Antônio Kanajó Brame (2004–2006) e recolhidos pelo
+  Pe. Gonçalo Ochoa Camargo. 735 estrofes, 4.229 versos, 241 paráfrases em bororo corrente, 519 estrofes com
+  interpretação em português, 188 entradas de vocabulário. Importação por `scripts/build_boe_ekeroia.py`; IDs
+  `BOR-CORBO-EKE-<clã>-<estrofe>` (paráfrase: sufixo `-P`). Aspas de repetição expandidas, versos abreviados
+  completados, *-reu* → *-rewu*; casos a conferir em `boe_ekeroia_conferir.tsv`.
+
 - Pajé Maria Pedrosa: narradora registrada (Maria Pedrosa); PMP-042 *Duboe* (no PDF, *DyBoe*), por FFG.
 - *Ecerae* passa a PROPN em 6 tokens (FFG); *Deu* fica NOUN.
 

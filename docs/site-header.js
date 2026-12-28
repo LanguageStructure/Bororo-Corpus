@@ -9,6 +9,8 @@
       ['boe-ero.html', 'Boe Ero'],
       ['enciclopedia-bororo-ii.html', 'Enciclopédia Bororo II'],
       ['enciclopedia-bororo-iii.html', 'Enciclopédia Bororo III'],
+      ['boe-ekeroia.html', 'Boe Eke Roia'],
+      ['aroe-etawujedu.html', 'Aroe Etawujedu'],
       ['oieigo.html', 'Oiegos'],
       ['catalogo.html#biblicos', 'Textos bíblicos'],
       ['dicionario.html', 'Dicionário'],

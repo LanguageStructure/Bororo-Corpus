@@ -30,7 +30,7 @@ A coluna "O que o repositório registra" foi preenchida a partir de `CorBo_vNext
 | Materiais de arquivo (Pemo–Coqueiro, Archive additions, Archive parallel witnesses) | 18 arquivos TXT de um arquivo Bororo local, triados em `archive_source_triage.tsv` | **[A PREENCHER: acervo de origem, autorização ou domínio público]** | nenhuma |
 | Bakaru Maiwu (Novo Testamento) | OCHOA CAMARGO, Gonçalo, SDB (Gonçalo Ochoa C. Cibaeikare). *Bakaru Maiwu: Novo Testamento em língua bororo*. Campo Grande: Missão Salesiana de Mato Grosso; FUCMT, 1992. 450 p. (`CorBo_vNext/texts/bakaru-maiwu/README.md`) | obra publicada pela Missão Salesiana de Mato Grosso, parceira do projeto. **[A CONFIRMAR: autorização da Missão Salesiana para redistribuição sob CC BY 4.0]** | nenhuma |
 | Textos bíblicos (Antigo Testamento) | tradução do Pe. Gonçalo Ochoa Camargo, SDB, com membros da comunidade de Meruri; arquivos `*_2-orthophon.txt` em `CorBo/Corpus_Files/bíblia/` (`CorBo_vNext/texts/biblicos/README.md`) | trabalho salesiano (Missão Salesiana, parceira do projeto). **[A CONFIRMAR: dados de publicação e autorização para redistribuição sob CC BY 4.0]** | nenhuma |
-| Cantos rituais: Roia Kurirewu, Ekeroia, Oieigo | Ekeroia: 627 cantos preparados, **publicação retida** até revisão humana | **[A PREENCHER]** | nenhuma |
+| Cantos rituais: Roia Kurirewu, Ekeroia, Oieigo | Boe Eke Roia: 735 estrofes, publicação autorizada por FFG em 28/12/2026; casos a conferir listados na coleção. Aroe Etawujedu (40 rituais, Frederico Coqueiro): publicação autorizada por FFG em 28/12/2026 | **[A PREENCHER]** | nenhuma |
 | Etnobotânica e fauna | vocabulário temático só publica entradas expressamente autorizadas, com planilha fora do repositório (`docs/VOCABULARIO_TEMATICO.md`) | **[A PREENCHER]** | conforme autorização por entrada |
 | Sentenças anotadas sem coleção identificada (10.550 com ID numérico, 971 `dic_`) — dados a fornecer pelo autor | origem não registrada no repositório (ver `CorBo/validation/sent_id_groups.tsv`) | **[A PREENCHER]** | nenhuma |
 
@@ -53,7 +53,7 @@ Práticas já adotadas no repositório:
 
 - a fonte documental não é alterada; correções e análises ficam em camadas separadas;
 - o vocabulário temático só é publicado com autorização expressa por entrada, a partir de planilha mantida fora do repositório;
-- coleções com revisão humana pendente (ex.: Ekeroia) não são publicadas;
+- coleções com revisão humana pendente só são publicadas com autorização de FFG e com a indicação "em preparação" (ex.: Boe Eke Roia);
 - o gerador experimental não produz Bororo livremente: só realiza combinações licenciadas por análise humana.
 
 ## 5. Licença e usos

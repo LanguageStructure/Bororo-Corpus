@@ -10,6 +10,8 @@ BIBLES={'jonas':('Jonas','CorBo/Corpus_Files/bíblia/jonas_2-orthophon.txt','Cor
 BIBOR=ROOT/'CorBo_vNext/texts/biblia-oral/biblia_oral_interlinear.tsv'
 PMP=ROOT/'CorBo_vNext/texts/paje-maria-pedrosa/paje_maria_pedrosa_parallel.tsv'
 ENC2=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-ii'
+AET=ROOT/'CorBo_vNext/texts/aroe-etawujedu'
+BEK=ROOT/'CorBo_vNext/texts/boe-ekeroia'
 ENC3=ROOT/'CorBo_vNext/texts/enciclopedia-bororo-iii'
 NON08=ROOT/'CorBo_vNext/texts/nonato-2008'
 SIE=ROOT/'CorBo_vNext/texts/saberes-indigenas-2019'
@@ -691,6 +693,42 @@ def enciclopedia_iii_texts():
  cs=[{'canto':int(r['canto']),'title':r['titulo'],'subtitle':r.get('subtitulo',''),'coverage':r.get('cobertura_fonte',''),'pages':r.get('paginas',''),'verses':int(r['versos']),'stanzas':int(r['estrofes']),'check':r.get('confere',''),'meta_label':r.get('metadados_rotulo',''),'meta':[x.strip() for x in (r.get('metadados') or '').split(' ¶ ') if x.strip()]} for r in tsv(p)]
  return {'collection':'Enciclopédia Bororo III','source':'Albisetti, César; Venturelli, Ângelo Jayme. Enciclopédia Bororo, vol. III, parte I. Campo Grande: Museu Regional Dom Bosco, 1976','cantos':sorted(cs,key=lambda c:c['canto'])}
 
+def boe_ekeroia_units():
+ """Boe Eke Roia, cantos clânicos (scripts/build_boe_ekeroia.py): uma estrofe por unidade (versos separados por " / ") com a
+ interpretação em português; a paráfrase de Coqueiro em bororo corrente, quando há, é outra unidade (sufixo -P)."""
+ p=BEK/'boe_ekeroia_parallel.tsv'
+ if not p.exists():return []
+ rows=tsv(p);require(rows,['id','cla','cd','genero','numero','faixa','bororo','portuguese','parafrase_bororo'],p)
+ out=[]
+ for r in rows:
+  base={'collection':'Boe Eke Roia','group':'Documentary texts','clan':r['cla'],'cd':int(r['cd']),'genre':r['genero'],'title':r['cla']+' Eke Roia','number':r['numero'],'track':r['faixa'],'reviewed':False,'status':'provisional'}
+  out.append({'id':r['id'],'b':r['bororo'],'p':r['portuguese'],'kind':'canto',**base})
+  if r['parafrase_bororo'].strip():out.append({'id':r['id']+'-P','b':r['parafrase_bororo'],'p':r['portuguese'],'kind':'paráfrase',**base})
+ return out
+def boe_ekeroia_texts():
+ """Estrofes com versos, notas e vocabulário (docs/boe-ekeroia.html)."""
+ p=BEK/'boe_ekeroia_parallel.tsv'
+ if not p.exists():return {'stanzas':[]}
+ vs={};vo={}
+ for r in tsv(BEK/'boe_ekeroia_versos.tsv'):vs.setdefault(r['estrofe'],[]).append([r['bororo'],r['source'],r['vocalizacao'],r['tipo']=='refrao'])
+ for r in tsv(BEK/'boe_ekeroia_vocabulario.tsv'):vo.setdefault(r['id'],[]).append([r['bororo'],r['portuguese']])
+ return {'collection':'Boe Eke Roia','stanzas':[{'id':r['id'],'clan':r['cla'],'cd':int(r['cd']),'genre':r['genero'],'series':r['titulo'],'number':r['numero'],'track':r['faixa'],'verses':vs.get(r['id'],[]),'p':r['portuguese'],'paraphrase':r['parafrase_bororo'],'note':r['nota'],'vocab':vo.get(r['id'],[])} for r in tsv(p)]}
+
+def aroe_etawujedu_units():
+ """Aroe Etawujedu, rituais descritos por Frederico Coqueiro (scripts/build_aroe_etawujedu.py): um parágrafo ou verso por
+ unidade; títulos e notas em português ficam só no leitor."""
+ p=AET/'aroe_etawujedu_parallel.tsv'
+ if not p.exists():return []
+ rows=tsv(p);require(rows,['id','ritual','titulo_ritual','tipo','source','bororo','portuguese','glosa'],p)
+ return [{'id':r['id'],'b':r['bororo'],'source':r['source'],'p':r['portuguese'],'collection':'Aroe Etawujedu','group':'Documentary texts','ritual':int(r['ritual']),'title':r['titulo_ritual'],'speaker':'Frederico Coqueiro','kind':r['tipo'],'gloss':r['glosa'],'reviewed':False,'status':'provisional'} for r in rows if r['bororo'].strip()]
+def aroe_etawujedu_texts():
+ """Rituais completos, com títulos e notas (docs/aroe-etawujedu.html)."""
+ p=AET/'aroe_etawujedu_parallel.tsv'
+ if not p.exists():return {'rituals':[]}
+ ls={}
+ for r in tsv(p):ls.setdefault(r['ritual'],[]).append([r['id'],r['tipo'],r['bororo'],r['portuguese'],r['glosa'],r['source']])
+ return {'collection':'Aroe Etawujedu','rituals':[{'n':int(r['ritual']),'half':r['metade'],'title':r['titulo'],'clan':r['cla'],'lines':ls.get(r['ritual'],[])} for r in tsv(AET/'aroe_etawujedu_rituais.tsv')]}
+
 def nonato_2008_units():
  """Nonato (2008), Apêndice 3: narrativas de Dário Brame e Zé Upe, uma unidade por frase (scripts/build_nonato_2008.py).
  `b` = texto normalizado (sem "_" nem hífens de Nonato), `source` = linha \\tx da dissertação, `p` = tradução de Nonato."""
@@ -768,11 +806,13 @@ def main():
  if PMP.exists():
   for r in tsv(PMP):
    pmp.append({'id':r['id'].strip(),'b':(r.get('bororo') or '').strip(),'source':(r.get('source') or '').strip(),'p':(r.get('portuguese') or '').strip(),'collection':'Pajé Maria Pedrosa','group':'Documentary texts','title':'Pajé Maria Pedrosa','subtitle':'A onça e o tamanduá','reviewed':False,'status':'provisional','editorial_note':(r.get('editorial_note') or '').strip()})
- enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();non08=nonato_2008_units();sie=saberes_indigenas_units();cat=catecismo_1919_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+non08+sie+cat+bib+biboral+pmp+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
+ enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();bek=boe_ekeroia_units();aet=aroe_etawujedu_units();non08=nonato_2008_units();sie=saberes_indigenas_units();cat=catecismo_1919_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+bek+aet+non08+sie+cat+bib+biboral+pmp+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
  bakdocs=bakarudoge_documents();(OUT/'bakarudoge-documents.json').write_text(json.dumps(bakdocs,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
- outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'nonato-2008-units.json':non08,'saberes-indigenas-units.json':sie,'catecismo-1919-units.json':cat,'biblia-units.json':bib,'marigudu-units.json':biboral,'paje-maria-pedrosa-units.json':pmp,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
+ outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'boe-ekeroia-units.json':bek,'aroe-etawujedu-units.json':aet,'nonato-2008-units.json':non08,'saberes-indigenas-units.json':sie,'catecismo-1919-units.json':cat,'biblia-units.json':bib,'marigudu-units.json':biboral,'paje-maria-pedrosa-units.json':pmp,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
  for name,data in outputs.items():(OUT/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  write_nt_parallel(bm,pkb)
+ (OUT/'aroe-etawujedu-texts.json').write_text(json.dumps(aroe_etawujedu_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+ (OUT/'boe-ekeroia-texts.json').write_text(json.dumps(boe_ekeroia_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'enciclopedia-bororo-iii-texts.json').write_text(json.dumps(enciclopedia_iii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'catecismo-1919-texts.json').write_text(json.dumps(catecismo_1919_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'saberes-indigenas-texts.json').write_text(json.dumps(saberes_indigenas_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')

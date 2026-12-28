@@ -63,6 +63,8 @@ def collection_code(u):
 SPLIT_BY = {
     'Enciclopédia Bororo II': 'lenda',
     'Enciclopédia Bororo III': 'canto',
+    'Boe Eke Roia': 'clan',
+    'Aroe Etawujedu': 'ritual',
     'Boe Ero': 'section',
     'Nonato 2008': 'text',
     'Saberes Indígenas na Escola': 'text',
@@ -73,6 +75,11 @@ SPLIT_BY = {
 # O que já se sabe por coleção (vem do collections.tsv, das fontes e do
 # arquivo de contexto do projeto). Tudo fica com status "rascunho".
 KNOWN = {
+    'Aroe Etawujedu': dict(comunidade='Meruri', data='1980–1986', modalidade='oral', genero='descrição de ritual',
+                           referencia='Ochoa Camargo, Gonçalo. Aroe Etawujedu: descrição de alguns rituais Bororo. Meruri, 1980–1986 (inédito; cópia de 2015)'),
+    'Boe Eke Roia': dict(narrador_autor='Frederico Coqueiro (letra) e Antônio Kanajó Brame (canto)',
+                        modalidade='canto', genero='canto clânico',
+                        referencia='Ochoa Camargo, Gonçalo. Boe Ekeroia: letras dos cantos clânicos Bororo. Meruri, 2007 (inédito)'),
     'Bakaru Maiwu': dict(tradutor='Pe. Ochoa Camargo e membros da comunidade de Meruri',
                          modalidade='escrito (tradução)', genero='texto bíblico',
                          referencia='Ochoa Camargo (1992), Bakaru Maiwu'),
