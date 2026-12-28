@@ -179,7 +179,7 @@ def integrar_textos(mud, log):
     csv.field_size_limit(10 ** 9)
     n = collections.Counter()
     tabelas, onde = {}, {}
-    ignorar = re.compile(r'collation(?!\.tsv$)|interlinear|normalizacao|notas|ortografia|duvidas|caixa|editorial\.tsv$|issues|registros|cantos|textos\.tsv$|manifest')
+    ignorar = re.compile(r'collation(?!\.tsv$)|interlinear|normalizacao|notas|ortografia|duvidas|conferir|versos\.tsv$|vocabulario|caixa|editorial\.tsv$|issues|registros|cantos|textos\.tsv$|manifest')
     if mud:
         for p in sorted(T.glob('**/*.tsv')):
             rel = p.relative_to(T)
@@ -194,6 +194,8 @@ def integrar_textos(mud, log):
                     uid = 'BOR-CORBO-BM-' + uid.removeprefix('BOR-CORBO-')
                 if uid:
                     onde.setdefault(uid, (t, r))
+                    if limpo(r.get('parafrase_bororo')):  # Boe Eke Roia: a paráfrase é outra unidade, na mesma linha
+                        onde.setdefault(uid + '-P', (t, r))
     livros = {}
     if mud:
         for p in sorted((T / 'biblicos').glob('*/*_unidades_documentais.json')):
@@ -218,6 +220,8 @@ def integrar_textos(mud, log):
             cb, cp, vb, vp = 'text', 'portuguese', limpo(r.get('text')), None
         else:
             cb = next((c for c in ('reviewed', 'bororo', 'description') if c in dono.campos), 'source')
+            if uid.endswith('-P') and 'parafrase_bororo' in dono.campos:
+                cb = 'parafrase_bororo'
             cp = next((c for c in ('portuguese_reviewed', 'portuguese') if c in dono.campos), None)
             vb = limpo(r.get(cb)) or (limpo(r.get('bororo')) or limpo(r.get('source')) or limpo(r.get('witness_a')) if cb == 'reviewed' else '')
             vp = (limpo(r.get(cp)) or limpo(r.get('portuguese'))) if cp else ''

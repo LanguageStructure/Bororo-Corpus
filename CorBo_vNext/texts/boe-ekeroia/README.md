@@ -30,3 +30,6 @@ Tabelas geradas por `python scripts/build_boe_ekeroia.py --apply` (sem `--apply`
 - "O ... O ...", "Wo ... Wo ...!" no fim do verso: coluna `vocalizacao`. Sílabas alongadas são unidas (*Aki...rowo* → *Akirowo*).
 - Nenhuma outra grafia foi corrigida: variantes e possíveis erros de digitação ficam como na fonte.
 - Bokodori Ecerae 4.1–4.12 e Bakoro Ecerae 2.1–2.12 são a interpretação verso a verso do canto anterior e repetem a letra.
+
+Depois de regravar as tabelas, rodar `python3 scripts/build_corpus_indexes.py && python3 scripts/fix_fila_editor_ekeroia_20261228.py --apply`,
+que reaplica as regras das filas do Editor do CorBo (sem dois-pontos depois de *ako(re)*, *rogu* ligado, *baru to*, *barae*, *eke roia*…).

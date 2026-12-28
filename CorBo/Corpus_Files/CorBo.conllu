@@ -836,7 +836,7 @@
 9	...	...	PUNCT	punct	_	8	punct	_	Auto=head
 
 # sent_id = boe_ero_01_31
-# text = Ah! Mearduwarewu, jorduwarewu, mearduware; icare uragodure, mearudure boe ekeroiaji, jorduware boe ekeroiaji, icare uragodure, urare.
+# text = Ah! Mearduwarewu, jorduwarewu, mearduware; icare uragodure, mearudure boe eke roia ji, jorduware boe eke roia ji, icare uragodure, urare.
 # text_por = Aquele que é inteligente, que sabe e é inteligente então ele canta e sabe cantar mesmo. Ele sabe a linguagem e ele começa a cantar.
 # section = 1
 # source_unit = 31
@@ -855,18 +855,22 @@
 10	uragodure	uragodu	VERB	v	Mood=Ind|Number=Sing|Person=3	7	parataxis	_	AutoLowConf=Yes
 11	,	,	PUNCT	punct	_	10	punct	_	Auto=head
 12	mearudure	mearudu	VERB	v	Mood=Ind|Number=Sing|Person=3	7	parataxis	_	AutoLowConf=Yes
-13	boe	boe	NOUN	n	Number=Sing	12	obl	_	_
-14	ekeroiaji	rekodaji	ADP	posp	Number=Plur|Person=3	13	case	_	AutoLowConf=Yes
-15	,	,	PUNCT	punct	_	12	punct	_	Auto=head
-16	jorduware	jorduwa	VERB	v	Mood=Ind|Number=Sing|Person=3	12	parataxis	_	AutoLowConf=Yes
-17	boe	boe	NOUN	n	Number=Sing	16	obl	_	_
-18	ekeroiaji	rekodaji	ADP	posp	Number=Plur|Person=3	17	case	_	AutoLowConf=Yes
-19	,	,	PUNCT	punct	_	16	punct	_	Auto=head
-20	icare	icare	ADV	adv	_	21	advmod	_	Auto=deprel+head
-21	uragodure	uragodu	VERB	v	Mood=Ind|Number=Sing|Person=3	16	parataxis	_	AutoLowConf=Yes
-22	,	,	PUNCT	punct	_	21	punct	_	Auto=head
-23	urare	ura	PRON	bi	Mood=Ind|Number=Sing|Person=3	16	parataxis	_	AutoLowConf=Yes
-24	.	.	PUNCT	punct	_	23	punct	_	Auto=head
+13	boe	boe	NOUN	n	Number=Sing	15	nmod	_	_
+14	eke	ke	NOUN	n	Number=Plur|Person=3	15	nmod	_	_
+15	roia	roia	NOUN	n	_	12	obl	_	_
+16	ji	ji	ADP	posp	Number=Sing|Person=3	15	case	_	Morph=0-ji
+17	,	,	PUNCT	punct	_	12	punct	_	Auto=head
+18	jorduware	jorduwa	VERB	v	Mood=Ind|Number=Sing|Person=3	12	parataxis	_	AutoLowConf=Yes
+19	boe	boe	NOUN	n	Number=Sing	21	nmod	_	_
+20	eke	ke	NOUN	n	Number=Plur|Person=3	21	nmod	_	_
+21	roia	roia	NOUN	n	_	18	obl	_	_
+22	ji	ji	ADP	posp	Number=Sing|Person=3	21	case	_	Morph=0-ji
+23	,	,	PUNCT	punct	_	18	punct	_	Auto=head
+24	icare	icare	ADV	adv	_	25	advmod	_	Auto=deprel+head
+25	uragodure	uragodu	VERB	v	Mood=Ind|Number=Sing|Person=3	18	parataxis	_	AutoLowConf=Yes
+26	,	,	PUNCT	punct	_	25	punct	_	Auto=head
+27	urare	ura	PRON	bi	Mood=Ind|Number=Sing|Person=3	18	parataxis	_	AutoLowConf=Yes
+28	.	.	PUNCT	punct	_	27	punct	_	Auto=head
 
 # sent_id = boe_ero_01_32
 # text = Ia mearduwa rakarewu boe eimejerare ema, boe eimejerare ema. Boe egore Pagimejera, oino ji. Boe egore Boe eimejera, oinore ji. Boe egore Pao, oino ji.
@@ -155453,21 +155457,22 @@
 9	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 
 # sent_id = 947-6
-# text = Ure udo Boe ekeroia bu bapera keje toce .
+# text = Ure udo Boe eke roia bu bapera keje toce .
 # text_por = Ele o fez colocar no papel a língua Bororo para si.
 # text_eng =
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 9/9
-1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re|Auto=head
-2	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	5	iobj:agent	_	Morph=u-do|Auto=head|AutoLowConf=Yes
-3	Boe	Boe	PROPN	propn	Number=Plur	4	nmod	_	Auto=deprel+head
-4	ekeroia	ekeroia	NOUN	n	Person=3	5	obj	_	AutoLowConf=Yes
-5	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-bu|Auto=deprel+head
-6	bapera	bapera	NOUN	n	_	5	obl	_	Auto=deprel+head
-7	keje	keje	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-keje|Auto=deprel+head
-8	toce	toce	VERB	v	Number=Sing|Person=3	5	discourse	_	AutoLowConf=Yes
-9	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Morph=u=re|Auto=head
+2	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	6	iobj:agent	_	Morph=u-do|Auto=head|AutoLowConf=Yes
+3	Boe	Boe	PROPN	propn	Number=Plur	5	nmod	_	Auto=deprel+head
+4	eke	ke	NOUN	n	Number=Plur|Person=3	5	nmod	_	_
+5	roia	roia	NOUN	n	_	6	obj	_	_
+6	bu	bu	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-bu|Auto=deprel+head
+7	bapera	bapera	NOUN	n	_	6	obl	_	Auto=deprel+head
+8	keje	keje	ADP	posp	Number=Sing|Person=3	7	case	_	Morph=0-keje|Auto=deprel+head
+9	toce	toce	VERB	v	Number=Sing|Person=3	6	discourse	_	AutoLowConf=Yes
+10	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 947-7
 # text = Akorekaba jiba Boe ego ino ?
@@ -159870,31 +159875,33 @@
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 970-6
-# text = Bokodori Ecerae ekeroiaji, inure maku toro utaroe bogai toro, Pemo bogai, finado,Simão jamedu .
+# text = Bokodori Ecerae eke roia ji, inure maku toro utaroe bogai toro, Pemo bogai, finado,Simão jamedu .
 # text_por = eu o estava oferecendo a Deus pela alma dele e do finado Simão também.Quando amanheceu, eu estava sentado aí...
 # text_eng =
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 19/19
-1	Bokodori	bokodori	PROPN	propn	_	6	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+1	Bokodori	bokodori	PROPN	propn	_	8	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 2	Ecerae	Ecerae	PROPN	propn	Number=Plur	1	flat	_	_
-3	ekeroiaji	rekodaji	ADP	posp	Number=Plur|Person=3	1	obl	_	AutoLowConf=Yes
-4	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-5	inure	i	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	6	obj	_	Auto=lemma+deprel+head+feats
-6	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-maku|Auto=deprel+head
-7	toro	toro	ADV	adv	_	6	advmod	_	Auto=head
-8	utaroe	utaroe	NOUN	n	Person=3	6	obl	_	AutoLowConf=Yes
-9	bogai	bogai	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-bogai|Auto=deprel+head
-10	toro	toro	ADV	adv	_	6	advmod	_	Auto=head
-11	,	,	PUNCT	punct	_	6	punct	_	Auto=head
-12	Pemo	Pemo	PROPN	propn	_	6	obl	_	Auto=deprel+head
-13	bogai	bogai	ADP	posp	Number=Sing|Person=3	12	case	_	Morph=0-bogai|Auto=deprel+head
-14	,	,	PUNCT	punct	_	12	punct	_	Auto=head
-15	finado	fina	VERB	v	Person=3	12	conj	_	AutoLowConf=Yes
-16	,	,	PUNCT	punct	_	15	punct	_	Auto=head
-17	Simão	simão	PROPN	propn	_	19	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-18	jamedu	jamedu	ADV	adv	_	17	advmod	_	Auto=head
-19	.	.	PUNCT	punct	_	15	punct	_	Auto=head
+3	eke	ke	NOUN	n	Number=Plur|Person=3	4	nmod	_	_
+4	roia	roia	NOUN	n	_	1	obl	_	_
+5	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-ji
+6	,	,	PUNCT	punct	_	1	punct	_	Auto=head
+7	inure	i	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	8	obj	_	Auto=lemma+deprel+head+feats
+8	maku	maku	VERB	vt	Number=Sing|Person=3	0	root	_	Morph=0-maku|Auto=deprel+head
+9	toro	toro	ADV	adv	_	8	advmod	_	Auto=head
+10	utaroe	utaroe	NOUN	n	Person=3	8	obl	_	AutoLowConf=Yes
+11	bogai	bogai	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-bogai|Auto=deprel+head
+12	toro	toro	ADV	adv	_	8	advmod	_	Auto=head
+13	,	,	PUNCT	punct	_	8	punct	_	Auto=head
+14	Pemo	Pemo	PROPN	propn	_	8	obl	_	Auto=deprel+head
+15	bogai	bogai	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-bogai|Auto=deprel+head
+16	,	,	PUNCT	punct	_	14	punct	_	Auto=head
+17	finado	fina	VERB	v	Person=3	14	conj	_	AutoLowConf=Yes
+18	,	,	PUNCT	punct	_	17	punct	_	Auto=head
+19	Simão	simão	PROPN	propn	_	21	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+20	jamedu	jamedu	ADV	adv	_	19	advmod	_	Auto=head
+21	.	.	PUNCT	punct	_	17	punct	_	Auto=head
 
 # sent_id = 970-7
 # text = Barogwa kododure .
