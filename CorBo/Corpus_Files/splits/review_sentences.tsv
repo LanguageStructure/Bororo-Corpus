@@ -1,633 +1,633 @@
 sent_id	line	group	automatic	full_syntax	errors
 boe_ero_01_14-2	318	boe_ero	no	no	
 boe_ero_01_23	638	boe_ero	yes	no	
-boe_ero_01_40	1206	boe_ero	yes	no	upos_missing
-boe_ero_02_02	1375	boe_ero	no	no	
-boe_ero_02_10	1537	boe_ero	yes	no	
-boe_ero_02_13	1596	boe_ero	yes	no	
-boe_ero_02_15	1645	boe_ero	yes	no	
-boe_ero_02_27	1912	boe_ero	yes	yes	private_use_character
-boe_ero_02_33	2065	boe_ero	yes	no	
-boe_ero_02_34	2122	boe_ero	yes	no	upos_missing
-boe_ero_02_35	2149	boe_ero	yes	yes	private_use_character
-boe_ero_02_38	2232	boe_ero	yes	no	upos_missing
-boe_ero_02_42	2404	boe_ero	yes	no	upos_missing
-boe_ero_03_01	2460	boe_ero	yes	no	upos_missing
-boe_ero_04_09	3527	boe_ero	yes	no	private_use_character,upos_missing
-boe_ero_04_11	3656	boe_ero	yes	yes	private_use_character
-boe_ero_04_19	3876	boe_ero	yes	no	private_use_character
-boe_ero_07_11	4950	boe_ero	yes	yes	private_use_character
-boe_ero_07_58	6066	boe_ero	yes	no	
-boe_ero_07_60	6114	boe_ero	yes	yes	private_use_character
-boe_ero_08_09	6409	boe_ero	yes	no	
-Jussila-6	7687	Jussila	yes	no	upos_missing
-Jussila-13	7802	Jussila	yes	no	
-Jussila-17	7871	Jussila	yes	no	
-AdugoBiri-2.10-10	9000	AdugoBiri	yes	no	
-AdugoBiri-2.10-19	9220	AdugoBiri	no	no	
-AdugoBiri-2.10-37	9552	AdugoBiri	yes	no	
-AdugoBiri-2.10-38	9567	AdugoBiri	yes	no	
-AdugoBiri-2.10-54	9927	AdugoBiri	yes	no	upos_missing
-AdugoBiri-2.10-55	9957	AdugoBiri	yes	no	
-AdugoBiri-2.10#54	9987	AdugoBiri	yes	no	
-40-8	12104	numérico (NNN-N)	no	no	
-47-1	12406	numérico (NNN-N)	no	no	
-58-4	13048	numérico (NNN-N)	yes	no	
-60-5	13120	numérico (NNN-N)	yes	no	
-60-6	13133	numérico (NNN-N)	yes	no	
-61-8	13201	numérico (NNN-N)	no	no	
-106-2	15923	numérico (NNN-N)	yes	no	
-111-9	16312	numérico (NNN-N)	yes	no	root_mismatch
-115-3	16614	numérico (NNN-N)	yes	no	
-120-2	16961	numérico (NNN-N)	yes	no	
-123-1	17181	numérico (NNN-N)	yes	no	
-123-2	17202	numérico (NNN-N)	no	no	
-130-2	17983	numérico (NNN-N)	yes	no	
-133-4	18240	numérico (NNN-N)	yes	no	
-135-3	18455	numérico (NNN-N)	yes	no	
-136-6	18593	numérico (NNN-N)	yes	no	
-136-7	18616	numérico (NNN-N)	yes	no	
-138-3	18731	numérico (NNN-N)	yes	no	
-140-8	19001	numérico (NNN-N)	no	no	
-142-11	19210	numérico (NNN-N)	yes	no	
-143-5	19293	numérico (NNN-N)	yes	no	
-144-7	19504	numérico (NNN-N)	no	no	
-145-4	19570	numérico (NNN-N)	yes	no	
-145-9	19585	numérico (NNN-N)	yes	no	
-145-10	19602	numérico (NNN-N)	yes	no	
-146-8	19718	numérico (NNN-N)	yes	no	
-146-15	19817	numérico (NNN-N)	yes	no	
-149-7	20127	numérico (NNN-N)	yes	no	
-151-10	20495	numérico (NNN-N)	yes	no	
-153-1***	20718	numérico (NNN-N)	yes	no	
-167-7	22645	numérico (NNN-N)	yes	no	
-169-3	22797	numérico (NNN-N)	yes	no	
-174-2	23571	numérico (NNN-N)	yes	no	
-178-3	24026	numérico (NNN-N)	yes	no	
-180-1	24214	numérico (NNN-N)	yes	no	
-180-2	24232	numérico (NNN-N)	yes	no	
-180-5	24273	numérico (NNN-N)	yes	no	
-181-1	24300	numérico (NNN-N)	yes	no	
-182-4	24453	numérico (NNN-N)	yes	no	
-183-10	24611	numérico (NNN-N)	yes	no	root_mismatch
-184-2	24655	numérico (NNN-N)	yes	no	
-184-5	24719	numérico (NNN-N)	yes	no	
-184-7	24758	numérico (NNN-N)	yes	no	
-190-1	25233	numérico (NNN-N)	yes	no	upos_missing
-190-1#2	25257	numérico (NNN-N)	no	no	
-191-2	25338	numérico (NNN-N)	yes	no	
-192-10	25455	numérico (NNN-N)	yes	no	
-196-4	25819	numérico (NNN-N)	yes	no	
-198-7	26055	numérico (NNN-N)	yes	no	
-199-1	26102	numérico (NNN-N)	yes	no	
-199-2	26121	numérico (NNN-N)	yes	no	
-200-11	26319	numérico (NNN-N)	yes	no	
-200-14	26346	numérico (NNN-N)	no	no	
-201-1	26353	numérico (NNN-N)	yes	no	
-201-2	26368	numérico (NNN-N)	yes	no	
-202-3	26456	numérico (NNN-N)	yes	no	
-204-12	26929	numérico (NNN-N)	yes	no	upos_missing
-204-12#2	26954	numérico (NNN-N)	no	no	upos_missing
-219-5	28458	numérico (NNN-N)	no	no	
-225-5	29110	numérico (NNN-N)	yes	no	
-226-3	29234	numérico (NNN-N)	yes	no	
-230-1	29514	numérico (NNN-N)	yes	no	upos_missing
-230-1#2	29544	numérico (NNN-N)	no	no	upos_missing
-237-4	29860	numérico (NNN-N)	yes	no	
-239-4	30017	numérico (NNN-N)	yes	no	upos_missing
-239-4#2	30059	numérico (NNN-N)	yes	no	
-239-4#3	30065	numérico (NNN-N)	no	no	upos_missing
-239-5	30071	numérico (NNN-N)	yes	no	
-240-1	30117	numérico (NNN-N)	yes	no	upos_missing
-240-1#2	30162	numérico (NNN-N)	yes	no	
-241-6	30260	numérico (NNN-N)	yes	no	
-242-2	30322	numérico (NNN-N)	yes	no	
-243-5	30450	numérico (NNN-N)	yes	no	
-244-4	30570	numérico (NNN-N)	yes	no	
-246-4	30735	numérico (NNN-N)	yes	no	
-247-3	30786	numérico (NNN-N)	yes	no	
-249-1	30923	numérico (NNN-N)	yes	no	
-249-2	30942	numérico (NNN-N)	yes	no	
-250-1	30955	numérico (NNN-N)	yes	no	
-257-12	31310	numérico (NNN-N)	yes	no	
-257-15	31354	numérico (NNN-N)	yes	no	
-257-16	31372	numérico (NNN-N)	yes	no	
-258-2	31417	numérico (NNN-N)	yes	no	
-258-4	31448	numérico (NNN-N)	yes	no	
-259-1	31492	numérico (NNN-N)	yes	no	
-263-7	31869	numérico (NNN-N)	yes	no	
-264-3	31998	numérico (NNN-N)	yes	no	
-265-3	32072	numérico (NNN-N)	yes	no	upos_missing
-265-4	32100	numérico (NNN-N)	yes	no	upos_missing
-267-1	32195	numérico (NNN-N)	yes	no	
-268-10	32451	numérico (NNN-N)	yes	no	
-268-12	32477	numérico (NNN-N)	yes	no	
-268-13	32489	numérico (NNN-N)	yes	no	upos_missing
-268-14	32506	numérico (NNN-N)	yes	no	
-268-15	32519	numérico (NNN-N)	yes	no	upos_missing
-268-15#2	32540	numérico (NNN-N)	no	no	upos_missing
-269-4	32597	numérico (NNN-N)	yes	no	
-270-1	32654	numérico (NNN-N)	yes	no	
-270-4	32701	numérico (NNN-N)	yes	no	
-271-1	32715	numérico (NNN-N)	yes	no	
-275-1	33072	numérico (NNN-N)	yes	no	
-276-2	33251	numérico (NNN-N)	yes	no	upos_missing
-276-2#2	33286	numérico (NNN-N)	no	no	upos_missing
-276-2#3	33292	numérico (NNN-N)	no	no	upos_missing
-276-2#4	33298	numérico (NNN-N)	yes	no	
-276-2#5	33304	numérico (NNN-N)	no	no	upos_missing
-285-6	33766	numérico (NNN-N)	yes	no	upos_missing
-285-7	33789	numérico (NNN-N)	yes	no	
-291-1	34128	numérico (NNN-N)	yes	no	upos_missing
-291-1#2	34174	numérico (NNN-N)	no	no	upos_missing
-291-1#3	34180	numérico (NNN-N)	no	no	upos_missing
-291-1#4	34187	numérico (NNN-N)	no	no	upos_missing
-291-1#5	34194	numérico (NNN-N)	no	no	upos_missing
-291-1#6	34200	numérico (NNN-N)	no	no	upos_missing
-291-1#7	34206	numérico (NNN-N)	no	no	upos_missing
-291-1#8	34213	numérico (NNN-N)	yes	no	
-291-4	34249	numérico (NNN-N)	yes	no	upos_missing
-291-4#2	34278	numérico (NNN-N)	no	no	upos_missing
-291-4#3	34284	numérico (NNN-N)	no	no	upos_missing
-291-4#4	34291	numérico (NNN-N)	yes	no	
-291-4#5	34297	numérico (NNN-N)	yes	no	
-291-4#6	34303	numérico (NNN-N)	yes	no	
-293-2	34373	numérico (NNN-N)	yes	no	upos_missing
-293-3	34425	numérico (NNN-N)	no	no	
-294-1	34468	numérico (NNN-N)	yes	no	
-296-1	34643	numérico (NNN-N)	yes	no	
-300-2	34978	numérico (NNN-N)	yes	no	upos_missing
-300-2#2	35014	numérico (NNN-N)	no	no	
-300-2#3	35021	numérico (NNN-N)	yes	no	
-300-4	35044	numérico (NNN-N)	yes	no	upos_missing
-301-5	35153	numérico (NNN-N)	yes	no	
-303-2	35257	numérico (NNN-N)	yes	no	
-308-2	35828	numérico (NNN-N)	yes	no	
-308-6	35885	numérico (NNN-N)	yes	no	upos_missing
-308-6#2	35918	numérico (NNN-N)	yes	no	upos_missing
-310-1	36115	numérico (NNN-N)	yes	no	upos_missing
-312-3	36337	numérico (NNN-N)	yes	no	
-318-4	36900	numérico (NNN-N)	yes	no	
-318-8	36968	numérico (NNN-N)	yes	no	upos_missing
-319-5	37043	numérico (NNN-N)	yes	no	
-322-3	37251	numérico (NNN-N)	yes	no	
-323-2	37304	numérico (NNN-N)	yes	no	
-331-3	37987	numérico (NNN-N)	yes	no	
-331-5	38002	numérico (NNN-N)	yes	no	
-331-8	38017	numérico (NNN-N)	yes	no	
-331-9	38032	numérico (NNN-N)	yes	no	upos_missing
-331-9#2	38099	numérico (NNN-N)	yes	no	upos_missing
-332-2	38134	numérico (NNN-N)	yes	no	
-334-1	38226	numérico (NNN-N)	yes	no	upos_missing
-334-1#2	38254	numérico (NNN-N)	no	no	upos_missing
-334-1#3	38260	numérico (NNN-N)	no	no	upos_missing
-336-1	38347	numérico (NNN-N)	yes	yes	root_mismatch
-339-5	38800	numérico (NNN-N)	yes	no	
-340-7	38973	numérico (NNN-N)	yes	no	
-345-1	39150	numérico (NNN-N)	yes	yes	root_mismatch
-347-2	39216	numérico (NNN-N)	yes	no	
-347-3	39237	numérico (NNN-N)	yes	no	
-356-3	40013	numérico (NNN-N)	yes	no	
-357-5	40187	numérico (NNN-N)	yes	no	
-357-9	40244	numérico (NNN-N)	yes	no	
-358-3	40267	numérico (NNN-N)	yes	no	
-360-10	40536	numérico (NNN-N)	yes	no	
-362-2	40729	numérico (NNN-N)	yes	no	
-364-2-2	40897	numérico (NNN-N)	yes	no	
-364-7	40958	numérico (NNN-N)	yes	no	
-364-7-2	40995	numérico (NNN-N)	yes	no	
-365-8	41108	numérico (NNN-N)	yes	no	
-367-2	41185	numérico (NNN-N)	yes	no	
-368-2	41268	numérico (NNN-N)	yes	no	
-373-6	41601	numérico (NNN-N)	no	yes	cycle
-373-13	41650	numérico (NNN-N)	yes	no	
-377-2	41998	numérico (NNN-N)	no	no	
-377-6	42052	numérico (NNN-N)	yes	no	
-377-8	42094	numérico (NNN-N)	yes	no	
-379-6	42356	numérico (NNN-N)	yes	no	
-379-7	42376	numérico (NNN-N)	yes	no	
-381-10	42688	numérico (NNN-N)	yes	no	
-382-2	42756	numérico (NNN-N)	yes	no	
-382-11	42867	numérico (NNN-N)	yes	no	
-382-13	42891	numérico (NNN-N)	yes	no	
-385-1	43176	numérico (NNN-N)	yes	no	root_mismatch,upos_missing
-385-4	43229	numérico (NNN-N)	yes	no	
-386-4	43293	numérico (NNN-N)	yes	no	
-387-1	43311	numérico (NNN-N)	yes	no	
-387-2	43328	numérico (NNN-N)	yes	no	
-387-3	43345	numérico (NNN-N)	yes	no	
-387-5	43393	numérico (NNN-N)	yes	no	upos_missing
-390-2	43691	numérico (NNN-N)	yes	no	
-391-7	43910	numérico (NNN-N)	yes	no	
-397-1	44724	numérico (NNN-N)	yes	no	
-397-2	44751	numérico (NNN-N)	yes	no	
-398-11	45025	numérico (NNN-N)	yes	no	
-398-12	45040	numérico (NNN-N)	yes	no	
-405-10	46047	numérico (NNN-N)	yes	no	
-406-9	46179	numérico (NNN-N)	yes	no	
-410-4	46748	numérico (NNN-N)	yes	no	
-411-9	46910	numérico (NNN-N)	yes	no	
-417-2	47641	numérico (NNN-N)	no	no	
-418-5	47792	numérico (NNN-N)	yes	no	
-421-2	48037	numérico (NNN-N)	yes	no	
-421-6	48100	numérico (NNN-N)	yes	no	
-423-2	48269	numérico (NNN-N)	yes	no	
-424-3	48478	numérico (NNN-N)	yes	no	
-426-6	48696	numérico (NNN-N)	no	no	
-427-8	48764	numérico (NNN-N)	yes	no	
-430-1	49047	numérico (NNN-N)	yes	no	
-430-3	49081	numérico (NNN-N)	yes	no	
-430-5	49112	numérico (NNN-N)	yes	no	
-430-11	49175	numérico (NNN-N)	yes	no	upos_missing
-430-12	49201	numérico (NNN-N)	yes	no	
-431-21	49583	numérico (NNN-N)	yes	no	
-431-28	49649	numérico (NNN-N)	yes	no	upos_missing
-432-15	49879	numérico (NNN-N)	yes	no	
-433-2	49920	numérico (NNN-N)	yes	no	
-433-12	50081	numérico (NNN-N)	yes	no	upos_missing
-434-6	50285	numérico (NNN-N)	yes	no	root_mismatch
-435-3	50364	numérico (NNN-N)	yes	no	
-435-4	50395	numérico (NNN-N)	yes	no	
-435-5	50407	numérico (NNN-N)	yes	no	
-435-6	50419	numérico (NNN-N)	yes	no	
-435-7	50431	numérico (NNN-N)	yes	no	upos_missing
-437-1	50708	numérico (NNN-N)	yes	no	
-440-1	51082	numérico (NNN-N)	yes	no	upos_missing
-440-2	51110	numérico (NNN-N)	yes	no	upos_missing
-440-2#2	51143	numérico (NNN-N)	no	no	upos_missing
-441-3	51228	numérico (NNN-N)	yes	no	
-441-5	51251	numérico (NNN-N)	yes	no	
-441-10	51345	numérico (NNN-N)	yes	no	upos_missing
-442-2	51421	numérico (NNN-N)	yes	no	upos_missing
-446-1	51905	numérico (NNN-N)	yes	no	
-450-6	52345	numérico (NNN-N)	no	no	
-451-7	52647	numérico (NNN-N)	yes	no	
-451-7#2	52675	numérico (NNN-N)	no	no	
-451-7#3	52682	numérico (NNN-N)	no	no	
-451-10	52728	numérico (NNN-N)	yes	no	
-451-25	52960	numérico (NNN-N)	yes	no	upos_missing
-451-34	53053	numérico (NNN-N)	yes	no	
-452-5	53121	numérico (NNN-N)	yes	no	
-452-8	53167	numérico (NNN-N)	yes	no	
-453-6	53400	numérico (NNN-N)	yes	no	
-453-11	53470	numérico (NNN-N)	yes	no	
-453-12	53487	numérico (NNN-N)	no	no	
-453-15	53521	numérico (NNN-N)	yes	no	
-455-13	53999	numérico (NNN-N)	yes	no	
-456-3	54091	numérico (NNN-N)	yes	no	
-456-6	54135	numérico (NNN-N)	yes	no	
-458-5	54454	numérico (NNN-N)	yes	no	
-458-19	54609	numérico (NNN-N)	no	no	
-459-7	54717	numérico (NNN-N)	yes	no	
-459-8	54736	numérico (NNN-N)	yes	no	
-462-9	55104	numérico (NNN-N)	yes	no	
-464-3	55511	numérico (NNN-N)	yes	no	
-464-13	55628	numérico (NNN-N)	yes	no	
-465-6	55752	numérico (NNN-N)	yes	no	
-465-8	55782	numérico (NNN-N)	yes	no	
-468-11	56615	numérico (NNN-N)	yes	no	
-469-7	56726	numérico (NNN-N)	yes	no	upos_missing
-469-8	56753	numérico (NNN-N)	yes	no	
-469-21	56942	numérico (NNN-N)	yes	no	
-478-4	58164	numérico (NNN-N)	yes	no	
-479-7	58382	numérico (NNN-N)	no	no	
-479-15	58467	numérico (NNN-N)	yes	no	
-482-9	58889	numérico (NNN-N)	yes	no	upos_missing
-482-12	58959	numérico (NNN-N)	yes	no	
-482-15	59013	numérico (NNN-N)	yes	no	
-483-6	59095	numérico (NNN-N)	yes	no	
-484-11	59476	numérico (NNN-N)	yes	no	
-484-12	59496	numérico (NNN-N)	yes	no	
-486-8	59818	numérico (NNN-N)	yes	no	root_mismatch
-486-11	59898	numérico (NNN-N)	yes	no	root_mismatch
-489-3	60361	numérico (NNN-N)	yes	no	
-489-4	60381	numérico (NNN-N)	no	no	
-489-6	60412	numérico (NNN-N)	yes	no	
-490-3	60500	numérico (NNN-N)	yes	no	
-490-9	60587	numérico (NNN-N)	yes	no	
-491-9	60860	numérico (NNN-N)	yes	no	
-492-11	61014	numérico (NNN-N)	no	no	
-497-21	62341	numérico (NNN-N)	yes	no	
-498-17	62615	numérico (NNN-N)	yes	no	
-500-5	63040	numérico (NNN-N)	yes	no	
-502-8	63608	numérico (NNN-N)	yes	no	
-506-1	64257	numérico (NNN-N)	no	no	
-506-10	64369	numérico (NNN-N)	yes	no	
-507-16	64609	numérico (NNN-N)	yes	no	
-508-16	65048	numérico (NNN-N)	no	no	root_mismatch
-509-9	65205	numérico (NNN-N)	yes	no	
-510-10	65487	numérico (NNN-N)	yes	no	upos_missing
-515-1	66402	numérico (NNN-N)	yes	no	
-515-2	66425	numérico (NNN-N)	yes	no	upos_missing
-516-4	66603	numérico (NNN-N)	yes	no	
-518-3	66942	numérico (NNN-N)	no	no	
-519-6	67200	numérico (NNN-N)	yes	no	
-519-17	67361	numérico (NNN-N)	no	no	
-520-5	67504	numérico (NNN-N)	yes	no	
-522-6	67825	numérico (NNN-N)	yes	no	
-526-4	68326	numérico (NNN-N)	yes	no	
-526-6	68365	numérico (NNN-N)	yes	no	upos_missing
-527-8	68716	numérico (NNN-N)	no	no	
-530-16	69202	numérico (NNN-N)	yes	no	
-532-8	69489	numérico (NNN-N)	yes	no	
-532-9	69505	numérico (NNN-N)	yes	no	upos_missing
-534-4	69733	numérico (NNN-N)	yes	no	
-535-3	69939	numérico (NNN-N)	yes	no	
-536-16	70199	numérico (NNN-N)	yes	no	
-536-22	70279	numérico (NNN-N)	yes	no	
-536-25	70321	numérico (NNN-N)	yes	no	
-537-1	70447	numérico (NNN-N)	yes	no	
-538-4	70663	numérico (NNN-N)	yes	no	
-539-7	71067	numérico (NNN-N)	yes	no	
-539-9	71099	numérico (NNN-N)	yes	no	
-540-5	71208	numérico (NNN-N)	yes	no	
-540-6	71228	numérico (NNN-N)	yes	no	
-540-11	71295	numérico (NNN-N)	yes	no	
-542-5	71595	numérico (NNN-N)	yes	no	
-542-6	71638	numérico (NNN-N)	yes	no	
-545-11	71961	numérico (NNN-N)	yes	no	
-548-18	72527	numérico (NNN-N)	no	no	
-550-10	72875	numérico (NNN-N)	yes	no	
-551-14	73109	numérico (NNN-N)	yes	no	
-552-9	73434	numérico (NNN-N)	yes	no	
-552-12	73481	numérico (NNN-N)	no	no	upos_missing
-553-20	73751	numérico (NNN-N)	yes	no	
-555-7	74014	numérico (NNN-N)	yes	no	upos_missing
-558-10	74701	numérico (NNN-N)	yes	no	
-558-12	74729	numérico (NNN-N)	yes	no	
-562-7	75609	numérico (NNN-N)	yes	no	
-562-8	75628	numérico (NNN-N)	no	no	
-563-2	75766	numérico (NNN-N)	yes	no	
-563-3	75786	numérico (NNN-N)	yes	no	
-564-5	75998	numérico (NNN-N)	yes	no	
-565-5	76182	numérico (NNN-N)	yes	no	upos_missing
-569-4	77065	numérico (NNN-N)	yes	no	
-572-10	77915	numérico (NNN-N)	yes	no	
-573-2	78193	numérico (NNN-N)	yes	no	
-573-4	78224	numérico (NNN-N)	no	no	
-573-11	78328	numérico (NNN-N)	yes	no	
-573-20	78461	numérico (NNN-N)	yes	no	
-574-1	78476	numérico (NNN-N)	yes	no	
-574-5	78534	numérico (NNN-N)	yes	no	
-575-2	78690	numérico (NNN-N)	yes	no	
-575-14	78865	numérico (NNN-N)	yes	no	
-575-18	78933	numérico (NNN-N)	yes	no	
-577-1	79369	numérico (NNN-N)	yes	no	
-577-7	79442	numérico (NNN-N)	yes	no	
-579-5	79772	numérico (NNN-N)	yes	no	upos_missing
-580-10	79946	numérico (NNN-N)	no	no	
-581-4.1	80010	numérico (NNN-N)	yes	no	
-582-3	80107	numérico (NNN-N)	yes	no	
-585-5	80464	numérico (NNN-N)	yes	no	
-585-14	80587	numérico (NNN-N)	yes	no	
-585-16	80620	numérico (NNN-N)	no	no	
-590-3	81680	numérico (NNN-N)	yes	yes	root_mismatch
-592-1	82072	numérico (NNN-N)	yes	yes	root_mismatch
-593-7	82347	numérico (NNN-N)	yes	no	
-598-6	83334	numérico (NNN-N)	yes	no	upos_missing
-598-11	83423	numérico (NNN-N)	yes	no	upos_missing
-598-13	83463	numérico (NNN-N)	yes	no	
-598-14	83480	numérico (NNN-N)	yes	no	
-600-17	83990	numérico (NNN-N)	yes	yes	root_mismatch
-601-1	84005	numérico (NNN-N)	yes	yes	root_mismatch
-601-25	84328	numérico (NNN-N)	yes	no	
-601-26	84345	numérico (NNN-N)	yes	no	
-602-4	84420	numérico (NNN-N)	yes	no	
-603-13	84855	numérico (NNN-N)	yes	no	
-604-5	84937	numérico (NNN-N)	yes	no	
-605-1	85096	numérico (NNN-N)	no	no	
-605-3	85117	numérico (NNN-N)	yes	no	
-605-16	85304	numérico (NNN-N)	yes	no	
-606-7	85425	numérico (NNN-N)	yes	no	
-606-12	85504	numérico (NNN-N)	yes	no	
-607-1	85644	numérico (NNN-N)	yes	no	
-611-2	86538	numérico (NNN-N)	yes	no	
-611-6	86587	numérico (NNN-N)	yes	no	
-611-7	86599	numérico (NNN-N)	yes	no	upos_missing
-612-14	86815	numérico (NNN-N)	yes	no	
-615-1	87134	numérico (NNN-N)	yes	yes	root_mismatch
-615-11	87259	numérico (NNN-N)	yes	no	
-615-17	87352	numérico (NNN-N)	no	no	
-615-18	87361	numérico (NNN-N)	yes	no	
-615-19	87376	numérico (NNN-N)	yes	no	
-616-3	87428	numérico (NNN-N)	yes	no	
-616-15	87581	numérico (NNN-N)	yes	yes	root_mismatch
-619-3	88152	numérico (NNN-N)	yes	no	
-619-16	88337	numérico (NNN-N)	no	no	
-619-23	88413	numérico (NNN-N)	yes	no	upos_missing
-620-6	88525	numérico (NNN-N)	no	no	
-620-11	88587	numérico (NNN-N)	yes	no	upos_missing
-622-7	88895	numérico (NNN-N)	yes	no	
-622-16	89017	numérico (NNN-N)	yes	no	
-623-10	89169	numérico (NNN-N)	yes	yes	root_mismatch
-624-5	89288	numérico (NNN-N)	yes	no	
-625-5	89480	numérico (NNN-N)	yes	no	
-625-17	89660	numérico (NNN-N)	no	no	
-628-3	90162	numérico (NNN-N)	yes	no	
-630-7	90420	numérico (NNN-N)	yes	no	
-631-6	90634	numérico (NNN-N)	yes	no	
-633-5	91013	numérico (NNN-N)	yes	no	
-634-15	91377	numérico (NNN-N)	no	no	
-642-3	92754	numérico (NNN-N)	yes	no	
-642-5	92790	numérico (NNN-N)	yes	no	
-644-8	93285	numérico (NNN-N)	no	no	
-647-1	93655	numérico (NNN-N)	yes	yes	root_mismatch
-649-9	94311	numérico (NNN-N)	yes	no	
-650-11	94544	numérico (NNN-N)	yes	yes	root_mismatch
-651-2	94625	numérico (NNN-N)	yes	no	
-652-14	94939	numérico (NNN-N)	no	no	
-653-20	95152	numérico (NNN-N)	yes	no	
-654-12	95325	numérico (NNN-N)	yes	no	upos_missing
-655-14	95551	numérico (NNN-N)	yes	no	
-655-15	95563	numérico (NNN-N)	no	no	
-657-12	96017	numérico (NNN-N)	yes	no	root_mismatch
-658-2	96106	numérico (NNN-N)	yes	no	
-658-6	96179	numérico (NNN-N)	yes	no	
-661-7	96799	numérico (NNN-N)	yes	no	
-661-10	96843	numérico (NNN-N)	yes	no	
-665-13	97804	numérico (NNN-N)	yes	no	
-670-1	98594	numérico (NNN-N)	yes	no	
-670-9	98714	numérico (NNN-N)	yes	no	
-672-13	99116	numérico (NNN-N)	yes	no	
-673-1	99196	numérico (NNN-N)	yes	yes	root_mismatch
-673-16	99422	numérico (NNN-N)	yes	no	
-675-3	99716	numérico (NNN-N)	yes	no	
-676-5	100072	numérico (NNN-N)	yes	no	
-676-9	100137	numérico (NNN-N)	yes	no	
-678-8	100643	numérico (NNN-N)	yes	yes	root_mismatch
-679-14	100839	numérico (NNN-N)	yes	no	
-681-9	101243	numérico (NNN-N)	yes	no	
-683-17	101802	numérico (NNN-N)	yes	no	upos_missing
-684-10	101939	numérico (NNN-N)	yes	no	
-686-1	102222	numérico (NNN-N)	yes	no	
-691-11	103491	numérico (NNN-N)	yes	no	
-696-1	104355	numérico (NNN-N)	yes	no	
-700-8	105200	numérico (NNN-N)	yes	no	
-701-1	105264	numérico (NNN-N)	yes	no	
-701-4	105314	numérico (NNN-N)	yes	no	
-703-1	105750	numérico (NNN-N)	yes	no	
-703-4	105791	numérico (NNN-N)	yes	no	
-705-3	106120	numérico (NNN-N)	yes	yes	root_mismatch
-705-5	106145	numérico (NNN-N)	yes	no	
-709-14	107184	numérico (NNN-N)	no	no	
-710-5	107247	numérico (NNN-N)	no	yes	cycle
-714-6	108058	numérico (NNN-N)	no	no	
-718-4	108837	numérico (NNN-N)	yes	no	
-720-8	109184	numérico (NNN-N)	yes	yes	root_mismatch
-722-9	109606	numérico (NNN-N)	yes	yes	root_mismatch
-722-16	109696	numérico (NNN-N)	yes	no	
-724-2	109889	numérico (NNN-N)	yes	no	
-726-2	110275	numérico (NNN-N)	yes	yes	root_mismatch
-729-6	110917	numérico (NNN-N)	yes	no	
-731-17	111562	numérico (NNN-N)	yes	no	
-734-3	112180	numérico (NNN-N)	yes	no	
-735-4	112324	numérico (NNN-N)	yes	yes	root_mismatch
-735-16	112513	numérico (NNN-N)	yes	no	
-739-8	113385	numérico (NNN-N)	yes	no	
-739-9	113406	numérico (NNN-N)	no	no	
-741-2	113620	numérico (NNN-N)	no	no	
-742-2	113928	numérico (NNN-N)	yes	no	
-744-9	114215	numérico (NNN-N)	yes	no	
-747-6	114907	numérico (NNN-N)	yes	yes	root_mismatch
-748-2	115104	numérico (NNN-N)	yes	no	
-748-8	115186	numérico (NNN-N)	yes	no	
-748-14	115268	numérico (NNN-N)	yes	no	upos_missing
-749-9	115403	numérico (NNN-N)	yes	no	
-751-2	115738	numérico (NNN-N)	yes	no	
-751-8	115822	numérico (NNN-N)	yes	no	
-756-5	116725	numérico (NNN-N)	yes	yes	root_mismatch
-756-7	116760	numérico (NNN-N)	yes	yes	root_mismatch
-758-12	117082	numérico (NNN-N)	yes	no	
-764-13	118416	numérico (NNN-N)	yes	no	upos_missing
-767-13	118967	numérico (NNN-N)	yes	no	root_mismatch
-770-5	119449	numérico (NNN-N)	yes	no	
-770-18	119627	numérico (NNN-N)	yes	yes	root_mismatch
-775-1	120587	numérico (NNN-N)	yes	yes	root_mismatch
-776-3	120936	numérico (NNN-N)	no	no	
-778-1	121248	numérico (NNN-N)	yes	yes	root_mismatch
-779-3	121612	numérico (NNN-N)	yes	no	
-781-13	122217	numérico (NNN-N)	yes	no	
-781-17	122272	numérico (NNN-N)	yes	no	upos_missing
-782-1	122323	numérico (NNN-N)	yes	yes	root_mismatch
-783-3	122598	numérico (NNN-N)	yes	no	
-785-8	122985	numérico (NNN-N)	yes	no	
-785-11	123030	numérico (NNN-N)	yes	no	
-786-3	123099	numérico (NNN-N)	yes	no	
-786-5	123139	numérico (NNN-N)	yes	no	
-791-4	124226	numérico (NNN-N)	yes	no	
-791-13	124355	numérico (NNN-N)	yes	no	
-794-8	124853	numérico (NNN-N)	yes	no	
-797-5	125326	numérico (NNN-N)	yes	yes	root_mismatch
-799-5	125685	numérico (NNN-N)	yes	yes	root_mismatch
-799-13	125802	numérico (NNN-N)	yes	yes	root_mismatch
-800-2	126076	numérico (NNN-N)	yes	no	
-801-23	126469	numérico (NNN-N)	yes	no	
-807-4	127762	numérico (NNN-N)	yes	no	
-807-8	127837	numérico (NNN-N)	yes	no	
-807-9	127860	numérico (NNN-N)	yes	no	
-807-11	127887	numérico (NNN-N)	yes	no	
-812-4	129112	numérico (NNN-N)	yes	no	root_mismatch
-818-2	129773	numérico (NNN-N)	yes	yes	root_mismatch
-819-7	129939	numérico (NNN-N)	no	no	
-820-5	129995	numérico (NNN-N)	yes	no	
-821-1	130113	numérico (NNN-N)	yes	no	
-832-4	131733	numérico (NNN-N)	yes	yes	root_mismatch
-835-14	132352	numérico (NNN-N)	yes	no	
-837-7	132558	numérico (NNN-N)	yes	no	
-839-14	133017	numérico (NNN-N)	yes	no	upos_missing
-846-5	134201	numérico (NNN-N)	yes	no	
-847-5	134429	numérico (NNN-N)	yes	yes	root_mismatch
-847-6	134441	numérico (NNN-N)	yes	no	
-847-7	134458	numérico (NNN-N)	yes	no	
-847-9	134484	numérico (NNN-N)	yes	yes	root_mismatch
-851-6	135163	numérico (NNN-N)	yes	no	
-855-2	135714	numérico (NNN-N)	yes	no	
-856-11	136083	numérico (NNN-N)	yes	yes	root_mismatch
-856-14	136120	numérico (NNN-N)	yes	no	
-857-8	136247	numérico (NNN-N)	no	no	upos_missing
-859-12	136549	numérico (NNN-N)	yes	no	
-864-12	137552	numérico (NNN-N)	yes	no	
-865-11	137675	numérico (NNN-N)	yes	yes	root_mismatch
-868-2	138092	numérico (NNN-N)	yes	no	
-873-5	138937	numérico (NNN-N)	yes	no	
-877-3	139442	numérico (NNN-N)	yes	no	
-877-8	139522	numérico (NNN-N)	yes	no	
-878-1	139548	numérico (NNN-N)	yes	no	
-879-2	139733	numérico (NNN-N)	yes	no	
-880-12	140040	numérico (NNN-N)	yes	no	
-885-9	141640	numérico (NNN-N)	yes	yes	root_mismatch
-885-14	141702	numérico (NNN-N)	yes	no	
-885-23	141829	numérico (NNN-N)	yes	no	
-888-8	142419	numérico (NNN-N)	yes	yes	root_mismatch
-889-28	142942	numérico (NNN-N)	yes	no	
-890-24	143336	numérico (NNN-N)	yes	no	
-891-12	143521	numérico (NNN-N)	yes	yes	root_mismatch
-896-11	144481	numérico (NNN-N)	yes	no	
-899-13	145208	numérico (NNN-N)	yes	no	
-903-1	145681	numérico (NNN-N)	yes	no	
-903-13	145837	numérico (NNN-N)	yes	no	
-903-18	145904	numérico (NNN-N)	yes	no	upos_missing
-903-20	145935	numérico (NNN-N)	no	no	
-905-8	146279	numérico (NNN-N)	yes	no	
-906-1	146339	numérico (NNN-N)	yes	no	
-906-3	146389	numérico (NNN-N)	yes	no	
-906-17	146587	numérico (NNN-N)	no	no	
-909-3	147064	numérico (NNN-N)	yes	no	
-913-1	147826	numérico (NNN-N)	yes	no	
-915-1	148287	numérico (NNN-N)	no	no	
-918-5	149018	numérico (NNN-N)	yes	no	
-919-14	149338	numérico (NNN-N)	no	no	
-922-4	149757	numérico (NNN-N)	yes	yes	root_mismatch
-923-9	150219	numérico (NNN-N)	yes	no	
-924-2	150373	numérico (NNN-N)	yes	no	
-925-13	150753	numérico (NNN-N)	yes	no	
-925-16	150800	numérico (NNN-N)	no	no	
-926-15	151071	numérico (NNN-N)	yes	no	upos_missing
-928-13	151562	numérico (NNN-N)	no	no	
-929-6	151651	numérico (NNN-N)	yes	no	
-929-17	151839	numérico (NNN-N)	yes	no	upos_missing
-929-17#2	151879	numérico (NNN-N)	no	no	upos_missing
-932-1	152254	numérico (NNN-N)	no	no	
-932-13	152375	numérico (NNN-N)	no	no	
-932-15	152396	numérico (NNN-N)	no	no	
-934-7	152637	numérico (NNN-N)	yes	no	upos_missing
-941-2	154168	numérico (NNN-N)	yes	no	root_mismatch
-941-14	154312	numérico (NNN-N)	yes	no	
-941-15	154330	numérico (NNN-N)	yes	no	
-941-15#2	154349	numérico (NNN-N)	no	no	
-944-2	154763	numérico (NNN-N)	yes	no	upos_missing
-944-3	154784	numérico (NNN-N)	yes	no	
-945-6	155078	numérico (NNN-N)	yes	no	upos_missing
-946-12	155316	numérico (NNN-N)	yes	no	
-953-1	156377	numérico (NNN-N)	yes	no	
-954-6	156696	numérico (NNN-N)	yes	no	
-954-13	156787	numérico (NNN-N)	yes	no	
-956-1	157024	numérico (NNN-N)	yes	yes	root_mismatch
-957-1	157444	numérico (NNN-N)	yes	yes	root_mismatch
-958-3	157613	numérico (NNN-N)	yes	no	
-958-5	157673	numérico (NNN-N)	yes	no	
-960-11	158081	numérico (NNN-N)	yes	yes	root_mismatch
-961-2	158188	numérico (NNN-N)	no	no	
-961-9	158275	numérico (NNN-N)	yes	no	root_mismatch
-961-12	158322	numérico (NNN-N)	yes	yes	root_mismatch
-964-5	158792	numérico (NNN-N)	yes	no	
-964-7	158816	numérico (NNN-N)	yes	yes	root_mismatch
-965-1	158973	numérico (NNN-N)	no	no	
-967-5	159382	numérico (NNN-N)	yes	no	upos_missing
-967-11	159488	numérico (NNN-N)	no	no	
-967-12	159501	numérico (NNN-N)	yes	no	
-970-8	159910	numérico (NNN-N)	yes	no	
-972-2	160227	numérico (NNN-N)	yes	no	
-973-8	160504	numérico (NNN-N)	yes	no	
-974-6	160732	numérico (NNN-N)	yes	no	
-977-6	161358	numérico (NNN-N)	yes	no	
-977-10	161415	numérico (NNN-N)	yes	no	
-980-2	161817	numérico (NNN-N)	yes	no	
-981-4	162020	numérico (NNN-N)	yes	no	
-986-4	162828	numérico (NNN-N)	no	yes	cycle
-dic_0465	163997	dic	yes	no	
-dic_0557	164501	dic	yes	no	
-dic_0579	164580	dic	yes	no	
-dic_0968	166159	dic	yes	yes	root_mismatch
-dic_1273	167682	dic	yes	no	
-dic_1274	167700	dic	yes	no	
+boe_ero_01_40	1210	boe_ero	yes	no	upos_missing
+boe_ero_02_02	1379	boe_ero	no	no	
+boe_ero_02_10	1541	boe_ero	yes	no	
+boe_ero_02_13	1600	boe_ero	yes	no	
+boe_ero_02_15	1649	boe_ero	yes	no	
+boe_ero_02_27	1916	boe_ero	yes	yes	private_use_character
+boe_ero_02_33	2069	boe_ero	yes	no	
+boe_ero_02_34	2126	boe_ero	yes	no	upos_missing
+boe_ero_02_35	2153	boe_ero	yes	yes	private_use_character
+boe_ero_02_38	2236	boe_ero	yes	no	upos_missing
+boe_ero_02_42	2408	boe_ero	yes	no	upos_missing
+boe_ero_03_01	2464	boe_ero	yes	no	upos_missing
+boe_ero_04_09	3531	boe_ero	yes	no	private_use_character,upos_missing
+boe_ero_04_11	3660	boe_ero	yes	yes	private_use_character
+boe_ero_04_19	3880	boe_ero	yes	no	private_use_character
+boe_ero_07_11	4954	boe_ero	yes	yes	private_use_character
+boe_ero_07_58	6070	boe_ero	yes	no	
+boe_ero_07_60	6118	boe_ero	yes	yes	private_use_character
+boe_ero_08_09	6413	boe_ero	yes	no	
+Jussila-6	7691	Jussila	yes	no	upos_missing
+Jussila-13	7806	Jussila	yes	no	
+Jussila-17	7875	Jussila	yes	no	
+AdugoBiri-2.10-10	9004	AdugoBiri	yes	no	
+AdugoBiri-2.10-19	9224	AdugoBiri	no	no	
+AdugoBiri-2.10-37	9556	AdugoBiri	yes	no	
+AdugoBiri-2.10-38	9571	AdugoBiri	yes	no	
+AdugoBiri-2.10-54	9931	AdugoBiri	yes	no	upos_missing
+AdugoBiri-2.10-55	9961	AdugoBiri	yes	no	
+AdugoBiri-2.10#54	9991	AdugoBiri	yes	no	
+40-8	12108	numérico (NNN-N)	no	no	
+47-1	12410	numérico (NNN-N)	no	no	
+58-4	13052	numérico (NNN-N)	yes	no	
+60-5	13124	numérico (NNN-N)	yes	no	
+60-6	13137	numérico (NNN-N)	yes	no	
+61-8	13205	numérico (NNN-N)	no	no	
+106-2	15927	numérico (NNN-N)	yes	no	
+111-9	16316	numérico (NNN-N)	yes	no	root_mismatch
+115-3	16618	numérico (NNN-N)	yes	no	
+120-2	16965	numérico (NNN-N)	yes	no	
+123-1	17185	numérico (NNN-N)	yes	no	
+123-2	17206	numérico (NNN-N)	no	no	
+130-2	17987	numérico (NNN-N)	yes	no	
+133-4	18244	numérico (NNN-N)	yes	no	
+135-3	18459	numérico (NNN-N)	yes	no	
+136-6	18597	numérico (NNN-N)	yes	no	
+136-7	18620	numérico (NNN-N)	yes	no	
+138-3	18735	numérico (NNN-N)	yes	no	
+140-8	19005	numérico (NNN-N)	no	no	
+142-11	19214	numérico (NNN-N)	yes	no	
+143-5	19297	numérico (NNN-N)	yes	no	
+144-7	19508	numérico (NNN-N)	no	no	
+145-4	19574	numérico (NNN-N)	yes	no	
+145-9	19589	numérico (NNN-N)	yes	no	
+145-10	19606	numérico (NNN-N)	yes	no	
+146-8	19722	numérico (NNN-N)	yes	no	
+146-15	19821	numérico (NNN-N)	yes	no	
+149-7	20131	numérico (NNN-N)	yes	no	
+151-10	20499	numérico (NNN-N)	yes	no	
+153-1***	20722	numérico (NNN-N)	yes	no	
+167-7	22649	numérico (NNN-N)	yes	no	
+169-3	22801	numérico (NNN-N)	yes	no	
+174-2	23575	numérico (NNN-N)	yes	no	
+178-3	24030	numérico (NNN-N)	yes	no	
+180-1	24218	numérico (NNN-N)	yes	no	
+180-2	24236	numérico (NNN-N)	yes	no	
+180-5	24277	numérico (NNN-N)	yes	no	
+181-1	24304	numérico (NNN-N)	yes	no	
+182-4	24457	numérico (NNN-N)	yes	no	
+183-10	24615	numérico (NNN-N)	yes	no	root_mismatch
+184-2	24659	numérico (NNN-N)	yes	no	
+184-5	24723	numérico (NNN-N)	yes	no	
+184-7	24762	numérico (NNN-N)	yes	no	
+190-1	25237	numérico (NNN-N)	yes	no	upos_missing
+190-1#2	25261	numérico (NNN-N)	no	no	
+191-2	25342	numérico (NNN-N)	yes	no	
+192-10	25459	numérico (NNN-N)	yes	no	
+196-4	25823	numérico (NNN-N)	yes	no	
+198-7	26059	numérico (NNN-N)	yes	no	
+199-1	26106	numérico (NNN-N)	yes	no	
+199-2	26125	numérico (NNN-N)	yes	no	
+200-11	26323	numérico (NNN-N)	yes	no	
+200-14	26350	numérico (NNN-N)	no	no	
+201-1	26357	numérico (NNN-N)	yes	no	
+201-2	26372	numérico (NNN-N)	yes	no	
+202-3	26460	numérico (NNN-N)	yes	no	
+204-12	26933	numérico (NNN-N)	yes	no	upos_missing
+204-12#2	26958	numérico (NNN-N)	no	no	upos_missing
+219-5	28462	numérico (NNN-N)	no	no	
+225-5	29114	numérico (NNN-N)	yes	no	
+226-3	29238	numérico (NNN-N)	yes	no	
+230-1	29518	numérico (NNN-N)	yes	no	upos_missing
+230-1#2	29548	numérico (NNN-N)	no	no	upos_missing
+237-4	29864	numérico (NNN-N)	yes	no	
+239-4	30021	numérico (NNN-N)	yes	no	upos_missing
+239-4#2	30063	numérico (NNN-N)	yes	no	
+239-4#3	30069	numérico (NNN-N)	no	no	upos_missing
+239-5	30075	numérico (NNN-N)	yes	no	
+240-1	30121	numérico (NNN-N)	yes	no	upos_missing
+240-1#2	30166	numérico (NNN-N)	yes	no	
+241-6	30264	numérico (NNN-N)	yes	no	
+242-2	30326	numérico (NNN-N)	yes	no	
+243-5	30454	numérico (NNN-N)	yes	no	
+244-4	30574	numérico (NNN-N)	yes	no	
+246-4	30739	numérico (NNN-N)	yes	no	
+247-3	30790	numérico (NNN-N)	yes	no	
+249-1	30927	numérico (NNN-N)	yes	no	
+249-2	30946	numérico (NNN-N)	yes	no	
+250-1	30959	numérico (NNN-N)	yes	no	
+257-12	31314	numérico (NNN-N)	yes	no	
+257-15	31358	numérico (NNN-N)	yes	no	
+257-16	31376	numérico (NNN-N)	yes	no	
+258-2	31421	numérico (NNN-N)	yes	no	
+258-4	31452	numérico (NNN-N)	yes	no	
+259-1	31496	numérico (NNN-N)	yes	no	
+263-7	31873	numérico (NNN-N)	yes	no	
+264-3	32002	numérico (NNN-N)	yes	no	
+265-3	32076	numérico (NNN-N)	yes	no	upos_missing
+265-4	32104	numérico (NNN-N)	yes	no	upos_missing
+267-1	32199	numérico (NNN-N)	yes	no	
+268-10	32455	numérico (NNN-N)	yes	no	
+268-12	32481	numérico (NNN-N)	yes	no	
+268-13	32493	numérico (NNN-N)	yes	no	upos_missing
+268-14	32510	numérico (NNN-N)	yes	no	
+268-15	32523	numérico (NNN-N)	yes	no	upos_missing
+268-15#2	32544	numérico (NNN-N)	no	no	upos_missing
+269-4	32601	numérico (NNN-N)	yes	no	
+270-1	32658	numérico (NNN-N)	yes	no	
+270-4	32705	numérico (NNN-N)	yes	no	
+271-1	32719	numérico (NNN-N)	yes	no	
+275-1	33076	numérico (NNN-N)	yes	no	
+276-2	33255	numérico (NNN-N)	yes	no	upos_missing
+276-2#2	33290	numérico (NNN-N)	no	no	upos_missing
+276-2#3	33296	numérico (NNN-N)	no	no	upos_missing
+276-2#4	33302	numérico (NNN-N)	yes	no	
+276-2#5	33308	numérico (NNN-N)	no	no	upos_missing
+285-6	33770	numérico (NNN-N)	yes	no	upos_missing
+285-7	33793	numérico (NNN-N)	yes	no	
+291-1	34132	numérico (NNN-N)	yes	no	upos_missing
+291-1#2	34178	numérico (NNN-N)	no	no	upos_missing
+291-1#3	34184	numérico (NNN-N)	no	no	upos_missing
+291-1#4	34191	numérico (NNN-N)	no	no	upos_missing
+291-1#5	34198	numérico (NNN-N)	no	no	upos_missing
+291-1#6	34204	numérico (NNN-N)	no	no	upos_missing
+291-1#7	34210	numérico (NNN-N)	no	no	upos_missing
+291-1#8	34217	numérico (NNN-N)	yes	no	
+291-4	34253	numérico (NNN-N)	yes	no	upos_missing
+291-4#2	34282	numérico (NNN-N)	no	no	upos_missing
+291-4#3	34288	numérico (NNN-N)	no	no	upos_missing
+291-4#4	34295	numérico (NNN-N)	yes	no	
+291-4#5	34301	numérico (NNN-N)	yes	no	
+291-4#6	34307	numérico (NNN-N)	yes	no	
+293-2	34377	numérico (NNN-N)	yes	no	upos_missing
+293-3	34429	numérico (NNN-N)	no	no	
+294-1	34472	numérico (NNN-N)	yes	no	
+296-1	34647	numérico (NNN-N)	yes	no	
+300-2	34982	numérico (NNN-N)	yes	no	upos_missing
+300-2#2	35018	numérico (NNN-N)	no	no	
+300-2#3	35025	numérico (NNN-N)	yes	no	
+300-4	35048	numérico (NNN-N)	yes	no	upos_missing
+301-5	35157	numérico (NNN-N)	yes	no	
+303-2	35261	numérico (NNN-N)	yes	no	
+308-2	35832	numérico (NNN-N)	yes	no	
+308-6	35889	numérico (NNN-N)	yes	no	upos_missing
+308-6#2	35922	numérico (NNN-N)	yes	no	upos_missing
+310-1	36119	numérico (NNN-N)	yes	no	upos_missing
+312-3	36341	numérico (NNN-N)	yes	no	
+318-4	36904	numérico (NNN-N)	yes	no	
+318-8	36972	numérico (NNN-N)	yes	no	upos_missing
+319-5	37047	numérico (NNN-N)	yes	no	
+322-3	37255	numérico (NNN-N)	yes	no	
+323-2	37308	numérico (NNN-N)	yes	no	
+331-3	37991	numérico (NNN-N)	yes	no	
+331-5	38006	numérico (NNN-N)	yes	no	
+331-8	38021	numérico (NNN-N)	yes	no	
+331-9	38036	numérico (NNN-N)	yes	no	upos_missing
+331-9#2	38103	numérico (NNN-N)	yes	no	upos_missing
+332-2	38138	numérico (NNN-N)	yes	no	
+334-1	38230	numérico (NNN-N)	yes	no	upos_missing
+334-1#2	38258	numérico (NNN-N)	no	no	upos_missing
+334-1#3	38264	numérico (NNN-N)	no	no	upos_missing
+336-1	38351	numérico (NNN-N)	yes	yes	root_mismatch
+339-5	38804	numérico (NNN-N)	yes	no	
+340-7	38977	numérico (NNN-N)	yes	no	
+345-1	39154	numérico (NNN-N)	yes	yes	root_mismatch
+347-2	39220	numérico (NNN-N)	yes	no	
+347-3	39241	numérico (NNN-N)	yes	no	
+356-3	40017	numérico (NNN-N)	yes	no	
+357-5	40191	numérico (NNN-N)	yes	no	
+357-9	40248	numérico (NNN-N)	yes	no	
+358-3	40271	numérico (NNN-N)	yes	no	
+360-10	40540	numérico (NNN-N)	yes	no	
+362-2	40733	numérico (NNN-N)	yes	no	
+364-2-2	40901	numérico (NNN-N)	yes	no	
+364-7	40962	numérico (NNN-N)	yes	no	
+364-7-2	40999	numérico (NNN-N)	yes	no	
+365-8	41112	numérico (NNN-N)	yes	no	
+367-2	41189	numérico (NNN-N)	yes	no	
+368-2	41272	numérico (NNN-N)	yes	no	
+373-6	41605	numérico (NNN-N)	no	yes	cycle
+373-13	41654	numérico (NNN-N)	yes	no	
+377-2	42002	numérico (NNN-N)	no	no	
+377-6	42056	numérico (NNN-N)	yes	no	
+377-8	42098	numérico (NNN-N)	yes	no	
+379-6	42360	numérico (NNN-N)	yes	no	
+379-7	42380	numérico (NNN-N)	yes	no	
+381-10	42692	numérico (NNN-N)	yes	no	
+382-2	42760	numérico (NNN-N)	yes	no	
+382-11	42871	numérico (NNN-N)	yes	no	
+382-13	42895	numérico (NNN-N)	yes	no	
+385-1	43180	numérico (NNN-N)	yes	no	root_mismatch,upos_missing
+385-4	43233	numérico (NNN-N)	yes	no	
+386-4	43297	numérico (NNN-N)	yes	no	
+387-1	43315	numérico (NNN-N)	yes	no	
+387-2	43332	numérico (NNN-N)	yes	no	
+387-3	43349	numérico (NNN-N)	yes	no	
+387-5	43397	numérico (NNN-N)	yes	no	upos_missing
+390-2	43695	numérico (NNN-N)	yes	no	
+391-7	43914	numérico (NNN-N)	yes	no	
+397-1	44728	numérico (NNN-N)	yes	no	
+397-2	44755	numérico (NNN-N)	yes	no	
+398-11	45029	numérico (NNN-N)	yes	no	
+398-12	45044	numérico (NNN-N)	yes	no	
+405-10	46051	numérico (NNN-N)	yes	no	
+406-9	46183	numérico (NNN-N)	yes	no	
+410-4	46752	numérico (NNN-N)	yes	no	
+411-9	46914	numérico (NNN-N)	yes	no	
+417-2	47645	numérico (NNN-N)	no	no	
+418-5	47796	numérico (NNN-N)	yes	no	
+421-2	48041	numérico (NNN-N)	yes	no	
+421-6	48104	numérico (NNN-N)	yes	no	
+423-2	48273	numérico (NNN-N)	yes	no	
+424-3	48482	numérico (NNN-N)	yes	no	
+426-6	48700	numérico (NNN-N)	no	no	
+427-8	48768	numérico (NNN-N)	yes	no	
+430-1	49051	numérico (NNN-N)	yes	no	
+430-3	49085	numérico (NNN-N)	yes	no	
+430-5	49116	numérico (NNN-N)	yes	no	
+430-11	49179	numérico (NNN-N)	yes	no	upos_missing
+430-12	49205	numérico (NNN-N)	yes	no	
+431-21	49587	numérico (NNN-N)	yes	no	
+431-28	49653	numérico (NNN-N)	yes	no	upos_missing
+432-15	49883	numérico (NNN-N)	yes	no	
+433-2	49924	numérico (NNN-N)	yes	no	
+433-12	50085	numérico (NNN-N)	yes	no	upos_missing
+434-6	50289	numérico (NNN-N)	yes	no	root_mismatch
+435-3	50368	numérico (NNN-N)	yes	no	
+435-4	50399	numérico (NNN-N)	yes	no	
+435-5	50411	numérico (NNN-N)	yes	no	
+435-6	50423	numérico (NNN-N)	yes	no	
+435-7	50435	numérico (NNN-N)	yes	no	upos_missing
+437-1	50712	numérico (NNN-N)	yes	no	
+440-1	51086	numérico (NNN-N)	yes	no	upos_missing
+440-2	51114	numérico (NNN-N)	yes	no	upos_missing
+440-2#2	51147	numérico (NNN-N)	no	no	upos_missing
+441-3	51232	numérico (NNN-N)	yes	no	
+441-5	51255	numérico (NNN-N)	yes	no	
+441-10	51349	numérico (NNN-N)	yes	no	upos_missing
+442-2	51425	numérico (NNN-N)	yes	no	upos_missing
+446-1	51909	numérico (NNN-N)	yes	no	
+450-6	52349	numérico (NNN-N)	no	no	
+451-7	52651	numérico (NNN-N)	yes	no	
+451-7#2	52679	numérico (NNN-N)	no	no	
+451-7#3	52686	numérico (NNN-N)	no	no	
+451-10	52732	numérico (NNN-N)	yes	no	
+451-25	52964	numérico (NNN-N)	yes	no	upos_missing
+451-34	53057	numérico (NNN-N)	yes	no	
+452-5	53125	numérico (NNN-N)	yes	no	
+452-8	53171	numérico (NNN-N)	yes	no	
+453-6	53404	numérico (NNN-N)	yes	no	
+453-11	53474	numérico (NNN-N)	yes	no	
+453-12	53491	numérico (NNN-N)	no	no	
+453-15	53525	numérico (NNN-N)	yes	no	
+455-13	54003	numérico (NNN-N)	yes	no	
+456-3	54095	numérico (NNN-N)	yes	no	
+456-6	54139	numérico (NNN-N)	yes	no	
+458-5	54458	numérico (NNN-N)	yes	no	
+458-19	54613	numérico (NNN-N)	no	no	
+459-7	54721	numérico (NNN-N)	yes	no	
+459-8	54740	numérico (NNN-N)	yes	no	
+462-9	55108	numérico (NNN-N)	yes	no	
+464-3	55515	numérico (NNN-N)	yes	no	
+464-13	55632	numérico (NNN-N)	yes	no	
+465-6	55756	numérico (NNN-N)	yes	no	
+465-8	55786	numérico (NNN-N)	yes	no	
+468-11	56619	numérico (NNN-N)	yes	no	
+469-7	56730	numérico (NNN-N)	yes	no	upos_missing
+469-8	56757	numérico (NNN-N)	yes	no	
+469-21	56946	numérico (NNN-N)	yes	no	
+478-4	58168	numérico (NNN-N)	yes	no	
+479-7	58386	numérico (NNN-N)	no	no	
+479-15	58471	numérico (NNN-N)	yes	no	
+482-9	58893	numérico (NNN-N)	yes	no	upos_missing
+482-12	58963	numérico (NNN-N)	yes	no	
+482-15	59017	numérico (NNN-N)	yes	no	
+483-6	59099	numérico (NNN-N)	yes	no	
+484-11	59480	numérico (NNN-N)	yes	no	
+484-12	59500	numérico (NNN-N)	yes	no	
+486-8	59822	numérico (NNN-N)	yes	no	root_mismatch
+486-11	59902	numérico (NNN-N)	yes	no	root_mismatch
+489-3	60365	numérico (NNN-N)	yes	no	
+489-4	60385	numérico (NNN-N)	no	no	
+489-6	60416	numérico (NNN-N)	yes	no	
+490-3	60504	numérico (NNN-N)	yes	no	
+490-9	60591	numérico (NNN-N)	yes	no	
+491-9	60864	numérico (NNN-N)	yes	no	
+492-11	61018	numérico (NNN-N)	no	no	
+497-21	62345	numérico (NNN-N)	yes	no	
+498-17	62619	numérico (NNN-N)	yes	no	
+500-5	63044	numérico (NNN-N)	yes	no	
+502-8	63612	numérico (NNN-N)	yes	no	
+506-1	64261	numérico (NNN-N)	no	no	
+506-10	64373	numérico (NNN-N)	yes	no	
+507-16	64613	numérico (NNN-N)	yes	no	
+508-16	65052	numérico (NNN-N)	no	no	root_mismatch
+509-9	65209	numérico (NNN-N)	yes	no	
+510-10	65491	numérico (NNN-N)	yes	no	upos_missing
+515-1	66406	numérico (NNN-N)	yes	no	
+515-2	66429	numérico (NNN-N)	yes	no	upos_missing
+516-4	66607	numérico (NNN-N)	yes	no	
+518-3	66946	numérico (NNN-N)	no	no	
+519-6	67204	numérico (NNN-N)	yes	no	
+519-17	67365	numérico (NNN-N)	no	no	
+520-5	67508	numérico (NNN-N)	yes	no	
+522-6	67829	numérico (NNN-N)	yes	no	
+526-4	68330	numérico (NNN-N)	yes	no	
+526-6	68369	numérico (NNN-N)	yes	no	upos_missing
+527-8	68720	numérico (NNN-N)	no	no	
+530-16	69206	numérico (NNN-N)	yes	no	
+532-8	69493	numérico (NNN-N)	yes	no	
+532-9	69509	numérico (NNN-N)	yes	no	upos_missing
+534-4	69737	numérico (NNN-N)	yes	no	
+535-3	69943	numérico (NNN-N)	yes	no	
+536-16	70203	numérico (NNN-N)	yes	no	
+536-22	70283	numérico (NNN-N)	yes	no	
+536-25	70325	numérico (NNN-N)	yes	no	
+537-1	70451	numérico (NNN-N)	yes	no	
+538-4	70667	numérico (NNN-N)	yes	no	
+539-7	71071	numérico (NNN-N)	yes	no	
+539-9	71103	numérico (NNN-N)	yes	no	
+540-5	71212	numérico (NNN-N)	yes	no	
+540-6	71232	numérico (NNN-N)	yes	no	
+540-11	71299	numérico (NNN-N)	yes	no	
+542-5	71599	numérico (NNN-N)	yes	no	
+542-6	71642	numérico (NNN-N)	yes	no	
+545-11	71965	numérico (NNN-N)	yes	no	
+548-18	72531	numérico (NNN-N)	no	no	
+550-10	72879	numérico (NNN-N)	yes	no	
+551-14	73113	numérico (NNN-N)	yes	no	
+552-9	73438	numérico (NNN-N)	yes	no	
+552-12	73485	numérico (NNN-N)	no	no	upos_missing
+553-20	73755	numérico (NNN-N)	yes	no	
+555-7	74018	numérico (NNN-N)	yes	no	upos_missing
+558-10	74705	numérico (NNN-N)	yes	no	
+558-12	74733	numérico (NNN-N)	yes	no	
+562-7	75613	numérico (NNN-N)	yes	no	
+562-8	75632	numérico (NNN-N)	no	no	
+563-2	75770	numérico (NNN-N)	yes	no	
+563-3	75790	numérico (NNN-N)	yes	no	
+564-5	76002	numérico (NNN-N)	yes	no	
+565-5	76186	numérico (NNN-N)	yes	no	upos_missing
+569-4	77069	numérico (NNN-N)	yes	no	
+572-10	77919	numérico (NNN-N)	yes	no	
+573-2	78197	numérico (NNN-N)	yes	no	
+573-4	78228	numérico (NNN-N)	no	no	
+573-11	78332	numérico (NNN-N)	yes	no	
+573-20	78465	numérico (NNN-N)	yes	no	
+574-1	78480	numérico (NNN-N)	yes	no	
+574-5	78538	numérico (NNN-N)	yes	no	
+575-2	78694	numérico (NNN-N)	yes	no	
+575-14	78869	numérico (NNN-N)	yes	no	
+575-18	78937	numérico (NNN-N)	yes	no	
+577-1	79373	numérico (NNN-N)	yes	no	
+577-7	79446	numérico (NNN-N)	yes	no	
+579-5	79776	numérico (NNN-N)	yes	no	upos_missing
+580-10	79950	numérico (NNN-N)	no	no	
+581-4.1	80014	numérico (NNN-N)	yes	no	
+582-3	80111	numérico (NNN-N)	yes	no	
+585-5	80468	numérico (NNN-N)	yes	no	
+585-14	80591	numérico (NNN-N)	yes	no	
+585-16	80624	numérico (NNN-N)	no	no	
+590-3	81684	numérico (NNN-N)	yes	yes	root_mismatch
+592-1	82076	numérico (NNN-N)	yes	yes	root_mismatch
+593-7	82351	numérico (NNN-N)	yes	no	
+598-6	83338	numérico (NNN-N)	yes	no	upos_missing
+598-11	83427	numérico (NNN-N)	yes	no	upos_missing
+598-13	83467	numérico (NNN-N)	yes	no	
+598-14	83484	numérico (NNN-N)	yes	no	
+600-17	83994	numérico (NNN-N)	yes	yes	root_mismatch
+601-1	84009	numérico (NNN-N)	yes	yes	root_mismatch
+601-25	84332	numérico (NNN-N)	yes	no	
+601-26	84349	numérico (NNN-N)	yes	no	
+602-4	84424	numérico (NNN-N)	yes	no	
+603-13	84859	numérico (NNN-N)	yes	no	
+604-5	84941	numérico (NNN-N)	yes	no	
+605-1	85100	numérico (NNN-N)	no	no	
+605-3	85121	numérico (NNN-N)	yes	no	
+605-16	85308	numérico (NNN-N)	yes	no	
+606-7	85429	numérico (NNN-N)	yes	no	
+606-12	85508	numérico (NNN-N)	yes	no	
+607-1	85648	numérico (NNN-N)	yes	no	
+611-2	86542	numérico (NNN-N)	yes	no	
+611-6	86591	numérico (NNN-N)	yes	no	
+611-7	86603	numérico (NNN-N)	yes	no	upos_missing
+612-14	86819	numérico (NNN-N)	yes	no	
+615-1	87138	numérico (NNN-N)	yes	yes	root_mismatch
+615-11	87263	numérico (NNN-N)	yes	no	
+615-17	87356	numérico (NNN-N)	no	no	
+615-18	87365	numérico (NNN-N)	yes	no	
+615-19	87380	numérico (NNN-N)	yes	no	
+616-3	87432	numérico (NNN-N)	yes	no	
+616-15	87585	numérico (NNN-N)	yes	yes	root_mismatch
+619-3	88156	numérico (NNN-N)	yes	no	
+619-16	88341	numérico (NNN-N)	no	no	
+619-23	88417	numérico (NNN-N)	yes	no	upos_missing
+620-6	88529	numérico (NNN-N)	no	no	
+620-11	88591	numérico (NNN-N)	yes	no	upos_missing
+622-7	88899	numérico (NNN-N)	yes	no	
+622-16	89021	numérico (NNN-N)	yes	no	
+623-10	89173	numérico (NNN-N)	yes	yes	root_mismatch
+624-5	89292	numérico (NNN-N)	yes	no	
+625-5	89484	numérico (NNN-N)	yes	no	
+625-17	89664	numérico (NNN-N)	no	no	
+628-3	90166	numérico (NNN-N)	yes	no	
+630-7	90424	numérico (NNN-N)	yes	no	
+631-6	90638	numérico (NNN-N)	yes	no	
+633-5	91017	numérico (NNN-N)	yes	no	
+634-15	91381	numérico (NNN-N)	no	no	
+642-3	92758	numérico (NNN-N)	yes	no	
+642-5	92794	numérico (NNN-N)	yes	no	
+644-8	93289	numérico (NNN-N)	no	no	
+647-1	93659	numérico (NNN-N)	yes	yes	root_mismatch
+649-9	94315	numérico (NNN-N)	yes	no	
+650-11	94548	numérico (NNN-N)	yes	yes	root_mismatch
+651-2	94629	numérico (NNN-N)	yes	no	
+652-14	94943	numérico (NNN-N)	no	no	
+653-20	95156	numérico (NNN-N)	yes	no	
+654-12	95329	numérico (NNN-N)	yes	no	upos_missing
+655-14	95555	numérico (NNN-N)	yes	no	
+655-15	95567	numérico (NNN-N)	no	no	
+657-12	96021	numérico (NNN-N)	yes	no	root_mismatch
+658-2	96110	numérico (NNN-N)	yes	no	
+658-6	96183	numérico (NNN-N)	yes	no	
+661-7	96803	numérico (NNN-N)	yes	no	
+661-10	96847	numérico (NNN-N)	yes	no	
+665-13	97808	numérico (NNN-N)	yes	no	
+670-1	98598	numérico (NNN-N)	yes	no	
+670-9	98718	numérico (NNN-N)	yes	no	
+672-13	99120	numérico (NNN-N)	yes	no	
+673-1	99200	numérico (NNN-N)	yes	yes	root_mismatch
+673-16	99426	numérico (NNN-N)	yes	no	
+675-3	99720	numérico (NNN-N)	yes	no	
+676-5	100076	numérico (NNN-N)	yes	no	
+676-9	100141	numérico (NNN-N)	yes	no	
+678-8	100647	numérico (NNN-N)	yes	yes	root_mismatch
+679-14	100843	numérico (NNN-N)	yes	no	
+681-9	101247	numérico (NNN-N)	yes	no	
+683-17	101806	numérico (NNN-N)	yes	no	upos_missing
+684-10	101943	numérico (NNN-N)	yes	no	
+686-1	102226	numérico (NNN-N)	yes	no	
+691-11	103495	numérico (NNN-N)	yes	no	
+696-1	104359	numérico (NNN-N)	yes	no	
+700-8	105204	numérico (NNN-N)	yes	no	
+701-1	105268	numérico (NNN-N)	yes	no	
+701-4	105318	numérico (NNN-N)	yes	no	
+703-1	105754	numérico (NNN-N)	yes	no	
+703-4	105795	numérico (NNN-N)	yes	no	
+705-3	106124	numérico (NNN-N)	yes	yes	root_mismatch
+705-5	106149	numérico (NNN-N)	yes	no	
+709-14	107188	numérico (NNN-N)	no	no	
+710-5	107251	numérico (NNN-N)	no	yes	cycle
+714-6	108062	numérico (NNN-N)	no	no	
+718-4	108841	numérico (NNN-N)	yes	no	
+720-8	109188	numérico (NNN-N)	yes	yes	root_mismatch
+722-9	109610	numérico (NNN-N)	yes	yes	root_mismatch
+722-16	109700	numérico (NNN-N)	yes	no	
+724-2	109893	numérico (NNN-N)	yes	no	
+726-2	110279	numérico (NNN-N)	yes	yes	root_mismatch
+729-6	110921	numérico (NNN-N)	yes	no	
+731-17	111566	numérico (NNN-N)	yes	no	
+734-3	112184	numérico (NNN-N)	yes	no	
+735-4	112328	numérico (NNN-N)	yes	yes	root_mismatch
+735-16	112517	numérico (NNN-N)	yes	no	
+739-8	113389	numérico (NNN-N)	yes	no	
+739-9	113410	numérico (NNN-N)	no	no	
+741-2	113624	numérico (NNN-N)	no	no	
+742-2	113932	numérico (NNN-N)	yes	no	
+744-9	114219	numérico (NNN-N)	yes	no	
+747-6	114911	numérico (NNN-N)	yes	yes	root_mismatch
+748-2	115108	numérico (NNN-N)	yes	no	
+748-8	115190	numérico (NNN-N)	yes	no	
+748-14	115272	numérico (NNN-N)	yes	no	upos_missing
+749-9	115407	numérico (NNN-N)	yes	no	
+751-2	115742	numérico (NNN-N)	yes	no	
+751-8	115826	numérico (NNN-N)	yes	no	
+756-5	116729	numérico (NNN-N)	yes	yes	root_mismatch
+756-7	116764	numérico (NNN-N)	yes	yes	root_mismatch
+758-12	117086	numérico (NNN-N)	yes	no	
+764-13	118420	numérico (NNN-N)	yes	no	upos_missing
+767-13	118971	numérico (NNN-N)	yes	no	root_mismatch
+770-5	119453	numérico (NNN-N)	yes	no	
+770-18	119631	numérico (NNN-N)	yes	yes	root_mismatch
+775-1	120591	numérico (NNN-N)	yes	yes	root_mismatch
+776-3	120940	numérico (NNN-N)	no	no	
+778-1	121252	numérico (NNN-N)	yes	yes	root_mismatch
+779-3	121616	numérico (NNN-N)	yes	no	
+781-13	122221	numérico (NNN-N)	yes	no	
+781-17	122276	numérico (NNN-N)	yes	no	upos_missing
+782-1	122327	numérico (NNN-N)	yes	yes	root_mismatch
+783-3	122602	numérico (NNN-N)	yes	no	
+785-8	122989	numérico (NNN-N)	yes	no	
+785-11	123034	numérico (NNN-N)	yes	no	
+786-3	123103	numérico (NNN-N)	yes	no	
+786-5	123143	numérico (NNN-N)	yes	no	
+791-4	124230	numérico (NNN-N)	yes	no	
+791-13	124359	numérico (NNN-N)	yes	no	
+794-8	124857	numérico (NNN-N)	yes	no	
+797-5	125330	numérico (NNN-N)	yes	yes	root_mismatch
+799-5	125689	numérico (NNN-N)	yes	yes	root_mismatch
+799-13	125806	numérico (NNN-N)	yes	yes	root_mismatch
+800-2	126080	numérico (NNN-N)	yes	no	
+801-23	126473	numérico (NNN-N)	yes	no	
+807-4	127766	numérico (NNN-N)	yes	no	
+807-8	127841	numérico (NNN-N)	yes	no	
+807-9	127864	numérico (NNN-N)	yes	no	
+807-11	127891	numérico (NNN-N)	yes	no	
+812-4	129116	numérico (NNN-N)	yes	no	root_mismatch
+818-2	129777	numérico (NNN-N)	yes	yes	root_mismatch
+819-7	129943	numérico (NNN-N)	no	no	
+820-5	129999	numérico (NNN-N)	yes	no	
+821-1	130117	numérico (NNN-N)	yes	no	
+832-4	131737	numérico (NNN-N)	yes	yes	root_mismatch
+835-14	132356	numérico (NNN-N)	yes	no	
+837-7	132562	numérico (NNN-N)	yes	no	
+839-14	133021	numérico (NNN-N)	yes	no	upos_missing
+846-5	134205	numérico (NNN-N)	yes	no	
+847-5	134433	numérico (NNN-N)	yes	yes	root_mismatch
+847-6	134445	numérico (NNN-N)	yes	no	
+847-7	134462	numérico (NNN-N)	yes	no	
+847-9	134488	numérico (NNN-N)	yes	yes	root_mismatch
+851-6	135167	numérico (NNN-N)	yes	no	
+855-2	135718	numérico (NNN-N)	yes	no	
+856-11	136087	numérico (NNN-N)	yes	yes	root_mismatch
+856-14	136124	numérico (NNN-N)	yes	no	
+857-8	136251	numérico (NNN-N)	no	no	upos_missing
+859-12	136553	numérico (NNN-N)	yes	no	
+864-12	137556	numérico (NNN-N)	yes	no	
+865-11	137679	numérico (NNN-N)	yes	yes	root_mismatch
+868-2	138096	numérico (NNN-N)	yes	no	
+873-5	138941	numérico (NNN-N)	yes	no	
+877-3	139446	numérico (NNN-N)	yes	no	
+877-8	139526	numérico (NNN-N)	yes	no	
+878-1	139552	numérico (NNN-N)	yes	no	
+879-2	139737	numérico (NNN-N)	yes	no	
+880-12	140044	numérico (NNN-N)	yes	no	
+885-9	141644	numérico (NNN-N)	yes	yes	root_mismatch
+885-14	141706	numérico (NNN-N)	yes	no	
+885-23	141833	numérico (NNN-N)	yes	no	
+888-8	142423	numérico (NNN-N)	yes	yes	root_mismatch
+889-28	142946	numérico (NNN-N)	yes	no	
+890-24	143340	numérico (NNN-N)	yes	no	
+891-12	143525	numérico (NNN-N)	yes	yes	root_mismatch
+896-11	144485	numérico (NNN-N)	yes	no	
+899-13	145212	numérico (NNN-N)	yes	no	
+903-1	145685	numérico (NNN-N)	yes	no	
+903-13	145841	numérico (NNN-N)	yes	no	
+903-18	145908	numérico (NNN-N)	yes	no	upos_missing
+903-20	145939	numérico (NNN-N)	no	no	
+905-8	146283	numérico (NNN-N)	yes	no	
+906-1	146343	numérico (NNN-N)	yes	no	
+906-3	146393	numérico (NNN-N)	yes	no	
+906-17	146591	numérico (NNN-N)	no	no	
+909-3	147068	numérico (NNN-N)	yes	no	
+913-1	147830	numérico (NNN-N)	yes	no	
+915-1	148291	numérico (NNN-N)	no	no	
+918-5	149022	numérico (NNN-N)	yes	no	
+919-14	149342	numérico (NNN-N)	no	no	
+922-4	149761	numérico (NNN-N)	yes	yes	root_mismatch
+923-9	150223	numérico (NNN-N)	yes	no	
+924-2	150377	numérico (NNN-N)	yes	no	
+925-13	150757	numérico (NNN-N)	yes	no	
+925-16	150804	numérico (NNN-N)	no	no	
+926-15	151075	numérico (NNN-N)	yes	no	upos_missing
+928-13	151566	numérico (NNN-N)	no	no	
+929-6	151655	numérico (NNN-N)	yes	no	
+929-17	151843	numérico (NNN-N)	yes	no	upos_missing
+929-17#2	151883	numérico (NNN-N)	no	no	upos_missing
+932-1	152258	numérico (NNN-N)	no	no	
+932-13	152379	numérico (NNN-N)	no	no	
+932-15	152400	numérico (NNN-N)	no	no	
+934-7	152641	numérico (NNN-N)	yes	no	upos_missing
+941-2	154172	numérico (NNN-N)	yes	no	root_mismatch
+941-14	154316	numérico (NNN-N)	yes	no	
+941-15	154334	numérico (NNN-N)	yes	no	
+941-15#2	154353	numérico (NNN-N)	no	no	
+944-2	154767	numérico (NNN-N)	yes	no	upos_missing
+944-3	154788	numérico (NNN-N)	yes	no	
+945-6	155082	numérico (NNN-N)	yes	no	upos_missing
+946-12	155320	numérico (NNN-N)	yes	no	
+953-1	156382	numérico (NNN-N)	yes	no	
+954-6	156701	numérico (NNN-N)	yes	no	
+954-13	156792	numérico (NNN-N)	yes	no	
+956-1	157029	numérico (NNN-N)	yes	yes	root_mismatch
+957-1	157449	numérico (NNN-N)	yes	yes	root_mismatch
+958-3	157618	numérico (NNN-N)	yes	no	
+958-5	157678	numérico (NNN-N)	yes	no	
+960-11	158086	numérico (NNN-N)	yes	yes	root_mismatch
+961-2	158193	numérico (NNN-N)	no	no	
+961-9	158280	numérico (NNN-N)	yes	no	root_mismatch
+961-12	158327	numérico (NNN-N)	yes	yes	root_mismatch
+964-5	158797	numérico (NNN-N)	yes	no	
+964-7	158821	numérico (NNN-N)	yes	yes	root_mismatch
+965-1	158978	numérico (NNN-N)	no	no	
+967-5	159387	numérico (NNN-N)	yes	no	upos_missing
+967-11	159493	numérico (NNN-N)	no	no	
+967-12	159506	numérico (NNN-N)	yes	no	
+970-8	159917	numérico (NNN-N)	yes	no	
+972-2	160234	numérico (NNN-N)	yes	no	
+973-8	160511	numérico (NNN-N)	yes	no	
+974-6	160739	numérico (NNN-N)	yes	no	
+977-6	161365	numérico (NNN-N)	yes	no	
+977-10	161422	numérico (NNN-N)	yes	no	
+980-2	161824	numérico (NNN-N)	yes	no	
+981-4	162027	numérico (NNN-N)	yes	no	
+986-4	162835	numérico (NNN-N)	no	yes	cycle
+dic_0465	164004	dic	yes	no	
+dic_0557	164508	dic	yes	no	
+dic_0579	164587	dic	yes	no	
+dic_0968	166166	dic	yes	yes	root_mismatch
+dic_1273	167689	dic	yes	no	
+dic_1274	167707	dic	yes	no	

@@ -23,3 +23,6 @@ Tabelas geradas por `python scripts/build_aroe_etawujedu.py --apply` (sem `--app
 - `CorBo/Corpus_Files/ritual/aroe_etawujedu.txt` é outra cópia do mesmo texto (cerca de 84% igual) e não foi usada.
 
 As fotos do original foram retiradas da cópia `.docx` do repositório (uma delas é creditada a Bordignon); o texto é o mesmo.
+
+Depois de regravar as tabelas, rodar `python3 scripts/build_corpus_indexes.py && python3 scripts/fix_fila_editor_ekeroia_20261228.py --apply`,
+que reaplica as regras das filas do Editor do CorBo (sem dois-pontos depois de *ako(re)*, *rogu* ligado, *baru to*, *barae*, *eke roia*…).

@@ -851,3 +851,17 @@ Decisões de FFG na mesma data (`scripts/apply_uradu_jugo_kaba_20261227.py`, reg
 `CorBo/validation/rogu_to_ce_20261227.tsv`), por decisão de FFG: *bakurirewuroguto* → *ba kurirewurogu to* (Mc 8.26, com a árvore
 de Mc 1.9), *riruroguto* → *rirurogu to* (dic_0838), *awuroguce* → *awurogu ce* (843-2). *awurogu* é PRON, lema *awu*: *awu*
 pode ser DET ou PRON, nunca NOUN. À espera de FFG: *boturoguto* (Mc 11.2) e *akeroguto to* (888-8).
+
+## Fila do Editor do CorBo, 8ª integração (28/12/2026)
+
+*ekeroia* → *eke roia*, *ekeroiaji* → *eke roia ji* (registro `CorBo/validation/editor_20261228_editor.tsv`: 3 frases anotadas e
+5 textos documentais). Análise e regras, por decisão de FFG (`scripts/fix_fila_editor_ekeroia_20261228.py`, registro
+`CorBo/validation/fila_editor_ekeroia_20261228.tsv`; sem `Auto=` nos tokens anotados):
+- *eke*: NOUN, lema *ke*, `Number=Plur|Person=3`, `nmod` de *roia*; *roia*: NOUN, lema *roia*, com a relação da palavra inteira;
+  *ji*: ADP, `case`. Onde a palavra inteira era `case` de *boe* (boe_ero_01_31), *roia* toma o lugar de *boe*, que passa a `nmod`;
+- as coleções Boe Eke Roia e Aroe Etawujedu, que entraram depois das filas anteriores, recebem as mesmas regras (906 unidades):
+  sem dois-pontos depois de *ako(re)* e *mako*, *rogu* ligado e posposição separada, *baru to*, *moto to*, *barae*, *aeruduw-*,
+  *imedu ji*, *bataru ji*, *aredu ji*, *Uu!* e *eke roia*. Rodar de novo o script depois dos importadores dessas coleções.
+
+`integrar_fila_editor.py` passa a reconhecer essas coleções: ignora as tabelas `_conferir.tsv` e leva a unidade `-P` do Boe Eke
+Roia à coluna `parafrase_bororo`.
