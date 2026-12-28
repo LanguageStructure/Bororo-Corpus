@@ -10,7 +10,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 21619 |
 | `VERB` | verbo | 19557 |
-| `NOUN` | substantivo | 18944 |
+| `NOUN` | substantivo | 18951 |
 | `ADV` | advérbio | 12320 |
 | `ADP` | posposição | 9749 |
 | `PRON` | pronome | 7192 |
@@ -30,7 +30,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (21619) |
-| `n` | `NOUN` (18864), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (18871), `VERB` (19), `ADV` (8), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (15118), `NOUN` (57), `ADV` (8) |
 | `adv` | `ADV` (12265), `NOUN` (1), `VERB` (1), `PRON` (1) |
 | `posp` | `ADP` (9741), `ADV` (3), `NOUN` (2) |
@@ -75,8 +75,8 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `advmod` | 11342 |
 | `obl` | 8978 |
 | `parataxis` | 5536 |
-| `case` | 5297 |
-| `nmod` | 5291 |
+| `case` | 5298 |
+| `nmod` | 5297 |
 | `ccomp` | 3242 |
 | `_` | 3189 |
 | `det` | 2779 |
@@ -133,15 +133,15 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1355 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 14084 |
+| `Number` | `Plur` | UD | plural | 14085 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 442 |
-| `Number` | `Sing` | UD | singular | 28382 |
+| `Number` | `Sing` | UD | singular | 28385 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 18 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 65 |
 | `Person` | `1` | UD | primeira pessoa | 10261 |
 | `Person` | `2` | UD | segunda pessoa | 2553 |
 | `Person` | `21` | CorBo | (sem descrição) | 8 |
-| `Person` | `3` | UD | terceira pessoa | 25920 |
+| `Person` | `3` | UD | terceira pessoa | 25923 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 68 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 33 |

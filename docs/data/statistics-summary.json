@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-28",
  "units": 28318,
- "tokens": 638527,
- "types": 25248,
+ "tokens": 638553,
+ "types": 25253,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
@@ -12,17 +12,17 @@
   [
    "Bakaru Maiwu",
    7874,
-   156620
+   156626
   ],
   [
    "Coqueiro",
    872,
-   49861
+   49862
   ],
   [
    "Aroe Etawujedu",
    3240,
-   30656
+   30670
   ],
   [
    "Enciclopédia Bororo II",
@@ -32,7 +32,7 @@
   [
    "Boe Eke Roia",
    976,
-   23522
+   23523
   ],
   [
    "Enciclopédia Bororo III",
@@ -67,7 +67,7 @@
   [
    "Boe Ero",
    276,
-   3407
+   3411
   ],
   [
    "Pemo–Coqueiro",
@@ -234,12 +234,12 @@
   [
    "Novo Testamento",
    16155,
-   435699
+   435705
   ],
   [
    "Documentary texts",
    10257,
-   156366
+   156386
   ],
   [
    "Antigo Testamento",
@@ -279,7 +279,7 @@
  ],
  "conllu": {
   "sentences": 13983,
-  "tokens": 101187,
+  "tokens": 101194,
   "gold_sentences": 2107,
   "silver_sentences": 11244,
   "review_sentences": 632,
@@ -293,7 +293,7 @@
   ],
   [
    "NOUN",
-   18944
+   18951
   ],
   [
    "ADV",
