@@ -865,3 +865,14 @@ pode ser DET ou PRON, nunca NOUN. À espera de FFG: *boturoguto* (Mc 11.2) e *ak
 
 `integrar_fila_editor.py` passa a reconhecer essas coleções: ignora as tabelas `_conferir.tsv` e leva a unidade `-P` do Boe Eke
 Roia à coluna `parafrase_bororo`.
+
+## Fila do Editor do CorBo, 9ª integração (29/12/2026)
+
+926 unidades (registro `CorBo/validation/editor_20261229_editor.tsv`): *Judeu doge* → *Judeudoge* (Pao Kurirewu Bataru Kurirewu),
+*pegarewuji* → *pegarewu ji*, *baperaji* → *bapera ji*, *ieraji* → *iera ji*, *Du ko□are* (letra perdida) → *Dukoiare*. Análise em
+7 frases, por decisão de FFG (`scripts/fix_fila_editor_ieraji_20261229.py`, registro
+`CorBo/validation/fila_editor_ieraji_20261229.tsv`; tokens acertados sem `Auto=`):
+- *iera*: NOUN, lema *era*, 3ª pessoa do singular; *bapera*: NOUN, lema *bapera*; *pegarewu*: NOUN, lema *pega*,
+  `Mood=Ind|Nomzr=Rel`; *ji*: ADP, `case`. O nome fica com a relação da palavra inteira; em Mc 8.23, onde ela era `case` de *joku*,
+  *iera* toma o lugar de *joku*, que passa a `nmod`;
+- boe_ero_07_60: *Dukoiare*, uma palavra, X, `dep` de *kedore*, que passa a raiz.
