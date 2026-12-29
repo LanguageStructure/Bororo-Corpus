@@ -1,33 +1,33 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "units": 28318,
- "tokens": 638553,
- "types": 25253,
+ "tokens": 637855,
+ "types": 25254,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   279079
+   278288
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156626
+   156698
   ],
   [
    "Coqueiro",
    872,
-   49862
+   49873
   ],
   [
    "Aroe Etawujedu",
    3240,
-   30670
+   30671
   ],
   [
    "Enciclopédia Bororo II",
    2452,
-   23730
+   23731
   ],
   [
    "Boe Eke Roia",
@@ -42,7 +42,7 @@
   [
    "Noções de Catecismo",
    484,
-   5677
+   5678
   ],
   [
    "História Mítica",
@@ -52,7 +52,7 @@
   [
    "1 Reis",
    319,
-   4909
+   4911
   ],
   [
    "Saberes Indígenas na Escola",
@@ -67,7 +67,7 @@
   [
    "Boe Ero",
    276,
-   3411
+   3410
   ],
   [
    "Pemo–Coqueiro",
@@ -82,12 +82,12 @@
   [
    "2 Reis",
    125,
-   3041
+   3043
   ],
   [
    "2 Samuel",
    120,
-   2785
+   2788
   ],
   [
    "Jakomea Jiwu",
@@ -117,7 +117,7 @@
   [
    "Josué",
    53,
-   1204
+   1205
   ],
   [
    "Gêmeos Bakororodoge",
@@ -234,17 +234,17 @@
   [
    "Novo Testamento",
    16155,
-   435705
+   434986
   ],
   [
    "Documentary texts",
    10257,
-   156386
+   156399
   ],
   [
    "Antigo Testamento",
    911,
-   18866
+   18874
   ],
   [
    "Archive parallel witnesses",
@@ -279,33 +279,33 @@
  ],
  "conllu": {
   "sentences": 13983,
-  "tokens": 101194,
+  "tokens": 101197,
   "gold_sentences": 2107,
-  "silver_sentences": 11244,
-  "review_sentences": 632,
+  "silver_sentences": 11245,
+  "review_sentences": 631,
   "pending_tokenization": 252,
   "pct_tokens_automatic": 74.7
  },
  "upos": [
   [
    "VERB",
-   19557
+   19556
   ],
   [
    "NOUN",
-   18951
+   18954
   ],
   [
    "ADV",
-   12320
+   12319
   ],
   [
    "ADP",
-   9749
+   9751
   ],
   [
    "PRON",
-   7192
+   7191
   ],
   [
    "PROPN",
@@ -317,7 +317,7 @@
   ],
   [
    "X",
-   1923
+   1924
   ],
   [
    "AUX",

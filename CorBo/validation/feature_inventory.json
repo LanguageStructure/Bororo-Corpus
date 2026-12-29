@@ -145,7 +145,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 18875,
+          "count": 18876,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -179,7 +179,7 @@
           "origin": "CorBo"
         },
         "Rel": {
-          "count": 1355,
+          "count": 1356,
           "description": "nominalização relativa (a confirmar)",
           "origin": "CorBo"
         },
@@ -208,7 +208,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28385,
+          "count": 28390,
           "description": "singular",
           "origin": "UD"
         }
@@ -231,12 +231,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10261,
+          "count": 10258,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 2553,
+          "count": 2552,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -246,7 +246,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25923,
+          "count": 25931,
           "description": "terceira pessoa",
           "origin": "UD"
         }
