@@ -55,7 +55,7 @@ OBRAS = {
         ('aije_paru', 'Aije Paru', '', '', '', 0, {'kleber'}),
         ('bure_towodo', 'Bure Towodo', '', 'Meruri', '', 0, {}),
         ('marenaruie_garcas_1987', 'Marenaruie (Garças, 1987)', '', 'Garças', '1987', 0, {}),
-        ('marenaruie_bentinho', 'Marenaruie de Bokodori para Paiwoe', COQ, 'Garças', '1986', 0, {}),
+        ('marenaruie_paiwoe_1986', 'Marenaruie de Bokodori para Paiwoe', COQ, 'Garças', '1986', 0, {}),
         ('marenaruie_crianca_1997', 'Marenaruie de criança baadojeba', '', 'Garças', '1997', 0, {'caixa'}),
         ('marenaruie_2000', 'Marenaruie (2000)', '', 'Meruri', '2000', 0, {}),
         ('marenaruie_2002', 'Marenaruie (2002)', '', 'Garças', '2002', 0, {}),
@@ -253,6 +253,8 @@ class Obra:
                 self.add('nota', t, '', pt)
             self.interp = True
             return
+        if '[nome omitido]' in t:                              # nomes de finados e parentes, retirados também dos .docx (FFG, 30/12/2026)
+            self.nota(t); return
         if B.VOCAB.match(t):
             self.fecha(); self.voc, self.interp = True, False
             r = B.squeeze(B.VOCAB.sub('', t))
