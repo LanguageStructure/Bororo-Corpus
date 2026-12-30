@@ -5,6 +5,16 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+- Coleção **Oieigo**: quatro documentos novos do acervo do Pe. Gonçalo Ochoa Camargo (`scripts/build_oieigo_ochoa.py`): *Oieigo
+  para o finado Coqueiro* (Garças, 1987), *Oieigo — Garças, 1988*, *Oieigo interpretado* (Frederico Coqueiro, 1986; 66
+  paráfrases em bororo corrente com tradução) e *Esquema de nomes para um Oieigo*. São 325 linhas novas. `source` guarda a
+  fonte; `reviewed` traz *-reu* → *-rewu* e as demais regras de FFG, sem revisão manual. Casos a conferir em
+  `CorBo_vNext/texts/oieigo/ochoa_conferir.tsv`. Os documentos anteriores da coleção não mudam.
+- A coleção **Oieigo** inteira (11 documentos, 578 unidades, 12.949 tokens) entra na busca, nas estatísticas, no inventário de
+  textos e nos dados do editor (FFG, 30/12/2026). Corpus documental: 30.907 unidades, 706.202 tokens, 27.940 formas, 48 coleções.
+- Leitor de Oieigo: paráfrases e indicações da fonte à vista, link direto por documento (`?texto=`) e clique nas palavras
+  consertado.
+
 ## [0.13.0] — 2026-12-30
 
 Resumo: coleções novas *Boe Eke Roia*, *Aroe Etawujedu*, *Cantos fúnebres*, *Cantos festivos* e *Pajé Maria Pedrosa*;

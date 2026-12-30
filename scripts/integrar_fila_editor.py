@@ -37,6 +37,7 @@ BIBLIA = {'JON': 'jonas', 'AGE': 'ageu', 'CAN': 'cantico'}
 # arquivos derivados de outros: ao gerar de novo pelo importador, a correção no TSV precisa ser levada à fonte
 DERIVADOS = {p: s for p, s in (('enciclopedia-bororo-ii', 'build_enciclopedia_ii.py'), ('enciclopedia-bororo-iii', 'build_enciclopedia_iii.py'), ('boe-ekeroia', 'build_boe_ekeroia.py'), ('aroe-etawujedu', 'build_aroe_etawujedu.py'),
              ('cantos-funebres', 'build_cantos_ochoa.py'), ('cantos-festivos', 'build_cantos_ochoa.py'),
+             *((f'oieigo/{x}', 'build_oieigo_ochoa.py') for x in ('finado-coqueiro-g87', 'garcas-1988', 'texto-interpretado', 'esquema-de-nomes')),
              ('nonato-2008', 'build_nonato_2008.py'), ('saberes-indigenas-2019', 'build_saberes_indigenas.py'),
              ('catecismo-1919', 'build_catecismo_1919.py'), ('paje-maria-pedrosa', 'build_paje_maria_pedrosa.py'))}
 
@@ -260,7 +261,7 @@ def integrar_textos(mud, log):
     for p, t in tabelas.items():
         if t.mudou:
             saidas[p] = t.texto()
-            s = DERIVADOS.get(p.relative_to(T).parts[0])
+            s = DERIVADOS.get(p.relative_to(T).parts[0]) or DERIVADOS.get(p.relative_to(T).with_suffix('').as_posix())
             if s:
                 print(f'AVISO: {p.name} é gerado por scripts/{s}; levar a correção também à fonte ou não rodar o importador')
     for p, d in livros.items():
