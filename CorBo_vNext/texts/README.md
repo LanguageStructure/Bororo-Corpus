@@ -17,6 +17,7 @@ This directory contains documentary text collections prepared for the next CorBo
 - `roia-kurirewu/` — numbered Roia Kurirewu text and Portuguese translation where present.
 - `oieigo/` — multiple witnesses/instances of the Oieigo tradition.
 - `boe-ekeroia/` — Ekeroia sets with source text and interpretive material kept distinct.
+- `cantos-funebres/`, `cantos-festivos/` — funeral and festive songs collected by Fr. Gonçalo Ochoa Camargo (one stanza per unit).
 - `bakarudoge/` — Bakarudoge texts; parallel units only where same-number alignment is structurally supported.
 - `kleber-tiago/` — Tiago and Kleber source materials retained as independent documentary records.
 

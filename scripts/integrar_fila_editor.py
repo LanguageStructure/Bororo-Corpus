@@ -36,6 +36,7 @@ AUTO = re.compile(r'(^|\|)(Auto=|AutoLowConf=|PosMorphAnnot=AI)')
 BIBLIA = {'JON': 'jonas', 'AGE': 'ageu', 'CAN': 'cantico'}
 # arquivos derivados de outros: ao gerar de novo pelo importador, a correção no TSV precisa ser levada à fonte
 DERIVADOS = {p: s for p, s in (('enciclopedia-bororo-ii', 'build_enciclopedia_ii.py'), ('enciclopedia-bororo-iii', 'build_enciclopedia_iii.py'), ('boe-ekeroia', 'build_boe_ekeroia.py'), ('aroe-etawujedu', 'build_aroe_etawujedu.py'),
+             ('cantos-funebres', 'build_cantos_ochoa.py'), ('cantos-festivos', 'build_cantos_ochoa.py'),
              ('nonato-2008', 'build_nonato_2008.py'), ('saberes-indigenas-2019', 'build_saberes_indigenas.py'),
              ('catecismo-1919', 'build_catecismo_1919.py'), ('paje-maria-pedrosa', 'build_paje_maria_pedrosa.py'))}
 

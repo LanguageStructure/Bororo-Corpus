@@ -729,6 +729,19 @@ def aroe_etawujedu_texts():
  for r in tsv(p):ls.setdefault(r['ritual'],[]).append([r['id'],r['tipo'],r['bororo'],r['portuguese'],r['glosa'],r['source']])
  return {'collection':'Aroe Etawujedu','rituals':[{'n':int(r['ritual']),'half':r['metade'],'title':r['titulo'],'clan':r['cla'],'lines':ls.get(r['ritual'],[])} for r in tsv(AET/'aroe_etawujedu_rituais.tsv')]}
 
+def cantos_ochoa(nome):
+ """Cantos fúnebres e cantos festivos (scripts/build_cantos_ochoa.py): (unidades do índice, documentos do leitor). Uma estrofe
+ por unidade, versos separados por " / "; as marcadas em `repetido_em` já estão noutra unidade e só aparecem no leitor."""
+ col={'cantos-funebres':'Cantos fúnebres','cantos-festivos':'Cantos festivos'}[nome];d=ROOT/'CorBo_vNext/texts'/nome;f=nome.split('-')[1]
+ p=d/f'{f}_parallel.tsv'
+ if not p.exists():return [],{'works':[]}
+ rows=tsv(p);require(rows,['id','obra','titulo_obra','tipo','numero','source','bororo','portuguese','glosa','repetido_em'],p)
+ obras=tsv(d/f'{f}_obras.tsv');quem={r['obra']:r['informante'] for r in obras}
+ units=[{'id':r['id'],'b':r['bororo'],'source':r['source'],'p':r['portuguese'],'collection':col,'group':'Documentary texts','work':int(r['obra']),'title':r['titulo_obra'],'speaker':quem[r['obra']],'number':r['numero'],'kind':r['tipo'],'gloss':r['glosa'],'reviewed':False,'status':'provisional'} for r in rows if r['bororo'].strip() and not r['repetido_em']]
+ ls={}
+ for r in rows:ls.setdefault(r['obra'],[]).append([r['id'],r['tipo'],r['bororo'],r['portuguese'],r['glosa'],r['source'],r['numero'],r['repetido_em']])
+ return units,{'collection':col,'works':[{'n':int(r['obra']),'title':r['titulo'],'speaker':r['informante'],'place':r['lugar'],'date':r['data'],'lines':ls.get(r['obra'],[])} for r in obras]}
+
 def nonato_2008_units():
  """Nonato (2008), Apêndice 3: narrativas de Dário Brame e Zé Upe, uma unidade por frase (scripts/build_nonato_2008.py).
  `b` = texto normalizado (sem "_" nem hífens de Nonato), `source` = linha \\tx da dissertação, `p` = tradução de Nonato."""
@@ -806,11 +819,12 @@ def main():
  if PMP.exists():
   for r in tsv(PMP):
    pmp.append({'id':r['id'].strip(),'b':(r.get('bororo') or '').strip(),'source':(r.get('source') or '').strip(),'p':(r.get('portuguese') or '').strip(),'collection':'Pajé Maria Pedrosa','group':'Documentary texts','title':'Pajé Maria Pedrosa','subtitle':'A onça e o tamanduá','reviewed':False,'status':'provisional','editorial_note':(r.get('editorial_note') or '').strip()})
- enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();bek=boe_ekeroia_units();aet=aroe_etawujedu_units();non08=nonato_2008_units();sie=saberes_indigenas_units();cat=catecismo_1919_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+bek+aet+non08+sie+cat+bib+biboral+pmp+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
+ enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();bek=boe_ekeroia_units();aet=aroe_etawujedu_units();fun,funt=cantos_ochoa('cantos-funebres');fes,fest=cantos_ochoa('cantos-festivos');non08=nonato_2008_units();sie=saberes_indigenas_units();cat=catecismo_1919_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+bek+aet+fun+fes+non08+sie+cat+bib+biboral+pmp+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
  bakdocs=bakarudoge_documents();(OUT/'bakarudoge-documents.json').write_text(json.dumps(bakdocs,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
- outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'boe-ekeroia-units.json':bek,'aroe-etawujedu-units.json':aet,'nonato-2008-units.json':non08,'saberes-indigenas-units.json':sie,'catecismo-1919-units.json':cat,'biblia-units.json':bib,'marigudu-units.json':biboral,'paje-maria-pedrosa-units.json':pmp,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
+ outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'boe-ekeroia-units.json':bek,'aroe-etawujedu-units.json':aet,'cantos-funebres-units.json':fun,'cantos-festivos-units.json':fes,'nonato-2008-units.json':non08,'saberes-indigenas-units.json':sie,'catecismo-1919-units.json':cat,'biblia-units.json':bib,'marigudu-units.json':biboral,'paje-maria-pedrosa-units.json':pmp,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
  for name,data in outputs.items():(OUT/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  write_nt_parallel(bm,pkb)
+ for n,d in (('funebres',funt),('festivos',fest)):(OUT/f'cantos-{n}-texts.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'aroe-etawujedu-texts.json').write_text(json.dumps(aroe_etawujedu_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'boe-ekeroia-texts.json').write_text(json.dumps(boe_ekeroia_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  (OUT/'enciclopedia-bororo-iii-texts.json').write_text(json.dumps(enciclopedia_iii_texts(),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
