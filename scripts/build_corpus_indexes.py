@@ -742,6 +742,18 @@ def cantos_ochoa(nome):
  for r in rows:ls.setdefault(r['obra'],[]).append([r['id'],r['tipo'],r['bororo'],r['portuguese'],r['glosa'],r['source'],r['numero'],r['repetido_em']])
  return units,{'collection':col,'works':[{'n':int(r['obra']),'title':r['titulo'],'speaker':r['informante'],'place':r['lugar'],'date':r['data'],'lines':ls.get(r['obra'],[])} for r in obras]}
 
+def oieigo_units():
+ """Oieigo: um documento por linha do manifest.tsv. O texto é `reviewed`, ou `source` quando não há revisão; linhas só em português ficam no leitor."""
+ d=ROOT/'CorBo_vNext/texts/oieigo';out=[]
+ for m in tsv(d/'manifest.tsv'):
+  rows=tsv(d/m['file']);require(rows,['id','source','portuguese','reviewed','portuguese_reviewed','editorial_note'],d/m['file'])
+  for r in rows:
+   r={k:v or '' for k,v in r.items() if k}
+   b=(r['reviewed'] or r['source']).strip();p=(r['portuguese_reviewed'] or r['portuguese']).strip()
+   if not b or (not r['reviewed'].strip() and b==p):continue
+   out.append({'id':r['id'],'b':b,'source':r['source'],'p':p,'collection':'Oieigo','group':'Documentary texts','text':m['slug'],'title':m['title'],'kind':'interpretacao' if r['id'].endswith('-P') else 'texto','gloss':r['editorial_note'],'reviewed':False,'status':'provisional'})
+ return out
+
 def nonato_2008_units():
  """Nonato (2008), Apêndice 3: narrativas de Dário Brame e Zé Upe, uma unidade por frase (scripts/build_nonato_2008.py).
  `b` = texto normalizado (sem "_" nem hífens de Nonato), `source` = linha \\tx da dissertação, `p` = tradução de Nonato."""
@@ -819,9 +831,9 @@ def main():
  if PMP.exists():
   for r in tsv(PMP):
    pmp.append({'id':r['id'].strip(),'b':(r.get('bororo') or '').strip(),'source':(r.get('source') or '').strip(),'p':(r.get('portuguese') or '').strip(),'collection':'Pajé Maria Pedrosa','group':'Documentary texts','title':'Pajé Maria Pedrosa','subtitle':'A onça e o tamanduá','reviewed':False,'status':'provisional','editorial_note':(r.get('editorial_note') or '').strip()})
- enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();bek=boe_ekeroia_units();aet=aroe_etawujedu_units();fun,funt=cantos_ochoa('cantos-funebres');fes,fest=cantos_ochoa('cantos-festivos');non08=nonato_2008_units();sie=saberes_indigenas_units();cat=catecismo_1919_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+bek+aet+fun+fes+non08+sie+cat+bib+biboral+pmp+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
+ enc2=enciclopedia_ii_units();enc3=enciclopedia_iii_units();bek=boe_ekeroia_units();aet=aroe_etawujedu_units();fun,funt=cantos_ochoa('cantos-funebres');fes,fest=cantos_ochoa('cantos-festivos');oie=oieigo_units();non08=nonato_2008_units();sie=saberes_indigenas_units();cat=catecismo_1919_units();bib=bible_units();bm=bakaru_units();pkb=pkb_units();te=textos_escritos_units();etn=etnobotanica_units();pc=pemo_coqueiro_units();arc=archive_additions_units();par=archive_parallel_units();allu=coq+hm+adu+boe+enc2+enc3+bek+aet+fun+fes+oie+non08+sie+cat+bib+biboral+pmp+bm+pkb+te+etn+pc+arc+par+primeiro_reis_units()+primeiro_samuel_units()+segundo_samuel_units()+judite_units()+ester_units()+esdras_units()+cronicas_units()+rute_units()+juizes_units()+josue_units()+segundo_reis_units();validate(allu);OUT.mkdir(parents=True,exist_ok=True)
  bakdocs=bakarudoge_documents();(OUT/'bakarudoge-documents.json').write_text(json.dumps(bakdocs,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
- outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'boe-ekeroia-units.json':bek,'aroe-etawujedu-units.json':aet,'cantos-funebres-units.json':fun,'cantos-festivos-units.json':fes,'nonato-2008-units.json':non08,'saberes-indigenas-units.json':sie,'catecismo-1919-units.json':cat,'biblia-units.json':bib,'marigudu-units.json':biboral,'paje-maria-pedrosa-units.json':pmp,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
+ outputs={'coqueiro-units.json':coq,'historia-mitica-units.json':hm,'adugo-biri-units.json':adu,'boe-ero-units.json':boe,'enciclopedia-bororo-ii-units.json':enc2,'enciclopedia-bororo-iii-units.json':enc3,'boe-ekeroia-units.json':bek,'aroe-etawujedu-units.json':aet,'cantos-funebres-units.json':fun,'cantos-festivos-units.json':fes,'oieigo-units.json':oie,'nonato-2008-units.json':non08,'saberes-indigenas-units.json':sie,'catecismo-1919-units.json':cat,'biblia-units.json':bib,'marigudu-units.json':biboral,'paje-maria-pedrosa-units.json':pmp,'bakaru-maiwu-units.json':bm,'pao-kurirewu-bataru-units.json':pkb,'textos-escritos-units.json':te,'etnobotanica-units.json':etn,'pemo-coqueiro-units.json':pc,'archive-additions-units.json':arc,'archive-parallel-units.json':par,'corbo-units.json':allu}
  for name,data in outputs.items():(OUT/name).write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
  write_nt_parallel(bm,pkb)
  for n,d in (('funebres',funt),('festivos',fest)):(OUT/f'cantos-{n}-texts.json').write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
