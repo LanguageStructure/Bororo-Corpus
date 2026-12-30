@@ -1,6 +1,6 @@
 # CorBo v0.13.0 — notas de lançamento
 
-Data: 30 de dezembro de 2026. DOI desta versão: a registrar após a publicação no Zenodo.
+Data: 30 de dezembro de 2026. DOI desta versão: [10.5281/zenodo.25799316](https://doi.org/10.5281/zenodo.25799316).
 DOI de todas as versões: [10.5281/zenodo.12110451](https://doi.org/10.5281/zenodo.12110451).
 Versão anterior: v0.12.0, [10.5281/zenodo.25393533](https://doi.org/10.5281/zenodo.25393533).
 
