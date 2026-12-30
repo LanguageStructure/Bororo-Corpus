@@ -894,3 +894,26 @@ As marcas `Auto=` que restavam em ritual-onca-1-02, AdugoBiri-2.3, 2.10-41, 2.10
 tokens. Com elas, 26 frases passam ao gold (2.107 → 2.133).
 
 FFG ainda não sabe o lema de *caci* e *kare* (AdugoBiri-2.7-1), que ficam vazios.
+
+## Fila do Editor do CorBo, 10ª e 11ª integrações (30/12/2026)
+
+Registro `CorBo/validation/editor_20261230_editor.tsv`: 1.312 textos documentais e 44 frases anotadas. *motoji* → *moto ji*;
+*-rewuji* → *-rewu ji* (*kurirewu ji*, *pemegarewu ji*); *bakaruji* → *bakaru ji*; *nure* ligado à palavra anterior (*boenure*).
+
+*doge* ligado (`scripts/apply_doge_ligado_20261230.py`, registro `CorBo/validation/doge_ligado_20261230.tsv`): *doge* e suas formas
+(*dogei*, *dogere*, *dogenure*, *dogebo*…) ligam-se sempre à palavra anterior, por decisão de FFG: *bopedoge*, *Israeldogei*,
+*Judeudoge* (também de *Judeu Doge*), em 1.225 casos nos textos documentais e 6 frases anotadas. A palavra ligada fica com a análise
+da palavra principal, mais `Number=Plur`, e com a relação que o conjunto tinha; as marcas `Auto=` das colunas herdadas são mantidas.
+Em Mc 9.18, *moto* é NOUN, com a relação da palavra inteira, e *ji* é ADP, `case`.
+
+Análise das outras divisões, por decisão de FFG (`scripts/fix_fila_editor_nure_20261230.py`, registro
+`CorBo/validation/fila_editor_nure_20261230.tsv`):
+- *-rewu*: NOUN, `Mood=Ind|Nomzr=Rel`; lemas: *kurirewu* → *kuri*, *rakarewu* → *raka*, *ururewu* → *uru*, *akorewu* → *ako*,
+  *takorewu* → *tako*, *cerewu* → *ce*, *motorewu* → *moto*, *pegagodurewu* → *pega*; *amirewu*, *juirewu*, *oecerewu*,
+  *bapoarewu* e *riboarewu* têm o lema igual à forma; o de *ikurewu* e *iworewu* fica vazio, porque FFG ainda não sabe;
+- onde a palavra inteira era `case` do nome anterior, o nome continua núcleo, *-rewu* é `nmod` dele e *ji* é `case` dele, como em
+  *ba kurirewurogu to* (Mc 8.26); nos outros casos, *-rewu* fica com a relação da palavra inteira e *ji* é `case` de *-rewu*;
+- *bakaru ji*: *bakaru* NOUN, com a relação da palavra inteira; *ji* ADP, `case`;
+- *nure* é sempre ligado: a palavra ligada fica com lema, classe e traços da palavra principal, mais `Aspect=Prog|Mood=Ind`, e
+  com a relação do conjunto; marcas `Auto=` das colunas herdadas mantidas. Também nos títulos (*Eimejeranure*). *nure* não se liga
+  à vírgula nem ao parêntese.
