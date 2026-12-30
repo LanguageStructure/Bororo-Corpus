@@ -1,53 +1,53 @@
 {
  "generated": "2026-12-30",
  "units": 30907,
- "tokens": 706202,
- "types": 27940,
+ "tokens": 704853,
+ "types": 28152,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   278288
+   277499
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156698
+   156254
   ],
   [
    "Coqueiro",
    872,
-   49873
+   49880
   ],
   [
    "Aroe Etawujedu",
    3240,
-   30671
+   30663
   ],
   [
    "Cantos festivos",
    911,
-   28172
+   28161
   ],
   [
    "Cantos fúnebres",
    1100,
-   27232
+   27228
   ],
   [
    "Enciclopédia Bororo II",
    2452,
-   23731
+   23771
   ],
   [
    "Boe Eke Roia",
    976,
-   23523
+   23517
   ],
   [
    "Oieigo",
    578,
-   12949
+   12941
   ],
   [
    "Enciclopédia Bororo III",
@@ -57,22 +57,22 @@
   [
    "Noções de Catecismo",
    484,
-   5678
+   5663
   ],
   [
    "História Mítica",
    192,
-   5531
+   5530
   ],
   [
    "1 Reis",
    319,
-   4911
+   4904
   ],
   [
    "Saberes Indígenas na Escola",
    318,
-   4747
+   4713
   ],
   [
    "Primeiras Andanças",
@@ -82,27 +82,27 @@
   [
    "Boe Ero",
    276,
-   3410
+   3386
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3286
+   3289
   ],
   [
    "1 Samuel",
    153,
-   3245
+   3234
   ],
   [
    "2 Reis",
    125,
-   3043
+   3040
   ],
   [
    "2 Samuel",
    120,
-   2788
+   2779
   ],
   [
    "Jakomea Jiwu",
@@ -112,7 +112,7 @@
   [
    "Etnobotânica",
    134,
-   2634
+   2624
   ],
   [
    "Bakororodoge",
@@ -122,7 +122,7 @@
   [
    "Ipare Ewororo",
    60,
-   2272
+   2275
   ],
   [
    "Façanha Bakororogode",
@@ -142,7 +142,7 @@
   [
    "Juízes",
    50,
-   1187
+   1186
   ],
   [
    "Parijura mata o monstro Butoriku",
@@ -167,7 +167,7 @@
   [
    "Nonato 2008",
    155,
-   958
+   955
   ],
   [
    "Jonas",
@@ -187,22 +187,22 @@
   [
    "Pajé Maria Pedrosa",
    68,
-   704
+   702
   ],
   [
    "Esdras",
    20,
-   632
+   631
   ],
   [
    "Rute",
    20,
-   525
+   522
   ],
   [
    "Marigudu",
    28,
-   405
+   401
   ],
   [
    "Ester",
@@ -217,7 +217,7 @@
   [
    "Ageu",
    5,
-   359
+   358
   ],
   [
    "Textos escritos",
@@ -225,14 +225,14 @@
    271
   ],
   [
-   "Cântico dos Cânticos",
-   11,
-   245
-  ],
-  [
    "Arua Bororo II",
    8,
    244
+  ],
+  [
+   "Cântico dos Cânticos",
+   11,
+   243
   ],
   [
    "Arua Bororo",
@@ -242,29 +242,29 @@
   [
    "Judite",
    4,
-   150
+   149
   ]
  ],
  "groups": [
   [
    "Novo Testamento",
    16155,
-   434986
+   433753
   ],
   [
    "Documentary texts",
    12846,
-   224752
+   224679
   ],
   [
    "Antigo Testamento",
    911,
-   18874
+   18838
   ],
   [
    "Archive parallel witnesses",
    305,
-   12056
+   12059
   ],
   [
    "Archive additions",
@@ -274,17 +274,17 @@
   [
    "Pemo–Coqueiro",
    261,
-   3286
+   3289
   ],
   [
    "Etnobotânica",
    134,
-   2634
+   2624
   ],
   [
    "Textos bíblicos",
    48,
-   1481
+   1478
   ],
   [
    "Textos escritos",
@@ -294,12 +294,12 @@
  ],
  "conllu": {
   "sentences": 13990,
-  "tokens": 101252,
+  "tokens": 101256,
   "gold_sentences": 2133,
   "silver_sentences": 11226,
   "review_sentences": 631,
   "pending_tokenization": 244,
-  "pct_tokens_automatic": 74.6
+  "pct_tokens_automatic": 74.5
  },
  "upos": [
   [
@@ -308,15 +308,15 @@
   ],
   [
    "NOUN",
-   18961
+   18973
   ],
   [
    "ADV",
-   12331
+   12329
   ],
   [
    "ADP",
-   9755
+   9773
   ],
   [
    "PRON",
@@ -324,7 +324,7 @@
   ],
   [
    "PROPN",
-   3806
+   3782
   ],
   [
    "DET",
