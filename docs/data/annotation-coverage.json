@@ -9,20 +9,20 @@
   "pending_tokenization": "unidade documental ainda sem tokens"
  },
  "total": {
-  "units": 14234,
+  "units": 18969,
   "pending_tokenization": 244,
-  "sentences": 13990,
-  "tokens": 101256,
-  "sentences_full_syntax": 13410,
+  "sentences": 18725,
+  "tokens": 138881,
+  "sentences_full_syntax": 18145,
   "gold_sentences": 2133,
-  "silver_sentences": 11226,
+  "silver_sentences": 15961,
   "review_sentences": 631,
   "gold_tokens": 11740,
-  "silver_tokens": 82785,
-  "pct_tokens_lemma": 99.7,
+  "silver_tokens": 120410,
+  "pct_tokens_lemma": 99.8,
   "pct_tokens_upos": 99.8,
-  "pct_tokens_feats": 52.9,
-  "pct_tokens_automatic": 74.5
+  "pct_tokens_feats": 52.3,
+  "pct_tokens_automatic": 81.4
  },
  "groups": {
   "numérico (NNN-N)": {
@@ -40,6 +40,22 @@
    "pct_tokens_upos": 99.7,
    "pct_tokens_feats": 50.4,
    "pct_tokens_automatic": 74.4
+  },
+  "hm": {
+   "units": 4735,
+   "pending_tokenization": 0,
+   "sentences": 4735,
+   "tokens": 37625,
+   "sentences_full_syntax": 4735,
+   "gold_sentences": 0,
+   "silver_sentences": 4735,
+   "review_sentences": 0,
+   "gold_tokens": 0,
+   "silver_tokens": 37625,
+   "pct_tokens_lemma": 100.0,
+   "pct_tokens_upos": 100.0,
+   "pct_tokens_feats": 50.7,
+   "pct_tokens_automatic": 100.0
   },
   "nonato": {
    "units": 1458,

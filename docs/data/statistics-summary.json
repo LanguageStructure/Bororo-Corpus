@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-30",
- "units": 30907,
- "tokens": 704853,
- "types": 28152,
+ "units": 31012,
+ "tokens": 709394,
+ "types": 28319,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
@@ -80,6 +80,11 @@
    4010
   ],
   [
+   "História de Aije e o funeral bororo",
+   77,
+   3395
+  ],
+  [
    "Boe Ero",
    276,
    3386
@@ -117,7 +122,7 @@
   [
    "Bakororodoge",
    64,
-   2306
+   2309
   ],
   [
    "Ipare Ewororo",
@@ -128,6 +133,11 @@
    "Façanha Bakororogode",
    41,
    2262
+  ],
+  [
+   "Parijura mata o monstro Butoriku",
+   56,
+   2165
   ],
   [
    "Josué",
@@ -145,24 +155,19 @@
    1186
   ],
   [
-   "Parijura mata o monstro Butoriku",
-   29,
-   1122
-  ],
-  [
    "Barujauwo",
    33,
    1119
   ],
   [
-   "Aroeceba",
-   44,
-   1091
+   "Cirilo Discurso",
+   10,
+   1113
   ],
   [
-   "Cirilo Discurso",
-   9,
-   1015
+   "Aroeceba",
+   44,
+   1093
   ],
   [
    "Nonato 2008",
@@ -262,14 +267,14 @@
    18838
   ],
   [
-   "Archive parallel witnesses",
-   305,
-   12059
+   "Archive additions",
+   330,
+   12248
   ],
   [
-   "Archive additions",
-   226,
-   7810
+   "Archive parallel witnesses",
+   306,
+   12162
   ],
   [
    "Pemo–Coqueiro",
@@ -304,59 +309,59 @@
  "upos": [
   [
    "VERB",
-   19570
+   26140
   ],
   [
    "NOUN",
-   18973
+   25939
   ],
   [
    "ADV",
-   12329
+   16748
   ],
   [
    "ADP",
-   9773
+   13449
   ],
   [
    "PRON",
-   7198
+   9795
   ],
   [
    "PROPN",
-   3782
+   5984
   ],
   [
    "DET",
-   3251
+   4357
   ],
   [
    "X",
-   1925
+   2933
   ],
   [
    "AUX",
-   697
+   931
   ],
   [
    "PART",
-   561
-  ],
-  [
-   "CCONJ",
-   482
+   616
   ],
   [
    "INTJ",
-   456
+   589
+  ],
+  [
+   "CCONJ",
+   586
   ],
   [
    "SCONJ",
-   244
+   267
   ],
   [
    "NUM",
-   161
+   196
   ]
  ]
 }
