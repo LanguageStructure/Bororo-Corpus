@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "units": 28318,
  "tokens": 637855,
  "types": 25254,
@@ -278,46 +278,46 @@
   ]
  ],
  "conllu": {
-  "sentences": 13983,
-  "tokens": 101197,
-  "gold_sentences": 2107,
-  "silver_sentences": 11245,
+  "sentences": 13990,
+  "tokens": 101252,
+  "gold_sentences": 2133,
+  "silver_sentences": 11226,
   "review_sentences": 631,
-  "pending_tokenization": 252,
-  "pct_tokens_automatic": 74.7
+  "pending_tokenization": 244,
+  "pct_tokens_automatic": 74.6
  },
  "upos": [
   [
    "VERB",
-   19556
+   19570
   ],
   [
    "NOUN",
-   18954
+   18961
   ],
   [
    "ADV",
-   12319
+   12331
   ],
   [
    "ADP",
-   9751
+   9755
   ],
   [
    "PRON",
-   7191
+   7198
   ],
   [
    "PROPN",
-   3807
+   3806
   ],
   [
    "DET",
-   3248
+   3251
   ],
   [
    "X",
-   1924
+   1925
   ],
   [
    "AUX",
