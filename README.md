@@ -133,7 +133,7 @@ O CoNLL-U canônico é verificado por `scripts/validate_conllu.py` (estrutura, r
 - `CorBo/Corpus_Files/splits/review_sentences.tsv` — sentenças a revisar;
 - `docs/data/annotation-coverage.json` — números exibidos na página **Cobertura** do site.
 
-Estado na v0.13.0 (30 de dezembro de 2026): 14.234 unidades no CoNLL-U, das quais 13.990 tokenizadas (101.252 tokens, com o Evangelho de Marcos e as frases de Nonato 2008); **2.133 sentenças gold** (11.740 tokens), **11.226 silver** (82.783 tokens) e 631 a revisar; 244 unidades aguardam tokenização; 301 erros de validação restantes (eram 657 na v0.12.0). Cerca de 75% dos tokens têm ao menos um campo preenchido automaticamente (`Auto=`, `AutoLowConf=` ou `PosMorphAnnot=AI:…`).
+Estado na v0.13.0 (30 de dezembro de 2026): 14.234 unidades no CoNLL-U, das quais 13.990 tokenizadas (101.252 tokens, com o Evangelho de Marcos e as frases de Nonato 2008); **2.133 sentenças gold** (11.740 tokens), **11.226 silver** (82.783 tokens) e 631 a revisar; 244 unidades aguardam tokenização; 301 erros de validação restantes (eram 657 na v0.12.0). Depois dessa versão entraram 4.735 frases da História Mítica com anotação automática: 18.969 unidades, 138.881 tokens, 15.961 sentenças silver. Cerca de 75% dos tokens têm ao menos um campo preenchido automaticamente (`Auto=`, `AutoLowConf=` ou `PosMorphAnnot=AI:…`).
 
 Para impedir regressões, a linha de base `CorBo/validation/baseline.json` registra o número de erros por categoria; a validação em CI falha se alguma categoria aumentar. Ao corrigir erros, atualize-a com `cp CorBo/validation/summary.json CorBo/validation/baseline.json`.
 
