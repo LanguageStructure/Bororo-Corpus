@@ -10,11 +10,11 @@
    "path": "docs/downloads/corbo-parallel.tsv",
    "url": "downloads/corbo-parallel.tsv",
    "format": "TSV (UTF-8)",
-   "bytes": 5015234,
+   "bytes": 5166100,
    "pt": "Todas as unidades documentais publicadas, com coleção, estado editorial, texto Bororo e tradução portuguesa quando existe.",
    "en": "All published documentary units, with collection, editorial status, Bororo text and Portuguese translation when available.",
-   "counts_pt": "22.048 unidades · 8.305 com tradução",
-   "counts_en": "22,048 units · 8,305 with translation"
+   "counts_pt": "22.626 unidades · 8.416 com tradução",
+   "counts_en": "22,626 units · 8,416 with translation"
   },
   {
    "group": "textos",
@@ -106,7 +106,7 @@
    "path": "docs/data/statistics-summary.json",
    "url": "data/statistics-summary.json",
    "format": "JSON",
-   "bytes": 3258,
+   "bytes": 3297,
    "pt": "Resumo estatístico: tokens por coleção, classes gramaticais, totais.",
    "en": "Statistical summary: tokens per collection, parts of speech, totals.",
    "counts_pt": "",
@@ -130,7 +130,7 @@
    "path": "docs/citation.bib",
    "url": "citation.bib",
    "format": "BibTeX",
-   "bytes": 696,
+   "bytes": 677,
    "pt": "Referência para citação.",
    "en": "Citation reference.",
    "counts_pt": "",
