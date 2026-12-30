@@ -21,6 +21,8 @@ Tabelas geradas por `python scripts/build_cantos_ochoa.py --apply` (sem `--apply
   verso-modelo; "OK" (*oto kirimidu*) vira indicação de refrão na coluna `glosa`; apóstrofos no meio da palavra saem.
 - As regras das filas do Editor do CorBo já são aplicadas na importação (sem dois-pontos depois de *ako(re)*, *rogu* ligado,
   *baru to*, *iera ji*, *ji tu*…).
+- Os nomes de finados e de seus parentes foram retirados das notas e das cópias `.docx` e substituídos por `[nome omitido]`
+  (FFG, 30/12/2026). Os nomes dos recitadores e informantes ficam.
 - As imagens foram retiradas das cópias `.docx`; o texto é o mesmo.
 - `roia_kurireu_enciclopedia_iii.docx`: verso e tradução da *Enciclopédia Bororo*, vol. III, parte I. A coluna de notas da
   edição foi retirada da cópia. Faltam na fonte os versos 18 e 152 em bororo.

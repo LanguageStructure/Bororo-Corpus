@@ -5,11 +5,30 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+## [0.13.0] — 2026-12-30
+
+Resumo: coleções novas *Boe Eke Roia*, *Aroe Etawujedu*, *Cantos fúnebres*, *Cantos festivos* e *Pajé Maria Pedrosa*;
+revisão manual de FFG na camada anotada (Marcos, Nonato, Jussila, AdugoBiri e lotes de promoção ao gold); nove filas de
+correções do Editor do CorBo; demonstrativos com `Deixis` revista; site com desenho próprio. Corpus documental: 30.329
+unidades, 693.254 tokens, 27.495 formas, 47 coleções (sem os textos bíblicos: 13.215 unidades, 237.860 tokens). Camada
+anotada: 14.234 unidades, 101.252 tokens; gold 2.133 sentenças (11.740 tokens), silver 11.226, a revisar 631; 301 erros de
+validação. Notas: `docs/RELEASE_NOTES_v0.13.0.md`.
+
+- Camada anotada (PRs #53, #55–#65, #67–#70, #72, #73, #78, #80–#84, #86–#93, #95–#97): validação de 657 para 301 erros;
+  gold de 1.910 para 2.133 sentenças; *ai*/*ei* ADP; *cewu* `Deixis=Remt`, *nowu* `Med`, *jewu* `Nvis`; plurais *nowuge*,
+  *awuge*, *cewuge* PRON. Detalhes em `docs/ANNOTATION_GUIDE.md`; registros em `CorBo/validation/`.
+- Editor do CorBo, 1ª a 9ª filas (PRs #86–#91, #95, #96): grafia e separação de palavras (*baru to*, *moto to*, *Uu!*,
+  *aeruduw-*, *rogu* ligado, *eke roia*, *Judeudoge*, *pegarewu ji*, *bapera ji*, *iera ji*, *ji tu*, *boe ei*), sem
+  dois-pontos depois de *ako(re)*, *egore* e *mako*, sem travessões.
+- Tokenizador (PRs #75–#79): segunda rodada da revisão por frequência; cobertura confirmada de 67,4% para 70,9%.
+- Site (PRs #66, #85): página inicial em inglês igual à portuguesa; sistema visual próprio e árvores redesenhadas.
+
 - Novas coleções **Cantos fúnebres** (`CorBo_vNext/texts/cantos-funebres/`, leitor `docs/cantos-funebres.html`) e
   **Cantos festivos** (`CorBo_vNext/texts/cantos-festivos/`, leitor `docs/cantos-festivos.html`), do acervo do Pe. Gonçalo
-  Ochoa Camargo: 51 documentos, 1.944 estrofes, 9.472 versos, 856 estrofes com interpretação ou tradução. Importação por
+  Ochoa Camargo: 51 documentos, 1.943 estrofes, 9.471 versos, 856 estrofes com interpretação ou tradução. Importação por
   `scripts/build_cantos_ochoa.py`; IDs `BOR-CORBO-FUN-<documento>-<linha>` e `BOR-CORBO-FES-<documento>-<linha>`. Mesmas
   convenções do Boe Eke Roia; 58 estrofes que já estavam noutra unidade ficam marcadas em `repetido_em` e fora do índice.
+  Nomes de finados e de seus parentes retirados das notas e dos `.docx` (`[nome omitido]`; FFG, 30/12/2026).
 
 - Nova coleção **Aroe Etawujedu** (`CorBo_vNext/texts/aroe-etawujedu/`, leitor `docs/aroe-etawujedu.html`): 40 rituais
   contados em bororo por Frederico Coqueiro ao Pe. Gonçalo Ochoa Camargo (Meruri, 1980–1986), 3.240 parágrafos e versos.
