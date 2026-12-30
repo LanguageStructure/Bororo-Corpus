@@ -1,38 +1,28 @@
 {
   "file": "CorBo/Corpus_Files/CorBo.conllu",
   "stats": {
-    "blocks": 14227,
-    "sentences": 13968,
-    "manual_sentences": 2184,
-    "tokens": 101374,
-    "sentences_with_full_syntax": 13373,
-    "auto_sentences": 11784,
-    "auto_tokens": 55517,
-    "sentences_without_full_syntax": 595,
-    "sentences_pending_tokenization": 259
+    "blocks": 18969,
+    "sentences": 18725,
+    "manual_sentences": 2339,
+    "tokens": 138881,
+    "sentences_with_full_syntax": 18145,
+    "auto_sentences": 16386,
+    "auto_tokens": 92647,
+    "sentences_without_full_syntax": 580,
+    "sentences_pending_tokenization": 244
   },
   "errors": {
-    "bad_head": 3,
-    "bad_token_id": 1,
-    "cycle": 60,
-    "deprel_not_ud": 5,
-    "feat_malformed": 18,
-    "head_out_of_range": 1,
-    "missing_text": 1,
-    "private_use_character": 17,
-    "root_count": 10,
-    "root_mismatch": 141,
-    "text_form_mismatch": 8,
-    "token_ids_not_sequential": 2,
-    "upos_missing": 388,
-    "upos_not_ud": 2
+    "cycle": 3,
+    "private_use_character": 15,
+    "root_mismatch": 56,
+    "upos_missing": 227
   },
   "warnings": {
-    "feat_undocumented": 21,
-    "head_deprel_mismatch": 2433,
+    "feat_undocumented": 20,
+    "head_deprel_mismatch": 2365,
     "misc_malformed": 3,
-    "pending_tokenization": 259,
+    "pending_tokenization": 244,
     "text_punct_mismatch": 43
   },
-  "error_total": 657
+  "error_total": 301
 }

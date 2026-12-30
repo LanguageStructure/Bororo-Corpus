@@ -181,6 +181,8 @@ def conllu_groups():
                 key = ('Nonato 2008', {'pesc': '1', 'agri': '2', 'anta': '3', 'pesq': '4'}[sid.split('-')[2]])
             elif sid.startswith('nonato2008-a2'):
                 key = ('nonato-a2', None)  # resolvido pelo # source
+            elif sid.startswith('hm-'):
+                key = ('historia-mitica', None)  # resolvido pelo # source
             elif sid.startswith('boe_ero_'):
                 key = ('Boe Ero', str(int(sid.split('_')[2])))
             elif sid.startswith('NT-OCH-Mc'):
@@ -202,6 +204,8 @@ def conllu_groups():
             s = line.split('Apêndice 2,', 1)[-1].strip()
             s = re.sub(r',\s*ref\..*', '', s)
             cur = ('nonato-a2', s)
+        elif line.startswith('# source =') and sid and sid.startswith('hm-'):
+            cur = (line.split('=', 1)[1].strip(), '')
         elif line.strip() == '' and sid:
             groups[cur] = groups.get(cur, 0) + 1
             sid = None

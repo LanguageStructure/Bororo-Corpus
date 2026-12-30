@@ -418,9 +418,9 @@ def archive_parallel_units():
   if status in {'confirmed','component','unresolved'}:continue
   if status not in {'unique','parallel_formulaic'}:
    raise SystemExit(f'Archive-parallel não resolvido para publicação: {uid} ({status})')
-  src=(r.get('source') or '').strip()
+  src=(r.get('source') or '').strip();rev=(r.get('reviewed') or '').strip()
   if not src:raise SystemExit(f'Archive-parallel sem texto-fonte: {uid}')
-  out.append({'id':uid,'b':src,'source':src,'p':(r.get('portuguese') or '').strip(),'collection':(r.get('document') or 'Archive parallel witnesses').strip(),'group':'Archive parallel witnesses','section':(r.get('section') or '').strip(),'source_file':(r.get('source_file') or '').strip(),'source_number':(r.get('source_number') or '').strip(),'editorial_note':(r.get('editorial_note') or '').strip(),'collation_status':status,'reviewed':False,'status':'documentary'})
+  out.append({'id':uid,'b':rev or src,'source':src,'p':(r.get('portuguese') or '').strip(),'collection':(r.get('document') or 'Archive parallel witnesses').strip(),'group':'Archive parallel witnesses','section':(r.get('section') or '').strip(),'source_file':(r.get('source_file') or '').strip(),'source_number':(r.get('source_number') or '').strip(),'editorial_note':(r.get('editorial_note') or '').strip(),'collation_status':status,'reviewed':False,'status':'documentary'})
  return out
 
 def collation_data():
@@ -432,7 +432,7 @@ def collation_data():
    out.append({'id':uid,'family':'Pemo–Coqueiro','document':'Pemo–Coqueiro','source':(r.get('source') or '').strip(),'portuguese':(r.get('portuguese') or '').strip(),'reviewed':(r.get('reviewed') or '').strip(),'status':(d.get('status') or '').strip(),'corbo_match_id':(d.get('corbo_match_id') or '').strip(),'decision_note':(d.get('decision_note') or '').strip()})
  if PAR.exists():
   for r in tsv(PAR):
-   out.append({'id':(r.get('witness_id') or '').strip(),'family':'Testemunhos paralelos de arquivo','document':(r.get('document') or '').strip(),'source':(r.get('source') or '').strip(),'portuguese':(r.get('portuguese') or '').strip(),'reviewed':'','status':(r.get('collation_status') or '').strip(),'corbo_match_id':(r.get('corbo_match_id') or '').strip(),'decision_note':(r.get('editorial_note') or '').strip()})
+   out.append({'id':(r.get('witness_id') or '').strip(),'family':'Testemunhos paralelos de arquivo','document':(r.get('document') or '').strip(),'source':(r.get('source') or '').strip(),'portuguese':(r.get('portuguese') or '').strip(),'reviewed':(r.get('reviewed') or '').strip(),'status':(r.get('collation_status') or '').strip(),'corbo_match_id':(r.get('corbo_match_id') or '').strip(),'decision_note':(r.get('editorial_note') or '').strip()})
  return out
 
 def primeiro_reis_units():

@@ -5,6 +5,18 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+- História Mítica, partes que faltavam (`scripts/import_historia_mitica_20261230.py`): *História de Aije e o funeral bororo*
+  (77 trechos, AIJF.001–077), partes 2 e 3 de *Parijura mata o monstro Butoriku* (27 trechos novos, BUT.030–059; três que
+  já existiam ficam fora do índice) e a abertura em bororo do discurso do Cirilo (CIR.001). `source` guarda a fonte; `reviewed`
+  traz *-reu* → *-rewu*. Corpus documental: 31.012 unidades, 709.394 tokens, 28.319 formas, 49 coleções.
+- *-reu* → *-rewu* também nas narrativas da História Mítica que já estavam no site: 111 formas em 72 trechos
+  (`scripts/apply_rewu_historia_mitica_20261230.py`; FFG, 30/12/2026), com *-reuji* → *-rewu ji*. A fonte fica em `source`;
+  `archive_parallel_witnesses.tsv` ganha a coluna `reviewed`, que o índice passa a usar.
+- *tagi* em Mc 1.17: `PronType=Plur` → `PronType=Prs` (`scripts/apply_tagi_prontype_20261230.py`; FFG).
+- Camada anotada: 4.735 frases da História Mítica (37.625 tokens, 16 coleções) com anotação automática, `sent_id` `hm-…`
+  (`scripts/annotate_historia_mitica_20261230.py`), todas no silver; 953 frases que já estavam na camada anotada, ou que se
+  repetem, não entraram. Total: 18.969 unidades, 138.881 tokens; gold 2.133 sentenças, silver 15.961, a revisar 631; 301 erros
+  de validação, como antes.
 - Coleção **Oieigo**: quatro documentos novos do acervo do Pe. Gonçalo Ochoa Camargo (`scripts/build_oieigo_ochoa.py`): *Oieigo
   para o finado Coqueiro* (Garças, 1987), *Oieigo — Garças, 1988*, *Oieigo interpretado* (Frederico Coqueiro, 1986; 66
   paráfrases em bororo corrente com tradução) e *Esquema de nomes para um Oieigo*. São 325 linhas novas. `source` guarda a

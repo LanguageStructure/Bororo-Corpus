@@ -917,3 +917,25 @@ Análise das outras divisões, por decisão de FFG (`scripts/fix_fila_editor_nur
 - *nure* é sempre ligado: a palavra ligada fica com lema, classe e traços da palavra principal, mais `Aspect=Prog|Mood=Ind`, e
   com a relação do conjunto; marcas `Auto=` das colunas herdadas mantidas. Também nos títulos (*Eimejeranure*). *nure* não se liga
   à vírgula nem ao parêntese.
+
+## Frases da História Mítica (30/12/2026)
+
+`scripts/annotate_historia_mitica_20261230.py`, registro `CorBo/validation/historia_mitica_anotacao_20261230.tsv`. Divide em frases
+as 16 coleções de narrativas da História Mítica e anota as que ainda não estavam no CoNLL-U: 4.735 frases, 37.625 tokens.
+
+- Repetições: 953 frases ficaram fora porque já existem na camada anotada ou aparecem mais de uma vez nesses textos. A comparação
+  ignora pontuação, acentos e as variações *y/u*, *-reu/-rewu*, *tch/c*. Outras 51 estavam em português.
+- Anotação: UDPipe treinado no próprio corpus. No conjunto separado para teste: UPOS e traços 86,2%, lemas 94,5%, UAS 83,6%, LAS
+  78,6%. Formas com uma só análise no corpus recebem essa análise; o lema segue o uso manual quando este é constante (90% ou mais).
+- Todos os tokens levam `Auto=`; formas que não existiam no corpus levam também `AutoLowConf=Yes` (3.694). As frases são silver.
+- `# text_por`: só quando a tradução do trecho tem o mesmo número de frases (1.544). O pareamento é automático, consta em
+  `# auto_fields` e tem erros, como em hm-PC.221-1 e hm-BUT.041-7. Nas demais, `# text_por_trecho` traz a tradução do trecho inteiro.
+- `# text_source` guarda a frase como está no texto documental, quando a grafia foi ajustada às decisões de FFG (*-rewu*, *boe ji*,
+  *nure* e *doge* ligados, sem aspas nem travessões).
+
+*-reu* → *-rewu* nas narrativas da História Mítica (FFG, 30/12/2026): `scripts/apply_rewu_historia_mitica_20261230.py`, registro
+`CorBo/validation/rewu_historia_mitica_20261230.tsv`, 111 formas em 72 trechos. Vale também antes de outros sufixos: *kurirewunure*,
+*pegarewugere*, *arogiarewudo*, *kiaorewuto*. *-reuji* → *-rewu ji*.
+
+*tagi* pronome tem `Number=Plur|Person=2|PronType=Prs` (FFG, 30/12/2026): `scripts/apply_tagi_prontype_20261230.py`, registro
+`CorBo/validation/tagi_prontype_20261230.tsv`; corrigido em Mc 1.17 (silver). Nenhuma frase gold mudou.
