@@ -11,6 +11,8 @@
       ['enciclopedia-bororo-iii.html', 'Enciclopédia Bororo III'],
       ['boe-ekeroia.html', 'Boe Eke Roia'],
       ['aroe-etawujedu.html', 'Aroe Etawujedu'],
+      ['cantos-funebres.html', 'Cantos fúnebres'],
+      ['cantos-festivos.html', 'Cantos festivos'],
       ['oieigo.html', 'Oiegos'],
       ['catalogo.html#biblicos', 'Textos bíblicos'],
       ['dicionario.html', 'Dicionário'],

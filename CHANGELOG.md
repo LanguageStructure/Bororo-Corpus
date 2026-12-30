@@ -5,6 +5,12 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+- Novas coleções **Cantos fúnebres** (`CorBo_vNext/texts/cantos-funebres/`, leitor `docs/cantos-funebres.html`) e
+  **Cantos festivos** (`CorBo_vNext/texts/cantos-festivos/`, leitor `docs/cantos-festivos.html`), do acervo do Pe. Gonçalo
+  Ochoa Camargo: 51 documentos, 1.944 estrofes, 9.472 versos, 856 estrofes com interpretação ou tradução. Importação por
+  `scripts/build_cantos_ochoa.py`; IDs `BOR-CORBO-FUN-<documento>-<linha>` e `BOR-CORBO-FES-<documento>-<linha>`. Mesmas
+  convenções do Boe Eke Roia; 58 estrofes que já estavam noutra unidade ficam marcadas em `repetido_em` e fora do índice.
+
 - Nova coleção **Aroe Etawujedu** (`CorBo_vNext/texts/aroe-etawujedu/`, leitor `docs/aroe-etawujedu.html`): 40 rituais
   contados em bororo por Frederico Coqueiro ao Pe. Gonçalo Ochoa Camargo (Meruri, 1980–1986), 3.240 parágrafos e versos.
   Importação por `scripts/build_aroe_etawujedu.py`; IDs `BOR-CORBO-AET-<ritual>-<linha>`; *-reu* → *-rewu*.
