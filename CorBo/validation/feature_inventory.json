@@ -29,7 +29,7 @@
           "origin": "UD"
         },
         "In": {
-          "count": 1128,
+          "count": 1129,
           "description": "inclusivo",
           "origin": "UD"
         },
@@ -57,7 +57,7 @@
           "origin": "UD"
         },
         "Dim": {
-          "count": 617,
+          "count": 618,
           "description": "diminutivo",
           "origin": "UD"
         }
@@ -66,7 +66,7 @@
     "Deixis": {
       "values": {
         "Med": {
-          "count": 1667,
+          "count": 1669,
           "description": "medial",
           "origin": "UD"
         },
@@ -76,7 +76,7 @@
           "origin": "UD"
         },
         "Prox": {
-          "count": 581,
+          "count": 582,
           "description": "proximal",
           "origin": "UD"
         },
@@ -145,7 +145,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 18876,
+          "count": 18890,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -198,7 +198,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 14085,
+          "count": 14088,
           "description": "plural",
           "origin": "UD"
         },
@@ -208,7 +208,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 28390,
+          "count": 28409,
           "description": "singular",
           "origin": "UD"
         }
@@ -231,12 +231,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 10258,
+          "count": 10260,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 2552,
+          "count": 2553,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -246,7 +246,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 25931,
+          "count": 25950,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -293,7 +293,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 79,
+          "count": 81,
           "description": "indefinido",
           "origin": "UD"
         },
@@ -322,7 +322,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 1870,
+          "count": 1871,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }
@@ -350,7 +350,7 @@
     "Status": {
       "values": {
         "Irr": {
-          "count": 1477,
+          "count": 1478,
           "description": "irrealis (a confirmar)",
           "origin": "CorBo"
         }
@@ -388,7 +388,7 @@
           "origin": "CorBo"
         },
         "Pass": {
-          "count": 85,
+          "count": 86,
           "description": "passivo",
           "origin": "UD"
         }

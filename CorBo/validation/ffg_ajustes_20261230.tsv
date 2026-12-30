@@ -1,0 +1,76 @@
+sent_id	regra	antes	depois
+Jussila-1#17	ajuste	2 boecodure: _	v
+Jussila-1#18	ajuste	6 towuje: v	vt
+Jussila-1#19	ajuste	4 itumode: Mood=Ind|Number=Sing|Person=3|Status=Irr	Mood=Ind|Number=Sing|Person=1|Status=Irr
+ritual-onca-1-02	FFG + main	# auto_annotation = pendente de revisão manual	
+ritual-onca-1-02	FFG + main	# auto_fields = feats,head	
+ritual-onca-1-02	FFG + main	# auto_tokens = 3/37	
+ritual-onca-1-02	FFG + main	"16	Kurirewu	kurirewu	PROPN	n	Mood=Ind	15	flat	_	Auto=feats"	
+ritual-onca-1-02	FFG + main	"31	Kurirewu	Kurirrewu	PROPN	n	Mood=Ind	30	flat	_	Auto=feats"	
+ritual-onca-1-02	FFG + main		"16	Kurirewu	kurirewu	PROPN	n	Mood=Ind	15	flat	_	_"
+ritual-onca-1-02	FFG + main		"31	Kurirewu	Kurirrewu	PROPN	n	Mood=Ind	30	flat	_	_"
+ritual-onca-1-02	ajuste	31 Kurirewu: Kurirrewu	kurirewu
+ritual-onca-1-02	revisto por FFG	32 mori: Auto=head	_
+AdugoBiri-2.3	FFG + main	# text_por = Sim! Ele faz a proclamação e, quando termina a fala, entrega o pau para aquele que vai bater na onça morta.	
+AdugoBiri-2.3	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.3	FFG + main	# auto_fields = head,deprel	
+AdugoBiri-2.3	FFG + main	# auto_tokens = 4/27	
+AdugoBiri-2.3	FFG + main	"3	,	,	PUNCT	punct	_	2	punct	_	_"	
+AdugoBiri-2.3	FFG + main	"18	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Morph=u=re|Auto=deprel"	
+AdugoBiri-2.3	FFG + main		# text_por = Sim, ele faz a proclamação e, quando termina a fala, entrega o pau para aquele que vai bater na onça morta.
+AdugoBiri-2.3	FFG + main		"3	,	,	PUNCT	punct	_	4	punct	_	_"
+AdugoBiri-2.3	FFG + main		"18	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	20	nsubj	_	Morph=u=re|Auto=deprel"
+AdugoBiri-2.3	revisto por FFG	6 toro: Auto=head	_
+AdugoBiri-2.3	revisto por FFG	7 taci: Auto=head	_
+AdugoBiri-2.3	revisto por FFG	8 ,: Auto=head	_
+AdugoBiri-2.3	revisto por FFG	18 ure: Morph=u=re|Auto=deprel	Morph=u=re
+AdugoBiri-2.7-1	ajuste	3 caci: _	0
+AdugoBiri-2.7-1	ajuste	3 caci: _	root
+AdugoBiri-2.7-1	ajuste	5 ca: _	intj
+AdugoBiri-2.7-3	FFG + main	# text_por = Então os Bororo tiram o couro dela. Aí terminam.	
+AdugoBiri-2.7-3	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.7-3	FFG + main	# auto_fields = head,deprel	
+AdugoBiri-2.7-3	FFG + main	# auto_tokens = 1/7	
+AdugoBiri-2.7-3	FFG + main	"4	akedudo	akedu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=deprel+head"	
+AdugoBiri-2.7-3	FFG + main		# text_por = Os Bororo então (tiram o couro dela) terminam.
+AdugoBiri-2.7-3	FFG + main		"4	akedudo	akedu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_"
+AdugoBiri-2.10-41	revisto por FFG	12 awu: Auto=xpos	_
+AdugoBiri-2.10-43	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-43	FFG + main	# auto_fields = lemma,xpos,feats	
+AdugoBiri-2.10-43	FFG + main	# auto_tokens = 6/13	
+AdugoBiri-2.10-43	FFG + main	"2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	Auto=xpos+feats"	
+AdugoBiri-2.10-43	FFG + main	"3	ipare	ipare	NOUN	n	Number=Sing	4	dep	_	Auto=feats|AutoLowConf=Yes"	
+AdugoBiri-2.10-43	FFG + main	"4	ekare	e	PRON	bi	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	5	nsubj	_	Auto=xpos"	
+AdugoBiri-2.10-43	FFG + main	"5	turokagado	turokaga	VERB	v	Person=3|Reflex=Yes|Voice=Cau	0	root	_	Auto=lemma+feats|AutoLowConf=Yes"	
+AdugoBiri-2.10-43	FFG + main		"2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	_"
+AdugoBiri-2.10-43	FFG + main		"3	ipare	ipare	NOUN	n	Number=Sing	5	discourse	_	_"
+AdugoBiri-2.10-43	FFG + main		"4	ekare	e	PRON	bi	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	5	nsubj	_	_"
+AdugoBiri-2.10-43	FFG + main		"5	turokagado	turokaga	VERB	v	Person=3|Reflex=Yes|Voice=Cau	0	root	_	_"
+AdugoBiri-2.10-43	revisto por FFG	1 Awu: Auto=xpos+feats	_
+AdugoBiri-2.10-43	revisto por FFG	8 nowu: Auto=xpos	_
+AdugoBiri-2.10#47	apagada por FFG	# sent_id = AdugoBiri-2.10#47	
+AdugoBiri-2.10#47	apagada por FFG	# text = Ca , nono Boe egore , care ure biri porodo .	
+AdugoBiri-2.10#47	apagada por FFG	# text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)	
+AdugoBiri-2.10#47	apagada por FFG	# text = Ca , nono Boe egore , care ere biri porodo .	
+AdugoBiri-2.10#47	apagada por FFG	# text_por = Eis! Assim que os Bororo falam. Então eles furam o couro.	
+AdugoBiri-2.10#47	apagada por FFG	# text_eng =	
+AdugoBiri-2.10#47	apagada por FFG	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10#47	apagada por FFG	# auto_fields = xpos,head,deprel	
+AdugoBiri-2.10#47	apagada por FFG	# auto_tokens = 3/11	
+AdugoBiri-2.10#47	apagada por FFG	"1	Ca	ca	INTJ	intj	_	5	discourse	_	Auto=xpos"	
+AdugoBiri-2.10#47	apagada por FFG	"2	,	,	PUNCT	punct	_	1	punct	_	_"	
+AdugoBiri-2.10#47	apagada por FFG	"3	nono	nono	ADV	adv	_	5	advmod	_	_"	
+AdugoBiri-2.10#47	apagada por FFG	"4	Boe	Boe	PROPN	propn	Number=Plur	5	nsubj	_	_"	
+AdugoBiri-2.10#47	apagada por FFG	"5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head"	
+AdugoBiri-2.10#47	apagada por FFG	"6	,	,	PUNCT	punct	_	5	punct	_	_"	
+AdugoBiri-2.10#47	apagada por FFG	"7	care	care	INTJ	intj	_	10	discourse	_	Auto=xpos"	
+AdugoBiri-2.10#47	apagada por FFG	"8	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	10	nsubj	_	Morph=u=re"	
+AdugoBiri-2.10#47	apagada por FFG	"9	biri	biri	NOUN	n	_	10	obj	_	_"	
+AdugoBiri-2.10#47	apagada por FFG	"10	porodo	poro	VERB	v	Number=Sing|Person=3|Voice=Cau	5	parataxis	_	_"	
+AdugoBiri-2.10#47	apagada por FFG	"11	.	.	PUNCT	punct	_	10	punct	_	_"	
+3-2	ajuste	2 iwagudu: _	0
+3-2	ajuste	2 iwagudu: nsubj	root
+3-2	ajuste	7 iere: parataxis	nsubj
+3-2	ajuste	8 Butoregadu: nsubj	parataxis
+3-3	ajuste	7 Eceraredo: eegare	Ecerae
+4-2	revisto por FFG	2 woje: Auto=lemma+upos+xpos	_

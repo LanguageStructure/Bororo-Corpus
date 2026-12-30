@@ -1,6 +1,6 @@
 {
  "schema": "corbo-annotation-coverage/v1",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "source": "CorBo/Corpus_Files/CorBo.conllu",
  "definitions": {
   "gold": "anotação manual, sintaxe completa, sem erros estruturais",
@@ -9,20 +9,20 @@
   "pending_tokenization": "unidade documental ainda sem tokens"
  },
  "total": {
-  "units": 14235,
-  "pending_tokenization": 252,
-  "sentences": 13983,
-  "tokens": 101197,
-  "sentences_full_syntax": 13403,
-  "gold_sentences": 2107,
-  "silver_sentences": 11245,
+  "units": 14234,
+  "pending_tokenization": 244,
+  "sentences": 13990,
+  "tokens": 101252,
+  "sentences_full_syntax": 13410,
+  "gold_sentences": 2133,
+  "silver_sentences": 11226,
   "review_sentences": 631,
-  "gold_tokens": 11422,
-  "silver_tokens": 83046,
+  "gold_tokens": 11740,
+  "silver_tokens": 82783,
   "pct_tokens_lemma": 99.7,
   "pct_tokens_upos": 99.8,
   "pct_tokens_feats": 52.9,
-  "pct_tokens_automatic": 74.7
+  "pct_tokens_automatic": 74.6
  },
  "groups": {
   "numérico (NNN-N)": {
@@ -31,11 +31,11 @@
    "sentences": 10354,
    "tokens": 69573,
    "sentences_full_syntax": 9805,
-   "gold_sentences": 1102,
-   "silver_sentences": 8657,
+   "gold_sentences": 1108,
+   "silver_sentences": 8651,
    "review_sentences": 595,
-   "gold_tokens": 6319,
-   "silver_tokens": 57251,
+   "gold_tokens": 6373,
+   "silver_tokens": 57197,
    "pct_tokens_lemma": 99.7,
    "pct_tokens_upos": 99.7,
    "pct_tokens_feats": 50.4,
@@ -106,36 +106,36 @@
    "pct_tokens_automatic": 68.2
   },
   "AdugoBiri": {
-   "units": 82,
-   "pending_tokenization": 1,
+   "units": 81,
+   "pending_tokenization": 0,
    "sentences": 81,
-   "tokens": 1118,
+   "tokens": 1117,
    "sentences_full_syntax": 74,
-   "gold_sentences": 40,
-   "silver_sentences": 34,
+   "gold_sentences": 52,
+   "silver_sentences": 22,
    "review_sentences": 7,
-   "gold_tokens": 495,
-   "silver_tokens": 494,
-   "pct_tokens_lemma": 99.6,
+   "gold_tokens": 666,
+   "silver_tokens": 322,
+   "pct_tokens_lemma": 99.5,
    "pct_tokens_upos": 99.6,
-   "pct_tokens_feats": 47.3,
-   "pct_tokens_automatic": 10.8
+   "pct_tokens_feats": 47.2,
+   "pct_tokens_automatic": 8.0
   },
   "Jussila": {
    "units": 52,
-   "pending_tokenization": 13,
-   "sentences": 39,
-   "tokens": 393,
-   "sentences_full_syntax": 36,
-   "gold_sentences": 25,
+   "pending_tokenization": 6,
+   "sentences": 46,
+   "tokens": 449,
+   "sentences_full_syntax": 43,
+   "gold_sentences": 32,
    "silver_sentences": 11,
    "review_sentences": 3,
-   "gold_tokens": 228,
+   "gold_tokens": 284,
    "silver_tokens": 133,
-   "pct_tokens_lemma": 99.7,
-   "pct_tokens_upos": 99.7,
-   "pct_tokens_feats": 53.2,
-   "pct_tokens_automatic": 9.4
+   "pct_tokens_lemma": 99.8,
+   "pct_tokens_upos": 99.8,
+   "pct_tokens_feats": 53.5,
+   "pct_tokens_automatic": 8.2
   },
   "criação": {
    "units": 28,
@@ -175,15 +175,15 @@
    "sentences": 3,
    "tokens": 49,
    "sentences_full_syntax": 3,
-   "gold_sentences": 2,
-   "silver_sentences": 1,
+   "gold_sentences": 3,
+   "silver_sentences": 0,
    "review_sentences": 0,
-   "gold_tokens": 12,
-   "silver_tokens": 37,
+   "gold_tokens": 49,
+   "silver_tokens": 0,
    "pct_tokens_lemma": 100.0,
    "pct_tokens_upos": 100.0,
    "pct_tokens_feats": 51.0,
-   "pct_tokens_automatic": 6.1
+   "pct_tokens_automatic": 0.0
   }
  }
 }

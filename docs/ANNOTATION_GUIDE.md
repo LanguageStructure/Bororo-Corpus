@@ -876,3 +876,21 @@ Roia à coluna `parafrase_bororo`.
   `Mood=Ind|Nomzr=Rel`; *ji*: ADP, `case`. O nome fica com a relação da palavra inteira; em Mc 8.23, onde ela era `case` de *joku*,
   *iera* toma o lugar de *joku*, que passa a `nmod`;
 - boe_ero_07_60: *Dukoiare*, uma palavra, X, `dep` de *kedore*, que passa a raiz.
+
+## Corpus devolvido por FFG em 30/12/2026
+
+FFG devolveu o corpus editado sobre a cópia de 20/12 (b748ac4f). Descontado o que já tinha sido integrado em 26 e 27/12, são 27
+frases (lote `corpus_20261230` em `CorBo/validation/revisao_ffg/`, registro `CorBo/validation/corpus_20261230_revisao_ffg.tsv`):
+- Jussila-1#13, #16 a #20 e #23 e AdugoBiri-2.7-1, antes sem tokens, com análise; Jussila-1#14 só no `# text`;
+- AdugoBiri (1.8 a 2.10-47), ritual-onca-1-02 e 3-2 a 4-4 revisadas;
+- AdugoBiri-2.10#47 apagada (repetia AdugoBiri-2.10-47).
+
+Mescla das quatro frases que o `main` também tinha mudado, deslizes e colunas vazias por
+`scripts/apply_ffg_ajustes_20261230.py` (registro `CorBo/validation/ffg_ajustes_20261230.tsv`), e duas decisões de FFG da mesma data:
+- 3-2: *iere Butoregadu* como *iere Kodoridurewu* (*iere* `nsubj` do nome, o nome `parataxis` de *iwagudu*);
+- 3-3: *Eceraredo* tem lema *Ecerae*.
+
+As marcas `Auto=` que restavam em ritual-onca-1-02, AdugoBiri-2.3, 2.10-41, 2.10-43 e 4-2 saíram: FFG confirmou que reviu esses
+tokens. Com elas, 26 frases passam ao gold (2.107 → 2.133).
+
+FFG ainda não sabe o lema de *caci* e *kare* (AdugoBiri-2.7-1), que ficam vazios.
