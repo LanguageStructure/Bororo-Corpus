@@ -1,0 +1,160 @@
+sent_id	decisao	linha_antes	linha_depois
+Jussila-1#13	FFG		"1	Oreduje	oreduje	NOUN	v	Number=Sing|Person=3	3	nsubj	_	_"
+Jussila-1#13	FFG		"2	pegarogu	pega	NOUN	n	Degree=Dim	1	nmod	_	_"
+Jussila-1#13	FFG		"3	jetadure	jetadu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_"
+Jussila-1#13	FFG		"4	.	.	PUNCT	punct	_	3	punct	_	_"
+Jussila-1#14	FFG	# text = Ca makore nowu amugudo aruduwo boe ji:	# text = Ca makore nowu amugudo aruduwo boe ji :
+Jussila-1#16	FFG		"1	Awu	awu	DET	dem	Deixis=Prox	3	det	_	_"
+Jussila-1#16	FFG		"2	barae	barae	NOUN	n	Number=Plur	3	nmod	_	_"
+Jussila-1#16	FFG		"3	enogwagere	okwage	VERB	v	Mood=Ind|Number=Plur|Person=3	4	nmod	_	_"
+Jussila-1#16	FFG		"4	jiboe	jiboe	PRON	pron	PronType=Ind	0	root	_	_"
+Jussila-1#16	FFG		"5	boe	boe	NOUN	n	_	6	dep	_	_"
+Jussila-1#16	FFG		"6	rabodu	rabodu	ADV	adv	_	4	advmod	_	_"
+Jussila-1#16	FFG		"7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	8	nsubj	_	_"
+Jussila-1#16	FFG		"8	towuje	towuje	VERB	vt	Number=Sing|Person=3	4	parataxis	_	_"
+Jussila-1#16	FFG		"9	.	.	PUNCT	punct	_	8	punct	_	_"
+Jussila-1#17	FFG	# text_por = então anoitceu novamente ele fez assim de novo	# text_por = então anoitceu novamente ele fez assim de novo.
+Jussila-1#17	FFG		"1	Ca	ca	ADV	adv	_	2	advmod	_	_"
+Jussila-1#17	FFG		"2	boecodure	boecodu	VERB	_	Mood=Ind|Voice=Pass	0	root	_	_"
+Jussila-1#17	FFG		"3	pugeje	pugeje	ADV	adv	_	2	advmod	_	_"
+Jussila-1#17	FFG		"4	rore	ro	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	_"
+Jussila-1#17	FFG		"5	oino	oino	ADV	adv	_	4	advmod	_	_"
+Jussila-1#17	FFG		"6	pugeje	pugeje	ADV	adv	_	4	advmod	_	_"
+Jussila-1#17	FFG		"7	.	.	PUNCT	punct	_	4	punct	_	_"
+Jussila-1#18	FFG	# text_por = Assim, ele fez o restante	# text_por = Assim, ele fez o restante.
+Jussila-1#18	FFG		"1	Nono	nono	ADV	adv	_	6	advmod	_	_"
+Jussila-1#18	FFG		"2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	_"
+Jussila-1#18	FFG		"3	nowu	nowu	DET	dem	Deixis=Med	5	det	_	_"
+Jussila-1#18	FFG		"4	kobo	kobo	NOUN	n	_	5	nmod	_	_"
+Jussila-1#18	FFG		"5	boe	boe	NOUN	n	_	6	obj	_	_"
+Jussila-1#18	FFG		"6	towuje	towuje	VERB	v	Number=Sing|Person=3	0	root	_	_"
+Jussila-1#18	FFG		"7	.	.	PUNCT	punct	_	6	punct	_	_"
+Jussila-1#19	FFG		"1	Ca	ca	ADV	adv	_	2	advmod	_	_"
+Jussila-1#19	FFG		"2	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_"
+Jussila-1#19	FFG		"3	ca	ca	ADV	adv	_	4	advmod	_	_"
+Jussila-1#19	FFG		"4	itumode	tu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	ccomp	_	_"
+Jussila-1#19	FFG		"5	tabiji	piji	ADP	posp	Number=Plur|Person=2	4	obl	_	_"
+Jussila-1#19	FFG		"6	.	.	PUNCT	punct	_	4	punct	_	_"
+Jussila-1#20	FFG		"1	Ca	ca	ADV	adv	_	3	advmod	_	_"
+Jussila-1#20	FFG		"2	nono	nono	ADV	adv	_	3	advmod	_	_"
+Jussila-1#20	FFG		"3	uture	tu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_"
+Jussila-1#20	FFG		"4	pugeje	pugeje	ADV	adv	_	3	advmod	_	_"
+Jussila-1#20	FFG		"5	toro	toro	ADV	adv	_	3	advmod	_	_"
+Jussila-1#20	FFG		"6	boe	boe	NOUN	n	_	3	obl	_	_"
+Jussila-1#20	FFG		"7	kajeje	kajeje	ADP	posp	Number=Sing|Person=3	6	case	_	_"
+Jussila-1#20	FFG		"8	,	,	PUNCT	punct	_	3	punct	_	_"
+Jussila-1#20	FFG		"9	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	11	nsubj	_	_"
+Jussila-1#20	FFG		"10	iage	ia	PRON	pron	Number=Plur|PronType=Ind	11	obj	_	_"
+Jussila-1#20	FFG		"11	towuje	towuje	VERB	vt	Number=Sing|Person=3	3	parataxis	_	_"
+Jussila-1#20	FFG		"12	pugeje	pugeje	ADV	adv	_	11	advmod	_	_"
+Jussila-1#20	FFG		"13	.	.	PUNCT	punct	_	11	punct	_	_"
+Jussila-1#23	FFG		"1	Tabore	tabo	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	obl	_	_"
+Jussila-1#23	FFG		"2	mugure	mugu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_"
+Jussila-1#23	FFG		"3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	_"
+Jussila-1#23	FFG		"4	to	to	VERB	vt	Number=Sing|Person=3	2	parataxis	_	_"
+Jussila-1#23	FFG		"5	nowu	nowu	DET	dem	Deixis=Med	6	det	_	_"
+Jussila-1#23	FFG		"6	tubemo	pemo	NOUN	n	Person=3|Reflex=Yes	4	obl	_	_"
+Jussila-1#23	FFG		"7	tabo	tabo	ADP	posp	Number=Sing|Person=3	6	case	_	_"
+Jussila-1#23	FFG		"8	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	9	nsubj	_	_"
+Jussila-1#23	FFG		"9	padowuje	towuje	VERB	vt	Clusivity=In|Number=Plur|Person=1	2	parataxis	_	_"
+Jussila-1#23	FFG		"10	.	.	PUNCT	punct	_	9	punct	_	_"
+ritual-onca-1-02	conflito: o corpus mudou depois da entrega		
+AdugoBiri-1.8	FFG	# text_por = O espírito ruim com sua esperteza fez isso, dizendo e falando.	# text_por = O espírito ruim com sua sabedoria fez isso, dizendo e falando assim.
+AdugoBiri-1.8	FFG	# auto_annotation = pendente de revisão manual	"1	Maereboe	maereboe	NOUN	n	Number=Plur	6	nsubj	_	_"
+AdugoBiri-1.8	FFG	# auto_fields = feats,deprel	
+AdugoBiri-1.8	FFG	# auto_tokens = 2/14	
+AdugoBiri-1.8	FFG	"1	Maereboe	maereboe	NOUN	n	Number=Plur	6	nsubj	_	Auto=feats|AutoLowConf=Yes"	
+AdugoBiri-1.8	FFG	"10	oino	oino	ADV	adv	_	9	advmod	_	Auto=deprel"	"10	oino	oino	ADV	adv	_	9	advmod	_	_"
+AdugoBiri-2.1	FFG	# text_por = Quando os Bororo matam a onça pintada lá no mato, na floresta, lá na serra, então eles se reúnem no rumo dela.	# text_por = Os Bororo matam a onça pintada lá no mato, na floresta, lá na serra, então eles se reúnem no rumo dela.
+AdugoBiri-2.1	FFG	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.1	FFG	# auto_fields = lemma,upos,xpos,feats,deprel	
+AdugoBiri-2.1	FFG	# auto_tokens = 3/20	
+AdugoBiri-2.1	FFG	"13	tori	tori	NOUN	n	Number=Sing	4	obl	_	Auto=lemma+upos+xpos+feats"	"13	tori	tori	NOUN	n	Number=Sing	4	obl	_	_"
+AdugoBiri-2.1	FFG	"17	tudo	to	ADP	posp	Person=3|Reflex=Yes	4	case	_	Auto=lemma+upos+xpos+feats+deprel"	"17	tudo	to	VERB	v	Person=3|Reflex=Yes|Voice=Cau	4	parataxis	_	_"
+AdugoBiri-2.1	FFG	"18	pui	pui	PRON	pron	_	19	dep	_	Auto=lemma+upos+xpos"	"18	pui	pui	PRON	pron	_	17	obl	_	_"
+AdugoBiri-2.1	FFG	"19	ae	ae	ADP	posp	Number=Sing|Person=3	17	obl	_	Morph=0-ae"	"19	ae	ae	ADP	posp	Number=Sing|Person=3	18	case	_	Morph=0-ae"
+AdugoBiri-2.3	conflito: o corpus mudou depois da entrega		
+AdugoBiri-2.5	FFG	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.5	FFG	# auto_fields = lemma,feats	
+AdugoBiri-2.5	FFG	# auto_tokens = 4/19	
+AdugoBiri-2.5	FFG	"2	ca	ca	INTJ	intj	_	1	discourse	_	_"	"2	ca	ca	INTJ	intj	_	6	discourse	_	_"
+AdugoBiri-2.5	FFG	"3	,	,	PUNCT	punct	_	1	punct	_	_"	"3	,	,	PUNCT	punct	_	6	punct	_	_"
+AdugoBiri-2.5	FFG	"7	m	m	X	x	_	6	ccomp	_	Auto=lemma"	"7	m	m	X	x	_	6	ccomp	_	_"
+AdugoBiri-2.5	FFG	"11	bukejewu	bukejewu	NOUN	n	Nomzr=Rel	6	parataxis	_	Auto=lemma+feats|AutoLowConf=Yes"	"11	bukejewu	bukeje	ADP	posp	Nomzr=Rel	6	parataxis	_	_"
+AdugoBiri-2.5	FFG	"12	reo	reo	AUX	x	_	11	aux	_	Auto=lemma"	"12	reo	reo	AUX	x	_	11	aux	_	_"
+AdugoBiri-2.5	FFG	"18	tugomagaia	tugomagaia	X	x	_	17	flat	_	Auto=lemma|AutoLowConf=Yes"	"18	tugomagaia	tugomagaia	X	x	_	17	flat	_	_"
+AdugoBiri-2.7-1	FFG		"1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_"
+AdugoBiri-2.7-1	FFG		"2	okeagi	okea	NOUN	n	_	3	obj	_	_"
+AdugoBiri-2.7-1	FFG		"3	caci	_	VERB	_	_	_	_	_	_"
+AdugoBiri-2.7-1	FFG		"4	,	,	PUNCT	punct	_	3	punct	_	_"
+AdugoBiri-2.7-1	FFG		"5	ca	ca	INTJ	_	_	8	discourse	_	_"
+AdugoBiri-2.7-1	FFG		"6	,	,	PUNCT	punct	_	5	punct	_	_"
+AdugoBiri-2.7-1	FFG		"7	kare	_	X	_	_	8	dep	_	_"
+AdugoBiri-2.7-1	FFG		"8	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	_"
+AdugoBiri-2.7-1	FFG		"9	ica	ica	INTJ	intj	_	8	ccomp	_	_"
+AdugoBiri-2.7-1	FFG		"10	!	!	PUNCT	punct	_	8	punct	_	_"
+AdugoBiri-2.7-3	conflito: o corpus mudou depois da entrega		
+AdugoBiri-2.10-39	FFG	# text_por = Vocês não vão falar, vocês não vão melhorar.	# text_por = Vocês não vão falar(explicar), vocês não vão melhorar.
+AdugoBiri-2.10-39	FFG	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-39	FFG	# auto_fields = head,deprel	
+AdugoBiri-2.10-39	FFG	# auto_tokens = 1/6	
+AdugoBiri-2.10-39	FFG	"2	kagado	kaga	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=deprel+head"	"2	kagado	kaga	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_"
+AdugoBiri-2.10-40	FFG	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-40	FFG	# auto_fields = xpos	
+AdugoBiri-2.10-40	FFG	# auto_tokens = 1/19	
+AdugoBiri-2.10-40	FFG	"2	a	a	INTJ	intj	_	8	discourse	_	Auto=xpos"	"2	a	a	INTJ	intj	_	8	discourse	_	_"
+AdugoBiri-2.10-40	FFG	"4	oinore	oino	ADV	adv	Mood=Ind	8	discourse	_	Morph=oino=re"	"4	oinore	oino	ADV	adv	Mood=Ind	8	advmod	_	Morph=oino=re"
+AdugoBiri-2.10-41	FFG	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-41	FFG	# auto_fields = lemma,xpos	
+AdugoBiri-2.10-41	FFG	# auto_tokens = 2/16	
+AdugoBiri-2.10-41	FFG	"13	inodurogu	inodu	NOUN	n	Degree=Dim	8	parataxis	_	Auto=lemma"	"13	inodurogu	inodu	NOUN	n	Degree=Dim	8	parataxis	_	_"
+AdugoBiri-2.10-43	conflito: o corpus mudou depois da entrega		
+AdugoBiri-2.10-44	FFG	# auto_annotation = pendente de revisão manual	"1	Ca	ca	INTJ	intj	_	5	discourse	_	_"
+AdugoBiri-2.10-44	FFG	# auto_fields = xpos	
+AdugoBiri-2.10-44	FFG	# auto_tokens = 1/9	
+AdugoBiri-2.10-44	FFG	"1	Ca	ca	INTJ	intj	_	5	discourse	_	Auto=xpos"	
+AdugoBiri-2.10-47	FFG	# auto_annotation = pendente de revisão manual	"1	Ca	ca	INTJ	intj	_	5	discourse	_	_"
+AdugoBiri-2.10-47	FFG	# auto_fields = xpos,head,deprel	
+AdugoBiri-2.10-47	FFG	# auto_tokens = 3/11	
+AdugoBiri-2.10-47	FFG	"1	Ca	ca	INTJ	intj	_	5	discourse	_	Auto=xpos"	
+AdugoBiri-2.10-47	FFG	"5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head"	"5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re"
+AdugoBiri-2.10-47	FFG	"7	care	care	INTJ	intj	_	10	discourse	_	Auto=xpos"	"7	care	care	INTJ	intj	_	10	discourse	_	_"
+AdugoBiri-2.10-47	FFG	"8	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	10	nsubj	_	Morph=e=re|Auto=lemma+upos+xpos+feats"	"8	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	10	nsubj	_	Morph=e=re"
+3-2	FFG	# auto_annotation = pendente de revisão manual	"1	Iogware	oga	NOUN	n	Mood=Ind|Number=Sing|Person=1	2	nsubj	_	_"
+3-2	FFG	# auto_fields = lemma,upos,xpos,feats	"2	iwagudu	iwagudu	NOUN	n	Number=Sing|Person=1	_	nsubj	_	_"
+3-2	FFG	# auto_tokens = 3/9	"3	,	,	PUNCT	punct	_	2	punct	_	_"
+3-2	FFG	"1	Iogware	oga	NOUN	n	Mood=Ind|Number=Sing|Person=1	0	root	_	_"	"4	iere	ie	NOUN	n	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	_"
+3-2	FFG	"2	iwagudu	iwagudu	NOUN	n	Number=Sing|Person=1	1	nsubj	_	Auto=feats|AutoLowConf=Yes"	"5	Kodoridurewu	kodoridu	NOUN	n	Mood=Ind|Nomzr=Rel	2	parataxis	_	_"
+3-2	FFG	"3	,	,	PUNCT	punct	_	1	punct	_	_"	
+3-2	FFG	"4	iere	ie	NOUN	n	Mood=Ind|Number=Sing|Person=3	1	nsubj	_	_"	
+3-2	FFG	"5	Kodoridurewu	kodoridu	NOUN	n	Mood=Ind|Nomzr=Rel	4	nsubj	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes"	
+3-2	FFG	"7	iere	ie	NOUN	n	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	_"	"7	iere	ie	NOUN	n	Mood=Ind|Number=Sing|Person=3	8	parataxis	_	_"
+3-2	FFG	"8	Butoregadu	butoregadu	PROPN	propn	_	7	nsubj	_	Auto=lemma+upos+xpos|AutoLowConf=Yes"	"8	Butoregadu	butoregadu	PROPN	propn	_	2	nsubj	_	_"
+3-3	FFG	# auto_annotation = pendente de revisão manual	
+3-3	FFG	# auto_fields = lemma,upos,xpos,feats	
+3-3	FFG	# auto_tokens = 4/8	
+3-3	FFG	"3	Butugo	butugo	PROPN	propn	_	0	root	_	Auto=lemma+upos+xpos|AutoLowConf=Yes"	"3	Butugo	butugo	PROPN	propn	_	0	root	_	_"
+3-3	FFG	"4	Mugu	mugu	PROPN	propn	_	3	flat	_	Auto=lemma+upos+xpos|AutoLowConf=Yes"	"4	Mugu	mugu	PROPN	propn	_	3	flat	_	_"
+3-3	FFG	"6	Bokodori	bokodori	PROPN	propn	_	3	appos	_	Auto=lemma+upos+xpos|AutoLowConf=Yes"	"6	Bokodori	bokodori	PROPN	propn	_	3	appos	_	_"
+3-3	FFG	"7	Eceraredo	eegare	PROPN	propn	Number=Plur	6	nmod	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes"	"7	Eceraredo	eegare	PROPN	propn	Number=Plur	6	nmod	_	_"
+3-4	FFG	# auto_annotation = pendente de revisão manual	
+3-4	FFG	# auto_fields = lemma	
+3-4	FFG	# auto_tokens = 1/8	
+3-4	FFG	"6	kejere	keje	ADP	posp	Mood=Ind|Number=Sing|Person=3	7	advmod	_	_"	"6	kejere	keje	ADP	posp	Mood=Ind|Number=Sing|Person=3	7	obl	_	_"
+3-4	FFG	"7	iricodure	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	parataxis	_	Auto=lemma|AutoLowConf=Yes"	"7	iricodure	rekodu	VERB	v	Mood=Ind|Number=Sing|Person=1	1	parataxis	_	_"
+4-2	FFG	# auto_annotation = pendente de revisão manual	
+4-2	FFG	# auto_fields = lemma,upos,xpos	
+4-2	FFG	# auto_tokens = 2/15	
+4-2	FFG	"3	bakowu	bakowu	NOUN	n	_	4	nmod	_	Gloss=margem|Auto=lemma+upos+xpos"	"3	bakowu	bakowu	NOUN	n	_	4	nmod	_	Gloss=margem"
+4-3	FFG	# auto_annotation = pendente de revisão manual	"1	Ikodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_"
+4-3	FFG	# auto_fields = lemma,feats	"2	apowuge	apowu	NOUN	n	Number=Plur	1	obl	_	_"
+4-3	FFG	# auto_tokens = 3/4	"3	emegaguragare	emega	NOUN	n	Mood=Ind|Number=Plur|Person=3	2	acl	_	_"
+4-3	FFG	"1	Ikodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+feats"	
+4-3	FFG	"2	apowuge	apowu	NOUN	n	Number=Plur	1	obl	_	Auto=lemma+feats|AutoLowConf=Yes"	
+4-3	FFG	"3	emegaguragare	emega	NOUN	n	Mood=Ind|Number=Plur|Person=3	2	nmod	_	Auto=lemma+feats|AutoLowConf=Yes"	
+4-4	FFG	# text = Boe ekodo jii toro, boe etaredodure Kiwabo to .	# text = Boe ekodo jii toro , boe etaredodure Kiwabo to .
+4-4	FFG	# auto_annotation = pendente de revisão manual	
+4-4	FFG	# auto_fields = lemma,upos,xpos,feats	
+4-4	FFG	# auto_tokens = 2/10	
+4-4	FFG	"7	etaredodure	aredo	VERB	v	Mood=Ind|Number=Plur|Person=3	2	parataxis	_	Gloss=pular,saltar|Auto=upos+xpos+feats|AutoLowConf=Yes"	"7	etaredodure	aredo	VERB	v	Mood=Ind|Number=Plur|Person=3	2	parataxis	_	Gloss=pular,saltar"
+4-4	FFG	"8	Kiwabo	kiwabo	PROPN	propn	_	7	obl	_	Auto=lemma+upos+xpos|AutoLowConf=Yes"	"8	Kiwabo	kiwabo	PROPN	propn	_	7	obl	_	_"
