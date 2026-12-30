@@ -54,6 +54,8 @@ jobs:
           python scripts/build_tokenizer_v6.py --apply
           python scripts/build_annotation_inventory.py
           python scripts/split_gold_silver.py
+          # Depois do split: o resumo da página inicial usa a contagem gold/silver recém-gerada.
+          python scripts/build_statistics_summary.py
           # Depois do split: as atividades de aprendizagem usam o gold recém-gerado.
           python scripts/build_learning_data.py
 
