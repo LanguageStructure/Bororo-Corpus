@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Texto paralelo "Pajé Maria Pedrosa" (a onça e o tamanduá).
+"""Texto paralelo "Paje Maria Pedrosa" (a onça e o tamanduá).
 
 Narradora: Maria Pedrosa (FFG, 21/12/2026). Narrativa colhida por Fabrício Ferraz Gerardi e Mariel Kujibo Ekureu, que também a
 transcreveram e traduziram. Fonte: CorBo_vNext/texts/paje-maria-pedrosa/fonte/
