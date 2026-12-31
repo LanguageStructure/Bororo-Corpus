@@ -1,0 +1,4 @@
+id	decisao	antes	depois
+boe_ero_08_19	FFG	1 Boenure Boe PROPN propn Aspect=Prog|Mood=Ind|Number=Plur 0 root _ _	1 Boenure boe NOUN n Aspect=Prog|Mood=Ind|Number=Sing 0 root _ _
+327-8	FFG	1 Boenure boe VERB v Aspect=Prog|Mood=Ind|Number=Plur|Person=3 0 root _ Auto=lemma+deprel+head+feats|AutoLowConf=Yes	1 Boenure boe NOUN n Aspect=Prog|Mood=Ind|Number=Sing 0 root _ Auto=deprel+head|AutoLowConf=Yes
+696-1	FFG	10 boenure boe VERB v Aspect=Prog|Mood=Ind|Number=Plur|Person=3 _ _ _ Auto=lemma+feats|AutoLowConf=Yes	10 boenure boe NOUN n Aspect=Prog|Mood=Ind|Number=Sing _ _ _ _
