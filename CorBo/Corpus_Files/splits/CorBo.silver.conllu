@@ -16949,7 +16949,7 @@
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	3	parataxis	_	Morph=e=ako=re
 6	kae	kae	ADP	posp	Number=Sing|Person=3	5	ccomp	_	Morph=0-kae|Auto=lemma+upos+xpos+feats+morph
-7	!!	!!	PUNCT	punct	_	6	punct	_	_
+7	!	!	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 207-9
 # text = Etujemage eregodure etogi .
@@ -22930,7 +22930,7 @@
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 303-1
-# text = Icare akore Imedu! !
+# text = Icare akore Imedu!
 # text_por = Depois ele disse Filho!! Eu respondi A?
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -22941,7 +22941,6 @@
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
 3	Imedu	imedu	NOUN	n	Number=Sing	2	ccomp	_	Auto=deprel+head
 4	!	!	PUNCT	punct	_	2	punct	_	Auto=head
-5	!	!	PUNCT	punct	_	3	punct	_	Auto=head+deprel
 
 # sent_id = 303-3
 # text = Inagore uu !
@@ -26689,7 +26688,7 @@
 11	.	.	PUNCT	punct	_	9	punct	_	Auto=head
 
 # sent_id = 353-2
-# text = Egore kae! !
+# text = Egore kae!
 # text_por = Eles disseram: Kae!
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -26699,10 +26698,9 @@
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	kae	kae	ADP	posp	Number=Sing|Person=3	1	obl	_	Morph=0-kae|Auto=lemma+upos+xpos+feats+morph+deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
-4	!	!	PUNCT	punct	_	1	punct	_	Auto=head+deprel
 
 # sent_id = 353-3
-# text = gae! !
+# text = gae!
 # text_por = gae gae gae gae!
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -26711,10 +26709,9 @@
 # orig_ids = 1 6
 1	gae	gae	X	x	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
-3	!	!	PUNCT	punct	_	1	punct	_	Auto=head+deprel
 
 # sent_id = 353-4
-# text = gea! !
+# text = gea!
 # text_por = Eis aqui, eis aqui, eis aqui: Aí está tua flecha, aí está o teu arco, aí está a tua cabacinha, ai está a tua resina e o teu urucum.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -26723,10 +26720,9 @@
 # orig_ids = 1 6
 1	gea	gea	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
-3	!	!	PUNCT	punct	_	1	punct	_	Auto=head+deprel
 
 # sent_id = 353-5
-# text = gae! !
+# text = gae!
 # text_por = Assim que você deve fazer, assim que você deve falar;
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -26735,7 +26731,6 @@
 # orig_ids = 1 6
 1	gae	gae	X	x	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
-3	!	!	PUNCT	punct	_	1	punct	_	Auto=head+deprel
 
 # sent_id = 353-6
 # text = Emareo, emareo, emareo !
@@ -27042,7 +27037,7 @@
 11	.	.	PUNCT	punct	_	10	punct	_	Auto=head
 
 # sent_id = 356-6
-# text = Akore ka ! !
+# text = Akore ka !
 # text_por = ga ga!
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -27052,10 +27047,9 @@
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	ka	ka	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
-4	!	!	PUNCT	punct	_	2	punct	_	Auto=head+deprel
 
 # sent_id = 356-7
-# text = ga ga, ka! !
+# text = ga ga, ka!
 # text_por = Está aqui, está aqui, está aqui.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -27067,7 +27061,6 @@
 3	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 4	ka	ka	X	x	_	2	dep	_	Auto=lemma+upos+xpos+deprel+head
 5	!	!	PUNCT	punct	_	2	punct	_	Auto=head
-6	!	!	PUNCT	punct	_	2	punct	_	Auto=head+deprel
 
 # sent_id = 356-8
 # text = ga ga !
@@ -42765,7 +42758,7 @@
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 486-7
-# text = Uu! !
+# text = Uu!
 # text_por = Mas ele é recém chegado, por isso não conhece nada aqui, por isso ele fez isso com o fogo.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -42774,7 +42767,6 @@
 # orig_ids = 1 6
 1	Uu	uu	PART	prcl	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
-3	!	!	PUNCT	punct	_	1	punct	_	Auto=head+deprel
 
 # sent_id = 486-9
 # text = Icare ia itonaregedu imedu, rico raire, akore Inodowu koiare ure joru tugu .
@@ -57714,7 +57706,7 @@
 9	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 568-3
-# text = Du tonajire Uu! !
+# text = Du tonajire Uu!
 # text_por = Colocamos as canoas viradas na beira do porto.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -57725,7 +57717,6 @@
 2	tonajire	tonaji	ADP	posp	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
 3	Uu	uu	PART	prcl	_	2	ccomp	_	Auto=deprel+head
 4	!	!	PUNCT	punct	_	3	punct	_	Auto=head
-5	!	!	PUNCT	punct	_	3	punct	_	Auto=head+deprel
 
 # sent_id = 568-4
 # text = Awu pijire iwiakurure boe ewogai .
@@ -244211,7 +244202,7 @@
 4	...	...	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BUT.029-4
-# text = Oi!! oi! oi! oi!
+# text = Oi! oi! oi! oi!
 # text_por = Wo... wo... wo wo wo!
 # text_source = Oi1! oi! oi! oi!
 # source = Parijura mata o monstro Butoriku
@@ -244220,7 +244211,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 9/9
 1	Oi	oi	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	!!	!!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	!	!	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -255911,7 +255902,7 @@
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.049-12
-# text = Icare egogodure, egore 'm 'm 'm 'm!!
+# text = Icare egogodure, egore 'm 'm 'm 'm!
 # text_por_trecho = Depois eles (os representantes dos Aije) dançaram de arrasta-pés para as almas (para os Bororo) As almas gritaram para eles (aclamando-os). Eles encostaram, com barro, nas almas e depois sentaram-se.. Depois (Tugarege, que são os Aroe) falaram para eles (para os Ecerae que são os Aije), dizendo: - Venham do seu lugar Bakoro. Venham do seu lugar a tabatinga. Venham de seu lugar a praia. Venham, venham, venham! Assim falaram para todos eles. Então eles se animaram e falaram: - ‘m ‘m ‘m ‘m!, mexendo muito a cabeça.
 # text_source = Icare egogodure, egore ‘m ‘m ‘m ‘m!!
 # source = História de Aije e o funeral bororo
@@ -255931,7 +255922,7 @@
 10	m	m	X	x	_	6	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
 11	'	'	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 12	m	m	X	x	_	6	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
-13	!!	!!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+13	!	!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.049-13
 # text = Oinore etao rore duku duku duku!
@@ -256257,7 +256248,7 @@
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.052-2
-# text = Eture ta!!...
+# text = Eture ta!...
 # text_por = Eles se foram...
 # source = História de Aije e o funeral bororo
 # source_unit = AIJF.052
@@ -256266,7 +256257,7 @@
 # auto_tokens = 5/5
 1	Eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=tu=re
 2	ta	ta	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	!!	!!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.052-3
