@@ -967,3 +967,6 @@ nenhuma gold. Registro: `CorBo/validation/pontuacao_juntada_20261231.tsv`. Erros
   `0-to=re` (planilha do tokenizador; 12 formas).
 - *mode* = `modu=re` (*tamode* `ta=modu=re`, *emearutorumode* `e=mearutoru-modu=re`); *-wo* é clítico `=wo`.
 - *aidure* `0=aidu=re`, *ainore* `aino=re`, *aiwore* `aiwo=re` (antes `a=idu=re`, `a=ino=re`, `a=iwo=re`).
+
+*boenure* é NOUN, lema *boe*, `Aspect=Prog|Mood=Ind|Number=Sing`, também em boe_ero_08_19, 327-8 e 696-1, que tinham PROPN ou VERB
+(decisão de FFG, 30/12/2026; `scripts/fix_boenure_20261230.py`, registro `CorBo/validation/boenure_20261230.tsv`).
