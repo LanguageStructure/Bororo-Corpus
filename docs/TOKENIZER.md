@@ -132,8 +132,8 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
   sem *-re* final e sem terminar em sufixo conhecido) recebe a proposta de forma indivisível (`source: conllu_lemma`).
   O site mostra "proposta: forma igual ao lema anotado à mão no CoNLL-U".
 - **Avaliação** (`scripts/evaluate_tokenizer_proposals.py`, deixando cada forma confirmada de fora; resultado em
-  `CorBo/validation/tokenizer_avaliacao_propostas.json`): composição 98 certas e 21 erradas em 320 formas confirmadas
-  com fronteira (precisão 82%; 201 sem proposta); indivisível pelo lema 122 certas e 9 erradas (93%). Mede só as
+  `CorBo/validation/tokenizer_avaliacao_propostas.json`): composição 103 certas e 16 erradas em 320 formas confirmadas
+  com fronteira (precisão 87%; 201 sem proposta); indivisível pelo lema 122 certas e 9 erradas (93%). Mede só as
   propostas, sobre formas já decididas; não é acurácia sobre texto corrido.
 - Corpus documental (709.394 tokens): sem análise de 31,3% para 26,5%; propostas de 4,2% para 8,9%; confirmadas 64,2%.
 

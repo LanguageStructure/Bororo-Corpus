@@ -1,10 +1,10 @@
 {
  "composicao_so_confirmadas": {
   "formas": 320,
-  "certas": 97,
-  "erradas": 21,
+  "certas": 102,
+  "erradas": 16,
   "sem_proposta": 202,
-  "precisao": 0.822,
+  "precisao": 0.864,
   "erros": [
    [
     "emage",
@@ -15,16 +15,6 @@
     "emagere",
     "e=mage=re",
     "ema-ge=re"
-   ],
-   [
-    "emearutorumode",
-    "e=mearutoru=mode",
-    "e=mearutoru-modu=re"
-   ],
-   [
-    "emearutoruwo",
-    "e=mearutoru-wo",
-    "e=mearutoru=wo"
    ],
    [
     "eregodure",
@@ -52,16 +42,6 @@
     "joru-du=re"
    ],
    [
-    "kejewu",
-    "keje-wu",
-    "0-keje-wu"
-   ],
-   [
-    "kejewure",
-    "keje-wu=re",
-    "0-keje-wu=re"
-   ],
-   [
     "mearutorukare",
     "mearutoruka=re",
     "mearutoru-ka=re"
@@ -75,11 +55,6 @@
     "rekodumode",
     "rekodu-modu=re",
     "reko-du-modu=re"
-   ],
-   [
-    "tadawu",
-    "tada-wu",
-    "0-tada-wu"
    ],
    [
     "tagaidu",
@@ -115,10 +90,10 @@
  },
  "composicao_com_lemas": {
   "formas": 320,
-  "certas": 98,
-  "erradas": 21,
+  "certas": 103,
+  "erradas": 16,
   "sem_proposta": 201,
-  "precisao": 0.824,
+  "precisao": 0.866,
   "erros": [
    [
     "emage",
@@ -129,16 +104,6 @@
     "emagere",
     "e=mage=re",
     "ema-ge=re"
-   ],
-   [
-    "emearutorumode",
-    "e=mearutoru=mode",
-    "e=mearutoru-modu=re"
-   ],
-   [
-    "emearutoruwo",
-    "e=mearutoru-wo",
-    "e=mearutoru=wo"
    ],
    [
     "eregodure",
@@ -166,16 +131,6 @@
     "joru-du=re"
    ],
    [
-    "kejewu",
-    "keje-wu",
-    "0-keje-wu"
-   ],
-   [
-    "kejewure",
-    "keje-wu=re",
-    "0-keje-wu=re"
-   ],
-   [
     "mearutorukare",
     "mearutoruka=re",
     "mearutoru-ka=re"
@@ -189,11 +144,6 @@
     "rekodumode",
     "rekodu-modu=re",
     "reko-du-modu=re"
-   ],
-   [
-    "tadawu",
-    "tada-wu",
-    "0-tada-wu"
    ],
    [
     "tagaidu",

@@ -960,3 +960,10 @@ Correção mecânica de formato: quando o `# text` tem o mesmo sinal (`.`, `!`, 
 tem em tokens separados, os tokens são juntados (`!` `!` → `!!`), como no resto do corpus e no tokenizador.
 `scripts/apply_merge_punct_runs.py`: 3 frases da *História Mítica* (hm-BUT.029-4, hm-AIJF.049-12, hm-AIJF.052-2),
 nenhuma gold. Registro: `CorBo/validation/pontuacao_juntada_20261231.tsv`. Erros de validação: 301, como antes.
+
+## Índice zero nas derivadas, *mode*, *=wo* (decisões de FFG, 31/12/2026)
+
+- Posposições de 3SG têm índice zero também em formas derivadas: `0-keje-wu`, `0-tada-wu-ge`, `0-ji=re`, `0-tabo=re`,
+  `0-to=re` (planilha do tokenizador; 12 formas).
+- *mode* = `modu=re` (*tamode* `ta=modu=re`, *emearutorumode* `e=mearutoru-modu=re`); *-wo* é clítico `=wo`.
+- *aidure* `0=aidu=re`, *ainore* `aino=re`, *aiwore* `aiwo=re` (antes `a=idu=re`, `a=ino=re`, `a=iwo=re`).

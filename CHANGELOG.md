@@ -10,8 +10,11 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
   (*mode* `modu=re` → *pegamode* `pega-modu=re`).
 - Proposta de forma indivisível quando a forma é igual ao lema anotado à mão (*Bakororo*, *mano*, *atugo*…): 309 formas.
 - Corpus documental: tokens sem análise de 31,3% para 26,5%; com proposta de 4,2% para 8,9%.
-- Avaliação reproduzível das propostas (`scripts/evaluate_tokenizer_proposals.py`): composição 82% de precisão,
+- Avaliação reproduzível das propostas (`scripts/evaluate_tokenizer_proposals.py`): composição 87% de precisão,
   indivisível pelo lema 93%, sobre formas já confirmadas.
+- Decisões de FFG (31/12): posposições 3SG mantêm o índice zero também nas derivadas (*kejewu* `0-keje-wu`, *tadawu*
+  `0-tada-wu`, *jire* `0-ji=re`, *tore* `0-to=re`; 12 formas); *mode* = `modu=re` (*tamode* `ta=modu=re`, *emearutorumode*
+  `e=mearutoru-modu=re`); *-wo* é `=wo` (*emearutoruwo*); *aidure* `0=aidu=re`, *ainore* `aino=re`, *aiwore* `aiwo=re`.
 - CoNLL-U: `!!` em três frases da *História Mítica* (hm-BUT.029-4, hm-AIJF.049-12, hm-AIJF.052-2) estava em dois tokens;
   juntado como no resto do corpus (`scripts/apply_merge_punct_runs.py`, registro `pontuacao_juntada_20261231.tsv`).
 - `corbo-tokenizer` 0.8.0.
