@@ -975,3 +975,8 @@ nenhuma gold. Registro: `CorBo/validation/pontuacao_juntada_20261231.tsv`. Erros
 
 Pontuação em 334 unidades (21 frases anotadas e 313 textos documentais; registro `CorBo/validation/editor_20261231_editor.tsv`):
 `!! !` e `!!` → `!`, `....` → `...`, `.. .` → `...`. Nas frases, o sinal que fica mantém a relação e as marcas `Auto=` que já tinha.
+
+## Fila do Editor do CorBo, 13ª integração (31/12/2026)
+
+Sai o espaço de dentro dos parênteses, `( ` → `(` e ` )` → `)`, em 89 textos documentais e 1 frase anotada (registro
+`CorBo/validation/editor_20261231b_editor.tsv`). No mesmo PR, o título *Paje Maria Pedrosa* fica sem acento (FFG).
