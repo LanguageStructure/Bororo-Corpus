@@ -987,3 +987,9 @@ Sai o espaço de dentro dos parênteses, `( ` → `(` e ` )` → `)`, em 89 text
 e do Pemo–Coqueiro), uma nova (hm-PC.088-1-2, dividida de hm-PC.088-1) e uma apagada (hm-HM001-u196-1). Frases como FFG as enviou em
 `CorBo/validation/revisao_ffg_20261231.conllu`; script `scripts/apply_revisao_ffg_20261231.py`, registro
 `CorBo/validation/revisao_ffg_20261231.tsv`. Dez frases passam a gold.
+
+## Pontuação repetida (31/12/2026)
+
+O que sobrou da 12ª fila do editor, com o aval de FFG (`scripts/fix_pontuacao_repetida_20261231.py`, registro
+`CorBo/validation/pontuacao_repetida_20261231.tsv`): quatro ou mais pontos seguidos → `...` (ficam as duas linhas de preenchimento,
+com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos do Boe Eke Roia e nas frases anotadas.
