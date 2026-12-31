@@ -38,12 +38,12 @@ jobs:
         docs/ANNOTATION_INVENTORY.md CorBo/Corpus_Files/splits CorBo/validation/feature_inventory.json
     steps:
       - name: Obter repositório
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
 
       - name: Preparar Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 

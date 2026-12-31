@@ -20,8 +20,8 @@ jobs:
     name: Validador CorBo (catraca contra a linha de base)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       # Falha se qualquer categoria de erro aumentar em relação a CorBo/validation/baseline.json.
@@ -37,7 +37,7 @@ jobs:
           python scripts/validate_conllu.py CorBo/Corpus_Files/splits/CorBo.gold.conllu --strict
       - name: Guardar relatório
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: corbo-validation-report
           path: |
@@ -51,8 +51,8 @@ jobs:
     # Informativo até a camada gold passar; mude para false depois disso.
     continue-on-error: true
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Obter UD tools
@@ -67,7 +67,7 @@ jobs:
             CorBo/Corpus_Files/splits/CorBo.gold.conllu 2>&1 | tee ud-validate.log
       - name: Guardar log
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: ud-validate-log
           path: ud-validate.log
