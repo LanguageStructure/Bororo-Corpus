@@ -5,6 +5,17 @@ têm DOI próprio no Zenodo; cite sempre a versão consultada.
 
 ## [Não publicado]
 
+### Tokenizador: lemas do CoNLL-U nas propostas (31/12/2026)
+- Composição com os lemas anotados à mão como hospedeiras (*kogudo* → `kogu-do`) e com sufixos que têm análise própria
+  (*mode* `modu=re` → *pegamode* `pega-modu=re`).
+- Proposta de forma indivisível quando a forma é igual ao lema anotado à mão (*Bakororo*, *mano*, *atugo*…): 309 formas.
+- Corpus documental: tokens sem análise de 31,3% para 26,5%; com proposta de 4,2% para 8,9%.
+- Avaliação reproduzível das propostas (`scripts/evaluate_tokenizer_proposals.py`): composição 82% de precisão,
+  indivisível pelo lema 93%, sobre formas já confirmadas.
+- CoNLL-U: `!!` em três frases da *História Mítica* (hm-BUT.029-4, hm-AIJF.049-12, hm-AIJF.052-2) estava em dois tokens;
+  juntado como no resto do corpus (`scripts/apply_merge_punct_runs.py`, registro `pontuacao_juntada_20261231.tsv`).
+- `corbo-tokenizer` 0.8.0.
+
 - História Mítica, partes que faltavam (`scripts/import_historia_mitica_20261230.py`): *História de Aije e o funeral bororo*
   (77 trechos, AIJF.001–077), partes 2 e 3 de *Parijura mata o monstro Butoriku* (27 trechos novos, BUT.030–059; três que
   já existiam ficam fora do índice) e a abertura em bororo do discurso do Cirilo (CIR.001). `source` guarda a fonte; `reviewed`

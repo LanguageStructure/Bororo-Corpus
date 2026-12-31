@@ -244384,14 +244384,13 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 9/9
 1	Oi	oi	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	!	!	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	!	!	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	!!	!!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	!	!	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	!	!	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	oi	oi	INTJ	intj	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	!	!	PUNCT	punct	_	7	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BUT.029-5
 # text = Wo... wo... wo wo wo!
@@ -256096,8 +256095,7 @@
 10	m	m	X	x	_	6	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
 11	'	'	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 12	m	m	X	x	_	6	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
-13	!	!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-14	!	!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+13	!!	!!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.049-13
 # text = Oinore etao rore duku duku duku!
@@ -256432,9 +256430,8 @@
 # auto_tokens = 5/5
 1	Eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=tu=re
 2	ta	ta	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	!!	!!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.052-3
 # text = Nowu iparere nowu aroe ewiado.

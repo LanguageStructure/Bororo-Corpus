@@ -953,3 +953,10 @@ Decisões de FFG na mesma data (`scripts/apply_adugobiri_decisoes_20261231.py`, 
 `CorBo/validation/adugobiri_decisoes_20261231.tsv`): os lemas *bureaguru* (*bureagurudo*) e *ke* (*ukere*) valem em todo o corpus;
 *Bakororo Ika*, nome de canto, é PROPN + PROPN `flat`, lema *Ika*; *hu* (grito) é X; AdugoBiri-2.10#10, que repetia
 2.10-10, foi apagada.
+
+## Sinais repetidos colados (31/12/2026)
+
+Correção mecânica de formato: quando o `# text` tem o mesmo sinal (`.`, `!`, `?`, `*`) repetido sem espaço e o CoNLL-U o
+tem em tokens separados, os tokens são juntados (`!` `!` → `!!`), como no resto do corpus e no tokenizador.
+`scripts/apply_merge_punct_runs.py`: 3 frases da *História Mítica* (hm-BUT.029-4, hm-AIJF.049-12, hm-AIJF.052-2),
+nenhuma gold. Registro: `CorBo/validation/pontuacao_juntada_20261231.tsv`. Erros de validação: 301, como antes.
