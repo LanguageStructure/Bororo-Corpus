@@ -34,7 +34,7 @@ jobs:
     env:
       # Tudo o que os scripts de build escrevem (inclui JSON-LD das páginas, sitemap, OLAC e downloads).
       DERIVED: >-
-        docs/data docs/downloads docs/index.html docs/en.html docs/sitemap.xml docs/robots.txt docs/olac.xml
+        docs/data docs/downloads docs/index.html docs/en.html docs/about.html docs/sitemap.xml docs/robots.txt docs/olac.xml
         docs/ANNOTATION_INVENTORY.md CorBo/Corpus_Files/splits CorBo/validation/feature_inventory.json
     steps:
       - name: Obter repositório
@@ -50,12 +50,16 @@ jobs:
       - name: Gerar dados derivados
         run: |
           python scripts/build_corpus_indexes.py
+          # Páginas dos livros bíblicos: mesmo texto do corpus documental.
+          python scripts/sync_paginas_biblicas.py
           # Inventário do tokenizador: lê o CoNLL-U, as planilhas de decisão e o corbo-stats.json recém-gerado.
           python scripts/build_tokenizer_v6.py --apply
           python scripts/build_annotation_inventory.py
           python scripts/split_gold_silver.py
           # Depois do split: o resumo da página inicial usa a contagem gold/silver recém-gerada.
           python scripts/build_statistics_summary.py
+          # Morfologia da página de estatísticas (formas, tokens e segmentações do CoNLL-U).
+          python scripts/build_morph_integrated_index.py
           # Depois do split: as atividades de aprendizagem usam o gold recém-gerado.
           python scripts/build_learning_data.py
 
