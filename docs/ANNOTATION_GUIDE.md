@@ -980,3 +980,10 @@ Pontuação em 334 unidades (21 frases anotadas e 313 textos documentais; regist
 
 Sai o espaço de dentro dos parênteses, `( ` → `(` e ` )` → `)`, em 89 textos documentais e 1 frase anotada (registro
 `CorBo/validation/editor_20261231b_editor.tsv`). No mesmo PR, o título *Paje Maria Pedrosa* fica sem acento (FFG).
+
+## Revisão manual de FFG (31/12/2026)
+
+13 frases revistas por FFG (AdugoBiri-2.10-38 e AdugoBiri-2.10#38, com `Mood=Ind|Number=Sing|Person=3` em *jire*, e 11 da História Mítica
+e do Pemo–Coqueiro), uma nova (hm-PC.088-1-2, dividida de hm-PC.088-1) e uma apagada (hm-HM001-u196-1). Frases como FFG as enviou em
+`CorBo/validation/revisao_ffg_20261231.conllu`; script `scripts/apply_revisao_ffg_20261231.py`, registro
+`CorBo/validation/revisao_ffg_20261231.tsv`. Dez frases passam a gold.

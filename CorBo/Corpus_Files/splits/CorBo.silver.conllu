@@ -189819,113 +189819,6 @@
 11	to	to	ADP	posp	Number=Sing|Person=3	10	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-to
 12	.	.	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
-# sent_id = hm-HM001-u195-1
-# text = I! Ure etao motudo!
-# text_por = Ih! ... A gordura fez o cabelo deles ficar bonito!
-# source = História Mítica
-# source_unit = BOR-CORBO-HM001-u195
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 6/6
-1	I	i	NOUN	n	_	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
-4	etao	ao	NOUN	n	Number=Plur|Person=3	5	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	motudo	motu	VERB	vi	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	!	!	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-HM001-u195-2
-# text = Ure etao kugudugodudo!
-# text_por = Fez o cabelo deles ficar macio!
-# source = História Mítica
-# source_unit = BOR-CORBO-HM001-u195
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 4/4
-1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
-2	etao	ao	NOUN	n	Number=Plur|Person=3	3	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	kugudugodudo	kugudo	VERB	v	Aspect=Inc|Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	!	!	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-HM001-u196-1
-# text = Egore E!
-# text_por_trecho = E comentaram: - Eh! É muito bom APæNDICE II TEXTO DO BARI CIRILO - Bil’ngue Discurso do Bari Cirilo Ð Aldeia Garças 1986. Lenda colocada dentro de um discurso em uma Assembléia de chefes realizada na Aldeia Bororo do Rio Garças, com presença de autoridades da Funai, reivindicando uma região de morros onde antigamente os Bororo iam caçar araras.
-# source = História Mítica
-# source_unit = BOR-CORBO-HM001-u196
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 3/3
-1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=ako=re
-2	E	e	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-PC.001-2
-# text = Pemo koiare ure barogwa kododudo, tuwo pawadaru maku pagai.
-# text_por = Pemo fez amanhecer para nos ensinar a falar.
-# source = Pemo–Coqueiro
-# source_unit = PC.001
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 11/11
-1	Pemo	Pemo	PROPN	propn	_	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	koiare	koia	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
-4	barogwa	barogwa	NOUN	n	_	5	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	kododudo	kododu	VERB	vi	Number=Sing|Person=1|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	,	,	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	tuwo	tu	PRON	bi	Mood=Sub|Person=3	9	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	pawadaru	pbataru	NOUN	n	Clusivity=In|Number=Plur|Person=1	9	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	maku	maku	VERB	vt	Number=Sing|Person=3	5	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-maku
-10	pagai	pa	ADP	posp	Clusivity=In|Number=Plur|Person=1|Polarity=Neg	9	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-11	.	.	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-PC.002-1
-# text = Ure Braedugume akodo oino: Wo!...
-# text_por_trecho = Ele (Pemo) mandou Braedugume falar assim:
-# text_source = Ure Braedugume akodo oino: - Wo! ...
-# source = Pemo–Coqueiro
-# source_unit = PC.002
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 8/8
-1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
-2	Braedugume	Braedugume	PROPN	propn	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	akodo	ako	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	oino	oino	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	:	:	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	Wo	wo	X	x	_	3	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	!	!	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	...	...	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-PC.002-2
-# text = Itugare baraedu bokwa ra!
-# text_por_trecho = Ele (Pemo) mandou Braedugume falar assim:
-# source = Pemo–Coqueiro
-# source_unit = PC.002
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
-1	Itugare	Ituga	NOUN	n	Mood=Ind	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-2	baraedu	barae	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	bokwa	bokwa	AUX	aux	Polarity=Neg	2	aux	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	ra	ra	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-PC.003-1
-# text = Itugare Karaiwa bokwa ra!
-# text_por = Eis que eu não tenho súdito de cabelo vermelho!.
-# text_source = – Itugare Karaiwa bokwa ra!
-# source = Pemo–Coqueiro
-# source_unit = PC.003
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 5/5
-1	Itugare	Itu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-2	Karaiwa	Karaiwa	PROPN	propn	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	bokwa	bokwa	AUX	aux	Polarity=Neg	2	aux	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	ra	ra	VERB	vt	Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
 # sent_id = hm-PC.004-1
 # text = Itugare Karaca bokwa ra!
 # text_por = Eis que eu não tenho súdito de pele morena!
@@ -189959,7 +189852,7 @@
 # sent_id = hm-PC.006-1
 # text = Itugare Ratedu bokwa ra!
 # text_por = Eis que eu não tenho súdito loiro!
-# text_source = – Itugare Ratedu bokwa ra!
+# text_source = Itugare Ratedu bokwa ra!
 # source = Pemo–Coqueiro
 # source_unit = PC.006
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
@@ -192368,45 +192261,6 @@
 6	akogodure	akkodu	VERB	v	Mood=Ind	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	.	.	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
-# sent_id = hm-PC.087-2
-# text = Oinore akore tumugui!
-# text_por = Falava muito ali sentada.
-# source = Pemo–Coqueiro
-# source_unit = PC.087
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 4/4
-1	Oinore	oino	ADV	adv	Mood=Ind	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=oino=re
-2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-3	tumugui	tumugui	VERB	v	Person=3|Reflex=Yes	2	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	!	!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-PC.088-1
-# text = Icare cewu imedu biapagare tu tagu kuido makoji. Icare mearudu pegare okwa bataru ji.
-# text_por = Então o homem escutou a sua arara falando.
-# text_source = Icare cewu imedu biapagare tu tagu kuido makoji.Icare mearudu pegare okwa bataru ji .
-# source = Pemo–Coqueiro
-# source_unit = PC.088
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 16/16
-1	Icare	icare	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	cewu	cewu	DET	dem	Deixis=Remt	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	biapagare	biapaga	NOUN	n	Mood=Ind	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	tu	tu	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	tagu	tagu	PRON	bi	Number=Plur|Person=2	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	kuido	kuido	NOUN	n	_	8	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	makoji	makoji	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-9	.	.	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-10	Icare	icare	ADV	adv	_	12	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-11	mearudu	mearudu	NOUN	n	_	12	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-12	pegare	pega	NOUN	v	Mood=Ind	14	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-13	okwa	okwa	NOUN	n	Number=Sing|Person=3	14	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-14	bataru	bataru	NOUN	n	Number=Sing	8	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-15	ji	ji	ADP	posp	Number=Sing|Person=3	14	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ji
-16	.	.	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
 # sent_id = hm-PC.088-2
 # text = Icare tugugodure nowu tuge kuido akoi tumago tabo duji.
 # text_por = Depois não entendeu bem o que ela falava e ficou pensando no que a sua arara estava falando.
@@ -193151,20 +193005,6 @@
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	Bororo	bororo	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-
-# sent_id = hm-PC.113-10
-# text = Imire itonagodumode nowu Bororo remawuji
-# text_por_trecho = Nada! A colega respondeu: De jeito nenhum! Foi para mim que você encontro a aldeia do Espírito Arua, por isso é a mim que vai pertencer a Aldeia do Espírito Arua. Você vai se chamar Arua, e eu seréi o dono da aldeia. Você levará o nome da aldeia e eu serei o encarregado dela mesmo.
-# source = Pemo–Coqueiro
-# source_unit = PC.113
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
-1	Imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	itonagodumode	onagodu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	Bororo	bororo	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	remawuji	remawuji	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 
 # sent_id = hm-PC.114-1
 # text = Ukare tu je.
@@ -258706,7 +258546,7 @@
 9	.	.	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.077-4
-# text = Nowu piji mato pugeje icare Boe ere turo pemegarewu tawuje.
+# text = Nowu piji mato pugeje icare Boe ere turo pemegarewu tawuje .
 # text_por = E de lá para cá continuaram praticando sua cultura bonita.
 # source = História de Aije e o funeral bororo
 # source_unit = AIJF.077
