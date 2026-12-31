@@ -21,8 +21,8 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
       - name: Validate reviewed paradigms
@@ -48,7 +48,7 @@ jobs:
           print('Reviewed paradigms and quarantine validated')
           PY
       - name: Save generated indexes
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: corbo-reviewed-morphology-indexes
           path: |
