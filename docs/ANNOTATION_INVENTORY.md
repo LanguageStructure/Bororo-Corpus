@@ -9,12 +9,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 30115 |
-| `VERB` | verbo | 26137 |
-| `NOUN` | substantivo | 25930 |
+| `VERB` | verbo | 26135 |
+| `NOUN` | substantivo | 25933 |
 | `ADV` | advérbio | 16746 |
 | `ADP` | posposição | 13448 |
 | `PRON` | pronome | 9794 |
-| `PROPN` | nome próprio | 5988 |
+| `PROPN` | nome próprio | 5987 |
 | `DET` | determinante/artigo/demonstrativo | 4356 |
 | `X` | outro / não classificado | 2930 |
 | `AUX` | auxiliar | 931 |
@@ -30,12 +30,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (30115) |
-| `n` | `NOUN` (25839), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (20246), `NOUN` (66), `ADV` (9) |
+| `n` | `NOUN` (25842), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (20244), `NOUN` (66), `ADV` (9) |
 | `adv` | `ADV` (16677), `NOUN` (1), `VERB` (1), `PRON` (1) |
 | `posp` | `ADP` (13440), `ADV` (3), `NOUN` (2) |
 | `bi` | `PRON` (8034), `PROPN` (1) |
-| `propn` | `PROPN` (5940) |
+| `propn` | `PROPN` (5939) |
 | `dem` | `DET` (3466) |
 | `vt` | `VERB` (3440) |
 | `x` | `X` (2919), `AUX` (9), `ADV` (3), `SCONJ` (3) |
@@ -133,15 +133,15 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1806 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 18987 |
+| `Number` | `Plur` | UD | plural | 18984 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 598 |
-| `Number` | `Sing` | UD | singular | 38002 |
+| `Number` | `Sing` | UD | singular | 38005 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 22 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 87 |
 | `Person` | `1` | UD | primeira pessoa | 11884 |
 | `Person` | `2` | UD | segunda pessoa | 3343 |
 | `Person` | `21` | CorBo | (sem descrição) | 11 |
-| `Person` | `3` | UD | terceira pessoa | 37278 |
+| `Person` | `3` | UD | terceira pessoa | 37276 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 90 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 52 |
