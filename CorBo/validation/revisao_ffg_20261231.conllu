@@ -1,0 +1,211 @@
+# sent_id = AdugoBiri-2.10-38
+# text = Baraedu tuwadaru jire eeruduware , baraedu tumago jire eeruduware , kode eragodumoduka , egomodukare. tamodukare kagado, tamodukare pemegado .
+# text_por = Eles só aprendem a língua dos brancos, só sabem a fala dos brancos, então eles não vão cantar, não vão falar em bororo.
+# text_eng =
+1	Baraedu	barae	NOUN	n	Number=Sgtv	4	nsubj	_	_
+2	tuwadaru	bataru	NOUN	n	Person=3|Reflex=Yes	4	obl	_	_
+3	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	_
+4	eeruduware	joruduwa	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	baraedu	barae	NOUN	n	Number=Sgtv	9	nsubj	_	_
+7	tumago	mako	NOUN	n	Person=3|Reflex=Yes	9	obl	_	_
+8	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=3	7	case	_	_
+9	eeruduware	joruduwa	VERB	v	Mood=Ind|Number=Plur|Person=3	4	parataxis	_	_
+10	,	,	PUNCT	punct	_	9	punct	_	_
+11	kode	kode	ADV	adv	_	12	advmod	_	_
+12	eragodumoduka	rakodu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	4	parataxis	_	_
+13	,	,	PUNCT	punct	_	12	punct	_	_
+14	egomodukare	ako	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	4	parataxis	_	_
+15	.	.	PUNCT	punct	_	14	punct	_	_
+16	tamodukare	ta	PRON	bi	Mood=Ind|Number=Plur|Person=2|Polarity=Neg	_	_	_	Auto=lemma+upos+xpos+feats
+17	kagado	kaga	VERB	v	Number=Sing|Person=3|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
+18	,	,	PUNCT	punct	_	14	punct	_	Auto=head+deprel
+19	tamodukare	ta	PRON	bi	Mood=Ind|Number=Plur|Person=2|Polarity=Neg	_	_	_	Auto=lemma+upos+xpos+feats
+20	pemegado	pemega	VERB	v	Number=Sing|Person=3|Voice=Cau	_	_	_	Auto=lemma+upos+xpos+feats
+21	.	.	PUNCT	punct	_	14	punct	_	Auto=head+deprel
+
+# sent_id = AdugoBiri-2.10#38
+# text = Baraedu tuwadaru jire eeruduware , baraedu tumago jire eeruduware , kode eragodumoduka , egomodukare .
+# text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)
+# text = Baraedu tuwadaru jire eeruduware , baraedu tumago jire eeruduware , kode eragodumoduka , egomodukare. tamodukare kagado, tamodukare pemegado .
+# text_por = Eles só aprendem a língua dos brancos, só sabem a fala dos brancos, então eles não vão cantar, não vão falar em bororo.
+# text_eng =
+1	Baraedu	barae	NOUN	n	Number=Sgtv	4	nsubj	_	_
+2	tuwadaru	bataru	NOUN	n	Person=3|Reflex=Yes	4	obl	_	_
+3	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	_
+4	eeruduware	joruduwa	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	baraedu	barae	NOUN	n	Number=Sgtv	9	nsubj	_	_
+7	tumago	mako	NOUN	n	Person=3|Reflex=Yes	9	obl	_	_
+8	jire	ji	ADP	posp	Mood=Ind|Number=Sing|Person=3	7	case	_	_
+9	eeruduware	joruduwa	VERB	v	Mood=Ind|Number=Plur|Person=3	4	parataxis	_	_
+10	,	,	PUNCT	punct	_	9	punct	_	_
+11	kode	kode	ADV	adv	_	12	advmod	_	_
+12	eragodumoduka	rakodu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	4	parataxis	_	_
+13	,	,	PUNCT	punct	_	12	punct	_	_
+14	egomodukare	ako	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	4	parataxis	_	_
+15	.	.	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = hm-HM001-u195-1
+# text = I , ure etao motudo!
+# text_por = Ih! ... A gordura fez o cabelo deles ficar bonito!
+# source = História Mítica
+# source_unit = BOR-CORBO-HM001-u195
+1	I	i	INTJ	intj	_	5	discourse	_	_
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	_
+4	etao	ao	NOUN	n	Number=Plur|Person=3	5	obj	_	_
+5	motudo	motu	VERB	vi	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+6	!	!	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = hm-HM001-u195-2
+# text = Ure etao kugudugodudo!
+# text_por = Fez o cabelo deles ficar macio!
+# source = História Mítica
+# source_unit = BOR-CORBO-HM001-u195
+1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
+2	etao	ao	NOUN	n	Number=Plur|Person=3	3	obj	_	_
+3	kugudugodudo	kugudu	VERB	v	Aspect=Inc|Number=Sing|Person=3|Voice=Cau	0	root	_	_
+4	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = hm-PC.001-2
+# text = Pemo koiare ure barogwa kododudo, tuwo pawadaru maku pagai.
+# text_por = Pemo fez amanhecer para nos ensinar a falar.
+# source = Pemo–Coqueiro
+# source_unit = PC.001
+1	Pemo	Pemo	PROPN	propn	_	5	obl	_	_
+2	koiare	koia	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	_
+3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	_
+4	barogwa	barogwa	NOUN	n	_	5	obj	_	_
+5	kododudo	kododu	VERB	vi	Number=Sing|Person=1|Voice=Cau	0	root	_	_
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	tuwo	tu	PRON	bi	Mood=Sub|Person=3|Reflex=Yes	9	nsubj	_	_
+8	pawadaru	pbataru	NOUN	n	Clusivity=In|Number=Plur|Person=1	9	obj	_	_
+9	maku	maku	VERB	vt	Number=Sing|Person=3	5	parataxis	_	_
+10	pagai	pa	ADP	posp	Clusivity=In|Number=Plur|Person=1|Polarity=Neg	9	obl	_	_
+11	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = hm-PC.002-1
+# text = Ure Braedugume akodo oino : wo !
+# text_por_trecho = Ele (Pemo) mandou Braedugume falar assim: wo!
+# source = Pemo–Coqueiro
+# source_unit = PC.002
+1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	3	nsubj	_	_
+2	Braedugume	Braedugume	PROPN	propn	_	3	obj	_	_
+3	akodo	ako	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+4	oino	oino	ADV	adv	_	3	advmod	_	_
+5	:	:	PUNCT	punct	_	4	punct	_	_
+6	wo	wo	X	x	_	3	dep	_	_
+7	!	!	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = hm-PC.002-2
+# text = Itugare baraedu bokwa ra!
+# text_por_trecho = Meu súdito branco não tem.
+# source = Pemo–Coqueiro
+# source_unit = PC.002
+1	Itugare	Ituga	NOUN	n	Mood=Ind	2	nmod	_	_
+2	baraedu	barae	NOUN	n	Number=Sgtv	4	nsubj	_	_
+3	bokwa	bokwa	AUX	aux	Polarity=Neg	2	aux	_	_
+4	ra	ra	VERB	vt	Number=Sing|Person=3	0	root	_	_
+5	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = hm-PC.003-1
+# text = Itugare Karaiwa bokwa ra!
+# text_por = Eis que eu não tenho súdito de cabelo vermelho!.
+# source = Pemo–Coqueiro
+# source_unit = PC.003
+1	Itugare	Itu	VERB	v	Mood=Ind|Number=Plur|Person=3	4	nsubj	_	_
+2	Karaiwa	Karaiwa	PROPN	propn	_	4	nmod	_	_
+3	bokwa	bokwa	AUX	aux	Polarity=Neg	4	aux	_	_
+4	ra	ra	VERB	vt	Number=Sing|Person=3	0	root	_	_
+5	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = hm-PC.006-1
+# text = Itugare Ratedu bokwa ra!
+# text_por = Eis que eu não tenho súdito loiro!
+# text_source = Itugare Ratedu bokwa ra!
+# source = Pemo–Coqueiro
+# source_unit = PC.006
+# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
+# auto_tokens = 5/5
+1	Itugare	Itu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+2	Ratedu	Ratedu	PROPN	propn	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+3	bokwa	bokwa	AUX	aux	Polarity=Neg	2	aux	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	ra	ra	VERB	vt	Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+
+# sent_id = hm-PC.087-2
+# text = Oinore akore tumugui !
+# text_por = Falava muito ali sentada.
+# source = Pemo–Coqueiro
+# source_unit = PC.087
+1	Oinore	oino	ADV	adv	Mood=Ind	2	advmod	_	_
+2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
+3	tumugui	tumugui	VERB	v	Person=3|Reflex=Yes|VerbForm=Ger	2	xcomp	_	_
+4	!	!	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = hm-PC.088-1
+# text = Icare cewu imedu biapagare tu tagu kuido mako ji .      Icare mearudu pegare okwa bataru ji.
+# text_por = Então o homem escutou a sua arara falando.
+# text_source = Icare cewu imedu biapagare tu tagu kuido makoji.Icare mearudu pegare okwa bataru ji .
+# source = Pemo–Coqueiro
+# source_unit = PC.088
+1	Icare	icare	ADV	adv	_	4	advmod	_	_
+2	cewu	cewu	DET	dem	Deixis=Remt	3	det	_	_
+3	imedu	imedu	NOUN	n	Number=Sgtv	4	nmod	_	_
+4	biapagare	biapaga	NOUN	n	Mood=Ind	_	nmod	_	_
+5	tu	tu	ADV	adv	_	4	advmod	_	_
+6	tagu	tagu	PRON	bi	Number=Plur|Person=2	7	nsubj	_	_
+7	kuido	kuido	NOUN	n	_	4	obj	_	_
+8	mako	mako	VERB	v	Number=Sing|Person=3	7	xcomp	_	_
+9	ji	ji	VERB	v	Number=Sing|Person=3	7	case	_	_
+10	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = hm-PC.088-1-2
+# text = Icare mearudu pegare okwa bataru ji .
+# text_por = Então escutou mal a palavra da sua boca.
+# text_source = Icare cewu imedu biapagare tu tagu kuido makoji.Icare mearudu pegare okwa bataru ji .
+# source = Pemo–Coqueiro
+# source_unit = PC.088
+1	Icare	icare	ADV	adv	_	2	advmod	_	_
+2	mearudu	mearudu	NOUN	n	_	0	root	_	_
+3	pegare	pega	ADV	adv	Mood=Ind	2	advmod	_	_
+4	okwa	okwa	NOUN	n	Number=Sing|Person=3	5	nmod	_	_
+5	bataru	bataru	NOUN	n	Number=Sing	2	obl	_	_
+6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
+7	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = hm-PC.113-10
+# text = Imire itonagodumode nowu Bororo remawu ji .
+# text_por_trecho = eu serei o encarregado dela mesmo.      Nada! A colega respondeu: De jeito nenhum! Foi para mim que você encontro a aldeia do Espírito Arua, por isso é a mim que vai pertencer a Aldeia do Espírito Arua. , e eu seréi o dono da aldeia. Você levará o nome da aldeia e 
+# source = Pemo–Coqueiro
+# source_unit = PC.113
+1	Imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	itonagodumode	onagodu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	0	root	_	_
+3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	_
+4	Bororo	bororo	NOUN	n	_	2	obl	_	_
+5	remawu	remawu	ADV	adv	_	2	advmod	_	_
+5	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	_
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = hm-AIJF.077-4
+# text = Nowu piji mato pugeje icare Boe ere turo pemegarewu tawuje .
+# text_por = E de lá para cá continuaram praticando sua cultura bonita.
+# source = História de Aije e o funeral bororo
+# source_unit = AIJF.077
+# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
+# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
+# auto_tokens = 11/11
+1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	piji	piji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-piji
+3	mato	mato	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	pugeje	pugeje	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	icare	icare	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	Boe	Boe	PROPN	propn	Number=Plur	10	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	10	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=re
+8	turo	turo	NOUN	n	Reflex=Yes	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+9	pemegarewu	pemega	NOUN	n	Mood=Ind|Nomzr=Rel	10	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
+10	tawuje	tawuje	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+11	.	.	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+
