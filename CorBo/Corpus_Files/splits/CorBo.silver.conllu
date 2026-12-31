@@ -19449,7 +19449,7 @@
 18	.	.	PUNCT	punct	_	16	punct	_	Auto=head
 
 # sent_id = 242-3
-# text = Kugarubo piji....
+# text = Kugarubo piji...
 # text_por = Eles vão com ele para a celebração.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -19458,7 +19458,7 @@
 # orig_ids = 1 2 3 6
 1	Kugarubo	kugarubo	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 2	piji	piji	ADP	posp	Number=Sing|Person=3	1	obl	_	Morph=0-piji|Auto=head
-3	....	....	PUNCT	punct	_	1	punct	_	Auto=head
+3	...	...	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 242-4
 # text = Egore icai tudui apo dutabo .
@@ -19637,7 +19637,7 @@
 6	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 244-2
-# text = Egore ira!! !
+# text = Egore ira!
 # text_por = Continuando com ele e entraram no bai to .
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -19646,8 +19646,7 @@
 # orig_ids = 1 4 6 7
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	ira	ira	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-3	!!	!!	PUNCT	punct	_	2	punct	_	Auto=head+deprel
-4	!	!	PUNCT	punct	_	2	punct	_	Auto=head
+3	!	!	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 244-3
 # text = tugodui tui tugeragu ji tu tabo .
@@ -20969,7 +20968,7 @@
 2	...	...	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 267-3
-# text = ho o....
+# text = ho o...
 # text_por = Io...
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -20978,7 +20977,7 @@
 # orig_ids = 1 2 3 6
 1	ho	ho	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 2	o	o	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
-3	....	....	PUNCT	punct	_	2	punct	_	Auto=head
+3	...	...	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 267-4
 # text = Io...
@@ -21171,7 +21170,7 @@
 12	.	.	PUNCT	punct	_	11	punct	_	Auto=head
 
 # sent_id = 268-8
-# text = Umana akore Ka!! !
+# text = Umana akore Ka!
 # text_por = Gritem Aí as almas gritam: O mais velho disse: Ka!!!
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -21181,8 +21180,7 @@
 1	Umana	umana	NOUN	n	Number=Sing|Person=3	2	nsubj	_	AutoLowConf=Yes
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
 3	Ka	ka	PROPN	propn	_	2	ccomp	_	Auto=lemma+upos+xpos+deprel+head
-4	!!	!!	PUNCT	punct	_	3	punct	_	Auto=head+deprel
-5	!	!	PUNCT	punct	_	3	punct	_	Auto=head
+4	!	!	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 268-9
 # text = O !
@@ -29185,7 +29183,7 @@
 11	.	.	PUNCT	punct	_	7	punct	_	Auto=head
 
 # sent_id = 389-8
-# text = Nabure akore Gao!! !
+# text = Nabure akore Gao!
 # text_por = Eu peguei o cartucho e o enfiei dentro do cano, e deixei a espingarda pronta para ir com ela a procura das araras.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -29195,8 +29193,7 @@
 1	Nabure	nabure	NOUN	n	_	2	nsubj	_	Auto=lemma+upos+xpos+deprel+head
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
 3	Gao	gao	PROPN	propn	_	2	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-4	!!	!!	PUNCT	punct	_	3	punct	_	Auto=head+deprel
-5	!	!	PUNCT	punct	_	3	punct	_	Auto=head
+4	!	!	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 389-9
 # text = Erore puku .
@@ -33131,7 +33128,7 @@
 3	!	!	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 420-6
-# text = Icare ere aroe ekudugo kae!! !
+# text = Icare ere aroe ekudugo kae!
 # text_por = Wo...
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -33142,8 +33139,7 @@
 3	aroe	aroe	NOUN	n	Number=Plur	4	obj	_	_
 4	ekudugo	kudu	VERB	vt	Number=Plur|Person=3|Voice=Cau	0	root	_	_
 5	kae	kae	ADP	posp	Number=Sing|Person=3	4	obl	_	Morph=0-kae|Auto=deprel+head
-6	!!	!!	PUNCT	punct	_	4	punct	_	Auto=head+deprel
-7	!	!	PUNCT	punct	_	4	punct	_	_
+6	!	!	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 420-12
 # text = Egore hum, hum, hum, tugodui ebo, emodudu koiare ego ino .
