@@ -1,0 +1,84 @@
+sent_id	campo	antes	depois
+AdugoBiri-2.2	lemma	6 bureagurudo: bureagurudo	bureaguru
+AdugoBiri-2.10-8	feats	2 bureagurudo: Number=Sing|Person=3	Number=Sing|Person=3|Voice=Cau
+AdugoBiri-2.10-8	lemma	2 bureagurudo: bureagurudo	bureaguru
+AdugoBiri-2.10-10	misc	15 :: Auto=lemma	_
+AdugoBiri-2.10-10	upos	22 hu: PROPN	X
+AdugoBiri-2.10-10	xpos	22 hu: propn	x
+AdugoBiri-2.10#10	apagada por FFG	# sent_id = AdugoBiri-2.10#10	
+AdugoBiri-2.10#10	apagada por FFG	# text_note = reconstruído a partir das formas (fragmento separado da sentença anterior)	
+AdugoBiri-2.10#10	apagada por FFG	# text = Ca , ure batarudodu akedudo , dukeje icare otowure tugeragu nowu adugo biri ji : nono huuu , huuu , huuu !	
+AdugoBiri-2.10#10	apagada por FFG	# text_por = Aí ele fala por ela: Pronto! Depois que acaba de falar por ela, o cunhado dele pega o couro da onça pintada, agradecendo (No... no hu... hu... Hu!..).	
+AdugoBiri-2.10#10	apagada por FFG	# text_eng =	
+AdugoBiri-2.10#10	apagada por FFG	"1	Ca	ca	INTJ	intj	_	5	discourse	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"2	,	,	PUNCT	punct	_	1	punct	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re"	
+AdugoBiri-2.10#10	apagada por FFG	"4	batarudodu	bataru	VERB	v	Number=Sing|Person=3|Voice=CauPass	5	obj	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"5	akedudo	akedu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"6	,	,	PUNCT	punct	_	5	punct	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"7	dukeje	dukeje	ADV	adv	_	10	advmod	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"8	icare	icare	ADV	adv	_	10	advmod	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"9	otowure	otowu	NOUN	n	Mood=Ind|Number=Sing|Person=3	10	nsubj	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"10	tugeragu	eragu	VERB	v	Person=3|Reflex=Yes	5	parataxis	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"11	nowu	nowu	DET	dem	Deixis=Med	13	det	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"12	adugo	adugo	NOUN	n	Number=Sing	13	nmod	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"13	biri	biri	NOUN	n	_	10	obl	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"14	ji	ji	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-ji"	
+AdugoBiri-2.10#10	apagada por FFG	"15	:	:	PUNCT	punct	_	10	punct	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"16	nono	nono	X	x	_	10	discourse	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"17	huuu	hu	X	x	_	16	flat	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"18	,	,	PUNCT	punct	_	16	punct	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"19	huuu	hu	X	x	_	16	conj	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"20	,	,	PUNCT	punct	_	19	punct	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"21	huuu	hu	X	x	_	16	conj	_	_"	
+AdugoBiri-2.10#10	apagada por FFG	"22	!	!	PUNCT	punct	_	21	punct	_	_"	
+AdugoBiri-2.10-15	misc	6 nowu: Auto=xpos	_
+AdugoBiri-2.10-16	texto	# text = Ca , dukeje icare are Bakororo ika ko .	# text = Ca , dukeje icare are Bakororo Ika ko .
+AdugoBiri-2.10-16	form	7 ika: ika	Ika
+AdugoBiri-2.10-16	lemma	7 ika: ika	Ika
+AdugoBiri-2.10-16	upos	7 ika: NOUN	PROPN
+AdugoBiri-2.10-16	xpos	7 ika: n	propn
+AdugoBiri-2.10-25	tradução	# text_por = Eles correm para, gritando: Wa!.. Wa!.. Wa!..	# text_por = Eles correm para lá, gritando: Wa!.. Wa!.. Wa!..
+AdugoBiri-2.10-25	misc	3 ae: Morph=0-ae|Auto=lemma+morph	Morph=0-ae
+AdugoBiri-2.10-29	texto	# text = Ia metuiare tugera bararedo ji , nowu biri porodo duji , nowu Bakororo ika kuda , kidoguru paru kuda , marenaruie kuda .	# text = Ia metuiare tugera bararedo ji , nowu biri porodo duji , nowu Bakororo Ika kuda , kidoguru paru kuda , marenaruie kuda .
+AdugoBiri-2.10-29	head	12 nowu: 14	13
+AdugoBiri-2.10-29	head	13 Bakororo: 14	9
+AdugoBiri-2.10-29	deprel	13 Bakororo: nmod	obl
+AdugoBiri-2.10-29	form	14 ika: ika	Ika
+AdugoBiri-2.10-29	lemma	14 ika: ika	Ika
+AdugoBiri-2.10-29	upos	14 ika: NOUN	PROPN
+AdugoBiri-2.10-29	xpos	14 ika: n	propn
+AdugoBiri-2.10-29	head	14 ika: 9	13
+AdugoBiri-2.10-29	deprel	14 ika: obl	flat
+AdugoBiri-2.10-29	head	15 kuda: 14	13
+AdugoBiri-2.10-29	head	16 ,: 14	13
+AdugoBiri-2.10-29	head	18 paru: 14	13
+330-2	lemma	3 bureagurudo: bureagurudo	bureaguru
+330-2	misc	3 bureagurudo: Auto=lemma+upos+xpos+feats+head	Auto=upos+xpos+feats+head
+345-3	texto	# text = Icare eture apo, toro bato Ere bapo maku Baadojeba Bakoro Kudu ai, uwo Bakororo ika bu nowu barogo biri keje .	# text = Icare eture apo, toro bato Ere bapo maku Baadojeba Bakoro Kudu ai, uwo Bakororo Ika bu nowu barogo biri keje .
+345-3	form	17 ika: ika	Ika
+345-3	lemma	17 ika: ika	Ika
+345-3	upos	17 ika: NOUN	PROPN
+345-3	xpos	17 ika: n	propn
+345-3	feats	17 ika: Number=Sing	_
+345-3	head	17 ika: 18	16
+345-3	deprel	17 ika: nsubj	flat
+345-3	misc	17 Ika: Auto=deprel+head	_
+350-2	lemma	4 Ika: ika	Ika
+350-2	misc	4 Ika: Auto=lemma+upos+xpos+deprel+head	Auto=upos+xpos+deprel+head
+352-2	lemma	8 bureagurudo: bureagurudo	bureaguru
+352-5	lemma	9 bureagurudo: bureagurudo	bureaguru
+541-12	lemma	3 Ika: ika	Ika
+541-12	misc	3 Ika: Auto=lemma+upos+xpos+deprel+head	Auto=upos+xpos+deprel+head
+896-11	lemma	9 ukere: uke	ke
+896-11	misc	9 ukere: Auto=lemma+upos+xpos+feats|AutoLowConf=Yes	Auto=upos+xpos+feats|AutoLowConf=Yes
+nonato2008-a3-anta-ZeAnta.21	lemma	7 ukere: uke	ke
+nonato2008-a3-anta-ZeAnta.21	misc	7 ukere: Auto=lemma+upos+xpos+feats+head+deprel	Auto=upos+xpos+feats+head+deprel
+hm-IPEW.050-1	lemma	15 Ika: ika	Ika
+hm-IPEW.050-1	upos	15 Ika: NOUN	PROPN
+hm-IPEW.050-1	xpos	15 Ika: n	propn
+hm-IPEW.050-1	head	15 Ika: 16	14
+hm-IPEW.050-1	deprel	15 Ika: obj	flat
+hm-IPEW.050-1	misc	15 Ika: Auto=lemma+upos+xpos+feats+head+deprel	Auto=feats
+hm-BUT.029-8	lemma	3 bureagurudo: bureagurudo	bureaguru
+hm-BUT.029-8	misc	3 bureagurudo: Auto=lemma+upos+xpos+feats+head+deprel	Auto=upos+xpos+feats+head+deprel

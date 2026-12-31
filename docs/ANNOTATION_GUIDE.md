@@ -939,3 +939,17 @@ as 16 coleções de narrativas da História Mítica e anota as que ainda não es
 
 *tagi* pronome tem `Number=Plur|Person=2|PronType=Prs` (FFG, 30/12/2026): `scripts/apply_tagi_prontype_20261230.py`, registro
 `CorBo/validation/tagi_prontype_20261230.tsv`; corrigido em Mc 1.17 (silver). Nenhuma frase gold mudou.
+
+## AdugoBiri, revisão de FFG (31/12/2026)
+
+FFG devolveu o corpus editado sobre a cópia de 20/12; 21 frases de AdugoBiri eram novas (lote `corpus_20261231` em
+`CorBo/validation/revisao_ffg/`, registro `CorBo/validation/corpus_20261231_revisao_ffg.tsv`): AdugoBiri-2.8.1, 2.8.2 e 19 de
+AdugoBiri-2.10. Cinco, que o `main` tinha mudado, foram mescladas campo a campo; os deslizes estão em
+`scripts/apply_ffg_ajustes_20261231.py` (registro `CorBo/validation/ffg_ajustes_20261231.tsv`).
+- *bureagurudo* (2.10-7): lema *bureaguru*, com `Voice=Cau`; *ukere* (2.8.2): lema *ke*;
+- interjeições depois da fala (*no, no, huuu*): a primeira é `discourse` do verbo, as outras `conj`.
+
+Decisões de FFG na mesma data (`scripts/apply_adugobiri_decisoes_20261231.py`, registro
+`CorBo/validation/adugobiri_decisoes_20261231.tsv`): os lemas *bureaguru* (*bureagurudo*) e *ke* (*ukere*) valem em todo o corpus;
+*Bakororo Ika*, nome de canto, é PROPN + PROPN `flat`, lema *Ika*; *hu* (grito) é X; AdugoBiri-2.10#10, que repetia
+2.10-10, foi apagada.

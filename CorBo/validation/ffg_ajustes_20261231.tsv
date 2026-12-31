@@ -1,0 +1,47 @@
+sent_id	regra	antes	depois
+AdugoBiri-2.10-7	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-7	FFG + main	# auto_fields = lemma	
+AdugoBiri-2.10-7	FFG + main	# auto_tokens = 2/20	
+AdugoBiri-2.10-7	FFG + main	"3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma"	
+AdugoBiri-2.10-7	FFG + main	"5	icare	icare	ADV	adv	_	7	advmod	_	Auto=lemma"	
+AdugoBiri-2.10-7	FFG + main	"7	bureagurudo	bureagurudo	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_"	
+AdugoBiri-2.10-7	FFG + main	"13	bureagurudo	bureagurudo	VERB	v	Number=Sing|Person=3|Voice=Cau	7	parataxis	_	_"	
+AdugoBiri-2.10-7	FFG + main		"3	,	,	PUNCT	punct	_	1	punct	_	_"
+AdugoBiri-2.10-7	FFG + main		"5	icare	icare	ADV	adv	_	7	advmod	_	_"
+AdugoBiri-2.10-7	FFG + main		"7	bureagurudo	bureaguru	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_"
+AdugoBiri-2.10-7	FFG + main		"13	bureagurudo	bureaguru	VERB	v	Number=Sing|Person=3|Voice=Cau	7	parataxis	_	_"
+AdugoBiri-2.10-10	ajuste	7 dukeje: adv	sconj
+AdugoBiri-2.10#10	comentário	# text = Ca , ure batarudodu akedudo, dukeje icare otowure tugeragu nowu adugo biri ji : no , no , huuu , hu , huuu !	# text = Ca , ure batarudodu akedudo , dukeje icare otowure tugeragu nowu adugo biri ji : nono huuu , huuu , huuu !
+AdugoBiri-2.10-13	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-13	FFG + main	# auto_fields = upos,xpos,morph	
+AdugoBiri-2.10-13	FFG + main	# auto_tokens = 3/14	
+AdugoBiri-2.10-13	FFG + main	"3	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=xpos"	
+AdugoBiri-2.10-13	FFG + main	"6	aregodure	aregodu	VERB	v	Mood=Ind	0	root	_	Morph=0=are-godu=re|Auto=morph"	
+AdugoBiri-2.10-13	FFG + main	"12	uragodure	rakodu	VERB	v	Mood=Ind|Number=Sing|Person=3	6	parataxis	_	Auto=upos+xpos|AutoLowConf=Yes"	
+AdugoBiri-2.10-13	FFG + main		"3	nowu	nowu	DET	dem	Deixis=Med	5	det	_	_"
+AdugoBiri-2.10-13	FFG + main		"6	aregodure	aregodu	VERB	v	Mood=Ind	0	root	_	Morph=0=are-godu=re"
+AdugoBiri-2.10-13	FFG + main		"12	uragodure	rakodu	VERB	v	Mood=Ind|Number=Sing|Person=3	6	parataxis	_	_"
+AdugoBiri-2.10-15	FFG + main	# text = Nonore icare boere bapo maku nowu Bakororo ika epa ai tu .	
+AdugoBiri-2.10-15	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-15	FFG + main	# auto_fields = xpos,feats	
+AdugoBiri-2.10-15	FFG + main	# auto_tokens = 3/12	
+AdugoBiri-2.10-15	FFG + main	"1	Nonore	nono	ADV	adv	Mood=Ind	5	advmod	_	Auto=feats"	
+AdugoBiri-2.10-15	FFG + main	"4	bapo	bapo	NOUN	n	Number=Sing|Person=3	5	obj	_	Auto=feats"	
+AdugoBiri-2.10-15	FFG + main	"8	ika	ika	NOUN	n	_	7	flat	_	_"	
+AdugoBiri-2.10-15	FFG + main		# text = Nonore icare boere bapo maku nowu Bakororo Ika epa ai tu .
+AdugoBiri-2.10-15	FFG + main		"1	Nonore	nono	ADV	adv	Mood=Ind	5	advmod	_	_"
+AdugoBiri-2.10-15	FFG + main		"4	bapo	bapo	NOUN	n	Number=Sing|Person=3	5	obj	_	_"
+AdugoBiri-2.10-15	FFG + main		"8	Ika	Ika	PROPN	propn	_	7	flat	_	_"
+AdugoBiri-2.10-20	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-20	FFG + main	# auto_fields = lemma,feats	
+AdugoBiri-2.10-20	FFG + main	# auto_tokens = 1/11	
+AdugoBiri-2.10-20	FFG + main	"6	Boe	Boe	PROPN	propn	Number=Plur	7	dep	_	Auto=lemma+feats"	
+AdugoBiri-2.10-20	FFG + main		"6	Boe	Boe	PROPN	propn	Number=Plur	7	dep	_	_"
+AdugoBiri-2.10-25	FFG + main	# text_por = Eles correm lá para buscá-lo, gritando: Wa!.. Wa!.. Wa!..	
+AdugoBiri-2.10-25	FFG + main	# auto_annotation = pendente de revisão manual	
+AdugoBiri-2.10-25	FFG + main	# auto_fields = lemma,morph	
+AdugoBiri-2.10-25	FFG + main	# auto_tokens = 1/11	
+AdugoBiri-2.10-25	FFG + main		# text_por = Eles correm para, gritando: Wa!.. Wa!.. Wa!..
+AdugoBiri-2.10-37	comentário	# text_por =  Este é muito comprido.	# text_por = Este é muito comprido.
+AdugoBiri-2.10-37	ajuste	1 Ure: _	3
+AdugoBiri-2.10-37	ajuste	2 awu: Deixis=Prox	Deixis=Prox|PronType=Dem
