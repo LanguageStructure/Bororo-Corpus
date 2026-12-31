@@ -970,3 +970,8 @@ nenhuma gold. Registro: `CorBo/validation/pontuacao_juntada_20261231.tsv`. Erros
 
 *boenure* é NOUN, lema *boe*, `Aspect=Prog|Mood=Ind|Number=Sing`, também em boe_ero_08_19, 327-8 e 696-1, que tinham PROPN ou VERB
 (decisão de FFG, 30/12/2026; `scripts/fix_boenure_20261230.py`, registro `CorBo/validation/boenure_20261230.tsv`).
+
+## Fila do Editor do CorBo, 12ª integração (31/12/2026)
+
+Pontuação em 334 unidades (21 frases anotadas e 313 textos documentais; registro `CorBo/validation/editor_20261231_editor.tsv`):
+`!! !` e `!!` → `!`, `....` → `...`, `.. .` → `...`. Nas frases, o sinal que fica mantém a relação e as marcas `Auto=` que já tinha.
