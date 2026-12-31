@@ -8,7 +8,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | UPOS | Descrição | Tokens |
 |---|---|---:|
-| `PUNCT` | pontuação | 30097 |
+| `PUNCT` | pontuação | 30088 |
 | `VERB` | verbo | 26134 |
 | `NOUN` | substantivo | 25931 |
 | `ADV` | advérbio | 16748 |
@@ -29,7 +29,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | XPOS | UPOS observados |
 |---|---|
-| `punct` | `PUNCT` (30097) |
+| `punct` | `PUNCT` (30088) |
 | `n` | `NOUN` (25841), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (20243), `NOUN` (65), `ADV` (9) |
 | `adv` | `ADV` (16679), `NOUN` (1), `VERB` (1), `PRON` (1) |
@@ -69,7 +69,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | DEPREL | Tokens |
 |---|---:|
-| `punct` | 30074 |
+| `punct` | 30065 |
 | `root` | 18383 |
 | `nsubj` | 16393 |
 | `advmod` | 15644 |
