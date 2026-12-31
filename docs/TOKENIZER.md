@@ -121,6 +121,22 @@ próprio script mudam. Até 15/12/2026 nenhum fluxo fazia isso (o `tokenizer-mod
 - **Linha de análise no site:** cada palavra com análise mostra embaixo a análise na notação do `Morph=`
   (confirmada em cinza; proposta em itálico âmbar).
 
+## Lemas do CoNLL-U nas propostas (31/12/2026)
+
+- **Lemas como hospedeiras da composição:** além das formas confirmadas, os lemas anotados à mão no CoNLL-U (iniciados
+  por consoante, terminados em vogal, 3 ou mais tokens, que não se decompõem em hospedeira + sufixo conhecido):
+  *kogudo* → `kogu-do`, *tudugarege* → `tuduga=re-ge`. 235 lemas entram.
+- **Sufixo com análise:** forma confirmada cuja análise começa por sufixo vira sufixo com a sua análise: *mode* `modu=re`
+  → *pegamode* `pega-modu=re`.
+- **Indivisível pelo lema:** forma igual ao lema anotado à mão em 90% ou mais de 2 ou mais tokens (fora ADP, X e PUNCT,
+  sem *-re* final e sem terminar em sufixo conhecido) recebe a proposta de forma indivisível (`source: conllu_lemma`).
+  O site mostra "proposta: forma igual ao lema anotado à mão no CoNLL-U".
+- **Avaliação** (`scripts/evaluate_tokenizer_proposals.py`, deixando cada forma confirmada de fora; resultado em
+  `CorBo/validation/tokenizer_avaliacao_propostas.json`): composição 103 certas e 16 erradas em 320 formas confirmadas
+  com fronteira (precisão 87%; 201 sem proposta); indivisível pelo lema 122 certas e 9 erradas (93%). Mede só as
+  propostas, sobre formas já decididas; não é acurácia sobre texto corrido.
+- Corpus documental (709.394 tokens): sem análise de 31,3% para 26,5%; propostas de 4,2% para 8,9%; confirmadas 64,2%.
+
 ## Variantes gráficas (15/12/2026)
 
 `CorBo/validation/tokenizer_variantes_graficas.tsv` (`variante`, `forma_padrao`, `decisao`): grafias que FFG corrigiu nos

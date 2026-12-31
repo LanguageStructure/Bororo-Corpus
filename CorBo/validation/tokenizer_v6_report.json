@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-31",
  "frequency_review": {
   "decisions": 432,
   "applied": 432,
@@ -36,18 +36,18 @@
      "ji/ADP"
     ],
     "other_readings": {
-     "jii/ADV": 318
+     "jii/ADV": 418
     }
    }
   ],
-  "tokens_with_auto_morph_ignored": 869
+  "tokens_with_auto_morph_ignored": 6173
  },
  "closed_class": {
-  "rows": 215,
+  "rows": 218,
   "suggestions": {
-   "revisar: índice pessoal + base": 125,
-   "revisar: base + =re": 58,
-   "remover": 12,
+   "revisar: índice pessoal + base": 126,
+   "revisar: base + =re": 59,
+   "remover": 13,
    "revisar": 20
   },
   "decided_remove": 0
@@ -60,9 +60,9 @@
  },
  "review_status_counts_v6": {
   "confirmed": 566,
-  "proposed": 2043,
+  "proposed": 3312,
   "proposed_low_support": 143,
-  "unanalysed": 21219
+  "unanalysed": 24985
  },
  "graphic_variants": [
   {
@@ -162,34 +162,43 @@
   }
  ],
  "composition": {
-  "hosts": 504,
+  "hosts": 739,
+  "lemma_hosts": 235,
   "suffixes": {
    "aku": "=",
    "do": "-",
    "doge": "-",
    "du": "-",
+   "dukeje": "-du-keje",
+   "dukejere": "-du-keje=re",
+   "dukodire": "-du-kodi=re",
    "ge": "-",
    "godu": "-",
    "ka": "-",
+   "kado": "-ka-do",
    "kodi": "-",
-   "mode": "=",
+   "kodire": "-kodi=re",
+   "kodiwu": "-kodi-wu",
+   "mode": "-modu=re",
    "modu": "-",
    "onarege": "=",
+   "onaregedu": "=onarege-du",
    "re": "=",
    "rogu": "=",
    "wo": "=",
    "wu": "-"
   },
-  "forms_proposed": 1524
+  "forms_proposed": 2484
  },
+ "indivisible_from_lemma": 309,
  "documentary_corpus": {
-  "forms_added_unanalysed": 16979,
+  "forms_added_unanalysed": 22013,
   "tokens_by_status": {
-   "confirmed": 413792,
-   "unanalysed": 145327,
-   "proposed": 22712,
-   "proposed_low_support": 2064
+   "confirmed": 455381,
+   "unanalysed": 188201,
+   "proposed": 63314,
+   "proposed_low_support": 2498
   },
-  "confirmed_token_share": 0.7087
+  "confirmed_token_share": 0.6419
  }
 }

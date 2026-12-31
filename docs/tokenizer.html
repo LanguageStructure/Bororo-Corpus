@@ -212,8 +212,8 @@ function corboCompose(word,model){
     const cs=chains(word.slice(i));
     if(!cs.length)continue;
     let chain=cs[0];for(const c of cs)if(c.length<chain.length)chain=c;
-    const morph=hosts[host]+chain.map(x=>suffixes[x]+x).join('');
-    return {morph,host,surface_segments:[host,...chain]};
+    const morph=hosts[host]+chain.map(x=>suffixes[x].length>1?suffixes[x]:suffixes[x]+x).join('');
+    return {morph,host,fromLemma:(model.lemma_hosts||[]).includes(host),surface_segments:[host,...chain]};
   }
   return null;
 }
@@ -221,7 +221,7 @@ function corboCompose(word,model){
 function corboComposeTokens(t){
   const r=corboCompose(t.form.toLocaleLowerCase('pt-BR'),corboComposition);
   if(!r)return null;
-  const label=r.morph+' (proposta por composição: forma confirmada '+r.host+' + '+r.surface_segments.slice(1).join(' + ')+'; não verificada)';
+  const label=r.morph+' (proposta por composição: '+(r.fromLemma?'lema do CoNLL-U ':'forma confirmada ')+r.host+' + '+r.surface_segments.slice(1).join(' + ')+'; não verificada)';
   let at=t.start;
   return r.surface_segments.map(part=>{const token={form:t.form.slice(at-t.start,at-t.start+part.length),start:at,end:at+part.length,whole:t.form,status:'proposed',analysis:label,morph:r.morph,v4:true};at+=part.length;return token;});
 }
@@ -236,6 +236,8 @@ function corboV4Tokens(t){
   if(fromMorph&&(!Array.isArray(fromMorph.surface_segments)||fromMorph.surface_segments.length<2))
     return [{...t,status:'confirmed',whole:t.form,morph:fromMorph.morph,analysis:fromMorph.morph+' ('+(fromMorph.source==='conllu_morph'?'análise do CoNLL-U':'análise confirmada por FFG')+'; '+(fromMorph.surface_segments?'sem fronteira na grafia':'superfície não concatenativa')+')'+ptNote,v4:true}];
   const candidate=fromMorph||alternatives.find(x=>Array.isArray(x.segments)&&x.segments.length>1&&x.segments.every(s=>typeof s==='string'&&s.length));
+  const lemmaEv=alternatives.find(a=>a&&a.kind==='lemma_evidence');
+  if(!candidate&&lemmaEv)return [{...t,status:'proposed',whole:t.form,morph:lemmaEv.morph,analysis:lemmaEv.morph+' (proposta: forma igual ao lema anotado à mão no CoNLL-U'+(lemmaEv.evidence?', '+lemmaEv.evidence.tokens+' tokens, '+lemmaEv.evidence.upos:'')+'; indivisível; não verificada)'+ptNote,v4:true}];
   if(!candidate)return (!entry.variant_of&&!entry.lang_suspect&&corboComposeTokens(t))||[{...t,status:'unanalysed',analysis:(entry.note?entry.note+'; ':'Forma reconhecida; ')+'sem segmentação registrada'+ptNote}];
   // Hipóteses fracas (forma sem análise, só com radical produtivo atestado) não são exibidas como proposta.
   if(entry.review_status==='unanalysed'&&candidate.kind==='hypothesis')
@@ -243,7 +245,7 @@ function corboV4Tokens(t){
   const parts=candidate.surface_segments||candidate.segments;
   const status=candidate.status==='confirmed'?'confirmed':'proposed';
   const support=candidate.low_support?' · suporte baixo ('+candidate.support+' ocorrência(s) da família lexical)':'';
-  const label=(candidate.morph?candidate.morph+(candidate.source==='conllu_morph'?' (análise do CoNLL-U)':candidate.source==='composition'?' (proposta por composição: forma confirmada '+candidate.host+' + '+parts.slice(1).join(' + ')+'; não verificada)':' (análise confirmada por FFG)')+' · superfície ':'')+parts.join(' + ')+support+ptNote;
+  const label=(candidate.morph?candidate.morph+(candidate.source==='conllu_morph'?' (análise do CoNLL-U)':candidate.source==='composition'?' (proposta por composição: '+(candidate.host_source==='conllu_lemma'?'lema do CoNLL-U ':'forma confirmada ')+candidate.host+' + '+parts.slice(1).join(' + ')+'; não verificada)':' (análise confirmada por FFG)')+' · superfície ':'')+parts.join(' + ')+support+ptNote;
   // Representações subjacentes/alomórficas não são fatias da palavra escrita.
   if(parts.join('').toLocaleLowerCase('pt-BR')!==word)
     return [{...t,status,whole:t.form,morph:candidate.morph||'',analysis:label+' (representação morfológica; superfície não concatenativa)',v4:true}];

@@ -4,6 +4,11 @@ Exemplo: *itaidure* está confirmada como `i=aidu=re`, então *itaidu* é hosped
 (negativo) e *=re*, *itaidukare* recebe a proposta `i=aidu-ka=re`. A alomorfia já registrada na forma confirmada
 (aqui, o *t* de *itaidu*) passa para a forma nova sem regra fonológica nenhuma.
 
+Além das formas confirmadas, servem de hospedeiras os lemas anotados à mão no CoNLL-U (iniciados por consoante,
+terminados em vogal, com 3 ou mais tokens, que não se decompõem em hospedeira + sufixo conhecido): *kogu* → *kogudo*
+`kogu-do`. E uma forma confirmada cuja análise começa por um sufixo vira sufixo com análise própria: *mode* `modu=re`
+→ *pegamode* `pega-modu=re`.
+
 O modelo é calculado no build do inventário (scripts/build_tokenizer_v6.py) e gravado em
 `tokenizer-v6-site.json` (chave `composition`); o site (docs/tokenizer.html, entre BEGIN_COMPOSE e END_COMPOSE) e o
 pacote aplicam o mesmo algoritmo. O resultado é sempre uma proposta (`proposed`), nunca uma análise confirmada.
@@ -29,8 +34,11 @@ def _pieces(morph: str):
     return p, s
 
 
-def build_model(forms: dict) -> dict:
-    """Hospedeiras e sufixos a partir das análises confirmadas do inventário (forma -> entrada)."""
+def build_model(forms: dict, lemmas=None) -> dict:
+    """Hospedeiras e sufixos a partir das análises confirmadas do inventário (forma -> entrada).
+
+    lemmas: lemmas do CoNLL-U já filtrados pelo chamador (manuais, frequentes); entram como hospedeiras se passarem
+    nos testes abaixo."""
     conf = {}
     for f, e in forms.items():
         if e.get("review_status") != "confirmed" or e.get("variant_of"):
@@ -71,8 +79,26 @@ def build_model(forms: dict) -> dict:
         suffixes[mor] = kind if n / sum(c.values()) >= MAJORITY else "+"
     for mor, kind in DOCUMENTED.items():
         suffixes.setdefault(mor, kind)
+    # sufixo com análise: forma confirmada cuja análise começa por sufixo (mode = modu=re -> "-modu=re")
+    for f, m in conf.items():
+        p, _ = _pieces(m)
+        if len(p) > 1 and len(f) >= 3 and f != p[0] and suffixes.get(p[0]) in ("-", "="):
+            suffixes[f] = suffixes[p[0]] + m
+    model = {"hosts": hosts, "suffixes": suffixes}
+    lemma_hosts = []
+    for lem in sorted(lemmas or []):
+        if lem in hosts or len(lem) < MIN_HOST:
+            continue
+        if compose(lem, model):            # lema que já se decompõe (aregodu, dukeje): não serve de base
+            continue
+        if any(lem.endswith(x) and len(lem) - len(x) >= MIN_HOST for x in suffixes if len(x) >= 2):
+            continue
+        hosts[lem] = lem
+        lemma_hosts.append(lem)
     return {"hosts": dict(sorted(hosts.items())), "suffixes": dict(sorted(suffixes.items())),
-            "note": "Proposta por composição: hospedeira confirmada + sufixos/enclíticos das análises confirmadas."}
+            "lemma_hosts": lemma_hosts,
+            "note": "Proposta por composição: hospedeira (forma confirmada ou lema do CoNLL-U) + sufixos/enclíticos "
+                    "das análises confirmadas."}
 
 
 def _chains(t: str, suffixes: dict):
@@ -96,9 +122,11 @@ def compose(word: str, model: dict):
         if not chains:
             continue
         chain = min(chains, key=len)
-        morph = hosts[host] + "".join(suffixes[x] + x for x in chain)
+        # valor do sufixo: só a fronteira ("-") ou fronteira + análise ("-modu=re")
+        morph = hosts[host] + "".join(suffixes[x] if len(suffixes[x]) > 1 else suffixes[x] + x for x in chain)
+        from_lemma = host in set(model.get("lemma_hosts") or [])
         return {"segments": [host] + chain, "surface_segments": [host] + chain,
                 "underlying_morphemes": [p for p in re.split(r"[-=+]", morph) if p != "0"],
-                "morph": morph, "host": host, "source": "composition", "status": "proposed",
-                "kind": "composition", "concatenative": True}
+                "morph": morph, "host": host, "host_source": "conllu_lemma" if from_lemma else "confirmed",
+                "source": "composition", "status": "proposed", "kind": "composition", "concatenative": True}
     return None

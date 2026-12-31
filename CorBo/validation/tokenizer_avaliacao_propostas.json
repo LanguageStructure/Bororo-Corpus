@@ -1,0 +1,223 @@
+{
+ "composicao_so_confirmadas": {
+  "formas": 320,
+  "certas": 102,
+  "erradas": 16,
+  "sem_proposta": 202,
+  "precisao": 0.864,
+  "erros": [
+   [
+    "emage",
+    "e=mage",
+    "ema-ge"
+   ],
+   [
+    "emagere",
+    "e=mage=re",
+    "ema-ge=re"
+   ],
+   [
+    "eregodure",
+    "e=rekodu=re",
+    "e=re-godu=re"
+   ],
+   [
+    "etaidu",
+    "e=aidu",
+    "e=tai-du"
+   ],
+   [
+    "etaidure",
+    "e=aidu=re",
+    "e=tai-du=re"
+   ],
+   [
+    "ikarerewu",
+    "i=kare=re-wu",
+    "ika=re=re-wu"
+   ],
+   [
+    "jorudure",
+    "jorudu=re",
+    "joru-du=re"
+   ],
+   [
+    "mearutorukare",
+    "mearutoruka=re",
+    "mearutoru-ka=re"
+   ],
+   [
+    "pegarewuge",
+    "pegarewu-ge",
+    "pega=re-wu-ge"
+   ],
+   [
+    "rekodumode",
+    "rekodu-modu=re",
+    "reko-du-modu=re"
+   ],
+   [
+    "tagaidu",
+    "ta=aidu",
+    "ta=ai-du"
+   ],
+   [
+    "tagaidure",
+    "ta=aidu=re",
+    "ta=ai-du=re"
+   ],
+   [
+    "tagaiwodo",
+    "ta=aiwo-do",
+    "ta=ai=wo-do"
+   ],
+   [
+    "taidu",
+    "ta=aidu",
+    "ta=ai-du"
+   ],
+   [
+    "taidure",
+    "ta=aidu=re",
+    "ta=ai-du=re"
+   ],
+   [
+    "taiwowo",
+    "ta=aiwo=wo",
+    "ta=ai=wo=wo"
+   ]
+  ]
+ },
+ "composicao_com_lemas": {
+  "formas": 320,
+  "certas": 103,
+  "erradas": 16,
+  "sem_proposta": 201,
+  "precisao": 0.866,
+  "erros": [
+   [
+    "emage",
+    "e=mage",
+    "ema-ge"
+   ],
+   [
+    "emagere",
+    "e=mage=re",
+    "ema-ge=re"
+   ],
+   [
+    "eregodure",
+    "e=rekodu=re",
+    "e=re-godu=re"
+   ],
+   [
+    "etaidu",
+    "e=aidu",
+    "e=tai-du"
+   ],
+   [
+    "etaidure",
+    "e=aidu=re",
+    "e=tai-du=re"
+   ],
+   [
+    "ikarerewu",
+    "i=kare=re-wu",
+    "ika=re=re-wu"
+   ],
+   [
+    "jorudure",
+    "jorudu=re",
+    "joru-du=re"
+   ],
+   [
+    "mearutorukare",
+    "mearutoruka=re",
+    "mearutoru-ka=re"
+   ],
+   [
+    "pegarewuge",
+    "pegarewu-ge",
+    "pega=re-wu-ge"
+   ],
+   [
+    "rekodumode",
+    "rekodu-modu=re",
+    "reko-du-modu=re"
+   ],
+   [
+    "tagaidu",
+    "ta=aidu",
+    "ta=ai-du"
+   ],
+   [
+    "tagaidure",
+    "ta=aidu=re",
+    "ta=ai-du=re"
+   ],
+   [
+    "tagaiwodo",
+    "ta=aiwo-do",
+    "ta=ai=wo-do"
+   ],
+   [
+    "taidu",
+    "ta=aidu",
+    "ta=ai-du"
+   ],
+   [
+    "taidure",
+    "ta=aidu=re",
+    "ta=ai-du=re"
+   ],
+   [
+    "taiwowo",
+    "ta=aiwo=wo",
+    "ta=ai=wo=wo"
+   ]
+  ]
+ },
+ "indivisivel_pelo_lema": {
+  "certas": 122,
+  "erradas": 9,
+  "precisao": 0.931,
+  "erros": [
+   [
+    "bu",
+    "0-bu"
+   ],
+   [
+    "dukeje",
+    "du-keje"
+   ],
+   [
+    "ewie",
+    "e=bie"
+   ],
+   [
+    "kado",
+    "ka-do"
+   ],
+   [
+    "ko",
+    "0-ko"
+   ],
+   [
+    "kowuje",
+    "0-kowuje"
+   ],
+   [
+    "maku",
+    "0-maku"
+   ],
+   [
+    "tudawuje",
+    "tu=tawuje"
+   ],
+   [
+    "tugu",
+    "0-tugu"
+   ]
+  ]
+ }
+}

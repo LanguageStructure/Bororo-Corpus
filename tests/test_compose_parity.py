@@ -18,7 +18,8 @@ from corbo_tokenizer.compose import compose  # noqa: E402
 INV = json.loads((ROOT / "docs/data/tokenizer-v6-site.json").read_text(encoding="utf-8"))
 MODEL = INV["composition"]
 HTML = ROOT / "docs/tokenizer.html"
-EXTRA = ["itaidukare", "joruduwawo", "itaidukarewo", "bokwadowu", "pemegarewuge", "xyz", "boe"]
+EXTRA = ["itaidukare", "joruduwawo", "itaidukarewo", "bokwadowu", "pemegarewuge", "xyz", "boe", "kogudo", "pegamode",
+         "tudugarege", "fariseudoge"]
 
 
 class Examples(unittest.TestCase):
@@ -27,6 +28,9 @@ class Examples(unittest.TestCase):
         self.assertEqual(compose("itaidukare", MODEL)["morph"], "i=aidu-ka=re")
         self.assertEqual(compose("joruduwawo", MODEL)["morph"], "joruduwa=wo")
         self.assertIsNone(compose("xyz", MODEL))
+        # 31/12/2026: lema do CoNLL-U como hospedeira; sufixo com análise (mode = modu=re)
+        self.assertEqual(compose("kogudo", MODEL)["morph"], "kogu-do")
+        self.assertEqual(compose("pegamode", MODEL)["morph"], "pega-modu=re")
 
 
 class PythonVsSite(unittest.TestCase):

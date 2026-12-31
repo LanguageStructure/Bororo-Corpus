@@ -101,6 +101,11 @@ class Tokenizer:
         from_morph = next((x for x in alts if x.get("morph") and x.get("status") == "confirmed"), None)
         cand = from_morph or next((x for x in alts if len(x.get("segments") or []) > 1
                                    and all(isinstance(s, str) and s for s in x["segments"])), None)
+        lemma_ev = next((x for x in alts if x.get("kind") == "lemma_evidence"), None)
+        if not cand and lemma_ev:
+            # proposta de forma indivisível: igual ao lema anotado à mão no CoNLL-U
+            t.status, t.morph, t.underlying = "proposed", lemma_ev.get("morph"), [lemma_ev.get("morph")]
+            return
         if not cand or (e.get("review_status") == "unanalysed" and cand.get("kind") == "hypothesis"):
             # sem análise (hipóteses fracas não são mostradas): tenta a composição, como o site
             if not e.get("variant_of") and not e.get("lang_suspect"):

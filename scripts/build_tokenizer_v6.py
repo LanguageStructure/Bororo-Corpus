@@ -31,7 +31,11 @@ registradas em planilha):
 5. **Propostas por composição** (python/corbo_tokenizer/compose.py): hospedeira confirmada + sufixos das análises
    confirmadas (*itaidure* `i=aidu=re` → *itaidukare* `i=aidu-ka=re`). O modelo vai em `composition`, para o site e o
    pacote analisarem também palavras fora do inventário; formas `unanalysed` do inventário recebem a proposta
-   (`proposed`, `source: composition`). Nunca vira `confirmed`.
+   (`proposed`, `source: composition`). Nunca vira `confirmed`. Os lemas anotados à mão no CoNLL-U também servem de
+   hospedeiras (ver compose.py).
+6. **Propostas de indivisível pelo lema**: forma igual ao lema anotado à mão em 90% ou mais de 2 ou mais tokens
+   (fora ADP, X e PUNCT, sem *-re* final e sem terminar em sufixo conhecido) recebe a proposta de forma indivisível
+   (`proposed`, `source: conllu_lemma`).
 
 Uso: python3 scripts/build_tokenizer_v6.py            (simula)
      python3 scripts/build_tokenizer_v6.py --apply    (grava o v6, o registro e a planilha)
@@ -110,6 +114,44 @@ def read_conllu():
         morph[form][nfc(m.group(1))] += 1
         morph_readings[form][(nfc(c[2]).casefold(), c[3])] += 1
     return morph, morph_auto, upos, readings, morph_readings
+
+
+CONTENT_UPOS = {"NOUN", "VERB", "ADJ", "ADV", "PROPN", "PRON", "NUM"}
+
+
+def read_lemma_evidence():
+    """Lemas anotados à mão no CoNLL-U (tokens sem Auto= no MISC): forma -> lemas, forma -> UPOS, lema -> tokens."""
+    ev = collections.defaultdict(collections.Counter)
+    upos = collections.defaultdict(collections.Counter)
+    lem = collections.Counter()
+    for line in CONLLU.open(encoding="utf-8"):
+        c = line.rstrip("\n").split("\t")
+        if len(c) != 10 or not c[0].isdigit() or "Auto" in c[9] or c[2] in ("_", ""):
+            continue
+        f, l = nfc(c[1]).casefold(), nfc(c[2]).casefold()
+        ev[f][l] += 1
+        upos[f][c[3]] += 1
+        if c[3] in CONTENT_UPOS:
+            lem[l] += 1
+    return ev, upos, lem
+
+
+def indivisible_evidence(f, ev, upos, suffixes):
+    """Forma = lema em >= 90% de 2 ou mais tokens manuais, fora ADP/X/PUNCT, sem -re final e sem sufixo conhecido."""
+    e = ev.get(f)
+    if not e:
+        return None
+    lemma, n = e.most_common(1)[0]
+    tot = sum(e.values())
+    if tot < 2 or n / tot < 0.9 or lemma != f:
+        return None
+    if upos[f].most_common(1)[0][0] in ("ADP", "X", "PUNCT"):
+        return None
+    if f.endswith("re") and len(f) > 3:
+        return None
+    if any(f.endswith(x) and len(f) - len(x) >= 3 for x in suffixes if len(x) >= 2):
+        return None
+    return {"lemma": lemma, "tokens": tot, "upos": upos[f].most_common(1)[0][0]}
 
 
 def parse_morph(value):
@@ -310,8 +352,11 @@ def main():
                     e["review_status"] = ref.get("review_status", "unanalysed")
                 variants.append({"variante": v, "forma_padrao": std, "estado": e["review_status"]})
 
-    # 5. propostas por composição
-    model = build_model(forms)
+    # 5. propostas por composição (hospedeiras: formas confirmadas e lemas manuais do CoNLL-U)
+    ev, upos, lemma_counts = read_lemma_evidence()
+    lemma_hosts = {l for l, n in lemma_counts.items()
+                   if n >= 3 and len(l) >= 3 and l[-1] in "aeiou" and l[0] not in "aeiou"}
+    model = build_model(forms, lemma_hosts)
     composed = 0
     for f, e in forms.items():
         if e.get("review_status") != "unanalysed" or e.get("variant_of") or e.get("lang_suspect"):
@@ -321,6 +366,19 @@ def main():
             e["analyses"] = [r]
             e["review_status"] = "proposed"
             composed += 1
+
+    # 6. propostas de indivisível pelo lema do CoNLL-U (forma = lema anotado à mão)
+    indivisible = 0
+    for f, e in forms.items():
+        if e.get("review_status") != "unanalysed" or e.get("variant_of") or e.get("lang_suspect"):
+            continue
+        evd = indivisible_evidence(f, ev, upos, model["suffixes"])
+        if evd:
+            e["analyses"] = [{"segments": [f], "surface_segments": [f], "underlying_morphemes": [f], "morph": f,
+                              "status": "proposed", "kind": "lemma_evidence", "source": "conllu_lemma",
+                              "concatenative": True, "evidence": evd}]
+            e["review_status"] = "proposed"
+            indivisible += 1
 
     for e in forms.values():
         if e.get("doc_frequency"):
@@ -356,7 +414,9 @@ def main():
         "review_status_counts_v5": v5.get("review_status_counts"),
         "review_status_counts_v6": dict(sorted(counts.items())),
         "graphic_variants": variants,
-        "composition": {"hosts": len(model["hosts"]), "suffixes": model["suffixes"], "forms_proposed": composed},
+        "composition": {"hosts": len(model["hosts"]), "lemma_hosts": len(model["lemma_hosts"]),
+                        "suffixes": model["suffixes"], "forms_proposed": composed},
+        "indivisible_from_lemma": indivisible,
         "documentary_corpus": {"forms_added_unanalysed": added,
                                "tokens_by_status": dict(doc_tokens.most_common()),
                                "confirmed_token_share": round(doc_tokens["confirmed"] / max(1, sum(doc_tokens.values())), 4)},
