@@ -1012,11 +1012,15 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
 
+## *kuricigore* é ADV (01/01/2027)
+
+- ADV, lema `kuricigo`, `Mood=Ind`, também quando é o predicado (*Kare ki kuricigore toro*); aí pode ser raiz (decisão de FFG). Script `scripts/apply_respostas_20270101.py`, registro `CorBo/validation/respostas_20270101.tsv`, com 10 palavras da planilha.
+
 ## *-goia* é *koia* (01/01/2027)
 
 - *goia* não existe: é variante de *koia* depois de índice de pessoa. *eigoia* = `e=koia`, *igoia*/*iigoia* = `i=koia`, *ceigoia* = `ce=koia`, *taigoia* = `ta=koia`: ADP, lema `koia`, com a pessoa do índice (decisão de FFG).
 - Em *marenaruie eigoia*, *barae eigoia*, o nome é `obl` do verbo e *eigoia* é o `case` dele; sem nome, *igoia* é `obl` do verbo.
-- A decidir: *goia* isolado em 276-2 e hm-AIJF.062-2, *inagoia*, *egoia*. Script `scripts/apply_koia_flexionado_20270101.py`, registro `CorBo/validation/koia_flexionado_20270101.tsv`.
+- *atu...goia* (276-2, hm-AIJF.062-2) é outra palavra, *atugoia*, NOUN. A decidir: *inagoia*, *egoia*. Script `scripts/apply_koia_flexionado_20270101.py`, registro `CorBo/validation/koia_flexionado_20270101.tsv`.
 
 ## Uma só raiz por frase (01/01/2027)
 
@@ -1026,7 +1030,7 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 ## Sons imitados são X (01/01/2027)
 
 - *m* sozinho e outras sílabas que imitam sons (*hu*, *tbr*, *cuku*, *ga*, *no*, *ps*, *pr*…) são X, lema = forma. Reconhecem-se pela pontuação ou pela repetição (regra de FFG).
-- Os que já eram INTJ ficam, menos *m*. A confirmar: *hm* INTJ.
+- Os que já eram INTJ ficam, menos *m*, *hm* e *hmm*, que também são X (FFG).
 - Script `scripts/apply_onomatopeias_20270101.py`, registro `CorBo/validation/onomatopeias_20270101.tsv`.
 
 ## *bubutuji* → *bubutu ji* (01/01/2027)
