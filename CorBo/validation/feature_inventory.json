@@ -24,7 +24,7 @@
     "Clusivity": {
       "values": {
         "Ex": {
-          "count": 3008,
+          "count": 3009,
           "description": "exclusivo",
           "origin": "UD"
         },
@@ -71,7 +71,7 @@
           "origin": "UD"
         },
         "Nvis": {
-          "count": 50,
+          "count": 52,
           "description": "não visível",
           "origin": "UD"
         },
@@ -140,12 +140,12 @@
     "Mood": {
       "values": {
         "Imp": {
-          "count": 372,
+          "count": 375,
           "description": "imperativo",
           "origin": "UD"
         },
         "Ind": {
-          "count": 26199,
+          "count": 26196,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -198,7 +198,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 18984,
+          "count": 18986,
           "description": "plural",
           "origin": "UD"
         },
@@ -208,7 +208,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 37993,
+          "count": 38048,
           "description": "singular",
           "origin": "UD"
         }
@@ -231,12 +231,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 11884,
+          "count": 11885,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 3347,
+          "count": 3350,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -246,7 +246,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 37308,
+          "count": 37369,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -322,7 +322,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 2810,
+          "count": 2811,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }

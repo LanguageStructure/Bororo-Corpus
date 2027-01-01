@@ -1,8 +1,8 @@
 {
  "generated": "2027-01-01",
  "units": 31012,
- "tokens": 709513,
- "types": 28303,
+ "tokens": 709615,
+ "types": 28302,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
@@ -12,27 +12,27 @@
   [
    "Bakaru Maiwu",
    7874,
-   156329
+   156330
   ],
   [
    "Coqueiro",
    872,
-   49895
+   49919
   ],
   [
    "Aroe Etawujedu",
    3240,
-   30663
+   30710
   ],
   [
    "Cantos festivos",
    911,
-   28161
+   28166
   ],
   [
    "Cantos fúnebres",
    1100,
-   27228
+   27221
   ],
   [
    "Enciclopédia Bororo II",
@@ -47,7 +47,7 @@
   [
    "Oieigo",
    578,
-   12941
+   12942
   ],
   [
    "Enciclopédia Bororo III",
@@ -62,7 +62,7 @@
   [
    "História Mítica",
    192,
-   5530
+   5534
   ],
   [
    "1 Reis",
@@ -72,27 +72,27 @@
   [
    "Saberes Indígenas na Escola",
    318,
-   4713
+   4714
   ],
   [
    "Primeiras Andanças",
    109,
-   4010
+   4017
   ],
   [
    "História de Aije e o funeral bororo",
    77,
-   3395
+   3396
   ],
   [
    "Boe Ero",
    276,
-   3386
+   3384
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3290
+   3296
   ],
   [
    "1 Samuel",
@@ -122,12 +122,12 @@
   [
    "Bakororodoge",
    64,
-   2309
+   2313
   ],
   [
    "Ipare Ewororo",
    60,
-   2275
+   2277
   ],
   [
    "Façanha Bakororogode",
@@ -137,7 +137,7 @@
   [
    "Parijura mata o monstro Butoriku",
    56,
-   2165
+   2171
   ],
   [
    "Josué",
@@ -157,7 +157,7 @@
   [
    "Barujauwo",
    33,
-   1119
+   1120
   ],
   [
    "Cirilo Discurso",
@@ -167,7 +167,7 @@
   [
    "Aroeceba",
    44,
-   1093
+   1094
   ],
   [
    "Nonato 2008",
@@ -254,12 +254,12 @@
   [
    "Novo Testamento",
    16155,
-   433841
+   433842
   ],
   [
    "Documentary texts",
    12846,
-   224700
+   224773
   ],
   [
    "Antigo Testamento",
@@ -269,17 +269,17 @@
   [
    "Archive additions",
    330,
-   12252
+   12267
   ],
   [
    "Archive parallel witnesses",
    306,
-   12162
+   12169
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3290
+   3296
   ],
   [
    "Etnobotânica",
@@ -298,50 +298,50 @@
   ]
  ],
  "conllu": {
-  "sentences": 18725,
-  "tokens": 138856,
-  "gold_sentences": 2174,
-  "silver_sentences": 15922,
-  "review_sentences": 629,
+  "sentences": 18692,
+  "tokens": 138820,
+  "gold_sentences": 2177,
+  "silver_sentences": 15956,
+  "review_sentences": 559,
   "pending_tokenization": 244,
   "pct_tokens_automatic": 81.3
  },
  "upos": [
   [
    "VERB",
-   26135
+   26126
   ],
   [
    "NOUN",
-   25956
+   26022
   ],
   [
    "ADV",
-   16748
+   16701
   ],
   [
    "ADP",
-   13451
+   13531
   ],
   [
    "PRON",
-   9795
+   9794
   ],
   [
    "PROPN",
-   5984
+   5983
   ],
   [
    "DET",
-   4355
+   4357
   ],
   [
    "X",
-   2930
+   2932
   ],
   [
    "AUX",
-   931
+   929
   ],
   [
    "PART",
@@ -353,7 +353,7 @@
   ],
   [
    "CCONJ",
-   586
+   585
   ],
   [
    "SCONJ",
