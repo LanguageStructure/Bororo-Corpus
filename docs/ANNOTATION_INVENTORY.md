@@ -9,9 +9,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 30088 |
-| `VERB` | verbo | 26136 |
+| `VERB` | verbo | 26135 |
 | `NOUN` | substantivo | 25956 |
-| `ADV` | advérbio | 16747 |
+| `ADV` | advérbio | 16748 |
 | `ADP` | posposição | 13451 |
 | `PRON` | pronome | 9795 |
 | `PROPN` | nome próprio | 5984 |
@@ -31,8 +31,8 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|
 | `punct` | `PUNCT` (30088) |
 | `n` | `NOUN` (25867), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (20244), `NOUN` (65), `ADV` (9) |
-| `adv` | `ADV` (16678), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
+| `v` | `VERB` (20243), `NOUN` (65), `ADV` (9) |
+| `adv` | `ADV` (16679), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
 | `posp` | `ADP` (13443), `ADV` (3), `NOUN` (2) |
 | `bi` | `PRON` (8034), `PROPN` (1) |
 | `propn` | `PROPN` (5936) |
@@ -71,8 +71,8 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---:|
 | `punct` | 30065 |
 | `root` | 18384 |
-| `nsubj` | 16394 |
-| `advmod` | 15643 |
+| `nsubj` | 16393 |
+| `advmod` | 15644 |
 | `obl` | 12610 |
 | `nmod` | 7726 |
 | `parataxis` | 7713 |
