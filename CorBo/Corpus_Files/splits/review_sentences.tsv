@@ -86,7 +86,7 @@ AdugoBiri-2.10#54	9908	AdugoBiri	yes	no
 226-3	29134	numérico (NNN-N)	yes	no	
 230-1	29413	numérico (NNN-N)	yes	no	
 237-4	29750	numérico (NNN-N)	yes	no	
-239-4	29907	numérico (NNN-N)	yes	no	upos_missing
+239-4	29907	numérico (NNN-N)	yes	no	
 239-5	29947	numérico (NNN-N)	yes	no	
 240-1	29993	numérico (NNN-N)	yes	no	upos_missing
 241-6	30125	numérico (NNN-N)	yes	no	
@@ -133,7 +133,7 @@ AdugoBiri-2.10#54	9908	AdugoBiri	yes	no
 301-5	34870	numérico (NNN-N)	yes	no	
 303-2	34973	numérico (NNN-N)	yes	no	
 308-2	35544	numérico (NNN-N)	yes	no	
-308-6	35601	numérico (NNN-N)	yes	no	upos_missing
+308-6	35601	numérico (NNN-N)	yes	no	
 310-1	35821	numérico (NNN-N)	yes	no	upos_missing
 312-3	36043	numérico (NNN-N)	yes	no	
 318-4	36606	numérico (NNN-N)	yes	no	
@@ -145,7 +145,7 @@ AdugoBiri-2.10#54	9908	AdugoBiri	yes	no
 331-5	37709	numérico (NNN-N)	yes	no	
 331-8	37724	numérico (NNN-N)	yes	no	
 331-9	37739	numérico (NNN-N)	yes	no	upos_missing
-331-9#2	37806	numérico (NNN-N)	yes	no	upos_missing
+331-9#2	37806	numérico (NNN-N)	yes	no	
 332-2	37841	numérico (NNN-N)	yes	no	
 334-1	37934	numérico (NNN-N)	yes	no	upos_missing
 339-5	38495	numérico (NNN-N)	yes	no	
@@ -221,7 +221,7 @@ AdugoBiri-2.10#54	9908	AdugoBiri	yes	no
 441-3	50904	numérico (NNN-N)	yes	no	
 441-5	50927	numérico (NNN-N)	yes	no	
 441-10	51021	numérico (NNN-N)	yes	no	upos_missing
-442-2	51097	numérico (NNN-N)	yes	no	upos_missing
+442-2	51097	numérico (NNN-N)	yes	no	
 446-1	51581	numérico (NNN-N)	yes	no	
 450-6	52021	numérico (NNN-N)	no	no	
 451-7	52323	numérico (NNN-N)	yes	no	
@@ -443,8 +443,6 @@ AdugoBiri-2.10#54	9908	AdugoBiri	yes	no
 749-9	115099	numérico (NNN-N)	yes	no	
 751-2	115434	numérico (NNN-N)	yes	no	
 751-8	115518	numérico (NNN-N)	yes	no	
-756-5	116422	numérico (NNN-N)	yes	yes	root_mismatch
-756-7	116457	numérico (NNN-N)	yes	yes	root_mismatch
 758-12	116780	numérico (NNN-N)	yes	no	
 764-13	118114	numérico (NNN-N)	yes	no	
 767-13	118665	numérico (NNN-N)	yes	no	
@@ -553,7 +551,6 @@ AdugoBiri-2.10#54	9908	AdugoBiri	yes	no
 980-2	161521	numérico (NNN-N)	yes	no	
 981-4	161725	numérico (NNN-N)	yes	no	
 dic_0465	163702	dic	yes	no	
-dic_0557	164206	dic	yes	no	
 dic_0579	164285	dic	yes	no	
 dic_0968	165864	dic	yes	yes	root_mismatch
 dic_1273	167387	dic	yes	no	

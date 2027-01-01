@@ -1,0 +1,26 @@
+id	decisao	correcao	antes	depois
+boe_ero_05_07	FFG	je rosto	6 ie ie NOUN n Number=Sing|Person=3 0 root _ Auto=deprel+head	6 ie je NOUN n Number=Sing|Person=1 0 root _ Auto=deprel+head|Morph=i=je
+boe_ero_05_07	FFG	je rosto	12 ie ie NOUN n Number=Sing|Person=3 6 parataxis _ Auto=deprel+head	12 ie je NOUN n Number=Sing|Person=1 6 parataxis _ Auto=deprel+head|Morph=i=je
+198-6	FFG	je rosto	2 tae tae PROPN propn Number=Plur 3 nsubj _ AutoLowConf=Yes	2 tae je NOUN n Number=Plur|Person=2 3 obj _ Morph=ta=je
+434-4	FFG	je rosto	2 cee cee NOUN n Clusivity=Ex|Number=Plur|Person=1 3 obj _ AutoLowConf=Yes	2 cee je NOUN n Clusivity=Ex|Number=Plur|Person=1 3 obj _ Morph=ce=je
+454-6	FFG	je rosto	8 ie ie NOUN n Number=Sing|Person=3 9 obj _ _	8 ie je NOUN n Number=Sing|Person=1 9 obj _ Morph=i=je
+685-8	FFG	je rosto	2 pae je NOUN n Clusivity=In|Number=Plur|Person=1 3 obj _ _	2 pae je NOUN n Clusivity=In|Number=Plur|Person=1 3 obj _ Morph=pa=je
+686-1	FFG	je rosto	3 cee cee NOUN n Clusivity=Ex|Number=Plur|Person=1 _ _ _ Auto=lemma+upos+xpos+feats|AutoLowConf=Yes	3 cee je NOUN n Clusivity=Ex|Number=Plur|Person=1 _ _ _ Morph=ce=je
+714-22	FFG	je rosto	4 cee cee NOUN n Clusivity=Ex|Number=Plur 5 nmod _ AutoLowConf=Yes	4 cee je NOUN n Clusivity=Ex|Number=Plur|Person=1 5 nmod _ Morph=ce=je
+715-10	FFG	je rosto	3 ie ie NOUN n Number=Sing|Person=3 4 obj _ _	3 ie je NOUN n Number=Sing|Person=1 4 obj _ Morph=i=je
+882-3	FFG	je rosto	4 ae ae ADP posp Number=Sing|Person=3 5 obj _ Morph=0-ae	4 ae je NOUN n Number=Sing|Person=2 5 obj _ Morph=a=je
+882-4	FFG	je rosto	2 cee cee NOUN n Clusivity=Ex|Number=Plur 3 obj _ AutoLowConf=Yes	2 cee je NOUN n Clusivity=Ex|Number=Plur|Person=1 3 obj _ Morph=ce=je
+925-3	FFG	je rosto	17 ee ee NOUN n Number=Plur|Person=3 18 obj _ AutoLowConf=Yes	17 ee je NOUN n Number=Plur|Person=3 18 obj _ Morph=e=je
+967-13	FFG	je rosto	6 cee cee NOUN n Clusivity=Ex|Number=Plur 7 obj _ AutoLowConf=Yes	6 cee je NOUN n Clusivity=Ex|Number=Plur|Person=1 7 obj _ Morph=ce=je
+dic_0412	FFG	je rosto	1 ie ie NOUN n Number=Sing|Person=1 0 root _ _	1 ie je NOUN n Number=Sing|Person=1 0 root _ Morph=i=je
+dic_0414	FFG	je rosto	1 pae je NOUN n Clusivity=In|Number=Plur|Person=1 0 root _ _	1 pae je NOUN n Clusivity=In|Number=Plur|Person=1 0 root _ Morph=pa=je
+dic_1011	FFG	je rosto	1 ae ae ADP posp Number=Sing|Person=3 2 obj _ Morph=0-ae	1 ae je NOUN n Number=Sing|Person=2 2 obj _ Morph=a=je
+dic_0413	FFG	je rosto	1 ae ae ADP posp Number=Sing|Person=3 0 root _ Morph=0-ae	1 ae je NOUN n Number=Sing|Person=2 0 root _ Morph=a=je
+nonato2008-a2-20-08-05t.1.61	FFG	je rosto	1 ie ie NOUN n Number=Sing|Person=1 2 nsubj _ Auto=lemma+upos+xpos+feats+head+deprel	1 ie je NOUN n Number=Sing|Person=1 2 nsubj _ Auto=head+deprel|Morph=i=je
+hm-HM001-u006-1	FFG	je rosto	22 ae ae ADP posp Number=Sing|Person=3 23 obj _ Auto=lemma+upos+xpos+feats+morph|Morph=0-ae	22 ae je NOUN n Number=Sing|Person=2 23 obj _ Morph=a=je
+hm-HM001-u009-2	FFG	je rosto	13 ae ae ADP posp Number=Sing|Person=3 14 obj _ Auto=lemma+upos+xpos+feats+morph|Morph=0-ae	13 ae je NOUN n Number=Sing|Person=2 14 obj _ Morph=a=je
+hm-HM001-u014-8	FFG	je rosto	13 ae ae ADP posp Number=Sing|Person=3 14 obj _ Auto=lemma+upos+xpos+feats+morph|Morph=0-ae	13 ae je NOUN n Number=Sing|Person=2 14 obj _ Morph=a=je
+hm-HM001-u015-8	FFG	je rosto	13 ae ae ADP posp Number=Sing|Person=3 14 obj _ Auto=lemma+upos+xpos+feats+morph|Morph=0-ae	13 ae je NOUN n Number=Sing|Person=2 14 obj _ Morph=a=je
+hm-HM001-u020-1	FFG	je rosto	14 ae ae ADP posp Number=Sing|Person=3 15 obj _ Auto=lemma+upos+xpos+feats+morph|Morph=0-ae	14 ae je NOUN n Number=Sing|Person=2 15 obj _ Morph=a=je
+hm-HM001-u022-2	FFG	je rosto	18 ae ae ADP posp Number=Sing|Person=3 19 obj _ Auto=lemma+upos+xpos+feats+morph|Morph=0-ae	18 ae je NOUN n Number=Sing|Person=2 19 obj _ Morph=a=je
+hm-HM001-u184-1	FFG	je rosto	3 tae tae PROPN propn Number=Plur 4 obj _ Auto=lemma+upos+xpos+feats+head+deprel	3 tae je NOUN n Number=Plur|Person=2 4 obj _ Auto=head+deprel|Morph=ta=je
