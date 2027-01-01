@@ -1011,3 +1011,30 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
   registro `CorBo/validation/bararedo_20270101.tsv`).
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
+
+## *Marenaruie*, nome de canto (01/01/2027)
+
+- *marena* não existe como palavra. *marenaru* "órfão, pobre" é uma palavra; *marenaruie*, nome de um canto, fica inteira, sem segmentação (decisão de FFG).
+- Sílabas separadas pela melodia (*Marena...ruie*, *Mare...na...ru...ie*) escrevem-se juntas, nos textos e nas frases: NOUN, lema `marenaruie`.
+- Script `scripts/apply_marenaruie_20270101.py`, registro `CorBo/validation/marenaruie_20270101.tsv`.
+
+- O verso *ei...goia...mai...dodo jetuia...rega* escreve-se *eigoia maidodo jetuiarega*, como nos Cantos fúnebres. Decisão provisória de FFG.
+- Foram apagados 33 fragmentos ("#n") que repetiam palavras da frase de origem. Ficam os 4 que têm outras palavras.
+- Script `scripts/apply_verso_marenaruie_20270101.py`, registro `CorBo/validation/verso_marenaruie_20270101.tsv`.
+
+## *bato* → *ba to*; planilha de palavras sem classe (01/01/2027)
+
+- *bato* "para a aldeia" escreve-se *ba to*: *ba* NOUN, lema `ba`, `obl` do verbo; *to* ADP, lema `to`, `case` de *ba* (decisão de FFG).
+- Continuam *bato*: o nome da mangaba (*bato i*, *bato kuru*, *Bato bogai* em 852-10) e o verbo de *ere bato (pui)* "reunir-se, acampar".
+- A classe de 20 palavras sem análise vem da planilha preenchida por FFG; lema e traços são os da mesma forma no corpus.
+- Script `scripts/apply_planilha_bato_20270101.py`, registro `CorBo/validation/planilha_bato_20270101.tsv`.
+- 752-19 e AET-36-108 também têm *ba to* (`scripts/fix_bato_752_19_20270101.py`). Sem decisão: 853-8 (*batoji*), 681-4 e FES-11-458.
+
+## Erros do validador (01/01/2027)
+
+Decisões de FFG (`scripts/fix_erros_validacao_20270101.py`, registro `CorBo/validation/erros_validacao_20270101.tsv`):
+- pontuação e pronome com `nsubj` não podem ser raiz; a raiz é o verbo ou o predicado;
+- *pogodawu* escreve-se *pogodawo* (NOUN); *icai* é ADV; *jewu* é DET ou PRON, sempre com `Deixis=Nvis`;
+- a letra perdida de *Ko□are* é *c*: *Kocare*, ADV;
+- onde havia uma raiz só com outra relação, a relação passa a `root`; três ciclos desfeitos (373-6, 710-5, 986-4); 15 palavras sem
+  classe recebem a que têm sempre, ou quase sempre, no corpus.
