@@ -10,12 +10,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---|---:|
 | `PUNCT` | pontuação | 30028 |
 | `VERB` | verbo | 26108 |
-| `NOUN` | substantivo | 25970 |
-| `ADV` | advérbio | 16690 |
-| `ADP` | posposição | 13553 |
+| `NOUN` | substantivo | 25988 |
+| `ADV` | advérbio | 16687 |
+| `ADP` | posposição | 13600 |
 | `PRON` | pronome | 9792 |
-| `PROPN` | nome próprio | 5942 |
-| `DET` | determinante/artigo/demonstrativo | 4357 |
+| `PROPN` | nome próprio | 5937 |
+| `DET` | determinante/artigo/demonstrativo | 4358 |
 | `X` | outro / não classificado | 3120 |
 | `AUX` | auxiliar | 929 |
 | `PART` | partícula | 617 |
@@ -23,20 +23,20 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `INTJ` | interjeição | 552 |
 | `SCONJ` | conjunção subordinativa | 270 |
 | `NUM` | numeral | 196 |
-| `_` | **fora do UD — revisar** | 98 |
+| `_` | **fora do UD — revisar** | 87 |
 
 ## XPOS (rótulos do projeto) → UPOS
 
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (30028) |
-| `n` | `NOUN` (25882), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `n` | `NOUN` (25900), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
 | `v` | `VERB` (20221), `NOUN` (65), `ADV` (9) |
-| `adv` | `ADV` (16621), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
-| `posp` | `ADP` (13545), `ADV` (3), `NOUN` (2) |
+| `adv` | `ADV` (16618), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
+| `posp` | `ADP` (13592), `ADV` (3), `NOUN` (2) |
 | `bi` | `PRON` (8032), `PROPN` (1) |
-| `propn` | `PROPN` (5894) |
-| `dem` | `DET` (3467), `PRON` (1) |
+| `propn` | `PROPN` (5889) |
+| `dem` | `DET` (3468), `PRON` (1) |
 | `vt` | `VERB` (3437) |
 | `x` | `X` (3109), `AUX` (9), `ADV` (3), `SCONJ` (3) |
 | `vi` | `VERB` (2365), `X` (1) |
@@ -47,7 +47,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `cconj` | `CCONJ` (583) |
 | `intj` | `INTJ` (552) |
 | `sconj` | `SCONJ` (266), `ADV` (2) |
-| `_` | `_` (98), `PROPN` (40), `VERB` (34), `NOUN` (19), `ADV` (7), `PART` (3), `PRON` (3), `X` (2), `ADP` (1) |
+| `_` | `_` (87), `PROPN` (40), `VERB` (34), `NOUN` (19), `ADV` (7), `PART` (3), `PRON` (3), `X` (2), `ADP` (1) |
 | `num` | `NUM` (195) |
 | `art` | `DET` (117) |
 | `advm` | `ADV` (29) |
@@ -71,19 +71,19 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 |---|---:|
 | `punct` | 29995 |
 | `root` | 18352 |
-| `nsubj` | 16386 |
-| `advmod` | 15586 |
-| `obl` | 12683 |
-| `parataxis` | 7763 |
-| `nmod` | 7707 |
-| `case` | 7563 |
-| `ccomp` | 4258 |
+| `nsubj` | 16384 |
+| `advmod` | 15582 |
+| `obl` | 12701 |
+| `parataxis` | 7759 |
+| `nmod` | 7700 |
+| `case` | 7610 |
+| `ccomp` | 4257 |
 | `det` | 3835 |
-| `obj` | 3604 |
-| `_` | 3118 |
+| `obj` | 3605 |
+| `_` | 3115 |
 | `dep` | 2019 |
 | `flat` | 1988 |
-| `conj` | 1252 |
+| `conj` | 1254 |
 | `aux` | 862 |
 | `cc` | 566 |
 | `discourse` | 524 |
@@ -135,13 +135,13 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
 | `Number` | `Plur` | UD | plural | 19007 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 642 |
-| `Number` | `Sing` | UD | singular | 38053 |
+| `Number` | `Sing` | UD | singular | 38100 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 22 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 87 |
 | `Person` | `1` | UD | primeira pessoa | 11903 |
-| `Person` | `2` | UD | segunda pessoa | 3352 |
+| `Person` | `2` | UD | segunda pessoa | 3353 |
 | `Person` | `21` | CorBo | (sem descrição) | 11 |
-| `Person` | `3` | UD | terceira pessoa | 37367 |
+| `Person` | `3` | UD | terceira pessoa | 37413 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 90 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 52 |
@@ -160,7 +160,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Status` | `Irr` | CorBo | irrealis (a confirmar) | 1649 |
 | `VerbForm` | `Ger` | UD | gerúndio/forma adverbial (a confirmar) | 403 |
 | `Voice` | `CPass` | CorBo | (sem descrição) | 7 |
-| `Voice` | `Cau` | UD | causativo | 3197 |
+| `Voice` | `Cau` | UD | causativo | 3198 |
 | `Voice` | `CauInc` | CorBo | causativo-incoativo, sufixo -go (ex.: epemegago, itaidugo) | 18 |
 | `Voice` | `CauPass` | CorBo | causativo-passivo (a confirmar) | 28 |
 | `Voice` | `Pass` | UD | passivo | 137 |

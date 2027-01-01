@@ -1,38 +1,38 @@
 {
  "generated": "2027-01-01",
  "units": 31012,
- "tokens": 709537,
- "types": 28299,
+ "tokens": 709817,
+ "types": 28283,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   277515
+   277558
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156330
+   156355
   ],
   [
    "Coqueiro",
    872,
-   49917
+   49982
   ],
   [
    "Aroe Etawujedu",
    3240,
-   30710
+   30723
   ],
   [
    "Cantos festivos",
    911,
-   28094
+   28121
   ],
   [
    "Cantos fúnebres",
    1100,
-   27215
+   27234
   ],
   [
    "Enciclopédia Bororo II",
@@ -42,7 +42,7 @@
   [
    "Boe Eke Roia",
    976,
-   23517
+   23542
   ],
   [
    "Oieigo",
@@ -52,7 +52,7 @@
   [
    "Enciclopédia Bororo III",
    1116,
-   6329
+   6340
   ],
   [
    "Noções de Catecismo",
@@ -62,7 +62,7 @@
   [
    "História Mítica",
    192,
-   5534
+   5536
   ],
   [
    "1 Reis",
@@ -72,17 +72,17 @@
   [
    "Saberes Indígenas na Escola",
    318,
-   4714
+   4722
   ],
   [
    "Primeiras Andanças",
    109,
-   4017
+   4019
   ],
   [
    "História de Aije e o funeral bororo",
    77,
-   3392
+   3409
   ],
   [
    "Boe Ero",
@@ -112,17 +112,17 @@
   [
    "Jakomea Jiwu",
    70,
-   2680
+   2685
   ],
   [
    "Etnobotânica",
    134,
-   2624
+   2628
   ],
   [
    "Bakororodoge",
    64,
-   2313
+   2314
   ],
   [
    "Ipare Ewororo",
@@ -132,22 +132,22 @@
   [
    "Façanha Bakororogode",
    41,
-   2262
+   2266
   ],
   [
    "Parijura mata o monstro Butoriku",
    56,
-   2171
+   2172
+  ],
+  [
+   "Gêmeos Bakororodoge",
+   47,
+   1206
   ],
   [
    "Josué",
    53,
    1205
-  ],
-  [
-   "Gêmeos Bakororodoge",
-   47,
-   1200
   ],
   [
    "Juízes",
@@ -217,7 +217,7 @@
   [
    "Aijedoge",
    8,
-   363
+   365
   ],
   [
    "Ageu",
@@ -254,12 +254,12 @@
   [
    "Novo Testamento",
    16155,
-   433845
+   433913
   ],
   [
    "Documentary texts",
    12846,
-   224696
+   224866
   ],
   [
    "Antigo Testamento",
@@ -269,12 +269,12 @@
   [
    "Archive additions",
    330,
-   12263
+   12291
   ],
   [
    "Archive parallel witnesses",
    306,
-   12169
+   12179
   ],
   [
    "Pemo–Coqueiro",
@@ -284,7 +284,7 @@
   [
    "Etnobotânica",
    134,
-   2624
+   2628
   ],
   [
    "Textos bíblicos",
@@ -299,12 +299,12 @@
  ],
  "conllu": {
   "sentences": 18692,
-  "tokens": 138807,
+  "tokens": 138854,
   "gold_sentences": 2177,
   "silver_sentences": 15956,
   "review_sentences": 559,
   "pending_tokenization": 244,
-  "pct_tokens_automatic": 81.3
+  "pct_tokens_automatic": 81.2
  },
  "upos": [
   [
@@ -313,15 +313,15 @@
   ],
   [
    "NOUN",
-   25970
+   25988
   ],
   [
    "ADV",
-   16690
+   16687
   ],
   [
    "ADP",
-   13553
+   13600
   ],
   [
    "PRON",
@@ -329,11 +329,11 @@
   ],
   [
    "PROPN",
-   5942
+   5937
   ],
   [
    "DET",
-   4357
+   4358
   ],
   [
    "X",
