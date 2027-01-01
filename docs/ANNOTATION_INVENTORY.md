@@ -9,12 +9,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 30030 |
-| `VERB` | verbo | 26116 |
-| `NOUN` | substantivo | 25965 |
+| `VERB` | verbo | 26113 |
+| `NOUN` | substantivo | 25944 |
 | `ADV` | advérbio | 16683 |
-| `ADP` | posposição | 13522 |
+| `ADP` | posposição | 13547 |
 | `PRON` | pronome | 9793 |
-| `PROPN` | nome próprio | 5959 |
+| `PROPN` | nome próprio | 5958 |
 | `DET` | determinante/artigo/demonstrativo | 4357 |
 | `X` | outro / não classificado | 3097 |
 | `AUX` | auxiliar | 929 |
@@ -30,12 +30,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (30030) |
-| `n` | `NOUN` (25877), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (20229), `NOUN` (65), `ADV` (9) |
+| `n` | `NOUN` (25856), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (20226), `NOUN` (65), `ADV` (9) |
 | `adv` | `ADV` (16614), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
-| `posp` | `ADP` (13514), `ADV` (3), `NOUN` (2) |
+| `posp` | `ADP` (13539), `ADV` (3), `NOUN` (2) |
 | `bi` | `PRON` (8033), `PROPN` (1) |
-| `propn` | `PROPN` (5911) |
+| `propn` | `PROPN` (5910) |
 | `dem` | `DET` (3467), `PRON` (1) |
 | `vt` | `VERB` (3437) |
 | `x` | `X` (3086), `AUX` (9), `ADV` (3), `SCONJ` (3) |
@@ -70,20 +70,20 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 29997 |
-| `root` | 18415 |
-| `nsubj` | 16391 |
+| `root` | 18352 |
+| `nsubj` | 16386 |
 | `advmod` | 15587 |
-| `obl` | 12663 |
-| `nmod` | 7724 |
-| `parataxis` | 7708 |
-| `case` | 7547 |
-| `ccomp` | 4255 |
+| `obl` | 12683 |
+| `parataxis` | 7763 |
+| `nmod` | 7706 |
+| `case` | 7560 |
+| `ccomp` | 4258 |
 | `det` | 3835 |
-| `obj` | 3605 |
-| `_` | 3121 |
-| `dep` | 2020 |
-| `flat` | 1989 |
-| `conj` | 1253 |
+| `obj` | 3604 |
+| `_` | 3120 |
+| `dep` | 2019 |
+| `flat` | 1988 |
+| `conj` | 1252 |
 | `aux` | 862 |
 | `cc` | 566 |
 | `discourse` | 524 |
@@ -107,7 +107,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Aspect` | `Inc` | CorBo | incoativo | 139 |
 | `Aspect` | `IncProg` | CorBo | incoativo-progressivo (-godu- + -nu-) | 8 |
 | `Aspect` | `Prog` | UD | progressivo | 675 |
-| `Clusivity` | `Ex` | UD | exclusivo | 3009 |
+| `Clusivity` | `Ex` | UD | exclusivo | 3010 |
 | `Clusivity` | `In` | UD | inclusivo | 1477 |
 | `Clusivity` | `Ind` | CorBo | (sem descrição) | 3 |
 | `Definite` | `Ind` | UD | indefinido | 892 |
@@ -133,15 +133,15 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1806 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
-| `Number` | `Plur` | UD | plural | 18986 |
+| `Number` | `Plur` | UD | plural | 19003 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 642 |
-| `Number` | `Sing` | UD | singular | 38038 |
+| `Number` | `Sing` | UD | singular | 38042 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 22 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 87 |
-| `Person` | `1` | UD | primeira pessoa | 11884 |
-| `Person` | `2` | UD | segunda pessoa | 3350 |
+| `Person` | `1` | UD | primeira pessoa | 11888 |
+| `Person` | `2` | UD | segunda pessoa | 3351 |
 | `Person` | `21` | CorBo | (sem descrição) | 11 |
-| `Person` | `3` | UD | terceira pessoa | 37351 |
+| `Person` | `3` | UD | terceira pessoa | 37363 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 90 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 52 |
