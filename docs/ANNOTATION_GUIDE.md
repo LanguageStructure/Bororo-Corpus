@@ -1016,6 +1016,8 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 
 - *oino j* → *oino ji* em boe_ero_02_38, e 11 palavras com a classe dada por FFG. *tai* é ADP, lema `ai`, 2PL; *towu* é ADP, `Nomzr=Rel`.
 - *kudawuce* → *kudawu ce*: *kudawu* NOUN `obl`, *ce* ADP `case`, nos textos e nas frases (FFG).
+- O nome e *to* "em, para" escrevem-se separados: *pobo to* "na água", *jure to*, *kuruga to*, *kuruguga to*, *nowa to*, *kugaru to* (FFG): nome NOUN `obl`, *to* ADP `case`. Do mesmo modo *pobo towu*, *pobo todu*. *Roiao* é sempre NOUN. Script `scripts/apply_to_separado_20270101.py`, registro `CorBo/validation/to_separado_20270101.tsv`.
+- *manoto* → *mano to* "no caeté", *keoto* → *keo to* "no junco": NOUN `obl` + *to* ADP `case` (FFG). Nos cantos da mesma série também *jure to*, *kaia to*, *marido to*, *iwo to*, *roia to*. Também *roiaoji* → *roiao ji* "com o canto roiao", NOUN `obl` + *ji* ADP `case` (`scripts/apply_planilha3_20270101.py`, com mais 6 palavras da planilha).
 - *Paje* "nossa mãe" e *Ituie* "minha irmã mais velha" são sempre NOUN (FFG). Script `scripts/apply_planilha2_20270101.py`, registro `CorBo/validation/planilha2_20270101.tsv`.
 
 ## *kuricigore* é ADV (01/01/2027)
