@@ -9337,6 +9337,17 @@
 1	Cedaregodu	aregodu	VERB	v	Clusivity=Ex|Number=Plur|Person=1	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	_
 
+# sent_id = 373-6
+# text = Ike aroe kuru koborogu reo .
+# text_por = Aqui tem um restinho do meu arroz. 
+# text_eng =
+1	Ike	ke	NOUN	n	Number=Sing|Person=1	2	nmod	_	_
+2	aroe	aroe	NOUN	n	Number=Plur	3	nmod	_	_
+3	kuru	kuru	NOUN	n	_	4	nmod	_	_
+4	koborogu	kobo	NOUN	n	Degree=Dim	0	root	_	_
+5	reo	reo	AUX	aux	_	4	aux	_	_
+6	.	.	PUNCT	punct	_	4	punct	_	_
+
 # sent_id = 373-7
 # text = Boekimo !
 # text_por = Nada!
@@ -12066,6 +12077,15 @@
 2	tagowagedo	okwage	VERB	v	Mood=Imd|Number=Plur|Person=2	1	ccomp	_	_
 3	!	!	PUNCT	punct	_	2	punct	_	_
 
+# sent_id = 710-5
+# text = Itaregodure boe eke tabo
+# text_por = Eu cheguei com a comida.
+# text_eng =
+1	Itaregodure	aregodu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
+2	boe	boe	NOUN	n	Number=Sing	3	nmod	_	_
+3	eke	ke	NOUN	n	Number=Plur|Person=3	1	obl	_	_
+4	tabo	tabo	ADP	posp	Number=Sing|Person=3	3	case	_	Morph=0-tabo
+
 # sent_id = 710-6
 # text = Ire mugudo eegorai .
 # text_por = Eu pus a comida na frente deles.
@@ -14684,6 +14704,18 @@
 2	ji	ji	ADP	posp	Number=Sing|Person=3	1	obl	_	Morph=0-ji
 3	pugeje	pugeje	ADV	adv	_	1	advmod	_	_
 4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 986-4
+# text = Ema rugadu , akore padrenure aruduiwado .
+# text_por = Está bem. O padre está ensinando você.
+# text_eng =
+1	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	0	root	_	Morph=ema
+2	rugadu	rugadu	ADV	adv	_	1	flat	_	_
+3	,	,	PUNCT	punct	_	1	punct	_	_
+4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Morph=0-ako=re
+5	padrenure	padre	VERB	v	Aspect=Prog|Mood=Ind	6	nsubj	_	_
+6	aruduiwado	joruduiwa	VERB	v	Number=Sing|Person=2|Voice=Cau	4	ccomp	_	_
+7	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 986-6
 # text = Padrenure ioruduiwado .
