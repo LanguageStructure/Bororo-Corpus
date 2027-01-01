@@ -1012,6 +1012,12 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
 
+## Planilha "palavras que faltam" (01/01/2027)
+
+- *oino j* → *oino ji* em boe_ero_02_38, e 11 palavras com a classe dada por FFG. *tai* é ADP, lema `ai`, 2PL; *towu* é ADP, `Nomzr=Rel`.
+- *kudawuce* → *kudawu ce*: *kudawu* NOUN `obl`, *ce* ADP `case`, nos textos e nas frases (FFG).
+- *Paje* "nossa mãe" e *Ituie* "minha irmã mais velha" são sempre NOUN (FFG). Script `scripts/apply_planilha2_20270101.py`, registro `CorBo/validation/planilha2_20270101.tsv`.
+
 ## *kuricigore* é ADV (01/01/2027)
 
 - ADV, lema `kuricigo`, `Mood=Ind`, também quando é o predicado (*Kare ki kuricigore toro*); aí pode ser raiz (decisão de FFG). Script `scripts/apply_respostas_20270101.py`, registro `CorBo/validation/respostas_20270101.tsv`, com 10 palavras da planilha.
