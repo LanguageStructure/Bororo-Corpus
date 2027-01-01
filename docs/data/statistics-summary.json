@@ -301,19 +301,19 @@
   "sentences": 18692,
   "tokens": 138854,
   "gold_sentences": 2177,
-  "silver_sentences": 15956,
-  "review_sentences": 559,
+  "silver_sentences": 15959,
+  "review_sentences": 556,
   "pending_tokenization": 244,
-  "pct_tokens_automatic": 81.2
+  "pct_tokens_automatic": 81.1
  },
  "upos": [
   [
    "VERB",
-   26108
+   26198
   ],
   [
    "NOUN",
-   25988
+   25989
   ],
   [
    "ADV",
@@ -321,15 +321,15 @@
   ],
   [
    "ADP",
-   13600
+   13536
   ],
   [
    "PRON",
-   9792
+   9790
   ],
   [
    "PROPN",
-   5937
+   5935
   ],
   [
    "DET",
@@ -337,7 +337,7 @@
   ],
   [
    "X",
-   3120
+   3109
   ],
   [
    "AUX",
@@ -353,7 +353,7 @@
   ],
   [
    "INTJ",
-   552
+   556
   ],
   [
    "SCONJ",
