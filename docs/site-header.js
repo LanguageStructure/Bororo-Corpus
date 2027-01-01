@@ -84,8 +84,8 @@
     main.before(band);
   }
 
-  // Rodapé único: citação, licença e atalhos. Ao lançar uma versão, atualizar VERSION junto com about.html.
-  const VERSION = '0.12.0', DOI = '10.5281/zenodo.12110451';
+  // Rodapé único: citação, licença e atalhos. VERSION vem do CITATION.cff (scripts/build_site_meta.py).
+  const VERSION = '0.13.0', DOI = '10.5281/zenodo.12110451';
   function footer() {
     const cite = isEn ? `Gerardi, Fabrício Ferraz. 2026. CorBo: Corpus da Língua Bororo (Bororo Language Corpus). Version ${VERSION}. DOI: ${DOI}.`
       : `GERARDI, Fabrício Ferraz. CorBo: Corpus da Língua Bororo. Versão ${VERSION}. 2026. DOI: ${DOI}.`;

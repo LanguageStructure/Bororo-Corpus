@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 BASE = "https://languagestructure.github.io/Bororo-Corpus/"
 DOI = "10.5281/zenodo.12110451"  # DOI conceitual: resolve sempre para a versão mais recente
+# A versão vem do CITATION.cff: ao lançar uma versão, basta mudar lá.
+VERSION = re.search(r"^version: *(\S+)", (ROOT / "CITATION.cff").read_text(encoding="utf-8"), re.M)[1]
 TODAY = date.today().isoformat()
 
 
@@ -33,7 +35,7 @@ def dataset():
                         "CoNLL-U annotation following Universal Dependencies. "
                         + (f"{stats.get('units', 0):,} documentary units, {stats.get('tokens', 0):,} tokens." if stats else "")),
         "url": BASE, "sameAs": [f"https://doi.org/{DOI}", "https://github.com/LanguageStructure/Bororo-Corpus"],
-        "identifier": f"https://doi.org/{DOI}", "version": "0.13.0",
+        "identifier": f"https://doi.org/{DOI}", "version": VERSION,
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "creator": {"@type": "Person", "name": "Fabrício Ferraz Gerardi", "identifier": "https://orcid.org/0000-0002-1438-7336"},
         "inLanguage": ["bor", "pt"],
@@ -49,6 +51,22 @@ def dataset():
     }
 
 
+def citation_version():
+    """Versão na citação do rodapé (site-header.js)."""
+    p = DOCS / "site-header.js"
+    s = p.read_text(encoding="utf-8")
+    novo, n = re.subn(r"const VERSION = '[^']*'", f"const VERSION = '{VERSION}'", s)
+    assert n == 1, "site-header.js: VERSION não encontrada"
+    if novo != s:
+        p.write_text(novo, encoding="utf-8")
+    # rodapés estáticos ("… Corpus da Língua Bororo. Versão X"), que o site-header.js substitui quando há JavaScript
+    for p in DOCS.glob("*.html"):
+        s = p.read_text(encoding="utf-8")
+        novo = re.sub(r"((?:Língua Bororo|Language Corpus\))\.(?:</[a-z]+>)? (?:Versão|Version) )\d+(?:\.\d+)+", lambda m: m[1] + VERSION, s)
+        if novo != s:
+            p.write_text(novo, encoding="utf-8")
+
+
 def inject(path, data):
     s = path.read_text(encoding="utf-8")
     block = '<script type="application/ld+json" id="dataset-jsonld">' + json.dumps(data, ensure_ascii=False) + "</script>"
@@ -61,6 +79,7 @@ def inject(path, data):
 
 def main():
     data = dataset()
+    citation_version()
     for name in ("index.html", "en.html"):
         if (DOCS / name).exists():
             inject(DOCS / name, data)
