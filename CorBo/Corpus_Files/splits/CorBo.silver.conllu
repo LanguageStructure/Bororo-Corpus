@@ -8854,10 +8854,10 @@
 14	Baru	baru	NOUN	n	_	17	nmod	_	Auto=deprel+head
 15	tadawu	tada	ADP	posp	Nomzr=Rel|Number=Sing|Person=3	14	case	_	Auto=deprel+head
 16	iera	era	NOUN	n	Number=Sing|Person=3	17	nsubj	_	_
-17	barare	barare	VERB	v	Number=Sing|Person=3	18	nsubj	_	_
-18	kuricigore	kuricigo	VERB	v	Mood=Ind	9	parataxis	_	_
-19	ei	ji	ADP	posp	Number=Plur|Person=3	18	obl	_	Morph=e=ji|Auto=deprel+head
-20	,	,	PUNCT	punct	_	18	punct	_	Auto=head
+17	barare	barare	VERB	v	Number=Sing|Person=3	9	parataxis	_	_
+18	kuricigore	kuricigo	ADV	adv	Mood=Ind	17	advmod	_	_
+19	ei	ji	ADP	posp	Number=Plur|Person=3	17	obl	_	Morph=e=ji|Auto=deprel+head
+20	,	,	PUNCT	punct	_	17	punct	_	Auto=head
 21	dukodire	dukodi	ADV	adv	Mood=Ind	9	advmod	_	Auto=feats+head
 22	ewi	ewi	NOUN	n	Number=Plur|Person=3	23	nmod	_	AutoLowConf=Yes
 23	jokodu	jokodu	NOUN	n	_	0	root	_	_
