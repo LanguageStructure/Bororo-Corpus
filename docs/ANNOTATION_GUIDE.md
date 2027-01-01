@@ -993,3 +993,19 @@ e do Pemo–Coqueiro), uma nova (hm-PC.088-1-2, dividida de hm-PC.088-1) e uma a
 O que sobrou da 12ª fila do editor, com o aval de FFG (`scripts/fix_pontuacao_repetida_20261231.py`, registro
 `CorBo/validation/pontuacao_repetida_20261231.tsv`): quatro ou mais pontos seguidos → `...` (ficam as duas linhas de preenchimento,
 com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos do Boe Eke Roia e nas frases anotadas.
+
+## Revisão manual de FFG (01/01/2027)
+
+16 frases revistas por FFG e uma nova (NT-OCH-Mc-11.33-2, dividida de NT-OCH-Mc-11.33), como ele as enviou em
+`CorBo/validation/revisao_ffg_20270101.conllu`. Regras da mesma data (`scripts/apply_revisao_ffg_20270101.py`, registro
+`CorBo/validation/revisao_ffg_20270101.tsv`):
+- *imedu* é NOUN, lema *ime*, `Number=Sgtv`, como *aredu*, de lema *are* (antes, lema *imedu*; em 43 casos, `Number=Sing` ou sem traço);
+- *tugerabararedo* → *tugera bararedo*: *tugera* é NOUN, lema *era*, `obj`; *bararedo* é VERB, lema *barare*, com a relação da palavra
+  inteira;
+- *jokuji* → *joku ji*: *joku* é NOUN, lema *joku*, `obl`; *ji* é ADP, `case`. Em 335-6, onde a palavra era a raiz, *joku* é a raiz.
+- nos textos documentais, *jokuji* → *joku ji* vem da 14ª fila do editor (registro `CorBo/validation/editor_20270101_editor.tsv`).
+- *brare-* escreve-se *barare-* e fica separado de *-era*: *tugerabraredo*, *akerabararedo* → *tugera bararedo*, *akera bararedo*;
+  *ierabrarere*, *ierabrarewo* → *iera bararere*, *iera bararewo*; em 118 textos documentais e 16 frases anotadas. *bararedo* tem a
+  mesma análise em *tugera bararedo*, com a pessoa da forma em *-era*. Nas formas sem *-do*, *iera* (3ª pessoa do singular) e *ekera*
+  (3ª do plural) são `nsubj`, como já era em 670-5 e Mc 6.20, e o verbo tem lema *barare* (`scripts/apply_bararedo_20270101.py`,
+  registro `CorBo/validation/bararedo_20270101.tsv`).

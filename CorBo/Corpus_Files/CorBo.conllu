@@ -8688,7 +8688,7 @@
 12	ji	ji	ADP	posp	Number=Sing|Person=3	11	case	_	Morph=0-ji
 13	,	,	PUNCT	punct	_	11	punct	_	_
 14	adugo	adugo	NOUN	n	_	11	conj	_	_
-15	imedu	imedu	NOUN	n	_	14	nmod	_	_
+15	imedu	ime	NOUN	n	Number=Sgtv	14	nmod	_	_
 16	ji	ji	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-ji
 17	.	.	PUNCT	punct	_	14	punct	_	_
 
@@ -8705,12 +8705,12 @@
 7	m	m	X	x	_	6	ccomp	_	_
 8	,	,	PUNCT	punct	_	6	punct	_	_
 9	adugo	adugo	NOUN	n	_	11	nmod	_	_
-10	imedu	imedu	NOUN	n	Number=Sgtv	9	nmod	_	_
+10	imedu	ime	NOUN	n	Number=Sgtv	9	nmod	_	_
 11	bukejewu	bukeje	ADP	posp	Nomzr=Rel	6	parataxis	_	_
 12	reo	reo	AUX	x	_	11	aux	_	_
 13	,	,	PUNCT	punct	_	11	punct	_	_
 14	adugo	adugo	NOUN	n	_	11	conj	_	_
-15	imedu	imedu	NOUN	n	Number=Sgtv	14	nmod	_	_
+15	imedu	ime	NOUN	n	Number=Sgtv	14	nmod	_	_
 16	,	,	PUNCT	punct	_	14	punct	_	_
 17	Bakororo	Bakororo	PROPN	propn	_	14	appos	_	_
 18	tugomagaia	tugomagaia	X	x	_	17	flat	_	_
@@ -15302,7 +15302,7 @@
 # text_por = Um homem veio ao meu encontro aqui na descida.Ele Disse Você chegou?
 # text_eng =
 1	Ia	ia	DET	det	Definite=Ind|PronType=Art	2	det	_	_
-2	imedu	imedu	NOUN	n	Number=Sgtv	3	nsubj	_	_
+2	imedu	ime	NOUN	n	Number=Sgtv	3	nsubj	_	_
 3	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0=are-godu=re
 4	woe	woe	ADV	adv	_	3	advmod	_	_
 5	itogi	itogi	ADP	posp	Number=Sing	3	obl	_	AutoLowConf=Yes
@@ -15712,7 +15712,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats
 # auto_tokens = 3/7
-1	Imedu	imedu	NOUN	n	Number=Sing	5	vocative	_	_
+1	Imedu	ime	NOUN	n	Number=Sgtv	5	vocative	_	_
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	pagare	pa	ADV	n	Clusivity=In|Mood=Ind|Number=Plur|Person=1	5	advmod	_	Auto=lemma+upos+xpos+feats
 4	are	a	PRON	bi	Mood=Ind|Number=Sing|Person=2	5	nsubj	_	_
@@ -15851,7 +15851,7 @@
 16	.	.	PUNCT	punct	_	_	punct	_	_
 17	,	,	PUNCT	punct	_	13	punct	_	_
 18	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-19	Imedu	imedu	NOUN	n	Number=Sing	13	nsubj	_	_
+19	Imedu	ime	NOUN	n	Number=Sgtv	13	nsubj	_	_
 20	,	,	PUNCT	punct	_	_	punct	_	_
 21	ca	ca	INTJ	intj	_	2	_	_	Auto=lemma+upos+xpos
 22	,	,	PUNCT	punct	_	21	punct	_	_
@@ -16012,7 +16012,7 @@
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
 3	padre	padre	NOUN	n	Number=Plur	4	nsubj	_	_
 4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-5	imedu	imedu	NOUN	n	Number=Sgtv	4	ccomp	_	_
+5	imedu	ime	NOUN	n	Number=Sgtv	4	ccomp	_	_
 6	!	!	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 109-4
@@ -17186,14 +17186,14 @@
 19	.	.	PUNCT	punct	_	18	punct	_	Auto=head
 
 # sent_id = 124-2
-# text = Boe bokware woe, dukodire awu itore kugure ekiarigodure, mare awu Pao Baru tadawu ierabrare kuricigore ei, dukodire ewi jokodu kare tuge boi koia .
+# text = Boe bokware woe, dukodire awu itore kugure ekiarigodure, mare awu Pao Baru tadawu iera barare kuricigore ei, dukodire ewi jokodu kare tuge boi koia .
 # text_por = Aqui não tem comida, por isso estes meus filhos estão tristes, mas nosso Pai do céu lhes ajuda muito, por isso eles não morrem de fome.
 # text_eng =
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 26/27
 1	Boe	Boe	PROPN	propn	Number=Plur	2	dep	_	Auto=deprel+head
-2	bokware	bokwa	AUX	aux	Polarity=Neg	22	parataxis	_	Auto=head
+2	bokware	bokwa	AUX	aux	Polarity=Neg	23	parataxis	_	Auto=head
 3	woe	woe	ADV	adv	_	2	advmod	_	Auto=head
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 5	dukodire	dukodi	ADV	adv	Mood=Ind	9	advmod	_	Auto=feats+head
@@ -17205,20 +17205,21 @@
 11	mare	mare	CCONJ	cconj	_	14	cc	_	Auto=deprel+head
 12	awu	awu	DET	dem	Deixis=Prox	13	det	_	Auto=deprel+head
 13	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	14	nsubj	_	Auto=deprel+head
-14	Baru	baru	NOUN	n	_	16	nmod	_	Auto=deprel+head
+14	Baru	baru	NOUN	n	_	17	nmod	_	Auto=deprel+head
 15	tadawu	tada	ADP	posp	Nomzr=Rel|Number=Sing|Person=3	14	case	_	Auto=deprel+head
-16	ierabrare	ierabra	NOUN	n	Mood=Ind	17	nsubj	_	AutoLowConf=Yes
-17	kuricigore	kuricigo	VERB	v	Mood=Ind	9	parataxis	_	_
-18	ei	ji	ADP	posp	Number=Plur|Person=3	17	obl	_	Morph=e=ji|Auto=deprel+head
-19	,	,	PUNCT	punct	_	17	punct	_	Auto=head
-20	dukodire	dukodi	ADV	adv	Mood=Ind	9	advmod	_	Auto=feats+head
-21	ewi	ewi	NOUN	n	Number=Plur|Person=3	22	nmod	_	AutoLowConf=Yes
-22	jokodu	jokodu	NOUN	n	_	0	root	_	_
-23	kare	karo	NOUN	n	Number=Plur	24	nsubj	_	Auto=deprel+head
-24	tuge	tuge	NOUN	n	Person=3	25	nmod	_	AutoLowConf=Yes
-25	boi	boi	NOUN	n	_	20	obl	_	Auto=lemma+upos+xpos+deprel+head
-26	koia	koia	ADP	posp	Number=Sing|Person=3	25	case	_	Morph=0-koia|Auto=deprel+head
-27	.	.	PUNCT	punct	_	20	punct	_	Auto=head
+16	iera	era	NOUN	n	Number=Sing|Person=3	17	nsubj	_	_
+17	barare	barare	VERB	v	Number=Sing|Person=3	18	nsubj	_	_
+18	kuricigore	kuricigo	VERB	v	Mood=Ind	9	parataxis	_	_
+19	ei	ji	ADP	posp	Number=Plur|Person=3	18	obl	_	Morph=e=ji|Auto=deprel+head
+20	,	,	PUNCT	punct	_	18	punct	_	Auto=head
+21	dukodire	dukodi	ADV	adv	Mood=Ind	9	advmod	_	Auto=feats+head
+22	ewi	ewi	NOUN	n	Number=Plur|Person=3	23	nmod	_	AutoLowConf=Yes
+23	jokodu	jokodu	NOUN	n	_	0	root	_	_
+24	kare	karo	NOUN	n	Number=Plur	25	nsubj	_	Auto=deprel+head
+25	tuge	tuge	NOUN	n	Person=3	26	nmod	_	AutoLowConf=Yes
+26	boi	boi	NOUN	n	_	21	obl	_	Auto=lemma+upos+xpos+deprel+head
+27	koia	koia	ADP	posp	Number=Sing|Person=3	26	case	_	Morph=0-koia|Auto=deprel+head
+28	.	.	PUNCT	punct	_	21	punct	_	Auto=head
 
 # sent_id = 124-3
 # text = Kocare aerudure ei akaregodu tabo .
@@ -17880,7 +17881,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 3 4
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	Imedu	imedu	NOUN	n	Number=Sing	1	ccomp	_	Auto=deprel+head
+2	Imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 130-2
@@ -17895,7 +17896,7 @@
 2	Ho	ho	INTJ	intj	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 3	!	!	PUNCT	punct	_	_	punct	_	_
 4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-5	Imedu	imedu	NOUN	n	Number=Sing	_	_	_	_
+5	Imedu	ime	NOUN	n	Number=Sgtv	_	_	_	_
 6	,	,	PUNCT	punct	_	_	punct	_	_
 7	akaregodure	akare	VERB	v	Mood=Ind	_	_	_	Auto=lemma|AutoLowConf=Yes
 8	?	?	PUNCT	punct	_	_	punct	_	_
@@ -17967,7 +17968,7 @@
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = 131-5
-# text = Awu Pao Aroe Eimejera ieraba rarere ii .
+# text = Awu Pao Aroe Eimejera iera bararere ii .
 # text_por = Ele disse Sim!
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -17976,10 +17977,11 @@
 1	Awu	awu	DET	dem	Deixis=Prox	2	det	_	Auto=deprel+head
 2	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	3	nmod	_	Auto=deprel+head
 3	Aroe	aroe	NOUN	n	Number=Plur	4	nsubj	_	Auto=feats+deprel+head
-4	Eimejera	imejera	NOUN	n	Number=Plur|Person=3	5	nsubj	_	Auto=deprel+head
-5	ierabararere	ierajekare	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
-6	ii	ji	ADP	posp	Number=Sing|Person=1	5	obl	_	Morph=i=ji|Auto=deprel+head
-7	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+4	Eimejera	imejera	NOUN	n	Number=Plur|Person=3	6	nsubj	_	Auto=deprel+head
+5	iera	era	NOUN	n	Number=Sing|Person=3	6	nsubj	_	_
+6	bararere	barare	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
+7	ii	ji	ADP	posp	Number=Sing|Person=1	6	obl	_	Morph=i=ji|Auto=deprel+head
+8	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 131-7
 # text = Oino rugadu .
@@ -18352,7 +18354,7 @@
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=deprel+head
 2	padre	padre	NOUN	n	_	3	nsubj	_	Auto=deprel+head
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
-4	Imedu	imedu	NOUN	n	Number=Sing	3	ccomp	_	Auto=deprel+head
+4	Imedu	ime	NOUN	n	Number=Sgtv	3	ccomp	_	Auto=deprel+head
 5	!	!	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 135-3
@@ -18728,7 +18730,7 @@
 5	itogi	itogi	ADP	posp	Number=Sing|Person=1	3	obl	_	AutoLowConf=Yes
 6	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 7	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-8	imedu	imedu	NOUN	n	Number=Sing	7	ccomp	_	Auto=deprel+head
+8	imedu	ime	NOUN	n	Number=Sgtv	7	ccomp	_	Auto=deprel+head
 9	!	!	PUNCT	punct	_	7	punct	_	Auto=head
 
 # sent_id = 139-2
@@ -18828,7 +18830,7 @@
 10	:	:	PUNCT	punct	_	8	punct	_	Auto=head+deprel
 11	,	,	PUNCT	punct	_	8	punct	_	Auto=head
 12	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0-ako=re|Auto=deprel+head
-13	Imedu	imedu	NOUN	n	Number=Sing	12	ccomp	_	Auto=deprel+head
+13	Imedu	ime	NOUN	n	Number=Sgtv	12	ccomp	_	Auto=deprel+head
 14	!	!	PUNCT	punct	_	12	punct	_	Auto=head
 
 # sent_id = 140-3
@@ -19334,7 +19336,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Imedu	imedu	NOUN	n	Number=Sing	2	nsubj	_	Auto=deprel+head
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nsubj	_	Auto=deprel+head
 2	moturewunure	moture	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes
 3	aki	aki	PRON	pron	Number=Sing|Person=2|PronType=Prs	2	obl	_	_
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
@@ -23469,7 +23471,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 3 4
 1	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	Imedu	imedu	NOUN	n	Number=Sing	1	ccomp	_	Auto=deprel+head
+2	Imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 174-2
@@ -24327,7 +24329,7 @@
 7	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
 8	Marigu	marigu	ADV	adv	_	7	advmod	_	Auto=head
 9	,	,	PUNCT	punct	_	7	punct	_	Auto=head
-10	imedu	imedu	NOUN	n	Number=Sgtv	7	parataxis	_	Auto=deprel+head
+10	imedu	ime	NOUN	n	Number=Sgtv	7	parataxis	_	Auto=deprel+head
 11	,	,	PUNCT	punct	_	10	punct	_	Auto=head
 12	paduwo	tu	VERB	vi	Clusivity=In|Mood=Sub|Number=Plur|Person=1	7	parataxis	_	Auto=deprel+head
 13	jice	jice	ADV	adv	_	12	advmod	_	Auto=head
@@ -24445,7 +24447,7 @@
 5	inai	ai	ADP	posp	Number=Sing|Person=1	4	obl	_	Auto=deprel+head
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 7	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-8	Imedu	imedu	NOUN	n	Number=Sing	7	ccomp	_	Auto=deprel+head
+8	Imedu	ime	NOUN	n	Number=Sgtv	7	ccomp	_	Auto=deprel+head
 9	!	!	PUNCT	punct	_	7	punct	_	Auto=head
 
 # sent_id = 183-4
@@ -25752,11 +25754,11 @@
 1	Icare	icare	ADV	adv	_	3	advmod	_	Auto=head
 2	etuomage	etuo	NOUN	n	Number=Plur|Person=3	3	nsubj	_	AutoLowConf=Yes
 3	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
-4	Imedu	imedu	NOUN	n	Number=Sing	3	ccomp	_	Auto=deprel+head
+4	Imedu	ime	NOUN	n	Number=Sgtv	3	ccomp	_	Auto=deprel+head
 5	,	,	PUNCT	punct	_	3	punct	_	Auto=head
-6	imedu	imedu	NOUN	n	Number=Sgtv	3	parataxis	_	Auto=deprel+head
+6	imedu	ime	NOUN	n	Number=Sgtv	3	parataxis	_	Auto=deprel+head
 7	,	,	PUNCT	punct	_	6	punct	_	Auto=head
-8	imedu	imedu	NOUN	n	Number=Sgtv	3	parataxis	_	Auto=deprel+head
+8	imedu	ime	NOUN	n	Number=Sgtv	3	parataxis	_	Auto=deprel+head
 9	,	,	PUNCT	punct	_	8	punct	_	Auto=head
 10	page	page	NOUN	n	Clusivity=In|Number=Plur	11	nmod	_	AutoLowConf=Yes
 11	jugo	jugo	NOUN	n	Number=Sing	3	parataxis	_	Auto=deprel+head
@@ -25786,17 +25788,18 @@
 5	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 197-2
-# text = Nowu, akerabararedo ii .
+# text = Nowu, akera bararedo ii .
 # text_por = Você, me ajude.
 # text_eng =
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=deprel+head
+1	Nowu	nowu	DET	dem	Deixis=Med	4	det	_	Auto=deprel+head
 2	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-3	akerabararedo	akeraegare	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	AutoLowConf=Yes
-4	ii	ji	ADP	posp	Number=Sing|Person=1	3	obl	_	Morph=i=ji|Auto=deprel+head
-5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
+3	akera	era	NOUN	n	Number=Sing|Person=2	4	obj	_	_
+4	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+5	ii	ji	ADP	posp	Number=Sing|Person=1	4	obl	_	Morph=i=ji|Auto=deprel+head
+6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 197-3
 # text = Itaregodumodukare awu ike jugo apo .
@@ -25841,17 +25844,18 @@
 8	.	.	PUNCT	punct	_	7	punct	_	Auto=head
 
 # sent_id = 197-7
-# text = Akire amode akerabararedo ii .
+# text = Akire amode akera bararedo ii .
 # text_por = É você que vai me ajudar.,Assim falavam brincando alegres.
 # text_eng =
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Akire	aki	PRON	pron	Mood=Ind|Number=Sing|Person=2	3	nsubj	_	Auto=head
-2	amode	a	PRON	bi	Mood=Ind|Number=Sing|Person=2|Status=Irr	3	nsubj	_	Auto=deprel+head
-3	akerabararedo	akeraegare	VERB	v	Number=Sing|Person=2|Voice=Cau	0	root	_	AutoLowConf=Yes
-4	ii	ji	ADP	posp	Number=Sing|Person=1	3	obl	_	Morph=i=ji|Auto=deprel+head
-5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
+1	Akire	aki	PRON	pron	Mood=Ind|Number=Sing|Person=2	4	nsubj	_	Auto=head
+2	amode	a	PRON	bi	Mood=Ind|Number=Sing|Person=2|Status=Irr	4	nsubj	_	Auto=deprel+head
+3	akera	era	NOUN	n	Number=Sing|Person=2	4	obj	_	_
+4	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+5	ii	ji	ADP	posp	Number=Sing|Person=1	4	obl	_	Morph=i=ji|Auto=deprel+head
+6	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 197-8
 # text = Nono tuwoadu tabo, tuiegare tabo .
@@ -26338,7 +26342,7 @@
 2	makai	makai	ADP	posp	Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 4	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-ako=re|Auto=deprel+head
-5	imedu	imedu	NOUN	n	Number=Sing	4	ccomp	_	Auto=deprel+head
+5	imedu	ime	NOUN	n	Number=Sgtv	4	ccomp	_	Auto=deprel+head
 6	,	,	PUNCT	punct	_	4	punct	_	Auto=head
 7	akerogu	ke	NOUN	n	Degree=Dim|Number=Sing|Person=2	4	parataxis	_	Auto=deprel+head
 8	reo	reo	AUX	aux	_	7	aux	_	Auto=head
@@ -35151,7 +35155,7 @@
 # orig_ids = 1 2 5 6
 1	Icare	icare	ADV	adv	_	2	advmod	_	Auto=head
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
-3	Imedu	imedu	NOUN	n	Number=Sing	2	ccomp	_	Auto=deprel+head
+3	Imedu	ime	NOUN	n	Number=Sgtv	2	ccomp	_	Auto=deprel+head
 4	!	!	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 303-2
@@ -35243,7 +35247,7 @@
 4	mato	mato	ADV	adv	_	1	advmod	_	Auto=head
 5	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 6	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-7	imedu	imedu	NOUN	n	Number=Sing	6	ccomp	_	Auto=deprel+head
+7	imedu	ime	NOUN	n	Number=Sgtv	6	ccomp	_	Auto=deprel+head
 8	!	!	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 304-5
@@ -35722,7 +35726,7 @@
 # text_eng =
 1	Icare	icare	ADV	adv	_	2	advmod	_	_
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-3	imedu	imedu	NOUN	n	Number=Sgtv	2	ccomp	_	_
+3	imedu	ime	NOUN	n	Number=Sgtv	2	ccomp	_	_
 4	!	!	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 308-2
@@ -36143,9 +36147,9 @@
 7	itae	ae	ADP	posp	Number=Sing|Person=1	5	obl	_	Auto=deprel+head
 8	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 9	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-10	imedu	imedu	NOUN	n	Number=Sing	9	ccomp	_	Auto=deprel+head
+10	imedu	ime	NOUN	n	Number=Sgtv	9	ccomp	_	Auto=deprel+head
 11	,	,	PUNCT	punct	_	9	punct	_	Auto=head
-12	imedu	imedu	NOUN	n	Number=Sgtv	9	conj	_	Auto=deprel+head
+12	imedu	ime	NOUN	n	Number=Sgtv	9	conj	_	Auto=deprel+head
 13	!	!	PUNCT	punct	_	9	punct	_	Auto=head
 
 # sent_id = 311-6
@@ -36388,7 +36392,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
 # orig_ids = 1 2 3 6 7
-1	Imedu	imedu	NOUN	n	Number=Sing	2	nmod	_	Auto=deprel+head
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nmod	_	Auto=deprel+head
 2	iwagedu	bakedu	NOUN	n	Number=Sing|Person=1	4	nsubj	_	_
 3	...	...	PUNCT	punct	_	2	punct	_	Auto=head
 4	ekawadunure	ekawadu	VERB	v	Aspect=Prog|Mood=Ind|Number=Plur	0	root	_	Auto=lemma+deprel+head|AutoLowConf=Yes
@@ -36418,7 +36422,7 @@
 3	biri	biri	NOUN	n	_	0	root	_	Auto=deprel+head
 4	ta	ta	X	x	_	3	flat	_	Auto=lemma+upos+xpos+deprel+head
 5	,	,	PUNCT	punct	_	3	punct	_	Auto=head
-6	imedu	imedu	NOUN	n	Number=Sgtv	7	nmod	_	Auto=deprel+head
+6	imedu	ime	NOUN	n	Number=Sgtv	7	nmod	_	Auto=deprel+head
 7	iwagedu	bakedu	NOUN	n	Number=Sing|Person=1	8	nsubj	_	_
 8	okwakuguwo	okwakugu	VERB	v	Mood=Sub|Number=Sing|Person=3	3	parataxis	_	AutoLowConf=Yes
 9	.	.	PUNCT	punct	_	8	punct	_	Auto=head
@@ -38228,8 +38232,9 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
-1	Jokuji	jokuji	ADP	posp	Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
-2	.	.	PUNCT	punct	_	1	punct	_	Auto=head
+1	Joku	joku	NOUN	n	Number=Sing|Person=3	0	root	_	_
+2	ji	ji	ADP	posp	Number=Sing|Person=3	1	case	_	Morph=0-ji
+3	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 335-7
 # text = Oinore aekure kodire ipagudure awogai !
@@ -38265,7 +38270,7 @@
 # orig_ids = 1 2 5 6 7 8 9 10
 1	Icare	icare	ADV	adv	_	2	advmod	_	Auto=head
 2	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re|Auto=deprel+head
-3	imedu	imedu	NOUN	n	Number=Sgtv	2	ccomp	_	Auto=deprel+head
+3	imedu	ime	NOUN	n	Number=Sgtv	2	ccomp	_	Auto=deprel+head
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 5	akire	aki	PRON	pron	Mood=Ind|Number=Sing|Person=2	6	nsubj	_	Auto=head
 6	akonagodure	onagodu	VERB	v	Mood=Ind	2	parataxis	_	Auto=lemma+deprel+head
@@ -49199,7 +49204,7 @@
 1	Itaiwore	aiwo	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	_
 2	:	:	PUNCT	punct	_	1	punct	_	Auto=head+deprel
 3	Jugo	jugo	PROPN	propn	_	6	nsubj	_	Auto=lemma+upos+xpos+deprel+head
-4	imedu	imedu	NOUN	n	Number=Sgtv	3	nmod	_	Auto=deprel+head
+4	imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=deprel+head
 5	,	,	PUNCT	punct	_	3	punct	_	Auto=head
 6	kuricigore	kuricigo	VERB	v	Mood=Ind	1	parataxis	_	_
 7	rugadu	rugadu	ADV	adv	_	6	advmod	_	Auto=head
@@ -49736,7 +49741,7 @@
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	tonaregedu	onarege	NOUN	n	Number=Sgtv|Person[psor]=3|Reflex=Yes	4	nmod	_	Auto=deprel+head
 3	ai	ji	ADP	posp	Number=Sing|Person=3	2	case	_	Auto=deprel+head
-4	Imedu	imedu	NOUN	n	Number=Sing	1	ccomp	_	Auto=deprel+head
+4	Imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=deprel+head
 5	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 6	page	page	NOUN	n	Clusivity=In|Number=Plur	7	nmod	_	AutoLowConf=Yes
 7	jugo	jugo	NOUN	n	Number=Sing	1	parataxis	_	Auto=deprel+head
@@ -50742,7 +50747,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 6/6
-1	Imedu	imedu	NOUN	n	Number=Sing	2	nsubj	_	Auto=deprel+head
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nsubj	_	Auto=deprel+head
 2	rogu	rogu	X	x	Degree=Dim	0	root	_	Auto=lemma+upos+xpos+deprel+head
 3	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 4	akerogu	ke	NOUN	n	Degree=Dim|Number=Sing|Person=2	2	parataxis	_	Auto=deprel+head
@@ -51587,7 +51592,7 @@
 # auto_tokens = 21/21
 1	Mare	mare	CCONJ	cconj	_	6	cc	_	Auto=head
 2	kuredogedu	kuredogedu	NOUN	n	Number=Sgtv	6	nsubj	_	AutoLowConf=Yes
-3	imedu	imedu	NOUN	n	Number=Sgtv	2	nmod	_	Auto=deprel+head
+3	imedu	ime	NOUN	n	Number=Sgtv	2	nmod	_	Auto=deprel+head
 4	emare	ema	PRON	pron	Mood=Ind|Number=Sing|Person=3|PronType=Prs	5	nmod	_	_
 5	iera	era	NOUN	n	Number=Sing	6	nsubj	_	_
 6	kabidure	kabidu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
@@ -54366,7 +54371,7 @@
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	itonaregedu	onarege	PROPN	propn	Number=Sgtv	1	ccomp	_	AutoLowConf=Yes
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	imedu	imedu	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=deprel+head
+4	imedu	ime	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=deprel+head
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=head
 6	iorubodare	iorubodare	NOUN	n	Number=Sing|Person=1	4	parataxis	_	Auto=deprel+head
 7	,	,	PUNCT	punct	_	6	punct	_	Auto=head
@@ -55955,7 +55960,7 @@
 2	imedugodure	medu	VERB	v	Mood=Ind	0	root	_	Auto=lemma+deprel+head
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 4	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-ako=re|Auto=deprel+head
-5	imedu	imedu	NOUN	n	Number=Sing	4	ccomp	_	Auto=deprel+head
+5	imedu	ime	NOUN	n	Number=Sgtv	4	ccomp	_	Auto=deprel+head
 6	,	,	PUNCT	punct	_	4	punct	_	Auto=head
 7	woere	woe	ADV	adv	Mood=Ind	8	advmod	_	Auto=head
 8	unudure	nudu	VERB	v	Mood=Ind|Number=Sing|Person=3	4	parataxis	_	Auto=deprel+head
@@ -56119,9 +56124,9 @@
 # auto_tokens = 4/5
 # orig_ids = 1 4 5 6 7
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	imedu	imedu	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=deprel+head
+2	imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=deprel+head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	imedu	imedu	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=deprel+head
+4	imedu	ime	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=deprel+head
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 466-13
@@ -56268,7 +56273,7 @@
 5	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-ako=re|Auto=deprel+head
 7	pugeje	pugeje	ADV	adv	_	6	advmod	_	Auto=head
-8	Imedu	imedu	NOUN	n	Number=Sing	6	obl	_	Auto=deprel+head
+8	Imedu	ime	NOUN	n	Number=Sgtv	6	obl	_	Auto=deprel+head
 9	!	!	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 467-11
@@ -56278,7 +56283,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 2/2
-1	Imedu	imedu	NOUN	n	Number=Sing	0	root	_	Auto=deprel+head
+1	Imedu	ime	NOUN	n	Number=Sgtv	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 467-12
@@ -56288,7 +56293,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = head,deprel
 # auto_tokens = 2/2
-1	Imedu	imedu	NOUN	n	Number=Sing	0	root	_	Auto=deprel+head
+1	Imedu	ime	NOUN	n	Number=Sgtv	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 467-13
@@ -56680,7 +56685,7 @@
 4	pugeje	pugeje	ADV	adv	_	3	advmod	_	Auto=head
 5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 6	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0-ako=re|Auto=head
-7	imedu	imedu	NOUN	n	Number=Sing	6	ccomp	_	Auto=deprel+head
+7	imedu	ime	NOUN	n	Number=Sgtv	6	ccomp	_	Auto=deprel+head
 8	!	!	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 469-11
@@ -57814,7 +57819,7 @@
 10	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 11	akaregodure	akare	VERB	v	Mood=Ind	10	ccomp	_	Auto=lemma+deprel+head|AutoLowConf=Yes
 12	,	,	PUNCT	punct	_	11	punct	_	Auto=head
-13	imedu	imedu	NOUN	n	Number=Sgtv	11	obl	_	Auto=deprel+head
+13	imedu	ime	NOUN	n	Number=Sgtv	11	obl	_	Auto=deprel+head
 14	?	?	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 476-7
@@ -58230,7 +58235,7 @@
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=head
 6	mare	mare	CCONJ	cconj	_	11	cc	_	Auto=deprel+head
 7	,	,	PUNCT	punct	_	6	punct	_	Auto=head
-8	imedu	imedu	NOUN	n	Number=Sgtv	6	parataxis	_	Auto=deprel+head
+8	imedu	ime	NOUN	n	Number=Sgtv	6	parataxis	_	Auto=deprel+head
 9	,	,	PUNCT	punct	_	8	punct	_	Auto=head
 10	akaba	a	VERB	v	Mood=Imp|Number=Sing|Person=2	11	nsubj	_	Auto=lemma+deprel+head
 11	itodudo	itodu	VERB	vt	Number=Sing|Person=1|Voice=Cau	4	conj	_	AutoLowConf=Yes
@@ -59746,7 +59751,7 @@
 1	Icare	icare	ADV	adv	_	3	advmod	_	Auto=head
 2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	Auto=deprel+head
 3	itonaregedu	onarege	NOUN	n	Number=Sgtv|Number[psor]=Sing|Person[psor]=1	0	root	_	AutoLowConf=Yes
-4	imedu	imedu	NOUN	n	Number=Sgtv	3	nmod	_	Auto=deprel+head
+4	imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=deprel+head
 5	,	,	PUNCT	punct	_	3	punct	_	Auto=head
 6	rico	rico	NOUN	n	_	3	conj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 7	raire	rai	ADV	adv	Mood=Ind	6	advmod	_	_
@@ -62155,7 +62160,7 @@
 4	,	,	PUNCT	punct	_	3	punct	_	Auto=head
 5	dukeje	dukeje	ADV	adv	_	8	advmod	_	Auto=xpos+deprel+head+upos
 6	ia	ia	DET	det	Definite=Ind|PronType=Art	7	det	_	Auto=deprel+head
-7	imedu	imedu	NOUN	n	Number=Sgtv	8	nsubj	_	Auto=deprel+head
+7	imedu	ime	NOUN	n	Number=Sgtv	8	nsubj	_	Auto=deprel+head
 8	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0-ako=re|Auto=deprel+head
 9	Taedadudo	taedadu	PROPN	propn	Number=Plur	8	ccomp	_	AutoLowConf=Yes
 10	!	!	PUNCT	punct	_	8	punct	_	Auto=head
@@ -91444,16 +91449,17 @@
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 635-13
-# text = Pamodukare pagerabararedo ji .
+# text = Pamodukare pagera bararedo ji .
 # text_por = Chega!
 # text_eng =
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Pamodukare	pa	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	2	nsubj	_	_
-2	pagerabararedo	pageraegare	VERB	v	Clusivity=In|Number=Plur|Person=1|Voice=Cau	0	root	_	AutoLowConf=Yes
-3	ji	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=0-ji|Auto=head
-4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
+1	Pamodukare	pa	PRON	bi	Clusivity=In|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	3	nsubj	_	_
+2	pagera	era	NOUN	n	Clusivity=In|Number=Plur|Person=1	3	obj	_	_
+3	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+4	ji	ji	ADP	posp	Number=Sing|Person=3	3	obl	_	Morph=0-ji|Auto=head
+5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 635-14
 # text = Urugadu !
@@ -93161,7 +93167,7 @@
 14	bogai	bogai	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-bogai|Auto=deprel+head
 15	,	,	PUNCT	punct	_	13	punct	_	Auto=head
 16	woewu	woewu	DET	dem	_	17	det	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-17	imedu	imedu	NOUN	n	Number=Sgtv	3	obl	_	Auto=deprel+head
+17	imedu	ime	NOUN	n	Number=Sgtv	3	obl	_	Auto=deprel+head
 18	bogai	bogai	ADP	posp	Number=Sing|Person=3	17	case	_	Morph=0-bogai|Auto=deprel+head
 19	,	,	PUNCT	punct	_	3	punct	_	Auto=head
 20	woewu	woewu	NOUN	n	_	21	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
@@ -98533,7 +98539,7 @@
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 670-5
-# text = Mare awu Pao Pemo iera brarere cei .
+# text = Mare awu Pao Pemo iera bararere cei .
 # text_por = Virei -me um pouco assim para trás.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -98543,8 +98549,8 @@
 2	awu	awu	DET	dem	Deixis=Prox	4	det	_	Auto=deprel+head
 3	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	4	nmod	_	Auto=deprel+head
 4	Pemo	Pemo	PROPN	propn	_	6	nsubj	_	Auto=deprel+head
-5	iera	era	NOUN	n	_	6	nsubj	_	Auto=lemma+upos+xpos+deprel+head
-6	brarere	brare	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
+5	iera	era	NOUN	n	Number=Sing|Person=3	6	nsubj	_	Auto=lemma+upos+xpos+deprel+head
+6	bararere	barare	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
 7	cei	ji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	6	obl	_	Auto=deprel+head
 8	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
@@ -106292,7 +106298,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=deprel+head
-2	imedu	imedu	NOUN	n	Number=Sgtv	3	nmod	_	Auto=deprel+head
+2	imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=deprel+head
 3	ako	ako	NOUN	n	Number=Sing|Person=3	4	nsubj	_	Auto=upos+xpos+deprel+head
 4	kagadodunure	kaga	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+deprel+head+feats|AutoLowConf=Yes
 5	pai	ji	ADP	posp	Clusivity=In|Number=Plur|Person=1	4	obl	_	_
@@ -107573,7 +107579,7 @@
 3	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 712-12
-# text = Pedro akore tumugumode woe 30 dias tuwo tugerabararedo awu Padreji .
+# text = Pedro akore tumugumode woe 30 dias tuwo tugera bararedo awu Padreji .
 # text_por = Eu disse Aqui que eu vou virar a cabeça um pouco.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -107585,11 +107591,12 @@
 4	woe	woe	ADV	adv	_	3	advmod	_	Auto=head
 5	30	root	NOUN	n	_	3	obl	_	Auto=upos+xpos+deprel+head|AutoLowConf=Yes
 6	dias	dias	NOUN	n	_	5	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-7	tuwo	tu	PRON	bi	Mood=Sub|Person=3	8	nsubj	_	_
-8	tugerabararedo	tugeregare	VERB	v	Person=3|Reflex=Yes|Voice=Cau	3	parataxis	_	AutoLowConf=Yes
-9	awu	awu	DET	dem	Deixis=Prox	10	det	_	Auto=deprel+head
-10	Padreji	padreji	PROPN	propn	_	8	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-11	.	.	PUNCT	punct	_	8	punct	_	Auto=head
+7	tuwo	tu	PRON	bi	Mood=Sub|Person=3	9	nsubj	_	_
+8	tugera	era	NOUN	n	Person=3|Reflex=Yes	9	obj	_	_
+9	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	3	parataxis	_	_
+10	awu	awu	DET	dem	Deixis=Prox	11	det	_	Auto=deprel+head
+11	Padreji	padreji	PROPN	propn	_	9	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+12	.	.	PUNCT	punct	_	9	punct	_	Auto=head
 
 # sent_id = 712-13
 # text = Inagore Woere icare imode itaora mekido biega tu je, biega tu je, oinore inagore .
@@ -110546,7 +110553,7 @@
 5	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 728-4
-# text = Ure tuiodo krai etobado ierabrarere ei pobeduji .
+# text = Ure tuiodo krai etobado iera bararere ei pobeduji .
 # text_por = Ele segurou um com as pernas e o outro com os braços e os manteve imóveis.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -110556,10 +110563,11 @@
 2	tuiodo	tuio	VERB	v	Person=3|Reflex=Yes|Voice=Cau	4	obj	_	AutoLowConf=Yes
 3	krai	krai	ADP	posp	Number=Sing|Person=3	2	obl	_	AutoLowConf=Yes
 4	etobado	etoba	VERB	v	Number=Plur|Person=3|Voice=Cau	0	root	_	AutoLowConf=Yes
-5	ierabrarere	ierabrare	VERB	v	Mood=Ind|Number=Sing|Person=3	4	obl	_	AutoLowConf=Yes
-6	ei	ji	ADP	posp	Number=Plur|Person=3	5	obl	_	Morph=e=ji|Auto=deprel+head
-7	pobeduji	pobeduji	ADP	posp	Person=3	5	obl	_	AutoLowConf=Yes
-8	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+5	iera	era	NOUN	n	Number=Sing|Person=3	6	nsubj	_	_
+6	bararere	barare	VERB	v	Mood=Ind|Number=Sing|Person=3	4	obl	_	_
+7	ei	ji	ADP	posp	Number=Plur|Person=3	6	obl	_	Morph=e=ji|Auto=deprel+head
+8	pobeduji	pobeduji	ADP	posp	Person=3	6	obl	_	AutoLowConf=Yes
+9	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 728-5
 # text = Ere tuiagu ika okwado pobo to .
@@ -111461,7 +111469,7 @@
 2	botão	botão	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 3	tugu	tugu	VERB	v	Number=Sing|Person=3	0	root	_	Morph=0-tugu
 4	jewu	jewu	DET	dem	Deixis=Nvis	_	_	_	Auto=lemma+upos+xpos
-5	imedu	imedu	NOUN	n	Number=Sgtv	_	_	_	_
+5	imedu	ime	NOUN	n	Number=Sgtv	_	_	_	_
 6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
 7	inai	ai	ADP	posp	Number=Sing|Person=1	_	_	_	_
 8	!	!	PUNCT	punct	_	_	punct	_	_
@@ -132245,7 +132253,7 @@
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = 835-14
-# text = Nowu Mestredoge ekerabrarere pui Boe eke ji: pejaoji, aroeji, macaraoji, parinaji, açucaji, capeji, jugurewu kaguruji, kaji, koduji, alhoji, ce boraji, kumara bapoarewu ji .
+# text = Nowu Mestredoge ekera bararere pui Boe eke ji: pejaoji, aroeji, macaraoji, parinaji, açucaji, capeji, jugurewu kaguruji, kaji, koduji, alhoji, ce boraji, kumara bapoarewu ji .
 # text_por =
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -132254,40 +132262,41 @@
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
 1	Nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
 2	Mestredoge	mestre	NOUN	n	Number=Plur	_	_	_	Auto=lemma|AutoLowConf=Yes
-3	ekerabrarere	ekerjekare	VERB	v	Mood=Ind|Number=Plur|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-4	pui	pui	PRON	pron	PronType=Rcp	_	_	_	_
-5	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
-6	eke	ke	NOUN	n	Number=Plur|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
-7	ji	ji	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-ji
-8	:	:	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos
-9	pejaoji	pejaoji	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-10	,	,	PUNCT	punct	_	_	punct	_	_
-11	aroeji	aroeji	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-12	,	,	PUNCT	punct	_	_	punct	_	_
-13	macaraoji	macaraoji	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-14	,	,	PUNCT	punct	_	_	punct	_	_
-15	parinaji	parinaji	ADP	posp	Number=Plur	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-16	,	,	PUNCT	punct	_	_	punct	_	_
-17	açucaji	açucaji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-18	,	,	PUNCT	punct	_	_	punct	_	_
-19	capeji	capeji	ADP	posp	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-20	,	,	PUNCT	punct	_	_	punct	_	_
-21	jugurewu	jugurewu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-22	kaguruji	kaguruji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-23	,	,	PUNCT	punct	_	_	punct	_	_
-24	kaji	kaji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-25	,	,	PUNCT	punct	_	_	punct	_	_
-26	koduji	koduji	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-27	,	,	PUNCT	punct	_	_	punct	_	_
-28	alhoji	alhoji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-29	,	,	PUNCT	punct	_	_	punct	_	_
-30	ce	ce	ADP	posp	Number=Sing|Person=3	_	_	_	_
-31	boraji	boraji	ADP	posp	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-32	,	,	PUNCT	punct	_	_	punct	_	_
-33	kumara	kumara	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-34	bapoarewu	bapoarewu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	_
-35	ji	ji	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-ji
-36	.	.	PUNCT	punct	_	_	punct	_	_
+3	ekera	era	NOUN	n	Number=Plur|Person=3	4	nsubj	_	_
+4	bararere	barare	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	_
+5	pui	pui	PRON	pron	PronType=Rcp	_	_	_	_
+6	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	_
+7	eke	ke	NOUN	n	Number=Plur|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
+8	ji	ji	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-ji
+9	:	:	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos
+10	pejaoji	pejaoji	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+11	,	,	PUNCT	punct	_	_	punct	_	_
+12	aroeji	aroeji	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+13	,	,	PUNCT	punct	_	_	punct	_	_
+14	macaraoji	macaraoji	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+15	,	,	PUNCT	punct	_	_	punct	_	_
+16	parinaji	parinaji	ADP	posp	Number=Plur	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+17	,	,	PUNCT	punct	_	_	punct	_	_
+18	açucaji	açucaji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+19	,	,	PUNCT	punct	_	_	punct	_	_
+20	capeji	capeji	ADP	posp	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+21	,	,	PUNCT	punct	_	_	punct	_	_
+22	jugurewu	jugurewu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+23	kaguruji	kaguruji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+24	,	,	PUNCT	punct	_	_	punct	_	_
+25	kaji	kaji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+26	,	,	PUNCT	punct	_	_	punct	_	_
+27	koduji	koduji	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+28	,	,	PUNCT	punct	_	_	punct	_	_
+29	alhoji	alhoji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
+30	,	,	PUNCT	punct	_	_	punct	_	_
+31	ce	ce	ADP	posp	Number=Sing|Person=3	_	_	_	_
+32	boraji	boraji	ADP	posp	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+33	,	,	PUNCT	punct	_	_	punct	_	_
+34	kumara	kumara	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+35	bapoarewu	bapoarewu	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	_
+36	ji	ji	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-ji
+37	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 836-1
 # text = Ere nowu aria meriri kurirewuge erego toro boe eke jace .
@@ -132452,7 +132461,7 @@
 6	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 837-7
-# text = Ure togwa kurido Boe etai, Pao Pemo bogai, ure bie ierabrarewo Boe ei...
+# text = Ure togwa kurido Boe etai, Pao Pemo bogai, ure bie iera bararewo Boe ei...
 # text_source = Ure togwa kurido Boe etai, Pao Pemo bogai, ure bie ierabrarewo Boei.. .
 # text_por = Eles se alegravam com a roça e se alegravam também com o Mestre.
 # text_eng =
@@ -132472,10 +132481,11 @@
 10	,	,	PUNCT	punct	_	_	punct	_	_
 11	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	nsubj	_	Morph=u=re
 12	bie	bie	VERB	vt	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
-13	ierabrarewo	iokwage	VERB	v	Mood=Sub|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-14	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-15	ei	ji	ADP	posp	Number=Plur|Person=3	14	case	_	Morph=e=ji
-16	...	...	PUNCT	punct	_	_	_	_	_
+13	iera	era	NOUN	n	Number=Sing|Person=3	14	nsubj	_	_
+14	bararewo	barare	VERB	v	Mood=Sub|Number=Sing|Person=3	_	_	_	_
+15	Boe	Boe	PROPN	propn	Number=Plur	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+16	ei	ji	ADP	posp	Number=Plur|Person=3	15	case	_	Morph=e=ji
+17	...	...	PUNCT	punct	_	_	_	_	_
 
 # sent_id = 837-8
 # text = Icare Boe ekudugodure tuiegare tabo boepaji, tuiegare tabo tumaragoduji .
@@ -132949,23 +132959,17 @@
 # text = Tagado tabiji !
 # text_por =
 # text_eng =
-# auto_annotation = pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 3/3
-1	Tagado	taga	VERB	v	Number=Plur|Person=2	0	root	_	AutoLowConf=Yes
-2	tabiji	piji	ADP	posp	Clusivity=Ex|Number=Plur|Person=2	1	obl	_	Auto=deprel+head
+1	Tagado	kado	VERB	v	Number=Plur|Person=2	0	root	_	_
+2	tabiji	piji	ADP	posp	Number=Plur|Person=2	1	obl	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 839-17
 # text = Taeku jado !
-# text_por =
-# text_eng =
-# auto_annotation = pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 3/3
-1	Taeku	taeku	NOUN	n	Number=Plur|Person=2	2	nsubj	_	AutoLowConf=Yes
+# text_por = Abri os olhos!
+# text_eng = Open your eyes!
+1	Taeku	joku	NOUN	n	Number=Plur|Person=2	2	nsubj	_	_
 2	jado	ja	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
-3	!	!	PUNCT	punct	_	2	punct	_	Auto=head
+3	!	!	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = 840-1
 # text = A!..Boere nowu turo oino jiwu akedudo taci, icare Boe eture .
@@ -135247,7 +135251,7 @@
 6	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 853-2
-# text = Awu penowe oinore erore jokuji !
+# text = Awu penowe oinore erore joku ji !
 # text_por = Os mosquitos lambe-olho amontoavam-se nos olhos dele e ele os espantava com a mão.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -135257,8 +135261,9 @@
 2	penowe	penowe	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 3	oinore	oino	ADV	adv	Mood=Ind	2	advmod	_	Morph=oino=re|Auto=head
 4	erore	ro	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=deprel+head
-5	jokuji	jokuji	ADP	posp	Number=Sing|Person=3	4	obl	_	AutoLowConf=Yes
-6	!	!	PUNCT	punct	_	4	punct	_	Auto=head
+5	joku	joku	NOUN	n	Number=Sing|Person=3	4	obl	_	_
+6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
+7	!	!	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 853-3
 # text = Oinore iera rore ei .
@@ -152979,15 +152984,16 @@
 7	.	.	PUNCT	punct	_	4	punct	_	Auto=head
 
 # sent_id = 935-21
-# text = Ierabrarewo ai .
+# text = Iera bararewo ai .
 # text_por =
 # text_eng =
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	Ierabrarewo	iokwage	VERB	v	Mood=Sub|Number=Sing|Person=1	0	root	_	AutoLowConf=Yes
-2	ai	ji	ADP	posp	Number=Sing|Person=3	1	obl	_	Auto=deprel+head
-3	.	.	PUNCT	punct	_	1	punct	_	Auto=head
+1	Iera	era	NOUN	n	Number=Sing|Person=3	2	nsubj	_	_
+2	bararewo	barare	VERB	v	Mood=Sub|Number=Sing|Person=3	0	root	_	_
+3	ai	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Auto=deprel+head
+4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 936-1
 # text = Nowu ako oinowuge etore eiore pugeje .
@@ -153022,7 +153028,7 @@
 8	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 936-3
-# text = Ia akore Nowure ierabraremode ai .
+# text = Ia akore Nowure iera bararemode ai .
 # text_por = Um outro disse Ele vai ajudar você.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -153031,10 +153037,11 @@
 # orig_ids = 1 2 5 6 7 8
 1	Ia	ia	DET	det	Definite=Ind|PronType=Art	2	nsubj	_	Auto=deprel+head
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re|Auto=deprel+head
-3	Nowure	nowu	PROPN	propn	_	4	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-4	ierabraremode	ierabrare	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	2	ccomp	_	Auto=lemma+deprel+head|AutoLowConf=Yes
-5	ai	ji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=deprel+head
-6	.	.	PUNCT	punct	_	2	punct	_	Auto=head
+3	Nowure	nowu	PROPN	propn	_	5	nsubj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+4	iera	era	NOUN	n	Number=Sing|Person=3	5	nsubj	_	_
+5	bararemode	barare	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	2	ccomp	_	Auto=head+deprel
+6	ai	ji	ADP	posp	Number=Sing|Person=3	5	obl	_	Auto=deprel+head
+7	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 936-4
 # text = Nowure umode boedo turugadu atogi .
@@ -154860,7 +154867,7 @@
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 944-16
-# text = Egore awu Pao umoduie tugerabararedo ii .
+# text = Egore awu Pao umoduie tugera bararedo ii .
 # text_por =
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -154869,10 +154876,11 @@
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	awu	awu	DET	dem	Deixis=Prox	3	det	_	Auto=deprel+head
 3	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	4	nsubj	_	Auto=deprel+head
-4	umoduie	u	NOUN	n	Number=Sing|Person=3	5	nsubj	_	_
-5	tugerabararedo	tugeregare	VERB	v	Person=3|Voice=Cau	1	ccomp	_	AutoLowConf=Yes
-6	ii	ji	ADP	posp	Number=Sing|Person=1	5	obl	_	Morph=i=ji|Auto=deprel+head
-7	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+4	umoduie	u	NOUN	n	Number=Sing|Person=3	6	nsubj	_	_
+5	tugera	era	NOUN	n	Person=3|Reflex=Yes	6	obj	_	_
+6	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	1	ccomp	_	_
+7	ii	ji	ADP	posp	Number=Sing|Person=1	6	obl	_	Morph=i=ji|Auto=deprel+head
+8	.	.	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 944-17
 # text = Egore mmmmm, toragudu akedukeje, dutabore ere tugeragu ikeraji .
@@ -162821,7 +162829,7 @@
 # text_eng =
 1	iorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 2	ia	ia	DET	dem	Definite=Ind|PronType=Art	3	det	_	_
-3	imedu	imedu	NOUN	n	Number=Sgtv	1	obl	_	_
+3	imedu	ime	NOUN	n	Number=Sgtv	1	obl	_	_
 4	kabagururewu	kabagururewu	NOUN	n	Mood=Ind|Nomzr=Rel	3	nmod	_	_
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	PosMorphAnnot=AI:FEATS|Morph=0-ji
 6	tuwai	bai	NOUN	n	Number=Sing|Reflex=Yes	7	nmod	_	_
@@ -164695,7 +164703,7 @@
 # text_por = um homem, algum homem, outro homem.
 # text_eng = 
 1	ia	ia	DET	dem	Definite=Ind|PronType=Art	2	det	_	_
-2	imedu	imedu	NOUN	n	Number=Sgtv	0	root	_	_
+2	imedu	ime	NOUN	n	Number=Sgtv	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
 # sent_id = dic_0605
@@ -165788,7 +165796,7 @@
 # text = imedu kidurewunure imi .
 # text_por = eu sou um homem infeliz.
 # text_eng = 
-1	imedu	imedu	NOUN	n	Number=Sgtv	0	root	_	_
+1	imedu	ime	NOUN	n	Number=Sgtv	0	root	_	_
 2	kidurewunure	kidurewu	NOUN	n	Aspect=Prog|Mood=Ind|Number=Sing|Person=1	1	nmod	_	_
 3	imi	imi	PRON	pron	Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
 4	.	.	PUNCT	punct	_	2	punct	_	_
@@ -168110,7 +168118,7 @@
 # text_eng = 
 1	Aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	3	acl	_	Morph=0=are-godu=re
 2	woewu	woe	ADV	adv	Nomzr=Rel	4	advmod	_	_
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	_
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	_
 4	pemegare	pemega	NOUN	n	Mood=Ind	0	root	_	_
 5	.	.	PUNCT	punct	_	4	punct	_	_
 
@@ -171940,7 +171948,7 @@
 6	kodu	kodu	NOUN	n	_	9	nmod	_	Gloss=forte,força
 7	remawure	rema	NOUN	n	Mood=Ind|Nomzr=Rel	6	nmod	_	_
 8	ikoriwu	kori	NOUN	n	Nomzr=Rel|Number=Sing|Person=1	6	nmod	_	_
-9	imedu	imedu	NOUN	n	Number=Sgtv	10	nsubj	_	_
+9	imedu	ime	NOUN	n	Number=Sgtv	10	nsubj	_	_
 10	aregodumode	aregodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	ccomp	_	_
 11	iregodaji	rekodaji	ADP	posp	Number=Sing|Person=1	10	obl	_	_
 12	,	,	PUNCT	punct	_	10	punct	_	_
@@ -172902,7 +172910,7 @@
 2	moci	moci	NOUN	_	_	5	nmod	_	Auto=lemma+upos+head+deprel
 3	bare	ba	ADV	adv	_	2	advmod	_	_
 4	jiwu	ji	ADP	posp	Nomzr=Rel	2	case	_	_
-5	imedu	imedu	NOUN	n	Number=Sgtv	6	nsubj	_	_
+5	imedu	ime	NOUN	n	Number=Sgtv	6	nsubj	_	_
 6	uture	tu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 7	ae	ae	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-ae
 8	,	,	PUNCT	punct	_	6	punct	_	_
@@ -173044,7 +173052,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Mare	mare	CCONJ	cconj	_	4	cc	_	_
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	_
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	_
 4	uture	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 5	kuri	kuri	ADV	adv	_	4	advmod	_	_
 6	je	je	ADV	adv	_	5	flat	_	_
@@ -173096,7 +173104,7 @@
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
 4	meru	meru	NOUN	n	_	6	nmod	_	_
 5	bokwarewu	bokwa	NOUN	n	Mood=Ind|Nomzr=Rel	4	nmod	_	_
-6	imedu	imedu	NOUN	n	Number=Sgtv	7	nsubj	_	_
+6	imedu	ime	NOUN	n	Number=Sgtv	7	nsubj	_	_
 7	pemegago	emega	VERB	v	Number=Plur|Person=3|Voice=CauInc	0	root	_	_
 8	.	.	PUNCT	punct	_	7	punct	_	_
 
@@ -173163,7 +173171,7 @@
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
 4	meru	meru	NOUN	n	_	7	obj	_	_
 5	bokwarewu	bokwa	NOUN	n	Mood=Ind|Nomzr=Rel	4	nmod	_	_
-6	imedu	imedu	NOUN	n	Number=Sgtv	4	conj	_	_
+6	imedu	ime	NOUN	n	Number=Sgtv	4	conj	_	_
 7	arego	arego	VERB	v	Mood=Imp|Number=Sing|Person=2	0	root	_	_
 8	nono	nono	ADV	adv	_	7	advmod	_	_
 9	ae	ae	ADP	posp	Number=Sing|Person=3	7	obl	_	Morph=0-ae
@@ -173275,7 +173283,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Kodiba	kodiba	ADV	adv	PronType=Int	4	advmod	_	_
 2	awu	awu	DET	dem	Deixis=Prox	3	det	_	_
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	_
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	_
 4	akomode	ako	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	_
 5	oino	oino	ADV	adv	_	4	advmod	_	_
 6	?	?	PUNCT	punct	_	4	punct	_	_
@@ -173371,7 +173379,7 @@
 3	kode	kode	ADV	adv	_	1	advmod	_	_
 4	,	,	PUNCT	punct	_	3	punct	_	_
 5	taeruduwawo	taerudu	VERB	v	Mood=Sub|Number=Plur|Person=3	13	nsubj	_	_
-6	Imedu	imedu	NOUN	n	Number=Sgtv	7	nmod	_	_
+6	Imedu	ime	NOUN	n	Number=Sgtv	7	nmod	_	_
 7	Onaregedu	onarege	NOUN	n	Number=Sgtv	8	nsubj	_	_
 8	ro	ro	VERB	v	Number=Sing|Person=3	13	nsubj	_	_
 9	rakarewu	raka	NOUN	n	Mood=Ind|Nomzr=Rel	10	nsubj	_	_
@@ -173990,7 +173998,7 @@
 3	ei	ji	ADP	posp	Number=Plur|Person=3	2	ccomp	_	Morph=e=ji
 4	pugeje	pugeje	ADV	adv	_	2	advmod	_	_
 5	Dukodire	dukodi	ADV	adv	Mood=Ind	11	advmod	_	_
-6	Imedu	imedu	NOUN	n	Number=Sgtv	7	nmod	_	_
+6	Imedu	ime	NOUN	n	Number=Sgtv	7	nmod	_	_
 7	Onaregedu	onarege	NOUN	n	Number=Sgtv	8	nmod	_	_
 8	ore	ore	NOUN	n	Number=Sing|Person=3	9	nmod	_	_
 9	Sábado	sába	PROPN	propn	_	11	nsubj	_	_
@@ -174009,7 +174017,7 @@
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
 4	iera	era	NOUN	n	_	7	nsubj	_	_
 5	birewu	bi	NOUN	n	Mood=Ind|Nomzr=Rel	4	nmod	_	_
-6	imedu	imedu	NOUN	n	Number=Sgtv	4	conj	_	_
+6	imedu	ime	NOUN	n	Number=Sgtv	4	conj	_	_
 7	pemegagodu	pemegagodu	VERB	v	Number=Sing|Person=3	0	root	_	_
 8	.	.	PUNCT	punct	_	7	punct	_	_
 
@@ -174031,7 +174039,7 @@
 11	;	;	PUNCT	punct	_	8	punct	_	_
 12	nonore	nono	ADV	adv	Mood=Ind	8	advmod	_	_
 13	ia	ia	DET	det	Definite=Ind|PronType=Art	14	det	_	_
-14	imedu	imedu	NOUN	n	Number=Sgtv	17	nsubj	_	_
+14	imedu	ime	NOUN	n	Number=Sgtv	17	nsubj	_	_
 15	iera	era	NOUN	n	_	16	nmod	_	_
 16	birewu	bi	NOUN	n	Mood=Ind|Nomzr=Rel	17	nsubj	_	_
 17	muguradu	muguradu	VERB	v	Number=Sing|Person=3	8	parataxis	_	_
@@ -174141,7 +174149,7 @@
 14	icare	icare	ADV	adv	_	15	advmod	_	_
 15	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	9	parataxis	_	Morph=0-ako=re
 16	nowu	nowu	DET	dem	Deixis=Med	17	det	_	_
-17	imedu	imedu	NOUN	n	Number=Sgtv	19	nmod	_	_
+17	imedu	ime	NOUN	n	Number=Sgtv	19	nmod	_	_
 18	ji	ji	ADP	posp	Number=Sing|Person=3	17	case	_	Morph=0-ji
 19	Akera	era	NOUN	n	Number=Sing|Person=2	20	obj	_	_
 20	inogido	nogi	VERB	vt	Person=3|Reflex=Yes|Voice=Cau	15	ccomp	_	_
@@ -174725,7 +174733,7 @@
 6	ia	ia	DET	det	Definite=Ind|PronType=Art	7	nsubj	_	_
 7	ro	ro	VERB	v	Number=Sing|Person=3	5	ccomp	_	_
 8	rakare	raka	ADV	adv	Mood=Ind	7	advmod	_	_
-9	imedu	imedu	NOUN	n	Number=Sgtv	10	obj	_	_
+9	imedu	ime	NOUN	n	Number=Sgtv	10	obj	_	_
 10	uwaito	uwaito	VERB	v	Person=3|Reflex=Yes	11	nsubj	_	_
 11	ciwoguwo	ciwogu	VERB	v	Clusivity=Ex|Mood=Sub|Number=Plur|Person=1	7	parataxis	_	_
 12	ia	ia	DET	det	Definite=Ind|PronType=Art	15	obj	_	_
@@ -175677,7 +175685,7 @@
 7	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	8	nsubj	_	Morph=u=re
 8	nono	nono	ADV	adv	_	1	advmod	_	_
 9	cewu	cewu	DET	dem	Deixis=Remt	10	det	_	_
-10	imedu	imedu	NOUN	n	Number=Sgtv	13	nmod	_	_
+10	imedu	ime	NOUN	n	Number=Sgtv	13	nmod	_	_
 11	magai	magai	ADP	posp	Number=Sing|Person=3	10	case	_	_
 12	boe	boe	NOUN	n	Number=Sing	13	nmod	_	_
 13	a	a	NOUN	n	_	14	obj	_	_
@@ -176135,7 +176143,7 @@
 2	pegarewuge	pega	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	3	nsubj	_	_
 3	emedure	medu	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	_
 4	tadawu	tada	ADP	posp	Nomzr=Rel|Number=Sing|Person=3	3	obl	_	_
-5	imedu	imedu	NOUN	n	Number=Sgtv	3	obl	_	_
+5	imedu	ime	NOUN	n	Number=Sgtv	3	obl	_	_
 6	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = NT-OCH-Mc-5.1
@@ -176172,7 +176180,7 @@
 8	je	je	ADV	adv	_	7	flat	_	_
 9	,	,	PUNCT	punct	_	6	punct	_	_
 10	ia	ia	DET	det	Definite=Ind|PronType=Art	11	det	_	_
-11	imedu	imedu	NOUN	n	Number=Sgtv	14	nmod	_	_
+11	imedu	ime	NOUN	n	Number=Sgtv	14	nmod	_	_
 12	Aroe	aroe	NOUN	n	Number=Plur	14	nmod	_	_
 13	pegarewu	pega	NOUN	n	Mood=Ind|Nomzr=Rel	12	nmod	_	_
 14	metui	metui	NOUN	n	_	17	nsubj	_	_
@@ -176347,7 +176355,7 @@
 10	,	,	PUNCT	punct	_	7	punct	_	_
 11	atawuje	atawuje	VERB	vi	Number=Sing|Person=2	5	parataxis	_	_
 12	nowu	nowu	DET	dem	Deixis=Med	13	det	_	_
-13	imedu	imedu	NOUN	n	Number=Sgtv	11	obl	_	_
+13	imedu	ime	NOUN	n	Number=Sgtv	11	obl	_	_
 14	piji	piji	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-piji
 15	.	.	PUNCT	punct	_	11	punct	_	_
 
@@ -176603,7 +176611,7 @@
 12	pegarewuge	pega	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	13	obj	_	_
 13	etawuje	tawuje	VERB	v	Number=Plur|Person=3	2	parataxis	_	_
 14	pijiwu	pijiwu	NOUN	n	Nomzr=Rel	15	nmod	_	_
-15	imedu	imedu	NOUN	n	Number=Sgtv	16	nsubj	_	_
+15	imedu	ime	NOUN	n	Number=Sgtv	16	nsubj	_	_
 16	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	13	parataxis	_	Morph=0=are-godu=re
 17	mato	mato	ADV	adv	_	16	advmod	_	_
 18	ae	ae	ADP	posp	Number=Sing|Person=3	16	obl	_	Morph=0-ae
@@ -177892,7 +177900,7 @@
 13	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = NT-OCH-Mc-6.20
-# text = Paga karega, Herodes mearutorure João ji kodi, jorudure imedu pemegarewuie ure ema duji, iera brarere ji, mearudui mako ji tu keje uredugodure pudui, mare du inodu tabo biapagare ji taidu tabo.
+# text = Paga karega, Herodes mearutorure João ji kodi, jorudure imedu pemegarewuie ure ema duji, iera bararere ji, mearudui mako ji tu keje uredugodure pudui, mare du inodu tabo biapagare ji taidu tabo.
 # text_source = Paga karega, Herodes mearutorure João ji kodi, jorudure imedu pemegareuie ure ema duji, iera brarere ji, mearudui mako jitu keje uredugodure pudui, mare du inodu tabo biapagare ji taidu tabo.
 # auto_tokens = 36/36
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
@@ -177907,14 +177915,14 @@
 8	kodi	kodi	SCONJ	sconj	_	5	mark	_	_
 9	,	,	PUNCT	punct	_	5	punct	_	_
 10	jorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	_
-11	imedu	imedu	NOUN	n	Number=Sgtv	12	nmod	_	_
+11	imedu	ime	NOUN	n	Number=Sgtv	12	nmod	_	_
 12	pemegarewuie	pemegarewuie	NOUN	n	_	13	dep	_	_
 13	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	18	nsubj	_	Morph=u=re
 14	ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	13	dep	_	Morph=ema
 15	duji	duji	X	x	_	13	dep	_	_
 16	,	,	PUNCT	punct	_	15	punct	_	_
-17	iera	era	NOUN	n	_	18	nsubj	_	_
-18	brarere	brare	VERB	v	Mood=Ind|Number=Sing|Person=3	10	parataxis	_	_
+17	iera	era	NOUN	n	Number=Sing|Person=3	18	nsubj	_	_
+18	bararere	barare	VERB	v	Mood=Ind|Number=Sing|Person=3	10	parataxis	_	_
 19	ji	ji	ADP	posp	Number=Sing|Person=3	18	obl	_	Morph=0-ji
 20	,	,	PUNCT	punct	_	18	punct	_	_
 21	mearudui	jorudu	VERB	v	VerbForm=Ger	10	parataxis	_	_
@@ -179349,7 +179357,7 @@
 24	.	.	PUNCT	punct	_	23	punct	_	_
 
 # sent_id = NT-OCH-Mc-7.11
-# text = Mare tagi tagagore ia boe egomode tuoji, tujeji imode ikerabraredo tai taboboe, ire maku Pao ai.
+# text = Mare tagi tagagore ia boe egomode tuoji, tujeji imode ikera bararedo tai taboboe, ire maku Pao ai.
 # auto_tokens = 19/19
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
@@ -179362,34 +179370,37 @@
 7	tuoji	tuoji	ADP	posp	Number=Sing|Person=3	6	obl	_	_
 8	,	,	PUNCT	punct	_	6	punct	_	_
 9	tujeji	tujeji	ADP	posp	Number=Sing|Person=3	6	obl	_	_
-10	imode	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Status=Irr	11	nsubj	_	_
-11	ikerabraredo	ikerabrare	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_
-12	tai	ta	PRON	bi	Number=Plur|Person=2|VerbForm=Ger	11	punct	_	_
-13	taboboe	taboboe	ADP	posp	Number=Plur	12	case	_	_
-14	,	,	PUNCT	punct	_	11	punct	_	_
-15	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	16	nsubj	_	Morph=i=re
-16	maku	maku	VERB	vt	Number=Sing|Person=3	11	parataxis	_	Morph=0-maku
-17	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	16	obl	_	_
-18	ai	ji	ADP	posp	Number=Sing|Person=3	17	case	_	_
-19	.	.	PUNCT	punct	_	16	punct	_	_
+10	imode	i	PRON	bi	Mood=Ind|Number=Sing|Person=1|Status=Irr	12	nsubj	_	_
+11	ikera	era	NOUN	n	Number=Sing|Person=1	12	obj	_	_
+12	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_
+13	tai	ta	PRON	bi	Number=Plur|Person=2|VerbForm=Ger	12	punct	_	_
+14	taboboe	taboboe	ADP	posp	Number=Plur	13	case	_	_
+15	,	,	PUNCT	punct	_	12	punct	_	_
+16	ire	i	PRON	bi	Mood=Ind|Number=Sing|Person=1	17	nsubj	_	Morph=i=re
+17	maku	maku	VERB	vt	Number=Sing|Person=3	12	parataxis	_	Morph=0-maku
+18	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	17	obl	_	_
+19	ai	ji	ADP	posp	Number=Sing|Person=3	18	case	_	_
+20	.	.	PUNCT	punct	_	17	punct	_	_
 
 # sent_id = NT-OCH-Mc-7.12
-# text = Kode nowu inodu kejere icare takare udo tugerabraredo tuoji tujeji pugeje.
-# auto_tokens = 12/12
+# text = Kode nowu inodu kejere icare takare udo tugera bararedo tuo ji tuje ji pugeje .
+# text_por = Nada mais lhe deixais fazer por seu pai ou por sua mãe,
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Kode	kode	ADV	adv	_	6	advmod	_	_
+1	Kode	kode	ADV	adv	_	9	advmod	_	_
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	_
-3	inodu	inodu	NOUN	n	_	6	nsubj	_	_
+3	inodu	inodu	NOUN	n	_	9	obl	_	_
 4	kejere	keje	ADP	posp	_	3	case	_	_
-5	icare	icare	ADV	adv	_	6	advmod	_	_
-6	takare	ta	VERB	v	Mood=Ind|Number=Plur|Person=2|Polarity=Neg	0	root	_	_
-7	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	8	nsubj	_	Morph=u-do
-8	tugerabraredo	tugerabrare	VERB	v	Number=Sing|Person=3|Voice=Cau	6	ccomp	_	_
-9	tuoji	tuoji	ADP	posp	Number=Sing|Person=3	8	obl	_	_
-10	tujeji	tujeji	ADP	posp	Number=Sing|Person=3	8	obl	_	_
-11	pugeje	pugeje	ADV	adv	_	8	advmod	_	_
-12	.	.	PUNCT	punct	_	8	punct	_	_
+5	icare	icare	ADV	adv	_	9	advmod	_	_
+6	takare	ta	VERB	v	Mood=Ind|Number=Plur|Person=2|Polarity=Neg	9	nsubj	_	_
+7	udo	u	PRON	bi	Number=Sing|Person=3|Voice=Cau	9	iobj:agent	_	Morph=u-do
+8	tugera	era	NOUN	n	Person=3|Reflex=Yes	9	obj	_	_
+9	bararedo	barare	VERB	vt	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+10	tuo	o	NOUN	n	Person=3|Reflex=Yes	9	obl	_	_
+11	ji	ji	ADP	posp	Number=Sing|Person=3	10	case	_	_
+12	tuje	ce	ADP	posp	Number=Sing|Person=3	10	obl	_	_
+13	ji	ji	ADP	posp	Number=Sing|Person=3	12	case	_	_
+14	pugeje	pugeje	ADV	adv	_	9	advmod	_	_
+15	.	.	PUNCT	punct	_	9	punct	_	_
 
 # sent_id = NT-OCH-Mc-7.13
 # text = Tanure Pao bataru okwado tagedui taro jaoboe ji tu tabo. Du inodu reorere tare ia taro makado kimo.
@@ -179444,18 +179455,18 @@
 19	.	.	PUNCT	punct	_	18	punct	_	_
 
 # sent_id = NT-OCH-Mc-7.15
-# text = Iaboe iaboe remodumodukare imeduto tuwo imedu rorogodudo.
-# auto_tokens = 8/8
+# text = Iaboe iaboe remodumodukare imedu to tuwo imedu rorogodudo .
+# text_por = Não há nada que entrasse no homem que poderia torná-lo sujo.
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Iaboe	iaboe	PRON	pron	PronType=Ind	4	nsubj	_	_
+1	Iaboe	iaboe	PRON	pron	PronType=Ind	3	discourse	_	_
 2	iaboe	iaboe	PRON	pron	PronType=Ind	3	nsubj	_	_
-3	remodumodukare	remodu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	4	nsubj	_	_
-4	imeduto	imeduto	VERB	v	Number=Sing|Person=3	0	root	_	_
-5	tuwo	tu	PRON	bi	Mood=Sub|Person=3	7	nsubj	_	_
-6	imedu	imedu	NOUN	n	Number=Sgtv	7	obj	_	_
-7	rorogodudo	rorogodu	VERB	v	Number=Sing|Person=3|Voice=Cau	4	parataxis	_	_
-8	.	.	PUNCT	punct	_	7	punct	_	_
+3	remodumodukare	remo	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg|Voice=Pass	0	root	_	_
+4	imedu	ime	NOUN	n	Number=Sgtv	3	obl	_	_
+5	to	to	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-to
+6	tuwo	tu	PRON	bi	Mood=Sub|Person=3	8	nsubj	_	_
+7	imedu	ime	NOUN	n	Number=Sgtv	8	obj	_	_
+8	rorogodudo	rorogodu	VERB	v	Number=Sing|Person=3|Voice=Cau	3	xcomp	_	_
+9	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = NT-OCH-Mc-7.16
 # text = Joruduwa rakarewu ure boe pa boe ewadaru kajeje.
@@ -179524,7 +179535,7 @@
 11	pawuje	pawuje	VERB	v	Number=Sing|Person=3	1	parataxis	_	_
 12	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	13	nsubj	_	Morph=u=re
 13	turemo	remo	VERB	v	Person=3|Reflex=Yes	17	obj	_	_
-14	imedu	imedu	NOUN	n	Number=Sgtv	15	nmod	_	_
+14	imedu	ime	NOUN	n	Number=Sgtv	15	nmod	_	_
 15	toboe	toboe	NOUN	n	_	17	obj	_	_
 16	umodukare	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	17	nsubj	_	_
 17	rorogodudo	rorogodu	VERB	v	Number=Sing|Person=3|Voice=Cau	11	parataxis	_	_
@@ -179581,12 +179592,12 @@
 5	,	,	PUNCT	punct	_	2	punct	_	_
 6	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Morph=u=re
 7	tudawuje	tudawuje	VERB	v	Person=3|Reflex=Yes	14	obj	_	_
-8	imedu	imedu	NOUN	n	Number=Sgtv	9	nmod	_	_
+8	imedu	ime	NOUN	n	Number=Sgtv	9	nmod	_	_
 9	pijiboe	pijiboe	NOUN	n	Number=Sing	12	dep	_	_
 10	,	,	PUNCT	punct	_	9	punct	_	_
 11	koiare	koia	ADP	posp	Mood=Ind|Number=Sing|Person=3	9	case	_	_
 12	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	14	nsubj	_	Morph=u=re
-13	imedu	imedu	NOUN	n	Number=Sgtv	14	obj	_	_
+13	imedu	ime	NOUN	n	Number=Sgtv	14	obj	_	_
 14	rorogodudo	rorogodu	VERB	v	Number=Sing|Person=3|Voice=Cau	2	parataxis	_	_
 15	.	.	PUNCT	punct	_	14	punct	_	_
 
@@ -179641,16 +179652,16 @@
 13	kuri	kuri	ADV	adv	_	14	advmod	_	_
 14	pagado	paga	VERB	v	Clusivity=In|Number=Plur|Person=1|Voice=Cau	3	parataxis	_	_
 15	,	,	PUNCT	punct	_	14	punct	_	_
-16	imedu	imedu	NOUN	n	Number=Sgtv	17	nsubj	_	_
+16	imedu	ime	NOUN	n	Number=Sgtv	17	nsubj	_	_
 17	redugodui	dugodu	VERB	v	Number=Plur|Person=3|VerbForm=Ger	14	parataxis	_	_
 18	puidu	puidu	ADV	adv	_	17	advmod	_	_
 19	,	,	PUNCT	punct	_	17	punct	_	_
-20	imedu	imedu	NOUN	n	Number=Sgtv	22	nsubj	_	_
+20	imedu	ime	NOUN	n	Number=Sgtv	22	nsubj	_	_
 21	kori	kori	ADV	adv	_	20	advmod	_	_
 22	barikare	bari	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	17	parataxis	_	_
 23	tumedageidu	tumedageidu	NOUN	n	_	22	obl	_	_
 24	,	,	PUNCT	punct	_	23	punct	_	_
-25	imedu	imedu	NOUN	n	Number=Sgtv	26	nmod	_	_
+25	imedu	ime	NOUN	n	Number=Sgtv	26	nmod	_	_
 26	mako	mako	NOUN	n	_	27	nmod	_	_
 27	pega	pega	NOUN	n	_	28	nsubj	_	_
 28	kigodure	kigo	VERB	v	Mood=Ind	22	parataxis	_	_
@@ -179660,7 +179671,7 @@
 32	barikare	bari	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	22	parataxis	_	_
 33	puduidu	puduidu	NOUN	n	_	38	nsubj	_	_
 34	,	,	PUNCT	punct	_	33	punct	_	_
-35	imedu	imedu	NOUN	n	Number=Sgtv	36	nmod	_	_
+35	imedu	ime	NOUN	n	Number=Sgtv	36	nmod	_	_
 36	aora	aora	NOUN	n	Number=Sing|Person=3	37	nmod	_	_
 37	okwa	okwa	NOUN	n	Number=Sing|Person=3	38	nsubj	_	_
 38	kigodure	kigo	VERB	v	Mood=Ind	32	parataxis	_	_
@@ -179680,12 +179691,12 @@
 5	boe	boe	NOUN	n	Number=Sing	6	dep	_	_
 6	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Morph=u=re
 7	tudawuje	tudawuje	VERB	v	Person=3|Reflex=Yes	0	root	_	_
-8	imedu	imedu	NOUN	n	Number=Sgtv	7	obl	_	_
+8	imedu	ime	NOUN	n	Number=Sgtv	7	obl	_	_
 9	piji	piji	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-piji
 10	,	,	PUNCT	punct	_	7	punct	_	_
 11	dukoiare	dukoia	ADV	adv	Mood=Ind	14	advmod	_	_
 12	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	14	nsubj	_	Morph=u=re
-13	imedu	imedu	NOUN	n	Number=Sgtv	14	obj	_	_
+13	imedu	ime	NOUN	n	Number=Sgtv	14	obj	_	_
 14	rorogodudo	rorogodu	VERB	v	Number=Sing|Person=3|Voice=Cau	7	parataxis	_	_
 15	.	.	PUNCT	punct	_	14	punct	_	_
 
@@ -179928,7 +179939,7 @@
 1	Jesus	Jesus	PROPN	propn	_	2	dep	_	_
 2	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	9	nsubj	_	Morph=u=re
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nmod	_	_
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nmod	_	_
 5	biaja	biaja	NOUN	n	_	6	nmod	_	_
 6	bokwarewu	bokwa	NOUN	n	Mood=Ind|Nomzr=Rel	7	nmod	_	_
 7	bataru	bataru	NOUN	n	Number=Sing	8	nmod	_	_
@@ -179980,7 +179991,7 @@
 5	bokwarewu	bokwa	NOUN	n	Mood=Ind|Nomzr=Rel	6	nmod	_	_
 6	bataru	bataru	NOUN	n	Number=Sing	9	obj	_	_
 7	bokware	bokwa	AUX	aux	Polarity=Neg	6	aux	_	_
-8	imedu	imedu	NOUN	n	Number=Sgtv	6	conj	_	_
+8	imedu	ime	NOUN	n	Number=Sgtv	6	conj	_	_
 9	reko	reko	VERB	vt	Number=Sing|Person=1	0	root	_	_
 10	toro	toro	ADV	adv	_	9	advmod	_	_
 11	ae	ae	ADP	posp	Number=Sing|Person=3	9	obl	_	Morph=0-ae
@@ -180055,7 +180066,7 @@
 20	!	!	PUNCT	punct	_	19	punct	_	_
 
 # sent_id = NT-OCH-Mc-7.35
-# text = Nowu inodu tonaji kuri je, biajare tuiado, eru ure tugiwuje, icare mako pemegare.
+# text = Nowu inodu tonaji kuri je , biajare tuiado , eru ure tugiwuje , icare mako pemegare .
 # auto_tokens = 17/17
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
@@ -181055,7 +181066,7 @@
 3	ei	ji	ADP	posp	Number=Plur|Person=3	2	obl	_	Morph=e=ji
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-ako=re
-6	Imedu	imedu	NOUN	n	Number=Sgtv	7	nmod	_	_
+6	Imedu	ime	NOUN	n	Number=Sgtv	7	nmod	_	_
 7	Onaregedu	onarege	NOUN	n	Number=Sgtv	8	nmod	_	_
 8	jiwododu	jiwododu	NOUN	n	_	9	nsubj	_	_
 9	kuricigo	kuricigo	ADV	adv	_	10	advmod	_	_
@@ -181241,7 +181252,7 @@
 1	Paga	paga	ADV	adv	_	0	root	_	_
 2	karega	karega	AUX	aux	Polarity=Neg	1	aux	_	_
 3	,	,	PUNCT	punct	_	1	punct	_	_
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	_
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	_
 5	omode	o	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	parataxis	_	_
 6	moto	moto	NOUN	n	_	7	nmod	_	_
 7	jameduce	jameduce	NOUN	n	Number=Sing	5	obl	_	_
@@ -181261,7 +181272,7 @@
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Kaboba	kaboba	PRON	pron	PronType=Int	5	obl:agent	_	_
-2	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	_
+2	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	_
 3	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	nsubj	_	_
 4	maku	maku	VERB	vt	Number=Sing|Person=3	5	nsubj	_	Morph=0-maku
 5	tuiedodu	tuie	VERB	v	Number=Sing|Person=3|Voice=CauPass	0	root	_	_
@@ -181290,7 +181301,7 @@
 15	ma	ma	X	x	_	13	dep	_	_
 16	,	,	PUNCT	punct	_	13	punct	_	_
 17	jamedu	jamedu	ADV	adv	_	5	advmod	_	_
-18	Imedu	imedu	NOUN	n	Number=Sgtv	19	nmod	_	_
+18	Imedu	ime	NOUN	n	Number=Sgtv	19	nmod	_	_
 19	Onaregedu	onarege	NOUN	n	Number=Sgtv	20	dep	_	_
 20	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	21	nsubj	_	_
 21	tubogorudo	tubogoru	VERB	v	Number=Sing|Person=3|Voice=Cau	5	parataxis	_	_
@@ -181570,7 +181581,7 @@
 18	jiboe	jiboe	NOUN	n	Number=Sing	17	obl	_	_
 19	ji	ji	ADP	posp	Number=Sing|Person=3	18	obl	_	Morph=0-ji
 20	jii	jii	ADV	adv	_	14	advmod	_	_
-21	Imedu	imedu	NOUN	n	Number=Sgtv	22	nmod	_	_
+21	Imedu	ime	NOUN	n	Number=Sgtv	22	nmod	_	_
 22	Onaregedu	onarege	NOUN	n	Number=Sgtv	23	nsubj	_	_
 23	jewodui	ewodu	VERB	v	Number=Sing|Person=1|VerbForm=Ger	14	parataxis	_	_
 24	birewuge	bire	NOUN	n	Mood=Ind|Nomzr=Rel|Number=Plur	23	obl	_	_
@@ -181650,7 +181661,7 @@
 18	kodiba	kodiba	ADV	adv	PronType=Int	20	advmod	_	_
 19	bapera	bapera	NOUN	n	_	20	nsubj	_	_
 20	atugododure	atugododu	VERB	v	Number=Sing|Person=3|Voice=CPass	12	parataxis	_	_
-21	imedu	imedu	NOUN	n	Number=Sgtv	22	nmod	_	_
+21	imedu	ime	NOUN	n	Number=Sgtv	22	nmod	_	_
 22	Onaregedu	onarege	NOUN	n	Number=Sgtv	23	nmod	_	_
 23	jiwo	jiwo	NOUN	n	Number=Sing|Person=3	24	nsubj	_	_
 24	kuricigomode	kuricigo	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	20	parataxis	_	_
@@ -181778,7 +181789,7 @@
 2	icare	icare	ADV	adv	_	6	advmod	_	_
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	5	det	_	_
 4	nowuia	nowu	NOUN	n	_	5	nmod	_	_
-5	imedu	imedu	NOUN	n	Number=Sgtv	6	nsubj	_	_
+5	imedu	ime	NOUN	n	Number=Sgtv	6	nsubj	_	_
 6	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-mako=re
 7	ji	ji	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-ji
 8	,	,	PUNCT	punct	_	6	punct	_	_
@@ -181940,7 +181951,7 @@
 20	.	.	PUNCT	punct	_	15	punct	_	_
 
 # sent_id = NT-OCH-Mc-9.22
-# text = Ukigodu barigu joruto, pobo to, tuwo bito du bogai. Aroiwamode iaboeji ma, akerabraredo cei, akogududo cedabo.
+# text = Ukigodu barigu joruto, pobo to, tuwo bito du bogai. Aroiwamode iaboeji ma, akera bararedo cei, akogududo cedabo.
 # auto_tokens = 22/22
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
@@ -181960,12 +181971,13 @@
 14	iaboeji	ji	ADP	posp	Number=Sing|Person=3	13	case	_	_
 15	ma	ma	X	x	_	13	dep	_	_
 16	,	,	PUNCT	punct	_	9	punct	_	_
-17	akerabraredo	akerabrare	VERB	v	Number=Sing|Person=3|Voice=Cau	9	parataxis	_	_
-18	cei	ji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	17	obl	_	_
-19	,	,	PUNCT	punct	_	17	punct	_	_
-20	akogududo	kogodu	VERB	v	Number=Sing|Person=2|Voice=Cau	9	parataxis	_	_
-21	cedabo	apo	ADP	posp	Number=Sing|Person=3	20	obl	_	_
-22	.	.	PUNCT	punct	_	20	punct	_	_
+17	akera	era	NOUN	n	Number=Sing|Person=2	18	obj	_	_
+18	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	9	parataxis	_	_
+19	cei	ji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	18	obl	_	_
+20	,	,	PUNCT	punct	_	18	punct	_	_
+21	akogududo	kogodu	VERB	v	Number=Sing|Person=2|Voice=Cau	9	parataxis	_	_
+22	cedabo	apo	ADP	posp	Number=Sing|Person=3	21	obl	_	_
+23	.	.	PUNCT	punct	_	21	punct	_	_
 
 # sent_id = NT-OCH-Mc-9.23
 # text = Icare Jesus akore ji Aroiwamode iaboeji ma... Cewu mearutorurewu, mearutorure jiboe umode tudowuje rugadu.
@@ -181991,7 +182003,7 @@
 17	.	.	PUNCT	punct	_	15	punct	_	_
 
 # sent_id = NT-OCH-Mc-9.24
-# text = Kuri je nowu negedurogu uo akore ji Imearutorure, ikimejera, akerabraredo ii imearutoru bokwaji.
+# text = Kuri je nowu negedurogu uo akore ji Imearutorure, ikimejera, akera bararedo ii imearutoru bokwaji.
 # auto_tokens = 16/16
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
@@ -182002,15 +182014,16 @@
 5	uo	o	NOUN	n	Number=Sing|Person=3	6	nsubj	_	_
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 7	ji	ji	ADP	posp	Number=Sing|Person=3	6	obl	_	Morph=0-ji
-8	Imearutorure	Imearutorure	PROPN	propn	_	12	nsubj	_	_
+8	Imearutorure	Imearutorure	PROPN	propn	_	13	nsubj	_	_
 9	,	,	PUNCT	punct	_	8	punct	_	_
 10	ikimejera	mejera	PROPN	propn	Clusivity=In|Number=Plur	8	flat	_	_
 11	,	,	PUNCT	punct	_	10	punct	_	_
-12	akerabraredo	akerabrare	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_
-13	ii	ji	ADP	posp	Number=Sing|Person=1	12	obl	_	Morph=i=ji
-14	imearutoru	mearutoru	VERB	v	Number=Sing|Person=1	12	xcomp	_	_
-15	bokwaji	rekodaji	ADP	posp	Number=Plur|Person=3	14	obl	_	_
-16	.	.	PUNCT	punct	_	12	punct	_	_
+12	akera	era	NOUN	n	Number=Sing|Person=2	13	obj	_	_
+13	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	6	parataxis	_	_
+14	ii	ji	ADP	posp	Number=Sing|Person=1	13	obl	_	Morph=i=ji
+15	imearutoru	mearutoru	VERB	v	Number=Sing|Person=1	13	xcomp	_	_
+16	bokwaji	rekodaji	ADP	posp	Number=Plur|Person=3	15	obl	_	_
+17	.	.	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = NT-OCH-Mc-9.25
 # text = Icare Jesus tuiorudui boe eidodui, boe ji tudo pui pudae dukeje, makore nowu Aroe pegarewu ji akore Aroe pegarewu bataru bokwarewu, inagore ai atudo awu negedurogu piji, akaba atugu to pugeje.
@@ -182210,7 +182223,7 @@
 5	eruduwado	joruduwa	VERB	vt	Number=Plur|Person=3|Voice=Cau	3	ccomp	_	_
 6	,	,	PUNCT	punct	_	5	punct	_	_
 7	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0-ako=re
-8	Imedu	imedu	NOUN	n	Number=Sgtv	9	nmod	_	_
+8	Imedu	ime	NOUN	n	Number=Sgtv	9	nmod	_	_
 9	Onaregedu	onarege	NOUN	n	Number=Sgtv	10	nsubj	_	_
 10	makudumode	makudu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	7	ccomp	_	_
 11	ime	ime	NOUN	n	Number=Plur	12	nmod	_	_
@@ -182932,7 +182945,7 @@
 6	paru	paru	NOUN	n	_	4	obl	_	_
 7	keje	keje	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-keje
 8	Paore	Paore	PROPN	propn	_	9	nmod	_	_
-9	imedu	imedu	NOUN	n	Number=Sgtv	10	obj	_	_
+9	imedu	ime	NOUN	n	Number=Sgtv	10	obj	_	_
 10	towuje	towuje	VERB	vt	Number=Sing|Person=3	4	obl:agent	_	_
 11	aredu	are	NOUN	n	Number=Sgtv	10	punct	_	_
 12	apo	apo	ADP	posp	Number=Sing|Person=3	11	case	_	Morph=0-apo
@@ -182944,7 +182957,7 @@
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Kodire	kodi	ADV	adv	Mood=Ind	5	advmod	_	_
-2	imedu	imedu	NOUN	n	Number=Sgtv	3	dep	_	_
+2	imedu	ime	NOUN	n	Number=Sgtv	3	dep	_	_
 3	umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	5	nsubj	_	_
 4	tuo	tuo	NOUN	n	Person=3|Reflex=Yes	5	obj	_	_
 5	pijido	piji	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
@@ -182988,7 +183001,7 @@
 2	inodu	inodu	NOUN	n	_	8	obj	_	_
 3	koia	koia	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-koia
 4	,	,	PUNCT	punct	_	2	punct	_	_
-5	imedu	imedu	NOUN	n	Number=Sgtv	2	conj	_	_
+5	imedu	ime	NOUN	n	Number=Sgtv	2	conj	_	_
 6	umodukare	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	8	nsubj	_	_
 7	Paore	Paore	PROPN	propn	_	8	nsubj	_	_
 8	maku	maku	VERB	vt	Number=Sing|Person=3	10	discourse	_	Morph=0-maku
@@ -183068,17 +183081,17 @@
 20	.	.	PUNCT	punct	_	18	punct	_	_
 
 # sent_id = NT-OCH-Mc-10.13-tit
-# text = Jesus mare boe etore kugure.
-# note = título de perícope
+# text = Jesus mare boe etore kugure .
+# text_por = Jesus e as crianças
 # auto_tokens = 6/6
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Jesus	Jesus	PROPN	propn	_	2	nsubj	_	_
-2	mare	mare	CCONJ	cconj	_	5	cc	_	_
-3	boe	boe	NOUN	n	Number=Sing	4	nmod	_	_
-4	etore	etore	NOUN	n	Number=Plur|Person=3	5	nmod	_	_
-5	kugure	kugu	NOUN	n	Mood=Ind	0	root	_	_
-6	.	.	PUNCT	punct	_	5	punct	_	_
+# note = título de perícope
+1	Jesus	Jesus	PROPN	propn	_	0	root	_	_
+2	mare	mare	CCONJ	cconj	_	1	cc	_	_
+3	boe	boe	NOUN	n	Number=Sing	2	conj	_	_
+4	etore	etore	NOUN	n	Number=Plur|Person=3	3	flat	_	_
+5	kugure	kugu	NOUN	n	Mood=Ind	4	nmod	_	_
+6	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = NT-OCH-Mc-10.13
 # text = Dukeje icare ere boe etore kugure etaru jice ae uwo tugera bu ewugeje du bogai, mare nowu ure joruduwadowuge enogwa korire nowu ure boe etore kugure etarego nonowugei.
@@ -183227,7 +183240,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Oroe	oroe	NOUN	n	_	3	nmod	_	_
 2	kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Rel	1	nmod	_	_
-3	imedu	imedu	NOUN	n	Number=Sgtv	0	root	_	_
+3	imedu	ime	NOUN	n	Number=Sgtv	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = NT-OCH-Mc-10.17
@@ -183242,7 +183255,7 @@
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	dukeje	dukeje	ADV	adv	_	3	advmod	_	_
 7	ia	ia	DET	det	Definite=Ind|PronType=Art	8	det	_	_
-8	imedu	imedu	NOUN	n	Number=Sgtv	9	nsubj	_	_
+8	imedu	ime	NOUN	n	Number=Sgtv	9	nsubj	_	_
 9	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Morph=0=are-godu=re
 10	ture	tu	VERB	vi	Mood=Ind|Person=3	9	xcomp	_	_
 11	tabo	tabo	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-tabo
@@ -183825,7 +183838,7 @@
 4	Jerusalemto	Jerusalemto	PROPN	propn	_	3	nsubj	_	_
 5	,	,	PUNCT	punct	_	3	punct	_	_
 6	dukejere	dukeje	ADV	adv	Mood=Ind	9	advmod	_	Morph=du-keje=re
-7	Imedu	imedu	NOUN	n	Number=Sgtv	8	nmod	_	_
+7	Imedu	ime	NOUN	n	Number=Sgtv	8	nmod	_	_
 8	Onaregedu	onarege	NOUN	n	Number=Sgtv	9	nsubj	_	_
 9	makudumode	makudu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	parataxis	_	_
 10	barae	brae	NOUN	n	_	11	nmod	_	_
@@ -184135,7 +184148,7 @@
 2	paga	paga	NOUN	n	Person=1	0	root	_	_
 3	karega	karega	AUX	aux	Polarity=Neg	2	aux	_	_
 4	,	,	PUNCT	punct	_	2	punct	_	_
-5	Imedu	imedu	NOUN	n	Number=Sgtv	6	nmod	_	_
+5	Imedu	ime	NOUN	n	Number=Sgtv	6	nmod	_	_
 6	Onaregedu	onarege	NOUN	n	Number=Sgtv	7	nsubj	_	_
 7	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0=are-godu=re
 8	,	,	PUNCT	punct	_	7	punct	_	_
@@ -184205,7 +184218,7 @@
 23	,	,	PUNCT	punct	_	15	punct	_	_
 24	dutabore	dutabo	ADV	adv	Mood=Ind	15	advmod	_	_
 25	ia	ia	DET	det	Definite=Ind|PronType=Art	26	det	_	_
-26	imedu	imedu	NOUN	n	Number=Sgtv	27	nmod	_	_
+26	imedu	ime	NOUN	n	Number=Sgtv	27	nmod	_	_
 27	joku	joku	NOUN	n	Number=Sing|Person=3	28	nmod	_	_
 28	bokwarewu	bokwa	NOUN	n	Mood=Ind|Nomzr=Rel	30	nmod	_	_
 29	iei	ie	NOUN	n	_	30	nmod	_	_
@@ -184700,7 +184713,7 @@
 16	!	!	PUNCT	punct	_	15	punct	_	_
 17	Pawo	pa	PRON	bi	Clusivity=In|Mood=Sub|Number=Plur|Person=1	20	nsubj	_	_
 18	awu	awu	DET	dem	Deixis=Prox	19	det	_	_
-19	Imedu	imedu	NOUN	n	Number=Sgtv	20	nsubj	_	_
+19	Imedu	ime	NOUN	n	Number=Sgtv	20	nsubj	_	_
 20	aregodui	aregodu	VERB	_	VerbForm=Ger	6	parataxis	_	_
 21	Aroe	aroe	NOUN	n	Number=Plur	22	nsubj	_	_
 22	Eimejera	imejera	PROPN	propn	Number=Plur|Person=3	23	nmod	_	_
@@ -185461,27 +185474,30 @@
 27	.	.	PUNCT	punct	_	21	punct	_	_
 
 # sent_id = NT-OCH-Mc-11.33
-# text = Egore Jesus ji Ceruduwakare. Icare Jesus akore ei imi jamedu imagomodukare tai kodiba iro oino.
-# auto_tokens = 17/17
+# text = Egore Jesus ji ceruduwakare .
+# text_por = E, respondendo, disseram a Jesus: Não sabemos.
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	Jesus	Jesus	PROPN	propn	_	1	ccomp	_	_
-3	ji	ji	ADP	posp	Number=Sing|Person=3	2	obl	_	Morph=0-ji
-4	Ceruduwakare	Ceruduwakare	PROPN	propn	_	2	flat	_	_
+2	Jesus	Jesus	PROPN	propn	_	1	obl	_	_
+3	ji	ji	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-ji
+4	ceruduwakare	jorudu	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	2	ccomp	_	_
 5	.	.	PUNCT	punct	_	1	punct	_	_
-6	Icare	icare	ADV	adv	_	8	advmod	_	_
-7	Jesus	Jesus	PROPN	propn	_	8	nsubj	_	_
-8	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Morph=0-ako=re
-9	ei	ji	ADP	posp	Number=Plur|Person=3	8	ccomp	_	Morph=e=ji
-10	imi	imi	PRON	pron	Number=Sing|Person=1|PronType=Prs	12	nsubj	_	_
-11	jamedu	jamedu	ADV	adv	_	10	advmod	_	_
-12	imagomodukare	mako	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg|Status=Irr	8	parataxis	_	_
-13	tai	ai	ADP	posp	Number=Plur|Person=2	12	obl	_	_
-14	kodiba	kodiba	ADV	adv	PronType=Int	15	advmod	_	_
-15	iro	ro	VERB	v	Number=Sing|Person=1	12	ccomp	_	_
-16	oino	oino	ADV	adv	_	15	advmod	_	_
-17	.	.	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = NT-OCH-Mc-11.33-2
+# text = Icare Jesus akore ei imi jamedu imagomodukare tai kodiba iro oino .
+# text_por = E Jesus lhes disse: eu também vos não direi com que autoridade faço estas coisas.
+1	Icare	icare	ADV	adv	_	3	advmod	_	_
+2	Jesus	Jesus	PROPN	propn	_	3	nsubj	_	_
+3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
+4	ei	ji	ADP	posp	Number=Plur|Person=3	3	ccomp	_	Morph=e=ji
+5	imi	imi	PRON	pron	Number=Sing|Person=1|PronType=Prs	7	discourse	_	_
+6	jamedu	jamedu	ADV	adv	_	7	advmod	_	_
+7	imagomodukare	mako	VERB	v	Mood=Ind|Number=Sing|Person=1|Polarity=Neg|Status=Irr	3	parataxis	_	_
+8	tai	ai	ADP	posp	Number=Plur|Person=2	7	obl	_	_
+9	kodiba	kodiba	SCONJ	adv	_	10	mark	_	_
+10	iro	ro	VERB	v	Number=Sing|Person=1	7	advcl	_	_
+11	oino	oino	ADV	adv	_	10	advmod	_	_
+12	.	.	PUNCT	punct	_	10	punct	_	_
 
 # sent_id = NT-OCH-Mc-12.1-tit
 # text = Boepa tadawu ime pegarewuge.
@@ -185510,7 +185526,7 @@
 7	tabo	tabo	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-tabo
 8	:	:	PUNCT	punct	_	2	punct	_	_
 9	Ia	ia	DET	det	Definite=Ind|PronType=Art	10	det	_	_
-10	imedu	imedu	NOUN	n	Number=Sgtv	14	obj	_	_
+10	imedu	ime	NOUN	n	Number=Sgtv	14	obj	_	_
 11	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	14	nsubj	_	Morph=u=re
 12	ia	ia	DET	det	Definite=Ind|PronType=Art	13	det	_	_
 13	boepa	boepa	NOUN	n	_	14	obj	_	_
@@ -186672,7 +186688,7 @@
 13	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Morph=0-ako=re
 14	Ikimejera	Ikimejera	PROPN	propn	_	22	nmod	_	_
 15	ji	ji	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-ji
-16	amugudo	mugu	PROPN	propn	_	14	conj	_	_
+16	amugudo	mugu	PROPN	propn	Number=Sing|Person=2	14	conj	_	_
 17	ikana	kana	NOUN	n	Number=Sing|Person=1	14	appos	_	_
 18	pemegarewu	pemega	NOUN	n	Mood=Ind|Nomzr=Rel	17	nmod	_	_
 19	jaogwai	jaogwai	ADP	posp	Number=Sing|Person=3	18	case	_	_
@@ -186731,7 +186747,7 @@
 4	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Morph=u=re
 5	eruduwado	joruduwa	VERB	vt	Number=Plur|Person=3|Voice=Cau	1	parataxis	_	_
 6	:	:	PUNCT	punct	_	5	punct	_	_
-7	Tamearudu	mearudu	PROPN	propn	Number=Plur	8	nsubj	_	_
+7	Tamearudu	mearudu	VERB	v	Number=Plur|Person=2	8	nsubj	_	_
 8	awadudo	awadu	VERB	v	Mood=Imp|Number=Sing|Person=2|Voice=Cau	5	parataxis	_	_
 9	tai	ai	ADP	posp	Number=Plur|Person=2	8	appos	_	_
 10	escribadogei	escribadogei	PROPN	propn	_	8	nsubj	_	_
@@ -186814,17 +186830,16 @@
 25	.	.	PUNCT	punct	_	24	punct	_	_
 
 # sent_id = NT-OCH-Mc-12.41-tit
-# text = Oredu bire pijiwu aredu ui toroe makudu.
+# text = Oredu bire pijiwu aredu ui toroe makudu .
+# text_por = A oferta da pobre viúva.
 # note = título de perícope
-# auto_tokens = 8/8
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Oredu	oredu	NOUN	n	Number=Sgtv	2	nsubj	_	_
-2	bire	bi	VERB	v	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	_
-3	pijiwu	pijiwu	NOUN	n	Nomzr=Rel	4	nmod	_	_
-4	aredu	are	NOUN	n	Number=Sgtv	5	nmod	_	_
-5	ui	u	PRON	bi	Number=Sing|Person=3|VerbForm=Ger	6	nsubj	_	_
-6	toroe	toroe	NOUN	n	_	7	nmod	_	_
+2	bire	bi	VERB	v	Mood=Ind|Number=Sing|Person=3	4	acl	_	_
+3	pijiwu	pijiwu	NOUN	n	Nomzr=Rel	2	obl	_	_
+4	aredu	are	NOUN	n	Number=Sgtv	7	nmod	_	_
+5	ui	u	PRON	bi	Number=Sing|Person=3|VerbForm=Ger	7	nsubj	_	_
+6	toroe	oroe	NOUN	n	Person=3|Reflex=Yes	7	nmod	_	_
 7	makudu	makudu	NOUN	n	Number=Sing	0	root	_	_
 8	.	.	PUNCT	punct	_	7	punct	_	_
 
@@ -187611,36 +187626,35 @@
 13	.	.	PUNCT	punct	_	12	punct	_	_
 
 # sent_id = NT-OCH-Mc-13.24-tit
-# text = Imedu Onaregedu aregodomodedu.
+# text = Imedu Onaregedu aregodomodedu .
+# text_por = A vinda do filho do homem.
 # note = título de perícope
-# auto_tokens = 4/4
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Imedu	imedu	NOUN	n	Number=Sgtv	2	nmod	_	_
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nmod	_	_
 2	Onaregedu	onarege	NOUN	n	Number=Sgtv	3	nmod	_	_
 3	aregodomodedu	aregodomodedu	NOUN	n	Number=Sing|Person=3	0	root	_	_
 4	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = NT-OCH-Mc-13.24
-# text = Nowu kodiwu keje, nowu boe ecebae rekodaji, meri joku urugumodukare, ari urugumodukare.
+# text = Nowu kodiwu keje , nowu boe ecebae rekodaji , meri joku urugumodukare , ari urugumodukare .
+# text_por = Naqueles dias, depois daquela aflição, o sol não brilhará, e a lua não brilhará.
 # auto_tokens = 16/16
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
-# auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	_
-2	kodiwu	kodiwu	NOUN	n	Nomzr=Rel	15	nsubj	_	_
+2	kodiwu	kodiwu	NOUN	n	Nomzr=Rel	12	nsubj	_	_
 3	keje	keje	ADP	posp	Number=Sing|Person=3	2	case	_	Morph=0-keje
 4	,	,	PUNCT	punct	_	2	punct	_	_
 5	nowu	nowu	DET	dem	Deixis=Med	6	det	_	_
 6	boe	boe	NOUN	n	Number=Sing	2	conj	_	_
-7	ecebae	ecebae	ADP	posp	Number=Sing|Person=1	6	case	_	_
+7	ecebae	ecebae	ADP	posp	Number=Sing|Person=1	6	flat	_	_
 8	rekodaji	rekodaji	ADP	posp	Number=Sing|Person=3	6	case	_	_
 9	,	,	PUNCT	punct	_	6	punct	_	_
 10	meri	meri	NOUN	n	_	11	nmod	_	_
 11	joku	joku	NOUN	n	Number=Sing|Person=3	12	nsubj	_	_
-12	urugumodukare	urugu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	2	parataxis	_	_
+12	urugumodukare	urugu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	_
 13	,	,	PUNCT	punct	_	12	punct	_	_
 14	ari	ari	NOUN	n	_	15	nsubj	_	_
-15	urugumodukare	urugu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	0	root	_	_
+15	urugumodukare	urugu	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	12	parataxis	_	_
 16	.	.	PUNCT	punct	_	15	punct	_	_
 
 # sent_id = NT-OCH-Mc-13.25
@@ -187671,7 +187685,7 @@
 4	icare	icare	ADV	adv	_	6	advmod	_	_
 5	boe	boe	NOUN	n	Number=Sing	6	nsubj	_	_
 6	eerudumode	eerudu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	1	parataxis	_	_
-7	Imedu	imedu	NOUN	n	Number=Sgtv	8	nmod	_	_
+7	Imedu	ime	NOUN	n	Number=Sgtv	8	nmod	_	_
 8	Onaregedu	onarege	NOUN	n	Number=Sgtv	9	nsubj	_	_
 9	aregodui	aregodu	VERB	_	VerbForm=Ger	10	nsubj	_	_
 10	boetugu	boetugu	VERB	v	Number=Sing|Person=3	6	parataxis	_	_
@@ -187695,7 +187709,7 @@
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
 1	Umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	nsubj	_	_
 2	to	to	ADP	posp	Number=Sing|Person=3	1	case	_	Morph=0-to
-3	tupadoge	_	NOUN	_	Number=Plur	4	obj	_	_
+3	tupadoge	tupa	NOUN	n	Number=Plur	4	obj	_	_
 4	etarego	etarego	VERB	v	Number=Plur|Person=3	0	root	_	_
 5	tuwo	tu	VERB	v	Mood=Sub|Person=3	4	xcomp	_	_
 6	baru	baru	NOUN	n	_	7	nmod	_	_
@@ -187760,7 +187774,7 @@
 8	dukeje	dukeje	SCONJ	sconj	_	7	mark	_	_
 9	,	,	PUNCT	punct	_	7	punct	_	_
 10	taeruduwamode	taeruduwa	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	13	nsubj	_	_
-11	Imedu	imedu	NOUN	n	Number=Sgtv	12	nmod	_	_
+11	Imedu	ime	NOUN	n	Number=Sgtv	12	nmod	_	_
 12	Onaregedu	onarege	NOUN	n	Number=Sgtv	13	nsubj	_	_
 13	puredugoduie	puredu	VERB	v	Number=Plur|Person=3|Status=Irr	2	parataxis	_	_
 14	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	15	nsubj	_	Morph=u=re
@@ -187831,7 +187845,7 @@
 19	;	;	PUNCT	punct	_	17	punct	_	_
 20	ica	ica	ADV	adv	_	17	advmod	_	_
 21	,	,	PUNCT	punct	_	17	punct	_	_
-22	Imedu	imedu	NOUN	n	Number=Sgtv	23	nmod	_	_
+22	Imedu	ime	NOUN	n	Number=Sgtv	23	nmod	_	_
 23	Onaregedu	onarege	NOUN	n	Number=Sgtv	24	nsubj	_	_
 24	joruduwakare	joruduwa	VERB	v	Mood=Ind|Number=Plur|Person=3|Polarity=Neg	10	parataxis	_	_
 25	ji	ji	ADP	posp	Number=Sing|Person=3	24	obl	_	Morph=0-ji
@@ -187879,7 +187893,7 @@
 1	Umode	u	PRON	bi	Mood=Ind|Number=Sing|Person=3|Status=Irr	5	nsubj	_	_
 2	nono	nono	ADV	adv	_	1	advmod	_	_
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	_
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	_
 5	utumode	tu	VERB	vi	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	_
 6	tuwai	bai	NOUN	n	Person=3|Reflex=Yes	7	nmod	_	_
 7	pijidu	pijidu	NOUN	n	_	5	obl	_	_
@@ -188425,7 +188439,7 @@
 16	.	.	PUNCT	punct	_	8	punct	_	_
 17	Nono	nono	ADV	adv	_	4	advmod	_	_
 18	ia	ia	DET	det	Definite=Ind|PronType=Art	19	det	_	_
-19	imedu	imedu	NOUN	n	Number=Sgtv	20	nsubj	_	_
+19	imedu	ime	NOUN	n	Number=Sgtv	20	nsubj	_	_
 20	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	4	parataxis	_	Morph=kodu-modu=re
 21	tadogi	togi	ADP	posp	Number=Plur|Person=2	20	obl	_	_
 22	pori	pori	NOUN	n	_	20	obl	_	_
@@ -188453,7 +188467,7 @@
 11	nowu	nowu	DET	dem	Deixis=Med	12	det	_	_
 12	bai	bai	NOUN	n	Number=Sing	14	nmod	_	_
 13	cewu	cewu	DET	dem	Deixis=Remt	14	det	_	_
-14	imedu	imedu	NOUN	n	Number=Sgtv	21	nsubj	_	_
+14	imedu	ime	NOUN	n	Number=Sgtv	21	nsubj	_	_
 15	ji	ji	ADP	posp	Number=Sing|Person=3	14	case	_	Morph=0-ji
 16	cegimejera	imejera	PROPN	propn	Clusivity=In|Number=Plur	17	nmod	_	_
 17	unorare	unora	NOUN	n	Mood=Ind	21	nsubj	_	_
@@ -188625,7 +188639,7 @@
 # auto_tokens = 29/29
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 # auto_annotation = revisão geral de FFG (nov. 2026); pendente de revisão fina
-1	Imedu	imedu	NOUN	n	Number=Sgtv	2	nmod	_	_
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nmod	_	_
 2	Onaregedu	onarege	NOUN	n	Number=Sgtv	3	nsubj	_	_
 3	kodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Morph=kodu-modu=re
 4	,	,	PUNCT	punct	_	3	punct	_	_
@@ -188639,11 +188653,11 @@
 12	jiwo	jiwo	NOUN	n	Number=Sing|Person=3	13	nsubj	_	_
 13	pegamode	pega	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	3	parataxis	_	_
 14	nowu	nowu	DET	dem	Deixis=Med	15	det	_	_
-15	imedu	imedu	NOUN	n	Number=Sgtv	16	nsubj	_	_
+15	imedu	ime	NOUN	n	Number=Sgtv	16	nsubj	_	_
 16	ro	ro	VERB	v	Number=Sing|Person=3	13	ccomp	_	_
 17	koia	koia	ADP	posp	Number=Sing|Person=3	16	obl	_	Morph=0-koia
 18	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	22	nsubj	_	Morph=u=re
-19	Imedu	imedu	NOUN	n	Number=Sgtv	20	nmod	_	_
+19	Imedu	ime	NOUN	n	Number=Sgtv	20	nmod	_	_
 20	Onaregedu	onarege	NOUN	n	Number=Sgtv	21	nsubj	_	_
 21	makududodumode	makududodu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	22	nsubj	_	_
 22	tuwidoduwo	uwidodu	VERB	v	Mood=Sub|Number=Sing|Person=1	13	parataxis	_	_
@@ -189283,7 +189297,7 @@
 18	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	19	nmod	_	Morph=0=are-godu=re
 19	pudae	pudae	NOUN	n	_	21	nmod	_	_
 20	.	.	PUNCT	punct	_	19	punct	_	_
-21	Imedu	imedu	NOUN	n	Number=Sgtv	23	nsubj	_	_
+21	Imedu	ime	NOUN	n	Number=Sgtv	23	nsubj	_	_
 22	Onaregedu	onarege	NOUN	n	Number=Sgtv	23	nsubj	_	_
 23	makudumode	makudu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	13	parataxis	_	_
 24	ro	ro	NOUN	n	_	25	nmod	_	_
@@ -189892,7 +189906,7 @@
 6	rugadu	rugadu	ADV	adv	_	5	advmod	_	_
 7	.	.	PUNCT	punct	_	5	punct	_	_
 8	Taerudumode	Taerudumode	PROPN	propn	_	9	nmod	_	_
-9	Imedu	imedu	NOUN	n	Number=Sgtv	11	nsubj	_	_
+9	Imedu	ime	NOUN	n	Number=Sgtv	11	nsubj	_	_
 10	Onaregedu	onarege	NOUN	n	Number=Sgtv	11	nsubj	_	_
 11	mugui	mugu	VERB	v	VerbForm=Ger	2	parataxis	_	_
 12	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	13	nsubj	_	_
@@ -190175,7 +190189,7 @@
 9	tagago	tagago	NOUN	n	Number=Plur	7	obl	_	_
 10	oino	oino	ADV	adv	_	9	advmod	_	_
 11	jiwu	ji	ADP	posp	Nomzr=Rel	9	case	_	_
-12	imedu	imedu	NOUN	n	Number=Sgtv	9	conj	_	_
+12	imedu	ime	NOUN	n	Number=Sgtv	9	conj	_	_
 13	ji	ji	ADP	posp	Number=Sing|Person=3	12	case	_	Morph=0-ji
 14	.	.	PUNCT	punct	_	12	punct	_	_
 15	Oinore	oino	ADV	adv	Mood=Ind	7	advmod	_	Morph=oino=re
@@ -190780,7 +190794,7 @@
 1	Cirene	cirene	NOUN	n	_	2	nmod	_	_
 2	pijiwu	pijiwu	NOUN	n	Nomzr=Rel	6	nsubj	_	_
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	_
-4	imedu	imedu	NOUN	n	Number=Sgtv	2	conj	_	_
+4	imedu	ime	NOUN	n	Number=Sgtv	2	conj	_	_
 5	,	,	PUNCT	punct	_	4	punct	_	_
 6	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	7	nmod	_	_
 7	nonodu	nonodu	NOUN	n	_	0	root	_	_
@@ -191305,7 +191319,7 @@
 18	,	,	PUNCT	punct	_	13	punct	_	_
 19	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	6	parataxis	_	Morph=0-ako=re
 20	Awu	awu	DET	dem	Deixis=Prox	21	det	_	_
-21	imedu	imedu	NOUN	n	Number=Sgtv	23	nsubj	_	_
+21	imedu	ime	NOUN	n	Number=Sgtv	23	nsubj	_	_
 22	boe	boe	NOUN	n	Number=Sing	23	nsubj	_	_
 23	jokoduradu	jokoduradu	VERB	v	Number=Sing|Person=3	19	parataxis	_	_
 24	Pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	25	nmod	_	_
@@ -191426,7 +191440,7 @@
 5	,	,	PUNCT	punct	_	2	punct	_	_
 6	joruduwa	joruduwa	NOUN	n	Person=3	7	nmod	_	_
 7	rakarewu	raka	NOUN	n	Mood=Ind|Nomzr=Rel	8	nmod	_	_
-8	imedu	imedu	NOUN	n	Number=Sgtv	2	conj	_	_
+8	imedu	ime	NOUN	n	Number=Sgtv	2	conj	_	_
 9	,	,	PUNCT	punct	_	8	punct	_	_
 10	upagare	upaga	NOUN	n	Mood=Ind	12	nmod	_	_
 11	jamedu	jamedu	ADV	adv	_	10	advmod	_	_
@@ -192183,29 +192197,30 @@
 13	.	.	PUNCT	punct	_	5	punct	_	_
 
 # sent_id = NT-OCH-Mc-16.20-2
-# text = Pagimejera jeture ei , ierabararere ei , ure ewadaru boedo pudumi rugadu , ei turo pemegarewu kurirewu kuo dutabo .
+# text = Pagimejera jeture ei , iera bararere ei , ure ewadaru boedo pudumi rugadu , ei turo pemegarewu kurirewu kuo dutabo .
 # text_por = O Senhor, e confirmando a palavra com os sinais que se seguiam.
 # source = Bakaru Maiwu (Ochoa Camargo 1992), Evangelho de Marcos
 1	Pagimejera	imejera	NOUN	n	Clusivity=In|Number=Plur|Person=1	2	nsubj	_	_
 2	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	_
 3	ei	ji	ADP	posp	Number=Plur|Person=3	2	obl	_	Morph=e=ji
 4	,	,	PUNCT	punct	_	2	punct	_	_
-5	ierabararere	ierabarare	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	_
-6	ei	ji	ADP	posp	Number=Plur|Person=3	5	obl	_	Morph=e=ji
-7	,	,	PUNCT	punct	_	5	punct	_	_
-8	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	10	nsubj	_	Morph=u=re
-9	ewadaru	bataru	NOUN	n	Number=Plur|Person=3	10	obj	_	_
-10	boedo	boe	VERB	vt	Number=Sing|Person=3|Voice=Cau	2	parataxis	_	_
-11	pudumi	pudumi	PRON	pron	Person=3|Reflex=Yes	10	obl	_	_
-12	rugadu	rugadu	ADV	adv	_	10	advmod	_	_
-13	,	,	PUNCT	punct	_	10	punct	_	_
-14	ei	ji	ADP	posp	Number=Plur|Person=3	18	obl	_	Morph=e=ji
-15	turo	ro	VERB	v	Person=3|Reflex=Yes	18	nsubj	_	_
-16	pemegarewu	pemega	NOUN	n	Mood=Ind|Nomzr=Rel	15	nmod	_	_
-17	kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Rel	15	nmod	_	_
-18	kuo	kuo	NOUN	n	Number=Sing|Person=3	10	ccomp	_	_
-19	dutabo	dutabo	SCONJ	sconj	_	18	dep	_	_
-20	.	.	PUNCT	punct	_	18	punct	_	_
+5	iera	era	NOUN	n	Number=Sing|Person=3	6	nsubj	_	_
+6	bararere	barare	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	_
+7	ei	ji	ADP	posp	Number=Plur|Person=3	6	obl	_	Morph=e=ji
+8	,	,	PUNCT	punct	_	6	punct	_	_
+9	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	11	nsubj	_	Morph=u=re
+10	ewadaru	bataru	NOUN	n	Number=Plur|Person=3	11	obj	_	_
+11	boedo	boe	VERB	vt	Number=Sing|Person=3|Voice=Cau	2	parataxis	_	_
+12	pudumi	pudumi	PRON	pron	Person=3|Reflex=Yes	11	obl	_	_
+13	rugadu	rugadu	ADV	adv	_	11	advmod	_	_
+14	,	,	PUNCT	punct	_	11	punct	_	_
+15	ei	ji	ADP	posp	Number=Plur|Person=3	19	obl	_	Morph=e=ji
+16	turo	ro	VERB	v	Person=3|Reflex=Yes	19	nsubj	_	_
+17	pemegarewu	pemega	NOUN	n	Mood=Ind|Nomzr=Rel	16	nmod	_	_
+18	kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Rel	16	nmod	_	_
+19	kuo	kuo	NOUN	n	Number=Sing|Person=3	11	ccomp	_	_
+20	dutabo	dutabo	SCONJ	sconj	_	19	dep	_	_
+21	.	.	PUNCT	punct	_	19	punct	_	_
 
 # sent_id = nonato2008-a2-02-09-04.1
 # text = iwogu .
@@ -196118,7 +196133,7 @@
 1	iorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	are	a	PRON	bi	Number=Sing|Person=2	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	bitowu	bito	NOUN	n	Nomzr=Rel	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	1	obl	_	_
+4	imedu	ime	NOUN	n	Number=Sgtv	1	obl	_	_
 5	ji	ji	ADP	posp	Number=Sing|Person=3	4	case	_	Morph=0-ji
 6	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -196200,7 +196215,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
 1	iorudure	jorudu	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	imedu	imedu	NOUN	n	Number=Sgtv	3	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	imedu	ime	NOUN	n	Number=Sgtv	3	dep	_	Auto=upos+xpos+head+deprel
 3	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 4	bitowu	bito	NOUN	n	Nomzr=Rel	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	karoji	karoji	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -196673,7 +196688,7 @@
 # auto_tokens = 11/11
 1	pobo	pobo	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	tada	tada	ADP	posp	Number=Sing|Person=3	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	dep	_	Auto=upos+xpos+head+deprel
 4	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 5	karo	karo	NOUN	n	Number=Sing	6	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	bito	bito	VERB	vt	Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -199539,7 +199554,7 @@
 3	aku	ku	VERB	v	Number=Sing|Person=2	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	arigao	arigao	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	bitowu	bito	NOUN	n	Nomzr=Rel	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	imedu	imedu	NOUN	n	Number=Sgtv	3	obl	_	_
+6	imedu	ime	NOUN	n	Number=Sgtv	3	obl	_	_
 7	ji	ji	ADP	posp	Number=Sing|Person=3	6	case	_	Morph=0-ji
 
 # sent_id = nonato2008-a2-07-12-04.77
@@ -199622,7 +199637,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
 1	nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	imedu	imedu	NOUN	n	Number=Sgtv	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	imedu	ime	NOUN	n	Number=Sgtv	0	root	_	Auto=upos+xpos+head+deprel
 
 # sent_id = nonato2008-a2-07-12-04.83
 # text = nowu kare
@@ -206511,7 +206526,7 @@
 3	boeto	boeto	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ji
 5	wu	wu	DET	dem	_	6	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	imedu	imedu	NOUN	n	Number=Sgtv	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	imedu	ime	NOUN	n	Number=Sgtv	0	root	_	Auto=upos+xpos+head+deprel
 7	to	to	ADP	posp	Number=Sing|Person=3	6	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-to
 
 # sent_id = nonato2008-a2-19-08-05t.84
@@ -206620,7 +206635,7 @@
 # auto_tokens = 4/4
 1	merire	meri	NOUN	n	Mood=Ind	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	boigoduwu	boigoduwu	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-3	imedu	imedu	NOUN	n	Number=Sgtv	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	0	root	_	Auto=upos+xpos+head+deprel
 4	to	to	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-to
 
 # sent_id = nonato2008-a2-19-08-05t.94
@@ -213856,7 +213871,7 @@
 5	baito	baito	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	,	,	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-8	Imedu	imedu	NOUN	n	Number=Sing	7	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	Imedu	ime	NOUN	n	Number=Sgtv	7	ccomp	_	Auto=upos+xpos+head+deprel
 9	!	!	PUNCT	punct	_	7	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-HM001-u004-2
@@ -213882,7 +213897,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	Imedu	imedu	NOUN	n	Number=Sing	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	Imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=upos+xpos+head+deprel
 3	Baraedugume	Baraedugume	PROPN	propn	_	2	flat	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -214228,7 +214243,7 @@
 # auto_tokens = 9/9
 1	Eerudukare	eerudu	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	1	obl	_	Auto=upos+xpos+head+deprel
 4	ji	ji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ji
 5	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	eerudukare	eerudu	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1|Polarity=Neg	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -214480,7 +214495,7 @@
 1	Icare	icare	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	makore	mako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-mako=re
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	2	obl	_	Auto=upos+xpos+head+deprel
 5	bogai	bogai	ADP	posp	Number=Sing|Person=3	4	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-bogai
 6	pugeje	pugeje	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -221271,7 +221286,7 @@
 1	Dukeje	dukeje	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	icare	icare	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=upos+xpos+head+deprel
 5	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 6	.	.	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -221417,7 +221432,7 @@
 1	Dukeje	dukeje	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	icare	icare	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=upos+xpos+head+deprel
 5	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 6	pugeje	pugeje	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	,	,	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -221564,7 +221579,7 @@
 4	dukeje	dukeje	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	icare	icare	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	ia	ia	DET	det	Definite=Ind|PronType=Art	7	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	imedu	imedu	NOUN	n	Number=Sgtv	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	imedu	ime	NOUN	n	Number=Sgtv	8	nsubj	_	Auto=upos+xpos+head+deprel
 8	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 9	pugeje	pugeje	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 10	.	.	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -221701,7 +221716,7 @@
 5	dukeje	dukeje	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	icare	icare	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	ia	ia	DET	det	Definite=Ind|PronType=Art	8	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	imedu	imedu	NOUN	n	Number=Sgtv	9	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	imedu	ime	NOUN	n	Number=Sgtv	9	nsubj	_	Auto=upos+xpos+head+deprel
 9	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 10	,	,	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 11	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
@@ -221794,7 +221809,7 @@
 5	dukejere	dukeje	ADV	adv	Mood=Ind	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=du-keje=re
 6	icare	icare	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	ia	ia	DET	det	Definite=Ind|PronType=Art	8	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	imedu	imedu	NOUN	n	Number=Sgtv	9	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	imedu	ime	NOUN	n	Number=Sgtv	9	nsubj	_	Auto=upos+xpos+head+deprel
 9	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 10	.	.	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -221857,7 +221872,7 @@
 # auto_tokens = 8/8
 1	Dukeje	dukeje	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=upos+xpos+head+deprel
 4	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	4	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
@@ -221940,7 +221955,7 @@
 3	,	,	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	icare	icare	ADV	adv	_	2	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	ia	ia	DET	det	Definite=Ind|PronType=Art	6	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	imedu	imedu	NOUN	n	Number=Sgtv	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	imedu	ime	NOUN	n	Number=Sgtv	7	nsubj	_	Auto=upos+xpos+head+deprel
 7	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 8	.	.	PUNCT	punct	_	7	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 9	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
@@ -222080,7 +222095,7 @@
 6	dukeje	dukeje	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	icare	icare	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 8	ia	ia	DET	det	Definite=Ind|PronType=Art	9	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	imedu	imedu	NOUN	n	Number=Sgtv	10	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+9	imedu	ime	NOUN	n	Number=Sgtv	10	nsubj	_	Auto=upos+xpos+head+deprel
 10	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 11	.	.	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -222169,7 +222184,7 @@
 1	Dukeje	dukeje	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	icare	icare	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=upos+xpos+head+deprel
 5	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 6	,	,	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	5	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
@@ -222481,7 +222496,7 @@
 # auto_tokens = 8/8
 1	Icare	icare	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	ia	ia	DET	det	Definite=Ind|PronType=Art	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=upos+xpos+head+deprel
 4	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	4	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
@@ -223146,7 +223161,7 @@
 5	Dukeje	dukeje	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	icare	icare	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	ia	ia	DET	det	Definite=Ind|PronType=Art	8	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	imedu	imedu	NOUN	n	Number=Sgtv	9	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	imedu	ime	NOUN	n	Number=Sgtv	9	nsubj	_	Auto=upos+xpos+head+deprel
 9	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 10	,	,	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 11	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
@@ -226633,7 +226648,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 5/5
 1	Dukodire	dukodi	ADV	adv	Mood=Ind	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	imedu	imedu	NOUN	n	Number=Sgtv	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	imedu	ime	NOUN	n	Number=Sgtv	4	obl	_	Auto=upos+xpos+head+deprel
 3	pijire	piji	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	paewodure	paewo	VERB	v	Mood=Ind	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -226646,7 +226661,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 5/5
-1	Imedu	imedu	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 2	pijire	piji	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	pamearudae	pmearudae	NOUN	n	Clusivity=In|Number=Plur|Person=1	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	boture	botu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -226660,7 +226675,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 5/5
-1	Imedu	imedu	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 2	pijire	piji	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	paerudae	perudae	NOUN	n	Clusivity=In|Number=Plur|Person=1	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	boture	botu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -226674,7 +226689,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 5/5
-1	Imedu	imedu	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 2	pijire	piji	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	page	page	NOUN	n	Clusivity=In|Number=Plur	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	boture	botu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -226688,7 +226703,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 5/5
-1	Imedu	imedu	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 2	pijire	piji	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	pagoroe	pagoroe	NOUN	n	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	boture	botu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -226702,7 +226717,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 5/5
-1	Imedu	imedu	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 2	pijire	piji	ADP	posp	Mood=Ind|Number=Sing|Person=3	1	case	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	pamaragodae	maragodae	NOUN	n	Clusivity=In|Number=Plur|Person=1	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	boture	botu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -226733,7 +226748,7 @@
 # auto_tokens = 7/7
 1	Pawodure	pawo	VERB	v	Mood=Ind	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	pijiwu	pijiwu	NOUN	n	Nomzr=Rel	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=upos+xpos+head+deprel
 4	mito	mito	NUM	num	_	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	tu	tu	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	je	je	ADV	adv	_	5	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -228353,7 +228368,7 @@
 1	Dukejere	dukeje	ADV	adv	Mood=Ind	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=du-keje=re
 2	icare	icare	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ia	ia	DET	det	Definite=Ind|PronType=Art	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=upos+xpos+head+deprel
 5	kodure	kodu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	woe	woe	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	tuginoigodu	taregodu	VERB	v	Person=3|Reflex=Yes	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -228410,7 +228425,7 @@
 # auto_tokens = 7/7
 1	Dutabore	dutabo	ADV	adv	Mood=Ind	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=upos+xpos+head+deprel
 4	mugure	mugu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	tuwai	bai	NOUN	n	Person=3|Reflex=Yes	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	tada	tada	ADP	posp	Number=Sing|Person=3	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -228450,7 +228465,7 @@
 # source_unit = PC.088
 1	Icare	icare	ADV	adv	_	4	advmod	_	_
 2	cewu	cewu	DET	dem	Deixis=Remt	3	det	_	_
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nmod	_	_
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nmod	_	_
 4	biapagare	biapaga	NOUN	n	Mood=Ind	0	root	_	_
 5	tu	tu	ADV	adv	_	4	advmod	_	_
 6	tagu	tagu	PRON	bi	Number=Plur|Person=2	7	nsubj	_	_
@@ -228525,7 +228540,7 @@
 # auto_tokens = 7/7
 1	Icare	icare	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=upos+xpos+head+deprel
 4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
 5	I	i	NOUN	n	_	4	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -228557,7 +228572,7 @@
 # auto_tokens = 6/6
 1	Icare	icare	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	dep	_	Auto=upos+xpos+head+deprel
 4	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 5	tuiebu	ebu	VERB	v	Number=Sing|Person=3|Reflex=Yes	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	.	.	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -228860,7 +228875,7 @@
 2	uiagejere	uiageje	ADV	adv	Mood=Ind	6	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	icare	icare	ADV	adv	_	6	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	ia	ia	DET	det	Definite=Ind|PronType=Art	5	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	imedu	imedu	NOUN	n	Number=Sgtv	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	imedu	ime	NOUN	n	Number=Sgtv	6	nsubj	_	Auto=upos+xpos+head+deprel
 6	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 7	tugudawu	tkudawu	NOUN	n	Reflex=Yes	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 8	kodokora	kodokora	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -230311,7 +230326,7 @@
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-PC.147-1
-# text = Icare Pemore nore korido jokuji.
+# text = Icare Pemore nore korido joku ji.
 # text_por_trecho = Depois Pemo lhe mandou o sono e o fez dormir toda a noite.
 # source = Pemo–Coqueiro
 # source_unit = PC.147
@@ -230322,8 +230337,9 @@
 2	Pemore	Pemo	PROPN	propn	Mood=Ind	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	nore	no	VERB	v	Mood=Ind|Number=Sing|Person=1	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	korido	kori	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	jokuji	jokuji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	joku	joku	NOUN	n	Number=Sing|Person=3	4	obl	_	Auto=head
+6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
+7	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-PC.147-2
 # text = Icare Pemore unududo jii je.
@@ -230462,7 +230478,7 @@
 # auto_tokens = 13/13
 1	Mare	mare	CCONJ	cconj	_	4	cc	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nsubj	_	Auto=upos+xpos+head+deprel
 4	jorduwakare	jorduwa	VERB	v	Mood=Ind|Number=Sing|Person=3|Polarity=Neg	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	Pemo	Pemo	PROPN	propn	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	koiaie	koia	NOUN	n	_	7	dep	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -235356,7 +235372,7 @@
 17	kae	kae	ADP	posp	Number=Sing|Person=3	16	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-kae
 18	,	,	PUNCT	punct	_	13	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 19	ia	ia	DET	det	Definite=Ind|PronType=Art	20	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-20	imedu	imedu	NOUN	n	Number=Sgtv	13	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+20	imedu	ime	NOUN	n	Number=Sgtv	13	obl	_	Auto=upos+xpos+head+deprel
 21	ae	ae	ADP	posp	Number=Sing|Person=3	20	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ae
 22	,	,	PUNCT	punct	_	20	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 23	jore	jo	NOUN	n	Mood=Ind	13	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -236233,9 +236249,9 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 15/15
-1	Imedu	imedu	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 2	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	6	nsubj	_	Auto=upos+xpos+head+deprel
 4	!	!	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	buregi	buregi	ADV	adv	_	6	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 6	jetumode	jetu	VERB	v	Mood=Ind|Number=Sing|Person=3|Status=Irr	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -238850,7 +238866,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	imedu	imedu	NOUN	n	Number=Sgtv	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 3	iere	ie	NOUN	n	Number=Sing|Person=3	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	Butoregadu	butoregadu	PROPN	propn	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -238865,7 +238881,7 @@
 # auto_tokens = 5/5
 1	Oinore	oino	ADV	adv	Mood=Ind	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=oino=re
 2	nowu	nowu	DET	dem	Deixis=Med	3	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	4	nmod	_	Auto=upos+xpos+head+deprel
 4	iere	ie	NOUN	n	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	.	.	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -239306,7 +239322,7 @@
 3	Inoba	inoba	PRON	pron	PronType=Int	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	akagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=2	2	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	imedu	imedu	NOUN	n	Number=Sgtv	7	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	imedu	ime	NOUN	n	Number=Sgtv	7	ccomp	_	Auto=upos+xpos+head+deprel
 7	?	?	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BAKD.006-9
@@ -239396,7 +239412,7 @@
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
 2	Marigu	marigu	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	5	ccomp	_	Auto=upos+xpos+head+deprel
 5	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BAKD.007-5
@@ -242033,9 +242049,9 @@
 2	umana	umana	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Birimodo	Birimo	PROPN	propn	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-5	Imedu	imedu	NOUN	n	Number=Sing	4	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	Imedu	ime	NOUN	n	Number=Sgtv	4	ccomp	_	Auto=upos+xpos+head+deprel
 6	,	,	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	imedu	imedu	NOUN	n	Number=Sgtv	5	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	imedu	ime	NOUN	n	Number=Sgtv	5	conj	_	Auto=upos+xpos+head+deprel
 8	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BAKD.036-9
@@ -242540,9 +242556,9 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 4/4
-1	Imedu	imedu	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	3	nmod	_	Auto=upos+xpos+head+deprel
 2	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	imedu	imedu	NOUN	n	Number=Sgtv	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	imedu	ime	NOUN	n	Number=Sgtv	0	root	_	Auto=upos+xpos+head+deprel
 4	!	!	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BAKD.041-6
@@ -243869,7 +243885,7 @@
 8	Tugokiarewu	Tugokia	NOUN	n	Mood=Ind|Nomzr=Rel	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 9	biadawure	biadawu	NOUN	n	_	1	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 10	cugui	cugui	ADP	posp	Number=Sing|Person=3	9	case	_	Auto=lemma+upos+xpos+feats+head+deprel
-11	imedu	imedu	NOUN	n	Number=Sgtv	12	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+11	imedu	ime	NOUN	n	Number=Sgtv	12	nmod	_	Auto=upos+xpos+head+deprel
 12	biri	biri	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 13	.	.	PUNCT	punct	_	12	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -244544,7 +244560,7 @@
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
 2	amedu	amedu	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	5	ccomp	_	Auto=upos+xpos+head+deprel
 5	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-FAC.001-3
@@ -249491,7 +249507,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 9/9
-1	Imedu	imedu	NOUN	n	Number=Sing	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nmod	_	Auto=upos+xpos+head+deprel
 2	iere	ie	NOUN	n	Number=Sing|Person=3	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Adugo	adugo	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	Edu	edu	PROPN	propn	_	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -249509,7 +249525,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 14/14
-1	Imedu	imedu	NOUN	n	Number=Sing	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nsubj	_	Auto=upos+xpos+head+deprel
 2	merure	meru	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	,	,	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	icare	icare	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -249607,7 +249623,7 @@
 5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 6	tugera	era	NOUN	n	Person=3|Reflex=Yes	7	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	ra	ra	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	imedu	imedu	NOUN	n	Number=Sgtv	7	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	imedu	ime	NOUN	n	Number=Sgtv	7	obl	_	Auto=upos+xpos+head+deprel
 9	piji	piji	ADP	posp	Number=Sing|Person=3	8	obl	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-piji
 10	.	.	PUNCT	punct	_	7	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -249620,7 +249636,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 6/6
 1	Icare	icare	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	imedu	imedu	NOUN	n	Number=Sgtv	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	imedu	ime	NOUN	n	Number=Sgtv	3	nsubj	_	Auto=upos+xpos+head+deprel
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
 4	Kaiba	kaiba	PRON	pron	PronType=Int	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	amuguire	amugui	VERB	v	Mood=Ind|Number=Sing|Person=3	3	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -249892,7 +249908,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 13/13
-1	Imedu	imedu	NOUN	n	Number=Sing	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	2	nsubj	_	Auto=upos+xpos+head+deprel
 2	aregodure	aregodu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0=are-godu=re
 3	baato	baato	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -251361,9 +251377,9 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 16/16
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	Imedu	imedu	NOUN	n	Number=Sing	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	Imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=upos+xpos+head+deprel
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=upos+xpos+head+deprel
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	arego	arego	VERB	v	Mood=Imp|Number=Sing|Person=2	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	pao	o	NOUN	n	Clusivity=In|Number=Plur|Person=1	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -251481,9 +251497,9 @@
 4	tuwieji	tuwieji	NOUN	n	Number=Sing|Person=1	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-7	Imedu	imedu	NOUN	n	Number=Sing	6	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	Imedu	ime	NOUN	n	Number=Sgtv	6	ccomp	_	Auto=upos+xpos+head+deprel
 8	,	,	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	imedu	imedu	NOUN	n	Number=Sgtv	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+9	imedu	ime	NOUN	n	Number=Sgtv	2	parataxis	_	Auto=upos+xpos+head+deprel
 10	!	!	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-GBAK.037-3
@@ -252091,7 +252107,7 @@
 7	kae	kae	ADP	posp	Number=Sing|Person=3	6	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-kae
 
 # sent_id = hm-GBAK.043-3
-# text = A!... Nowu ucarugo Ke Marugodu ra jeto jokuji pa!
+# text = A!... Nowu ucarugo Ke Marugodu ra jeto joku ji pa!
 # text_por_trecho = Sem falar de novo com o irmão, ele alargou a cabeça para fora da cabaça. Ah! Um osso de Ke Marugodu bateu no seu olho. Então gritou chorando: - Meu irmão! Estava chorando de dor de olho porque um osso de Ke Marugodu tinha batido no seu olho, por isso chamava o irmão mais velho para o socorrer.
 # source = Gêmeos Bakororodoge
 # source_unit = GBAK.043
@@ -252107,9 +252123,10 @@
 7	Marugodu	marugodu	PROPN	propn	_	6	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
 8	ra	ra	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 9	jeto	jeto	NOUN	n	_	8	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-10	jokuji	jokuji	ADP	posp	Number=Sing|Person=3	9	case	_	Auto=lemma+upos+xpos+feats+head+deprel
-11	pa	pa	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-12	!	!	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+10	joku	joku	NOUN	n	Number=Sing|Person=3	9	obl	_	Auto=head
+11	ji	ji	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-ji
+12	pa	pa	ADV	adv	_	8	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+13	!	!	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-GBAK.043-4
 # text = Akore. Imana!
@@ -252143,7 +252160,7 @@
 8	.	.	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-GBAK.043-6
-# text = Ke Marugodu rare jeture jokuji, du kodire ako oino, toragudu tabo, tumana bogai, tumanawo tugerabraredo pudui, du bogaire ako oino.
+# text = Ke Marugodu rare jeture joku ji, du kodire ako oino, toragudu tabo, tumana bogai, tumanawo tugera bararedo pudui, du bogaire ako oino.
 # text_por_trecho = Sem falar de novo com o irmão, ele alargou a cabeça para fora da cabaça. Ah! Um osso de Ke Marugodu bateu no seu olho. Então gritou chorando: - Meu irmão! Estava chorando de dor de olho porque um osso de Ke Marugodu tinha batido no seu olho, por isso chamava o irmão mais velho para o socorrer.
 # source = Gêmeos Bakororodoge
 # source_unit = GBAK.043
@@ -252153,29 +252170,31 @@
 1	Ke	ke	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	Marugodu	marugodu	PROPN	propn	_	1	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	rare	ra	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	7	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	jokuji	jokuji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	du	du	X	x	_	9	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	kodire	kodi	ADV	adv	Mood=Ind	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	ako	ako	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-10	oino	oino	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-11	,	,	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-12	toragudu	toragudu	NOUN	n	_	9	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-13	tabo	tabo	ADP	posp	Number=Sing|Person=3	12	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo
-14	,	,	PUNCT	punct	_	12	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-15	tumana	tumana	NOUN	n	Number=Plur	9	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-16	bogai	bogai	ADP	posp	Number=Sing|Person=3	15	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-bogai
-17	,	,	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-18	tumanawo	tumana	PRON	bi	Clusivity=In|Mood=Sub|Number=Plur|Person=1	19	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-19	tugerabraredo	tugerabrare	VERB	v	Number=Sing|Person=3|Voice=Cau	9	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
-20	pudui	pudui	ADV	adv	_	19	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-21	,	,	PUNCT	punct	_	19	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-22	du	du	X	x	_	24	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
-23	bogaire	bogai	NOUN	n	Mood=Ind	24	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-24	ako	ako	VERB	v	Number=Sing|Person=3	9	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
-25	oino	oino	ADV	adv	_	24	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-26	.	.	PUNCT	punct	_	24	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	8	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	joku	joku	NOUN	n	Number=Sing|Person=3	4	obl	_	Auto=head
+6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
+7	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	du	du	X	x	_	10	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
+9	kodire	kodi	ADV	adv	Mood=Ind	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+10	ako	ako	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+11	oino	oino	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+12	,	,	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+13	toragudu	toragudu	NOUN	n	_	10	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+14	tabo	tabo	ADP	posp	Number=Sing|Person=3	13	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo
+15	,	,	PUNCT	punct	_	13	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+16	tumana	tumana	NOUN	n	Number=Plur	10	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+17	bogai	bogai	ADP	posp	Number=Sing|Person=3	16	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-bogai
+18	,	,	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+19	tumanawo	tumana	PRON	bi	Clusivity=In|Mood=Sub|Number=Plur|Person=1	21	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+20	tugera	era	NOUN	n	Person=3|Reflex=Yes	21	obj	_	_
+21	bararedo	barare	VERB	v	Number=Sing|Person=3|Voice=Cau	10	parataxis	_	Auto=head+deprel
+22	pudui	pudui	ADV	adv	_	21	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+23	,	,	PUNCT	punct	_	21	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+24	du	du	X	x	_	26	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
+25	bogaire	bogai	NOUN	n	Mood=Ind	26	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+26	ako	ako	VERB	v	Number=Sing|Person=3	10	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+27	oino	oino	ADV	adv	_	26	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+28	.	.	PUNCT	punct	_	26	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-GBAK.044-1
 # text = Icare umana akore Poboto!
@@ -252442,7 +252461,7 @@
 9	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-GBAK.046-4
-# text = Nowu ucarugo ra jeture jokuji pugeje pa!
+# text = Nowu ucarugo ra jeture joku ji pugeje pa!
 # text_por_trecho = Depois não lhe pediu mais e olhou. Alargou o rosto para fora da cabaça. Aí um osso da avó bateu também no olho dele. Ele chamou o pai chorando e o pai lhe disse: Jogue-se na água!
 # source = Gêmeos Bakororodoge
 # source_unit = GBAK.046
@@ -252453,10 +252472,11 @@
 2	ucarugo	ucarugo	NOUN	n	_	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	ra	ra	NOUN	n	_	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	jeture	jetu	VERB	vi	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	jokuji	jokuji	ADP	posp	Number=Sing|Person=3	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	pugeje	pugeje	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	pa	pa	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	joku	joku	NOUN	n	Number=Sing|Person=3	4	obl	_	Auto=head
+6	ji	ji	ADP	posp	Number=Sing|Person=3	5	case	_	Morph=0-ji
+7	pugeje	pugeje	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	pa	pa	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+9	!	!	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-GBAK.046-6
 # text = Kui! Uo akore Poboto!
@@ -253010,7 +253030,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 7/7
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	Imedu	imedu	NOUN	n	Number=Sing	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	Imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=upos+xpos+head+deprel
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	arego	arego	VERB	v	Mood=Imp|Number=Sing|Person=2	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	pajarugo	pajarugo	NOUN	n	_	4	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -253292,7 +253312,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 7/7
-1	Imedu	imedu	NOUN	n	Number=Sing	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Imedu	ime	NOUN	n	Number=Sgtv	0	root	_	Auto=upos+xpos+head+deprel
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Arego	arego	PROPN	propn	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	pajarugo	pajarugo	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -261382,7 +261402,7 @@
 1	Nono	nono	ADV	adv	_	5	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	icere	ice	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	cewu	cewu	DET	dem	Deixis=Remt	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	5	nsubj	_	Auto=upos+xpos+head+deprel
 5	korigodure	korigodu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	,	,	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	5	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
@@ -276721,9 +276741,9 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 8/8
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	Imedu	imedu	NOUN	n	Number=Sing	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	Imedu	ime	NOUN	n	Number=Sgtv	1	ccomp	_	Auto=upos+xpos+head+deprel
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	imedu	imedu	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	imedu	ime	NOUN	n	Number=Sgtv	1	parataxis	_	Auto=upos+xpos+head+deprel
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1	7	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	ikodumode	kodu	VERB	v	Mood=Ind|Number=Sing|Person=1|Status=Irr	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -286797,7 +286817,7 @@
 14	poto	poto	NOUN	n	_	12	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 15	,	,	PUNCT	punct	_	12	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 16	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-17	Imedu	imedu	NOUN	n	Number=Sing	16	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+17	Imedu	ime	NOUN	n	Number=Sgtv	16	ccomp	_	Auto=upos+xpos+head+deprel
 18	,	,	PUNCT	punct	_	16	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 19	Boe	Boe	PROPN	propn	Number=Plur	20	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 20	eeguiee	eeguiee	VERB	v	Mood=Ind|Number=Plur|Person=3	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -294740,54 +294760,46 @@
 28	.	.	PUNCT	punct	_	26	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.077-2
-# text = Ere pu barigu bakujebiji.
+# text = Ere pu barigu bakujebiji .
+# text_por = Somente os jogavam fora da aldeia.
 # text_por_trecho = Antes da Aldeia da Aranha, os Bororos não enterravam seus finados. Não limpavam os ossos dos seus finados, não os pintavam, não os arrumavam. Somente os jogavam fora da aldeia.
 # source = História de Aije e o funeral bororo
 # source_unit = AIJF.077
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel
-# auto_tokens = 5/5
-1	Ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=re
-2	pu	pu	NOUN	n	_	3	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	barigu	barigu	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	bakujebiji	bakujebiji	ADP	posp	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	Morph=e=re
+2	pu	pu	NOUN	n	_	3	obj	_	_
+3	barigu	barigu	VERB	vt	Number=Sing|Person=3	0	root	_	_
+4	bakujebiji	bakujebiji	ADP	posp	_	3	obl	_	_
+5	.	.	PUNCT	punct	_	3	punct	_	_
 
 # sent_id = hm-AIJF.077-3
-# text = Bakaigu Bororo tadare Bo ere pu ra kujagudo.
+# text = Bakaigu Bororo tadare Bo ere pu ra kujagudo .
 # text_por = Mas na aldeia da Aranha, os Bororo pintaram os ossos dos seus finados.
 # source = História de Aije e o funeral bororo
 # source_unit = AIJF.077
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 9/9
-1	Bakaigu	Bakaigu	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-2	Bororo	bororo	NOUN	n	_	8	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	tadare	tada	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	Bo	bo	PROPN	propn	_	5	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	8	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=re
-6	pu	pu	NOUN	n	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	ra	ra	NOUN	n	_	8	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	kujagudo	kujagu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	.	.	PUNCT	punct	_	8	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Bakaigu	Bakaigu	NOUN	n	_	2	nmod	_	_
+2	Bororo	bororo	NOUN	n	_	8	obl	_	_
+3	tadare	tada	ADP	posp	Mood=Ind|Number=Sing|Person=3	2	case	_	_
+4	Bo	bo	PROPN	propn	_	5	dep	_	_
+5	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	8	nsubj	_	Morph=e=re
+6	pu	pu	NOUN	n	_	7	nmod	_	_
+7	ra	ra	NOUN	n	_	8	obj	_	_
+8	kujagudo	kujagu	VERB	v	Number=Sing|Person=3|Voice=Cau	0	root	_	_
+9	.	.	PUNCT	punct	_	8	punct	_	_
 
 # sent_id = hm-AIJF.077-4
 # text = Nowu piji mato pugeje icare Boe ere turo pemegarewu tawuje .
 # text_por = E de lá para cá continuaram praticando sua cultura bonita.
 # source = História de Aije e o funeral bororo
 # source_unit = AIJF.077
-# auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
-# auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
-# auto_tokens = 11/11
-1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	piji	piji	ADP	posp	Number=Sing|Person=3	3	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-piji
-3	mato	mato	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	pugeje	pugeje	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	icare	icare	ADV	adv	_	10	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	Boe	Boe	PROPN	propn	Number=Plur	10	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	10	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=re
-8	turo	turo	NOUN	n	Reflex=Yes	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	pemegarewu	pemega	NOUN	n	Mood=Ind|Nomzr=Rel	10	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-10	tawuje	tawuje	VERB	vt	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-11	.	.	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Nowu	nowu	PRON	dem	Deixis=Med|PronType=Dem	10	obl	_	_
+2	piji	piji	ADP	posp	Number=Sing|Person=3	1	case	_	Morph=0-piji
+3	mato	mato	ADV	adv	_	10	advmod	_	_
+4	pugeje	pugeje	ADV	adv	_	3	advmod	_	_
+5	icare	icare	ADV	adv	_	10	advmod	_	_
+6	Boe	Boe	PROPN	propn	Number=Plur	7	dep	_	_
+7	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	10	nsubj	_	Morph=e=re
+8	turo	ro	NOUN	n	Person=3|Reflex=Yes	10	obj	_	_
+9	pemegarewu	pemega	NOUN	n	Mood=Ind|Nomzr=Rel	8	nmod	_	_
+10	tawuje	tawuje	VERB	vt	Number=Sing|Person=3	0	root	_	_
+11	.	.	PUNCT	punct	_	10	punct	_	_
 
