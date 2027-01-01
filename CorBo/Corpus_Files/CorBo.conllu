@@ -7658,8 +7658,8 @@
 8	to	o	NOUN	n	Person=3|Reflex=Yes	11	obj	_	_
 9	ika	ika	NOUN	n	_	10	nmod	_	_
 10	to	o	NOUN	n	Person=3|Reflex=Yes	8	conj	_	_
-11	jo	jo	VERB	v	Number=Sing|Person=3	5	discourse	_	_
-12	jo	jo	VERB	v	Number=Sing|Person=3	11	discourse	_	Auto=feats
+11	jo	jo	X	x	_	5	discourse	_	_
+12	jo	jo	X	x	_	11	discourse	_	_
 13	tui	tui	PRON	pron	Person=3|Reflex=Yes	14	obj	_	_
 14	porodo	poro	VERB	v	Number=Sing|Person=3|Voice=Cau	11	xcomp	_	_
 15	dukae	dukae	SCONJ	sconj	_	14	mark	_	_
@@ -9052,9 +9052,9 @@
 13	biri	biri	NOUN	n	_	10	obl	_	_
 14	ji	ji	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-ji
 15	:	:	PUNCT	punct	_	10	punct	_	_
-16	no	no	ADV	adv	_	10	discourse	_	_
+16	no	no	X	x	_	10	discourse	_	_
 17	,	,	PUNCT	punct	_	16	punct	_	_
-18	no	no	ADV	adv	_	16	conj	_	_
+18	no	no	X	x	_	16	conj	_	_
 19	,	,	PUNCT	punct	_	16	punct	_	_
 20	huuu	hu	X	x	_	16	conj	_	_
 21	,	,	PUNCT	punct	_	20	punct	_	_
@@ -18130,7 +18130,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 9/9
 # orig_ids = 1 2 3 6 7 8 9 10 11
-1	M	m	INTJ	intj	_	7	discourse	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	7	discourse	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 3	..	..	PUNCT	punct	_	1	punct	_	Auto=head
 4	Nowu	nowu	DET	dem	Deixis=Med	6	det	_	Auto=deprel+head
@@ -18296,7 +18296,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 3 4
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	M	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	M	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 134-4
@@ -19510,7 +19510,7 @@
 # auto_fields = lemma,upos,xpos
 # auto_tokens = 3/13
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
-1	M	m	INTJ	intj	_	_	_	_	Auto=lemma+upos+xpos
+1	M	m	X	x	_	_	_	_	_
 2	!	!	PUNCT	punct	_	_	punct	_	_
 3	..	..	PUNCT	punct	_	_	punct	_	_
 4	Uu	uu	PART	prcl	_	_	_	_	_
@@ -19808,9 +19808,9 @@
 2	icare	icare	ADV	adv	_	4	advmod	_	Auto=head
 3	meriri	meriri	NOUN	n	_	4	nsubj	_	Auto=deprel+head
 4	kudure	kudu	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
-5	turi	turi	NOUN	n	Reflex=Yes	6	nmod	_	AutoLowConf=Yes
-6	turi	turi	NOUN	n	Reflex=Yes	7	nsubj	_	AutoLowConf=Yes
-7	turi	turi	NOUN	n	Reflex=Yes	4	ccomp	_	AutoLowConf=Yes
+5	turi	turi	X	x	_	6	nmod	_	_
+6	turi	turi	X	x	_	7	nsubj	_	_
+7	turi	turi	X	x	_	4	ccomp	_	_
 8	turi	turi	X	x	_	7	dep	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 9	!	!	PUNCT	punct	_	7	punct	_	Auto=head
 
@@ -19943,7 +19943,7 @@
 # auto_tokens = 12/12
 1	Ioku	joku	NOUN	n	Number=Sing|Person=1	2	nsubj	_	_
 2	rore	ro	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=deprel+head
-3	krai	krai	ADP	posp	Number=Sing|Person=3	2	obl	_	AutoLowConf=Yes
+3	krai	krai	X	x	_	2	obl	_	_
 4	krai	krai	X	x	_	2	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 5	krai	krai	X	x	_	4	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 6	,	,	PUNCT	punct	_	2	punct	_	Auto=head
@@ -22212,7 +22212,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 3 4
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	M	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	M	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 165-2
@@ -22417,7 +22417,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 166-5
@@ -23958,7 +23958,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 3 4
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	M	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	M	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 178-6
@@ -25644,7 +25644,7 @@
 5	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 6	Aroe	aroe	NOUN	n	Number=Plur	7	nsubj	_	Auto=feats+deprel+head
 7	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	2	parataxis	_	Morph=e=ako=re|Auto=deprel+head
-8	Hum	hum	PROPN	propn	_	7	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+8	Hum	hum	X	x	_	7	ccomp	_	Auto=deprel+head
 9	hum	hum	X	x	_	8	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 10	hum	hum	X	x	_	9	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 11	hum	hum	X	x	_	10	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
@@ -25726,7 +25726,7 @@
 # auto_fields = lemma,upos,xpos
 # auto_tokens = 4/10
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
-1	no	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+1	no	no	X	x	_	_	_	_	_
 2	no	no	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 3	no	no	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 4	no	no	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
@@ -26386,7 +26386,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 202-5
@@ -26746,7 +26746,7 @@
 14	?	?	PUNCT	punct	_	12	punct	_	Auto=head
 15	,	,	PUNCT	punct	_	12	punct	_	Auto=head
 16	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-17	Ru	ru	PROPN	propn	_	16	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+17	Ru	ru	X	x	_	16	ccomp	_	Auto=deprel+head
 18	ru	ru	X	x	_	17	dep	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 19	ru	ru	X	x	_	17	conj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 20	ru	ru	X	x	_	17	conj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
@@ -26799,7 +26799,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 7/7
 # orig_ids = 1 2 3 6 7 8 9
-1	M	m	INTJ	intj	_	6	discourse	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	6	discourse	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 3	..	..	PUNCT	punct	_	1	punct	_	Auto=head
 4	Ino	o	PROPN	propn	Person=1	6	nsubj	_	_
@@ -26876,7 +26876,7 @@
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 12/12
 # orig_ids = 1 2 3 6 7 8 9 10 11 12 13 14
-1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 3	..	..	PUNCT	punct	_	2	punct	_	Auto=head
 4	Ema	ema	PRON	pron	Number=Sing|Person=3|PronType=Prs	3	advmod	_	Morph=ema|Auto=deprel+head
@@ -28077,7 +28077,7 @@
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=deprel+head
 2	metuia	metuia	NOUN	n	_	3	nsubj	_	Auto=deprel+head
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-4	Hu	hu	PROPN	propn	_	3	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+4	Hu	hu	X	x	_	3	ccomp	_	Auto=deprel+head
 5	hu	hu	X	x	_	4	dep	_	Auto=deprel+head|AutoLowConf=Yes
 6	rakudu	rakudu	NOUN	n	_	4	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 7	!	!	PUNCT	punct	_	3	punct	_	Auto=head
@@ -28944,8 +28944,8 @@
 3	akodo	ako	VERB	v	Number=Sing|Person=2|Voice=Cau	5	parataxis	_	Auto=lemma+upos+xpos+feats+head
 4	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 5	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-6	brr	brr	PROPN	propn	_	5	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-7	brr	brr	PROPN	propn	_	6	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+6	brr	brr	X	x	_	5	ccomp	_	Auto=deprel+head
+7	brr	brr	X	x	_	6	flat	_	Auto=deprel+head
 8	brr	brr	X	x	_	7	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 9	!	!	PUNCT	punct	_	5	punct	_	Auto=head
 
@@ -28973,7 +28973,7 @@
 # auto_tokens = 6/7
 # orig_ids = 1 4 5 6 7 8 9
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	ps	ps	PROPN	propn	_	3	nmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+2	ps	ps	X	x	_	3	nmod	_	Auto=deprel+head
 3	ps	ps	X	x	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 4	ps	ps	X	x	_	3	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 5	ps	ps	X	x	_	4	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
@@ -29017,7 +29017,7 @@
 3	Kurirewu	roia	NOUN	n	Mood=Ind|Nomzr=Rel	_	_	_	Auto=feats
 4	epa	epa	NOUN	n	Number=Plur	_	_	_	Auto=feats
 5	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0-ako=re
-6	M	m	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
+6	M	m	X	x	_	_	_	_	_
 7	!	!	PUNCT	punct	_	_	_	_	_
 8	.	.	PUNCT	punct	_	_	punct	_	_
 9	.	.	PUNCT	punct	_	_	punct	_	_
@@ -29169,10 +29169,10 @@
 17	tuki	tuki	ADP	posp	Person=3	16	case	_	AutoLowConf=Yes
 18	Pana	pana	PROPN	propn	Number=Plur	19	nsubj	_	AutoLowConf=Yes
 19	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	6	parataxis	_	Morph=0-ako=re|Auto=deprel+head
-20	Kb	kb	PROPN	propn	_	19	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-21	Kb	kb	PROPN	propn	_	20	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-22	Kb	kb	PROPN	propn	_	20	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-23	Kb	kb	PROPN	propn	_	22	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+20	Kb	kb	X	x	_	19	ccomp	_	Auto=deprel+head
+21	Kb	kb	X	x	_	20	flat	_	Auto=deprel+head
+22	Kb	kb	X	x	_	20	flat	_	Auto=deprel+head
+23	Kb	kb	X	x	_	22	flat	_	Auto=deprel+head
 24	.	.	PUNCT	punct	_	19	punct	_	Auto=head
 
 # sent_id = 227-1
@@ -29427,9 +29427,9 @@
 10	bukorire	bukori	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
 11	No	no	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 12	...	...	PUNCT	punct	_	_	punct	_	_
-13	no	_	_	_	_	_	_	_	_
-14	no	_	_	_	_	_	_	_	_
-15	no	_	_	_	_	_	_	_	_
+13	no	no	X	x	_	_	_	_	_
+14	no	no	X	x	_	_	_	_	_
+15	no	no	X	x	_	_	_	_	_
 16	hu	hu	X	x	_	_	_	_	_
 17	...	...	PUNCT	punct	_	_	punct	_	_
 18	hu	hu	X	x	_	_	_	_	_
@@ -29902,7 +29902,7 @@
 4	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 239-4
-# text = Mare ekare tawujedu pagado: Baadojeba Bakorokudu mugure tu, taiwo tabo ei moto ra piji duji. Akore o...Bako...roro...kaire, kaire Iroia wa wo !
+# text = Mare ekare tawujedu pagado: Baadojeba Bakorokudu mugure tu, taiwo tabo ei moto ra piji duji. Akore o...Bakororo...kaire, kaire Iroia wa wo !
 # text_source = Mare ekare tawujedu pagado: Badojeba Bakorokudu mugure tu, taiwo tabo ei moto ra piji duji. Akore o...Bako...roro...kaire, kaire Iroia wa wo !
 # text_por =
 # text_eng =
@@ -29931,17 +29931,15 @@
 19	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 20	o	o	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
 21	...	...	PUNCT	punct	_	_	punct	_	_
-22	Bako	bako	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
+22	Bakororo	Bakororo	PROPN	propn	_	_	_	_	_
 23	...	...	PUNCT	punct	_	_	punct	_	_
-24	roro	_	_	_	_	_	_	_	_
-25	...	...	PUNCT	punct	_	_	punct	_	_
+24	kaire	_	_	_	_	_	_	_	_
+25	,	,	PUNCT	punct	_	_	punct	_	_
 26	kaire	_	_	_	_	_	_	_	_
-27	,	,	PUNCT	punct	_	_	punct	_	_
-28	kaire	_	_	_	_	_	_	_	_
-29	Iroia	_	_	_	_	_	_	_	_
-30	wa	wa	X	x	_	_	_	_	_
-31	wo	_	_	_	_	_	_	_	_
-32	!	!	PUNCT	punct	_	_	punct	_	_
+27	Iroia	_	_	_	_	_	_	_	_
+28	wa	wa	X	x	_	_	_	_	_
+29	wo	_	_	_	_	_	_	_	_
+30	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 239-5
 # text = Wa wo o, wa wo...
@@ -30132,8 +30130,8 @@
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
 2	no	no	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 3	...	...	PUNCT	punct	_	_	punct	_	_
-4	no	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-5	no	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+4	no	no	X	x	_	_	_	_	_
+5	no	no	X	x	_	_	_	_	_
 6	...	...	PUNCT	punct	_	_	punct	_	_
 7	hu	hu	X	x	_	_	_	_	_
 8	...	...	PUNCT	punct	_	_	punct	_	_
@@ -30319,8 +30317,8 @@
 # auto_fields = lemma,upos,xpos,feats
 # auto_tokens = 6/10
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
-1	ka	ka	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
-2	ka	ka	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
+1	ka	ka	X	x	_	_	_	_	_
+2	ka	ka	X	x	_	_	_	_	_
 3	ka	ka	X	x	_	_	_	_	Auto=lemma+upos+xpos
 4	!	!	PUNCT	punct	_	_	punct	_	_
 5	oino	oino	ADV	adv	_	_	advmod	_	_
@@ -30581,7 +30579,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 4 5
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	m	m	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	m	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	...	...	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 246-3
@@ -31118,7 +31116,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 257-7
@@ -31128,7 +31126,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 257-8
@@ -31138,7 +31136,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 257-9
@@ -31148,7 +31146,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 257-10
@@ -31158,7 +31156,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 257-11
@@ -31168,7 +31166,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 257-12
@@ -31926,11 +31924,11 @@
 4	Ena	ena	PROPN	propn	Number=Plur	5	nsubj	_	AutoLowConf=Yes
 5	o	o	NOUN	n	_	3	ccomp	_	Auto=lemma+upos+xpos+deprel+head
 6	.	.	PUNCT	punct	_	5	punct	_	Auto=head
-7	no	no	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+7	no	no	X	x	_	3	advmod	_	Auto=deprel+head
 8	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 9	wu	wu	X	x	_	3	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 10	.	.	PUNCT	punct	_	9	punct	_	Auto=head
-11	ru	ru	ADV	adv	_	9	conj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+11	ru	ru	X	x	_	9	conj	_	Auto=deprel+head
 12	.	.	PUNCT	punct	_	11	punct	_	Auto=head
 
 # sent_id = 265-3
@@ -32361,9 +32359,9 @@
 2	...	...	PUNCT	punct	_	_	punct	_	_
 3	Omu	omu	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 4	...	...	PUNCT	punct	_	_	punct	_	_
-5	m	_	_	_	_	_	_	_	_
-6	o	_	_	_	_	_	_	_	_
-7	m	_	_	_	_	_	_	_	_
+5	m	m	X	x	_	_	_	_	_
+6	o	o	X	x	_	_	_	_	_
+7	m	m	X	x	_	_	_	_	_
 8	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 268-14
@@ -32395,9 +32393,9 @@
 6	...	...	PUNCT	punct	_	_	punct	_	_
 7	mu	mu	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	O	_	_	_	_	_	_	_	_
+9	O	o	X	x	_	_	_	_	_
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	mu	_	_	_	_	_	_	_	_
+11	mu	mu	X	x	_	_	_	_	_
 12	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 269-1
@@ -32409,7 +32407,7 @@
 3	aroe	aroe	NOUN	n	Number=Plur	4	nsubj	_	_
 4	eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=tu=re
 5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	4	parataxis	_	Morph=e=ako=re
-6	m	m	PROPN	propn	_	5	ccomp	_	_
+6	m	m	X	x	_	5	ccomp	_	_
 7	...	...	PUNCT	punct	_	6	punct	_	_
 8	wa	wa	X	x	_	6	conj	_	_
 9	!	!	PUNCT	punct	_	8	punct	_	_
@@ -33106,7 +33104,7 @@
 19	.	.	PUNCT	punct	_	14	punct	_	Auto=head
 
 # sent_id = 276-2
-# text = Icare akedure, dukeje icare akore Iro...atu...goia...Bako...ho...ro.ro O Icai tudui toro ji kodi .
+# text = Icare akedure, dukeje icare akore Iro...atu...goia...Bakororo O Icai tudui toro ji kodi .
 # text_por = Depois que acaba disse:.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -33125,20 +33123,14 @@
 10	...	...	PUNCT	punct	_	_	punct	_	_
 11	goia	_	_	_	_	_	_	_	_
 12	...	...	PUNCT	punct	_	_	punct	_	_
-13	Bako	bako	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos
-14	...	...	PUNCT	punct	_	_	punct	_	_
-15	ho	_	_	_	_	_	_	_	_
-16	...	...	PUNCT	punct	_	_	punct	_	_
-17	ro	ro	VERB	v	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-18	.	.	PUNCT	punct	_	_	punct	_	_
-19	ro	ro	VERB	v	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats|AutoLowConf=Yes
-20	O	_	_	_	_	_	_	_	_
-21	Icai	icai	ADV	adv	_	_	_	_	_
-22	tudui	tudui	VERB	vi	Person=3|Reflex=Yes	_	_	_	Auto=lemma+upos+xpos+feats
-23	toro	toro	ADV	adv	_	_	advmod	_	_
-24	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
-25	kodi	kodi	_	_	_	_	_	_	_
-26	.	.	PUNCT	punct	_	_	punct	_	_
+13	Bakororo	Bakororo	PROPN	propn	_	_	_	_	_
+14	O	_	_	_	_	_	_	_	_
+15	Icai	icai	ADV	adv	_	_	_	_	_
+16	tudui	tudui	VERB	vi	Person=3|Reflex=Yes	_	_	_	Auto=lemma+upos+xpos+feats
+17	toro	toro	ADV	adv	_	_	advmod	_	_
+18	ji	ji	ADP	posp	Number=Sing|Person=3	_	obl	_	Morph=0-ji
+19	kodi	kodi	_	_	_	_	_	_	_
+20	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 276-3
 # source_conllu = Bororo2-2.conllu
@@ -33617,7 +33609,7 @@
 11	O	o	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos
 12	!	!	PUNCT	punct	_	_	punct	_	_
 13	..	..	PUNCT	punct	_	_	punct	_	_
-14	io	_	_	_	_	_	_	_	_
+14	io	io	X	x	_	_	_	_	_
 15	...	...	PUNCT	punct	_	_	_	_	_
 
 # sent_id = 285-7
@@ -35849,7 +35841,7 @@
 16	to	to	ADP	posp	Number=Sing|Person=3	_	_	_	Morph=0-to
 17	.	.	PUNCT	punct	_	_	punct	_	_
 18	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-19	m	_	_	_	_	_	_	_	_
+19	m	m	X	x	_	_	_	_	_
 20	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 310-2
@@ -37851,7 +37843,7 @@
 # auto_fields = lemma,upos,xpos
 # auto_tokens = 3/6
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
-1	No	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+1	No	no	X	x	_	_	_	_	_
 2	...	...	PUNCT	punct	_	_	punct	_	_
 3	no	no	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 4	no	no	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
@@ -39788,8 +39780,8 @@
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 5/5
 # orig_ids = 1 2 3 4 6
-1	ga	ga	NOUN	n	_	2	nmod	_	Auto=lemma+upos+xpos+deprel+head
-2	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	2	nmod	_	Auto=deprel+head
+2	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 3	,	,	PUNCT	punct	_	2	punct	_	Auto=head
 4	ka	ka	X	x	_	2	dep	_	Auto=lemma+upos+xpos+deprel+head
 5	!	!	PUNCT	punct	_	2	punct	_	Auto=head
@@ -43571,7 +43563,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	?	?	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 391-5
@@ -43581,7 +43573,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	ga	ga	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	ga	ga	X	x	_	0	root	_	Auto=deprel+head
 2	?	?	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 391-6
@@ -44522,10 +44514,10 @@
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 2	Ro	ro	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-4	roro	roro	VERB	v	Number=Sing|Person=3	1	parataxis	_	AutoLowConf=Yes
-5	roro	roro	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+4	roro	roro	X	x	_	1	parataxis	_	Auto=head+deprel
+5	roro	roro	X	x	_	9	advmod	_	Auto=head+deprel
 6	ro	ro	VERB	v	Number=Sing|Person=3	9	nsubj	_	_
-7	roro	roro	ADV	adv	_	9	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+7	roro	roro	X	x	_	9	advmod	_	Auto=head+deprel
 8	ro	ro	VERB	v	Number=Sing|Person=3	9	nsubj	_	_
 9	ro	ro	VERB	v	Number=Sing|Person=3	4	ccomp	_	_
 10	!	!	PUNCT	punct	_	9	punct	_	Auto=head
@@ -44856,7 +44848,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 399-3
@@ -44881,7 +44873,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 399-5
@@ -48884,7 +48876,7 @@
 13	ikeragu	eragu	VERB	v	Number=Sing|Person=1	_	_	_	_
 14	toriji	toriji	ADP	posp	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 15	...	...	PUNCT	punct	_	_	punct	_	_
-16	ta	_	_	_	_	_	_	_	_
+16	ta	ta	X	x	_	_	_	_	_
 17	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 430-12
@@ -49354,7 +49346,7 @@
 9	woe	woe	ADV	adv	_	_	advmod	_	_
 10	uruwoto	uruwoto	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 11	...	...	PUNCT	punct	_	_	punct	_	_
-12	tuku	_	_	_	_	_	_	_	_
+12	tuku	tuku	X	x	_	_	_	_	_
 13	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 431-29
@@ -49580,12 +49572,12 @@
 5	inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	_	_	_	Morph=i=ako=re
 6	No	no	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 7	...	...	PUNCT	punct	_	_	punct	_	Auto=lemma+upos+xpos+feats
-8	no	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos+feats
-9	no	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos+feats
+8	no	no	X	x	_	_	_	_	_
+9	no	no	X	x	_	_	_	_	_
 10	hu	hu	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos+feats
 11	...	...	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats
-12	hu	hu	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos+feats
-13	hu	hu	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos+feats
+12	hu	hu	X	x	_	_	_	_	_
+13	hu	hu	X	x	_	_	_	_	_
 14	...	...	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats
 15	!	!	PUNCT	punct	_	_	_	_	Auto=lemma+upos+xpos+feats
 
@@ -52333,7 +52325,7 @@
 # auto_tokens = 2/6
 # auto_note = sintaxe não anotada: ids de token não numéricos
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	M	m	INTJ	intj	_	_	_	_	Auto=lemma+upos+xpos
+2	M	m	X	x	_	_	_	_	_
 3	!	!	PUNCT	punct	_	_	punct	_	_
 4	..	..	PUNCT	punct	_	_	punct	_	_
 5	m	m	X	x	_	_	_	_	Auto=lemma+upos+xpos
@@ -52642,7 +52634,7 @@
 8	bu	bu	VERB	vt	Number=Sing|Person=3	_	_	_	Morph=0-bu
 9	kajeje	kajeje	ADP	posp	Number=Sing|Person=3	_	_	_	_
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	ta	_	_	_	_	_	_	_	_
+11	ta	ta	X	x	_	_	_	_	_
 12	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 451-28
@@ -52954,7 +52946,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 2 6
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	M	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	M	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head+deprel
 5	.	.	PUNCT	punct	_	2	punct	_	Auto=head+deprel
@@ -53465,7 +53457,7 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	M	m	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	M	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	Uu	uu	PART	prcl	_	2	flat	_	Auto=deprel+head
 4	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -56472,7 +56464,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 4 5
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	M	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	M	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 469-12
@@ -58748,7 +58740,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 4 5
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	m	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	m	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 483-5
@@ -61288,7 +61280,7 @@
 4	.	.	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 495-6
-# text = Ire ikudawu aigo biri bu tu oino itao keje bubutuji .
+# text = Ire ikudawu aigo biri bu tu oino itao keje bubutu ji .
 # text_por = Choveu até o amanhecer.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -61303,8 +61295,9 @@
 7	oino	oino	ADV	adv	_	5	advmod	_	Auto=head
 8	itao	ao	NOUN	n	Number=Sing|Person=1	5	obl	_	Auto=deprel+head
 9	keje	keje	ADP	posp	Number=Sing|Person=3	8	case	_	Morph=0-keje|Auto=deprel+head
-10	bubutuji	bubutuji	X	x	_	5	dep	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-11	.	.	PUNCT	punct	_	5	punct	_	Auto=head
+10	bubutu	bubutu	NOUN	n	_	5	obl	_	Auto=head
+11	ji	ji	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-ji
+12	.	.	PUNCT	punct	_	5	punct	_	Auto=head
 
 # sent_id = 495-7
 # text = Bubuture jii ...barogwa kododu kae .
@@ -62649,8 +62642,8 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 3/3
-1	tbr	tbr	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-2	tbr	tbr	ADP	posp	Person=3	1	obl	_	AutoLowConf=Yes
+1	tbr	tbr	X	x	_	0	root	_	Auto=deprel+head
+2	tbr	tbr	X	x	_	1	obl	_	_
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 500-1
@@ -63852,7 +63845,7 @@
 1	Cerore	ro	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Auto=deprel+head
 2	duru	duru	X	x	_	1	dep	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 3	ru	ru	X	x	_	2	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-4	ru	ru	NOUN	n	_	3	flat	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+4	ru	ru	X	x	_	3	flat	_	Auto=deprel+head
 5	puregodaji	puregodaji	ADP	posp	_	4	case	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 6	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -65157,7 +65150,7 @@
 2	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 510-10
-# text = Ire ikudawu aigo biri bu itaogeje tu...je, nowu bubutuji .
+# text = Ire ikudawu aigo biri bu itaogeje tu...je, nowu bubutu ji .
 # text_por = Depois tirei o peixe e comi.
 # text_eng =
 # auto_annotation = pendente de revisão manual
@@ -65175,8 +65168,9 @@
 9	je	je	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 10	,	,	PUNCT	punct	_	_	punct	_	_
 11	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
-12	bubutuji	_	_	_	_	_	_	_	_
-13	.	.	PUNCT	punct	_	_	punct	_	_
+12	bubutu	bubutu	NOUN	n	_	_	obl	_	_
+13	ji	ji	ADP	posp	Number=Sing|Person=3	_	case	_	Morph=0-ji
+14	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 510-11
 # text = Du joru bitukare .
@@ -65896,7 +65890,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 2/2
-1	Krai	krai	ADP	posp	Number=Sing|Person=3	0	root	_	AutoLowConf=Yes
+1	Krai	krai	X	x	_	0	root	_	_
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 513-15
@@ -66389,7 +66383,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 4 5
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	m	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	m	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 517-4
@@ -66961,7 +66955,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	br	br	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+1	br	br	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 519-12
@@ -66971,7 +66965,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 3/3
-1	br	br	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+1	br	br	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 3	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 4	.	.	PUNCT	punct	_	1	punct	_	Auto=head+deprel
@@ -68050,9 +68044,9 @@
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0-ako=re
 7	pr	pr	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	pr	_	_	_	_	_	_	_	_
+9	pr	pr	X	x	_	_	_	_	_
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	pr	_	_	_	_	_	_	_	_
+11	pr	pr	X	x	_	_	_	_	_
 12	...	...	PUNCT	punct	_	_	_	_	_
 
 # sent_id = 526-7
@@ -70906,7 +70900,7 @@
 # auto_fields = lemma,upos,xpos
 # auto_tokens = 2/8
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
-1	no	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+1	no	no	X	x	_	_	_	_	_
 2	no	no	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 3	hu	hu	X	x	_	_	_	_	_
 4	..	..	PUNCT	punct	_	_	punct	_	_
@@ -71617,8 +71611,8 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Inagore	ako	VERB	v	Mood=Ind|Number=Sing|Person=1	0	root	_	Morph=i=ako=re
-2	Pss	pss	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-3	pss	pss	ADP	posp	Person=3	2	obl	_	AutoLowConf=Yes
+2	Pss	pss	X	x	_	1	ccomp	_	Auto=deprel+head
+3	pss	pss	X	x	_	2	obl	_	_
 4	!	!	PUNCT	punct	_	2	punct	_	Auto=head
 
 # sent_id = 545-10
@@ -73697,9 +73691,9 @@
 3	...	...	PUNCT	punct	_	_	punct	_	_
 4	ra	ra	VERB	vt	Number=Sing|Person=3	_	_	_	Auto=lemma+upos+xpos+feats
 5	...	...	PUNCT	punct	_	_	punct	_	_
-6	ra	_	_	_	_	_	_	_	_
+6	ra	ra	X	x	_	_	_	_	_
 7	...	...	PUNCT	punct	_	_	punct	_	_
-8	ra	_	_	_	_	_	_	_	_
+8	ra	ra	X	x	_	_	_	_	_
 9	...	...	PUNCT	punct	_	_	_	_	_
 
 # sent_id = 555-8
@@ -76687,7 +76681,7 @@
 16	kurirewu	kuri	NOUN	n	Mood=Ind|Nomzr=Rel	15	nmod	_	_
 17	poroto	poroto	NOUN	n	_	23	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 18	toro	toro	ADV	adv	_	17	advmod	_	Auto=head
-19	grai	grai	ADP	posp	Number=Sing|Person=3	17	obl	_	AutoLowConf=Yes
+19	grai	grai	X	x	_	17	obl	_	_
 20	grai	grai	X	x	_	23	dep	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 21	grai	grai	X	x	_	23	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 22	Ewure	e	PROPN	propn	Number=Plur	23	nsubj	_	AutoLowConf=Yes
@@ -83958,7 +83952,7 @@
 # auto_tokens = 2/3
 # orig_ids = 1 4 5
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	m	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+2	m	m	X	x	_	1	ccomp	_	Auto=deprel+head
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 601-21
@@ -83968,7 +83962,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 601-22
@@ -89721,7 +89715,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	pr	pr	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+1	pr	pr	X	x	_	0	root	_	Auto=deprel+head
 2	.	.	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 627-7
@@ -102042,7 +102036,7 @@
 4	cei	ji	ADP	posp	Clusivity=Ex|Number=Plur|Person=1	3	obl	_	Auto=deprel+head
 5	,	,	PUNCT	punct	_	3	punct	_	Auto=head
 6	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-7	m	m	PROPN	propn	_	6	ccomp	_	Auto=lemma+upos+xpos+deprel+head
+7	m	m	X	x	_	6	ccomp	_	Auto=deprel+head
 8	?	?	PUNCT	punct	_	6	punct	_	Auto=head
 
 # sent_id = 686-10
@@ -109393,7 +109387,7 @@
 # auto_fields = lemma,upos,xpos
 # auto_tokens = 1/3
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
-1	Ps	ps	PRON	pron	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+1	Ps	ps	X	x	_	_	_	_	_
 2	...	...	PUNCT	punct	_	_	punct	_	_
 3	!	!	PUNCT	punct	_	_	punct	_	_
 
@@ -112786,8 +112780,8 @@
 2	cere	ce	PRON	bi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	3	nsubj	_	Morph=ce=re|Auto=head
 3	ceremo	remo	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Auto=deprel+head
 4	toro	toro	ADV	adv	_	3	advmod	_	Auto=head
-5	grai	grai	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-6	grai	grai	ADP	posp	Number=Sing|Person=3	5	case	_	AutoLowConf=Yes
+5	grai	grai	X	x	_	3	obl	_	Auto=deprel+head
+6	grai	grai	X	x	_	5	case	_	_
 7	.	.	PUNCT	punct	_	3	punct	_	Auto=head
 
 # sent_id = 738-13
@@ -113565,7 +113559,7 @@
 # auto_tokens = 3/4
 # orig_ids = 1 4 5 6
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
-2	Hu	hu	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+2	Hu	hu	X	x	_	1	ccomp	_	Auto=deprel+head
 3	hu	hu	X	x	_	2	flat	_	Auto=deprel+head|AutoLowConf=Yes
 4	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
@@ -114986,7 +114980,7 @@
 14	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Morph=0-ako=re
 15	ps	ps	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 16	...	...	PUNCT	punct	_	_	punct	_	_
-17	ps	_	_	_	_	_	_	_	_
+17	ps	ps	X	x	_	_	_	_	_
 18	.	.	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 749-1
@@ -115525,8 +115519,8 @@
 # auto_tokens = 3/5
 # auto_note = sintaxe não anotada: ids de token não numéricos
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	Fs	fs	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
-3	fs	fs	PROPN	propn	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+2	Fs	fs	X	x	_	_	_	_	_
+3	fs	fs	X	x	_	_	_	_	_
 4	fs	fs	X	x	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 5	...	...	PUNCT	punct	_	_	punct	_	_
 
@@ -117694,7 +117688,7 @@
 1	Cerore	ro	VERB	v	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	0	root	_	Auto=deprel+head
 2	duru	duru	X	x	_	1	dep	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 3	ruru	ruru	X	x	_	6	discourse	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
-4	ruru	ruru	ADV	adv	_	6	advmod	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+4	ruru	ruru	X	x	_	6	advmod	_	Auto=deprel+head
 5	cai	cai	ADV	adv	_	6	advmod	_	Auto=lemma+upos+xpos+deprel+head
 6	cedure	tu	VERB	vi	Clusivity=Ex|Mood=Ind|Number=Plur|Person=1	2	flat	_	Morph=ce=tu=re|Auto=deprel+head
 7	dutabo	dutabo	SCONJ	sconj	_	6	obl	_	Auto=deprel+head
@@ -118127,7 +118121,7 @@
 5	..	..	PUNCT	punct	_	3	punct	_	Auto=head+deprel
 6	Inodoguru	inodoguru	NOUN	n	_	_	_	_	_
 7	ronure	_	VERB	v	Aspect=Prog|Mood=Ind|Number=Sing	_	_	_	_
-8	jooo	_	_	_	_	_	_	_	_
+8	jooo	jooo	X	x	_	_	_	_	_
 9	iogi	_	_	_	_	_	_	_	_
 10	ike	ke	NOUN	n	Number=Sing|Person=1	_	_	_	_
 11	boi	boi	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
@@ -130047,9 +130041,9 @@
 11	tabo	tabo	ADP	posp	Number=Sing|Person=3	10	case	_	Morph=0-tabo|Auto=deprel+head
 12	karega	karega	AUX	aux	Polarity=Neg	4	aux	_	Auto=deprel+head
 13	,	,	PUNCT	punct	_	4	punct	_	Auto=head
-14	cuku	cuku	NOUN	n	_	4	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+14	cuku	cuku	X	x	_	4	parataxis	_	Auto=deprel+head
 15	,	,	PUNCT	punct	_	14	punct	_	Auto=head
-16	cuku	cuku	NOUN	n	_	14	conj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+16	cuku	cuku	X	x	_	14	conj	_	Auto=deprel+head
 17	,	,	PUNCT	punct	_	16	punct	_	Auto=head
 18	cuku	cuku	X	x	_	14	conj	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 19	!	!	PUNCT	punct	_	14	punct	_	Auto=head
@@ -143871,7 +143865,7 @@
 2	taci	taci	ADV	adv	_	1	advmod	_	Auto=head
 3	br	br	ADV	adv	_	1	advmod	_	Auto=upos+xpos+deprel+head|AutoLowConf=Yes
 4	,	,	PUNCT	punct	_	1	punct	_	Auto=head
-5	br	br	NOUN	n	_	1	parataxis	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+5	br	br	X	x	_	1	parataxis	_	Auto=deprel+head
 6	,	,	PUNCT	punct	_	5	punct	_	Auto=head
 7	ceegare	egare	NOUN	n	Clusivity=Ex|Number=Plur|Person=1	5	obl	_	Auto=head
 8	tabo	tabo	ADP	posp	Number=Sing|Person=3	7	case	_	Morph=0-tabo
@@ -145632,7 +145626,7 @@
 8	m	m	X	x	_	_	_	_	Auto=lemma+upos+xpos
 9	m	m	X	x	_	_	_	_	Auto=lemma+upos+xpos
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	m	_	_	_	_	_	_	_	_
+11	m	m	X	x	_	_	_	_	_
 12	!	!	PUNCT	punct	_	_	punct	_	_
 
 # sent_id = 903-19
@@ -145997,7 +145991,7 @@
 # auto_fields = lemma,upos,xpos
 # auto_tokens = 1/5
 # auto_note = sintaxe não anotada: ids de token repetidos ou fora de ordem
-1	No	no	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
+1	No	no	X	x	_	_	_	_	_
 2	...	...	PUNCT	punct	_	_	punct	_	_
 3	nono	nono	ADV	adv	_	_	advmod	_	_
 4	hu	hu	X	x	_	_	_	_	_
@@ -146177,7 +146171,7 @@
 # auto_annotation = pendente de revisão manual
 # auto_fields = lemma,upos,xpos,head,deprel
 # auto_tokens = 2/2
-1	M	m	INTJ	intj	_	0	root	_	Auto=lemma+upos+xpos+deprel+head
+1	M	m	X	x	_	0	root	_	Auto=deprel+head
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=head
 
 # sent_id = 906-9
@@ -150798,9 +150792,9 @@
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0-ako=re
 7	piii	piii	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	piii	_	_	_	_	_	_	_	_
+9	piii	piii	X	x	_	_	_	_	_
 10	...	...	PUNCT	punct	_	_	punct	_	_
-11	piii	_	_	_	_	_	_	_	_
+11	piii	piii	X	x	_	_	_	_	_
 12	...	...	PUNCT	punct	_	_	_	_	_
 
 # sent_id = 927-1
@@ -151571,7 +151565,7 @@
 11	du	du	X	x	_	_	dep	_	_
 12	tonajire	_	_	_	_	_	_	_	_
 13	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=0-ako=re
-14	hm	_	_	_	_	_	_	_	_
+14	hm	hm	X	x	_	_	_	_	_
 15	...	...	PUNCT	punct	_	_	punct	_	_
 16	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	_	_	_	Morph=u=re
 17	nowu	nowu	DET	dem	Deixis=Med	_	_	_	_
@@ -152356,7 +152350,7 @@
 6	...	...	PUNCT	punct	_	_	punct	_	_
 7	kuri	kuri	ADV	adv	_	_	_	_	Auto=lemma+upos+xpos
 8	...	...	PUNCT	punct	_	_	punct	_	_
-9	kur	_	_	_	_	_	_	_	_
+9	kur	kur	X	x	_	_	_	_	_
 10	i	i	NOUN	n	_	_	_	_	Auto=lemma+upos+xpos|AutoLowConf=Yes
 11	...	...	PUNCT	punct	_	_	_	_	_
 
@@ -154477,9 +154471,9 @@
 5	...	...	PUNCT	punct	_	_	punct	_	_
 6	m	m	X	x	_	_	_	_	Auto=lemma+upos+xpos
 7	...	...	PUNCT	punct	_	_	punct	_	_
-8	m	_	_	_	_	_	_	_	_
+8	m	m	X	x	_	_	_	_	_
 9	...	...	PUNCT	punct	_	_	punct	_	_
-10	m	_	_	_	_	_	_	_	_
+10	m	m	X	x	_	_	_	_	_
 11	!	!	PUNCT	punct	_	_	_	_	_
 
 # sent_id = 944-3
@@ -154689,7 +154683,7 @@
 # auto_tokens = 10/11
 # orig_ids = 1 3 4 5 6 7 8 9 10 11 12
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=ako=re
-2	mmmmm	mmmmm	NOUN	n	_	1	ccomp	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+2	mmmmm	mmmmm	X	x	_	1	ccomp	_	Auto=deprel+head
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=head
 4	toragudu	toragudu	NOUN	n	_	1	obl	_	Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
 5	akedukeje	akedukeje	ADP	posp	Number=Sing|Person=3	4	case	_	AutoLowConf=Yes
@@ -225049,7 +225043,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Hu	hu	ADV	adv	_	4	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Hu	hu	X	x	_	4	advmod	_	Auto=head+deprel
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Kakodiboe	Kakodiboe	PROPN	propn	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	ba	ba	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -228880,7 +228874,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 14/14
-1	M	m	INTJ	intj	_	4	discourse	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	M	m	X	x	_	4	discourse	_	Auto=head+deprel
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Imire	imi	PRON	pron	Mood=Ind|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	itonagodo	itonago	VERB	v	Voice=Cau	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
@@ -230463,7 +230457,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 4/4
-1	M	m	INTJ	intj	_	3	discourse	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	M	m	X	x	_	3	discourse	_	Auto=head+deprel
 2	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	uu	uu	PART	prcl	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	!	!	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -238992,10 +238986,10 @@
 4	nowu	nowu	DET	dem	Deixis=Med	6	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	i	i	NOUN	n	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	paruji	paruji	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	tbr	tbr	ADP	posp	Person=3	6	case	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	tbr	tbr	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	tbr	tbr	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-10	tbr	tbr	ADP	posp	Person=3	9	case	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	tbr	tbr	X	x	_	6	case	_	Auto=head+deprel
+8	tbr	tbr	X	x	_	9	nmod	_	Auto=head+deprel
+9	tbr	tbr	X	x	_	3	obl	_	Auto=head+deprel
+10	tbr	tbr	X	x	_	9	case	_	Auto=head+deprel
 11	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BAKD.005-3
@@ -239370,11 +239364,11 @@
 12	buture	butu	VERB	vi	Mood=Ind|Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 13	moto	moto	NOUN	n	_	12	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 14	keje	keje	ADP	posp	Number=Sing|Person=3	13	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-keje
-15	br	br	NOUN	n	_	16	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-16	br	br	NOUN	n	_	17	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-17	br	br	NOUN	n	_	12	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-18	br	br	NOUN	n	_	12	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-19	br	br	ADV	adv	_	12	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+15	br	br	X	x	_	16	nmod	_	Auto=head+deprel
+16	br	br	X	x	_	17	nmod	_	Auto=head+deprel
+17	br	br	X	x	_	12	punct	_	Auto=head+deprel
+18	br	br	X	x	_	12	obl	_	Auto=head+deprel
+19	br	br	X	x	_	12	advmod	_	Auto=head+deprel
 20	je	je	ADV	adv	_	19	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
 21	.	.	PUNCT	punct	_	12	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -241596,7 +241590,7 @@
 # auto_tokens = 5/5
 1	Butore	butore	NOUN	n	Number=Sing	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-3	cuku	cuku	NOUN	n	_	2	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	cuku	cuku	X	x	_	2	ccomp	_	Auto=head+deprel
 4	cuku	cuku	X	x	_	3	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	!	!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -241705,8 +241699,8 @@
 5	ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 6	ciemagu	iemagu	VERB	v	Person=3|Reflex=Yes	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	bororoji	bororoji	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-8	cuku	cuku	NOUN	n	_	9	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	cuku	cuku	NOUN	n	_	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	cuku	cuku	X	x	_	9	nmod	_	Auto=head+deprel
+9	cuku	cuku	X	x	_	6	obl	_	Auto=head+deprel
 10	cuku	cuku	X	x	_	9	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
 11	!	!	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -242192,10 +242186,10 @@
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	butore	butore	NOUN	n	Number=Sing	3	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	kiare	kia	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-4	cuku	cuku	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	cuku	cuku	NOUN	n	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	cuku	cuku	NOUN	n	_	7	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	cuku	cuku	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	cuku	cuku	X	x	_	5	nmod	_	Auto=head+deprel
+5	cuku	cuku	X	x	_	6	nmod	_	Auto=head+deprel
+6	cuku	cuku	X	x	_	7	nmod	_	Auto=head+deprel
+7	cuku	cuku	X	x	_	0	root	_	Auto=head+deprel
 8	bureji	bureji	ADP	posp	Number=Sing|Person=3	7	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 9	.	.	PUNCT	punct	_	7	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -242296,8 +242290,8 @@
 # auto_tokens = 11/11
 1	Ure	u	PRON	bi	Mood=Ind|Number=Sing|Person=3	2	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=u=re
 2	ciemagu	iemagu	VERB	v	Person=3|Reflex=Yes	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	cuku	cuku	NOUN	n	_	4	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	cuku	cuku	NOUN	n	_	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	cuku	cuku	X	x	_	4	nmod	_	Auto=head+deprel
+4	cuku	cuku	X	x	_	2	obl	_	Auto=head+deprel
 5	cuku	cuku	X	x	_	4	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	!	!	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	cewu	cewu	DET	dem	Deixis=Remt	8	det	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -242513,9 +242507,9 @@
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	butore	butore	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-4	cuku	cuku	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	cuku	cuku	NOUN	n	_	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	cuku	cuku	VERB	v	Person=3|Reflex=Yes	3	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	cuku	cuku	X	x	_	5	nmod	_	Auto=head+deprel
+5	cuku	cuku	X	x	_	6	nsubj	_	Auto=head+deprel
+6	cuku	cuku	X	x	_	3	ccomp	_	Auto=head+deprel
 7	toro	toro	ADV	adv	_	6	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 8	tuiaoto	tuiaoto	ADP	posp	Number=Plur|Person=3	6	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 9	.	.	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -244103,8 +244097,8 @@
 10	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	14	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
 11	ewureji	ewureji	ADP	posp	Number=Plur|Person=3	10	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 12	:	:	PUNCT	punct	_	10	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-13	cuku	cuku	NOUN	n	_	14	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-14	cuku	cuku	NOUN	n	_	15	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+13	cuku	cuku	X	x	_	14	nmod	_	Auto=head+deprel
+14	cuku	cuku	X	x	_	15	parataxis	_	Auto=head+deprel
 15	...	...	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 16	ereru	reru	NOUN	n	Number=Plur|Person=3	2	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 17	tabo	tabo	ADP	posp	Number=Sing|Person=3	16	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo
@@ -244126,8 +244120,8 @@
 4	nowu	nowu	DET	dem	Deixis=Med	5	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	butore	butore	NOUN	n	Number=Sing	6	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-7	cuku	cuku	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	cuku	cuku	NOUN	n	_	6	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	cuku	cuku	X	x	_	8	nmod	_	Auto=head+deprel
+8	cuku	cuku	X	x	_	6	ccomp	_	Auto=head+deprel
 9	.	.	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BAKD.061-4
@@ -244149,8 +244143,8 @@
 9	pugeje	pugeje	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 10	,	,	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 11	ererugodure	ereru	VERB	v	Mood=Ind	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
-12	tbr	tbr	NOUN	n	_	11	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-13	tbr	tbr	ADP	posp	Person=3	12	case	_	Auto=lemma+upos+xpos+feats+head+deprel
+12	tbr	tbr	X	x	_	11	obl	_	Auto=head+deprel
+13	tbr	tbr	X	x	_	12	case	_	Auto=head+deprel
 14	!	!	PUNCT	punct	_	11	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-BAKD.062-1
@@ -244180,8 +244174,8 @@
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	butore	butore	NOUN	n	Number=Sing	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-4	cuku	cuku	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	cuku	cuku	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	cuku	cuku	X	x	_	5	nmod	_	Auto=head+deprel
+5	cuku	cuku	X	x	_	3	obl	_	Auto=head+deprel
 6	ewureji	ewureji	ADP	posp	Number=Plur|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 7	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -248104,7 +248098,7 @@
 1	Nowu	nowu	DET	dem	Deixis=Med	2	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	ika	ika	NOUN	n	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-4	Ka	ka	PROPN	propn	_	12	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	Ka	ka	X	x	_	12	nmod	_	Auto=head+deprel
 5	ka	ka	X	x	_	4	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	ka	ka	X	x	_	5	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
 7	ga	ga	X	x	_	6	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -248143,9 +248137,9 @@
 1	Icare	icare	ADV	adv	_	3	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	ere	e	PRON	bi	Mood=Ind|Number=Plur|Person=3	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=re
 3	ciemagu	iemagu	VERB	v	Person=3|Reflex=Yes	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	cuku	cuku	NOUN	n	_	5	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	cuku	cuku	NOUN	n	_	6	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	cuku	cuku	NOUN	n	_	3	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	cuku	cuku	X	x	_	5	nmod	_	Auto=head+deprel
+5	cuku	cuku	X	x	_	6	nmod	_	Auto=head+deprel
+6	cuku	cuku	X	x	_	3	obl	_	Auto=head+deprel
 7	.	.	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-FAC.030-2
@@ -248714,9 +248708,9 @@
 4	,	,	PUNCT	punct	_	2	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	ciemagu	ciemagu	NOUN	n	_	9	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
 6	tabo	tabo	ADP	posp	Number=Sing|Person=3	5	case	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-tabo
-7	cuku	cuku	NOUN	n	_	8	nmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	cuku	cuku	NOUN	n	_	9	obj	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	cuku	cuku	VERB	vt	Person=3	2	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	cuku	cuku	X	x	_	8	nmod	_	Auto=head+deprel
+8	cuku	cuku	X	x	_	9	obj	_	Auto=head+deprel
+9	cuku	cuku	X	x	_	2	parataxis	_	Auto=head+deprel
 10	.	.	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-FAC.036-2
@@ -251732,9 +251726,9 @@
 3	nowu	nowu	DET	dem	Deixis=Med	4	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	joru	joru	NOUN	n	_	5	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-6	tbr	tbr	NOUN	n	_	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	tbr	tbr	ADP	posp	Person=3	6	case	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	tbr	tbr	ADP	posp	Person=3	6	case	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	tbr	tbr	X	x	_	5	obl	_	Auto=head+deprel
+7	tbr	tbr	X	x	_	6	case	_	Auto=head+deprel
+8	tbr	tbr	X	x	_	6	case	_	Auto=head+deprel
 9	nowu	nowu	DET	dem	Deixis=Med	10	det	_	Auto=lemma+upos+xpos+feats+head+deprel
 10	etujarugo	etujarugo	NOUN	n	_	5	obl	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 11	Ke	ke	PROPN	propn	_	10	flat	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -251777,7 +251771,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 14/14
-1	Kr	kr	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Kr	kr	X	x	_	0	root	_	Auto=head+deprel
 2	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	pa	pa	NOUN	n	_	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	!	!	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -254114,7 +254108,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 10/10
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	m	m	INTJ	intj	_	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	m	m	X	x	_	1	ccomp	_	Auto=head+deprel
 3	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	...	...	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	butugu	butugu	VERB	v	Number=Sing|Person=3	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -257908,7 +257902,7 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 5/5
-1	Go	go	VERB	v	Number=Sing|Person=1	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Go	go	X	x	_	0	root	_	Auto=head+deprel
 2	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	go	go	X	x	_	1	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	go	go	X	x	_	3	dep	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -260781,7 +260775,7 @@
 1	Korigodure	kori	VERB	v	Mood=Ind	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
 2	.	.	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 3	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	1	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-4	m	m	PROPN	propn	_	3	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	m	m	X	x	_	3	ccomp	_	Auto=head+deprel
 5	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-JAKO.002-6
@@ -276278,7 +276272,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 14/14
 1	Egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=e=ako=re
-2	m	m	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	m	m	X	x	_	1	ccomp	_	Auto=head+deprel
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	m	m	X	x	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -277788,7 +277782,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 31/31
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	m	m	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	m	m	X	x	_	1	ccomp	_	Auto=head+deprel
 3	,	,	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	m	m	X	x	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	,	,	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -279804,7 +279798,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 15/15
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	Ru	ru	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel
+2	Ru	ru	X	x	_	1	ccomp	_	Auto=head+deprel
 3	ru	ru	X	x	_	2	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
 4	ru	ru	X	x	_	2	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
 5	ruru	ruru	X	x	_	2	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
@@ -286507,7 +286501,7 @@
 # auto_fields = lemma,upos,xpos,feats,head,deprel,text_por
 # auto_tokens = 4/4
 1	Akore	ako	VERB	v	Mood=Ind|Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel+morph|Morph=0-ako=re
-2	Wi	Wi	PROPN	propn	_	1	ccomp	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+2	Wi	wi	X	x	_	1	ccomp	_	Auto=head+deprel
 3	wi	wi	X	x	_	2	flat	_	Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
 4	!	!	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
@@ -293586,7 +293580,7 @@
 7	...	...	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.062-3
-# text = Bako... roro... 'u... 'u...
+# text = Bakororo... 'u... 'u...
 # text_por_trecho = Cotou: - O lugar da minha pintura é Bakororo... sim... sim...
 # text_source = Bako... roro... ‘u ... ‘u ...
 # source = História de Aije e o funeral bororo
@@ -293594,16 +293588,14 @@
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 10/10
-1	Bako	bako	NOUN	n	_	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Bakororo	Bakororo	PROPN	propn	_	0	root	_	Auto=head+deprel
 2	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	roro	roro	ADV	adv	_	1	advmod	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	'	'	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	u	u	X	x	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
-7	...	...	PUNCT	punct	_	6	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-8	'	'	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-9	u	u	X	x	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
-10	...	...	PUNCT	punct	_	9	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+3	'	'	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+4	u	u	X	x	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
+5	...	...	PUNCT	punct	_	4	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+6	'	'	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+7	u	u	X	x	_	1	conj	_	Auto=lemma+upos+xpos+feats+head+deprel
+8	...	...	PUNCT	punct	_	7	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.063-1
 # text = Akedu keje icare ere kududo pugeje, ere Aroe Ekududodu ko.
@@ -293922,19 +293914,15 @@
 27	...	...	PUNCT	punct	_	26	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.067-3
-# text = Ba... ko... roro.
+# text = Bakororo.
 # text_por_trecho = Depois cantaram os Juredoge.
 # source = História de Aije e o funeral bororo
 # source_unit = AIJF.067
 # auto_annotation = anotação automática (UDPipe treinado no CorBo.conllu); pendente de revisão manual
 # auto_fields = lemma,upos,xpos,feats,head,deprel
 # auto_tokens = 6/6
-1	Ba	ba	PROPN	propn	_	3	nsubj	_	Auto=lemma+upos+xpos+feats+head+deprel
-2	...	...	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-3	ko	ko	VERB	v	Number=Sing|Person=3	0	root	_	Auto=lemma+upos+xpos+feats+head+deprel
-4	...	...	PUNCT	punct	_	3	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
-5	roro	roro	VERB	v	Number=Sing|Person=3	3	parataxis	_	Auto=lemma+upos+xpos+feats+head+deprel
-6	.	.	PUNCT	punct	_	5	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
+1	Bakororo	Bakororo	PROPN	propn	_	0	root	_	Auto=head+deprel
+2	.	.	PUNCT	punct	_	1	punct	_	Auto=lemma+upos+xpos+feats+head+deprel
 
 # sent_id = hm-AIJF.068-1
 # text = Akedu kejere icare ere Marenaruie eko pugeje.

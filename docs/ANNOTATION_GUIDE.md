@@ -1012,6 +1012,23 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
 
+## Sons imitados são X (01/01/2027)
+
+- *m* sozinho e outras sílabas que imitam sons (*hu*, *tbr*, *cuku*, *ga*, *no*, *ps*, *pr*…) são X, lema = forma. Reconhecem-se pela pontuação ou pela repetição (regra de FFG).
+- Os que já eram INTJ ficam, menos *m*. A confirmar: *hm* INTJ.
+- Script `scripts/apply_onomatopeias_20270101.py`, registro `CorBo/validation/onomatopeias_20270101.tsv`.
+
+## *bubutuji* → *bubutu ji* (01/01/2027)
+
+- *bubutu* NOUN `obl`, *ji* ADP `case` (decisão de FFG). Script `scripts/apply_bubutuji_20270101.py`, registro `CorBo/validation/bubutuji_20270101.tsv`.
+
+## *Bakororo* em cantos (01/01/2027)
+
+- Nos cantos, *Bako...roro*, *Ba... ko... roro* e *Bako ro ro* são o nome *Bakororo*, PROPN, escrito junto; *roro* não é palavra aí (decisão de FFG).
+- Também com vogal cantada no meio: *Bako...ho...ro.ro* (276-2), *Bako... o roro* (FES-16-012).
+- Em 397-7, *roro* é som imitado: X.
+- Script `scripts/apply_bakororo_20270101.py`, registro `CorBo/validation/bakororo_20270101.tsv`.
+
 ## *Marenaruie*, nome de canto (01/01/2027)
 
 - *marena* não existe como palavra. *marenaru* "órfão, pobre" é uma palavra; *marenaruie*, nome de um canto, fica inteira, sem segmentação (decisão de FFG).
