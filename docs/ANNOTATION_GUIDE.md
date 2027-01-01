@@ -1012,6 +1012,17 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
 
+## *-goia* é *koia* (01/01/2027)
+
+- *goia* não existe: é variante de *koia* depois de índice de pessoa. *eigoia* = `e=koia`, *igoia*/*iigoia* = `i=koia`, *ceigoia* = `ce=koia`, *taigoia* = `ta=koia`: ADP, lema `koia`, com a pessoa do índice (decisão de FFG).
+- Em *marenaruie eigoia*, *barae eigoia*, o nome é `obl` do verbo e *eigoia* é o `case` dele; sem nome, *igoia* é `obl` do verbo.
+- A decidir: *goia* isolado em 276-2 e hm-AIJF.062-2, *inagoia*, *egoia*. Script `scripts/apply_koia_flexionado_20270101.py`, registro `CorBo/validation/koia_flexionado_20270101.tsv`.
+
+## Uma só raiz por frase (01/01/2027)
+
+- Quando a frase junta dois turnos (*Inagore…! Akore…!*) ou duas orações, a raiz é o primeiro verbo e o segundo é `parataxis` dele, como já no gold.
+- A fala de *ako* é `ccomp`; *moto to* é `obl` do verbo. 65 frases, `scripts/fix_raizes_duplas_20270101.py`, registro `CorBo/validation/raizes_duplas_20270101.tsv`.
+
 ## Sons imitados são X (01/01/2027)
 
 - *m* sozinho e outras sílabas que imitam sons (*hu*, *tbr*, *cuku*, *ga*, *no*, *ps*, *pr*…) são X, lema = forma. Reconhecem-se pela pontuação ou pela repetição (regra de FFG).

@@ -2337,8 +2337,8 @@
 14	,	,	PUNCT	punct	_	13	punct	_	_
 15	marenaruie	marenaruie	NOUN	n	_	13	conj	_	_
 16	,	,	PUNCT	punct	_	15	punct	_	_
-17	eigoia	eigoia	NOUN	n	_	13	conj	_	_
-18	...	...	PUNCT	punct	_	17	punct	_	_
+17	eigoia	koia	ADP	posp	Number=Plur|Person=3	15	case	_	Morph=e=koia
+18	...	...	PUNCT	punct	_	13	punct	_	_
 
 # sent_id = AdugoBiri-2.10-25
 # text = Eregodure toro ae , egore waaa , waaa , waaa ...
