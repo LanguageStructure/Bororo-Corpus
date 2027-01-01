@@ -24,12 +24,12 @@
     "Clusivity": {
       "values": {
         "Ex": {
-          "count": 3010,
+          "count": 3011,
           "description": "exclusivo",
           "origin": "UD"
         },
         "In": {
-          "count": 1477,
+          "count": 1485,
           "description": "inclusivo",
           "origin": "UD"
         },
@@ -145,7 +145,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 26196,
+          "count": 26197,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -179,7 +179,7 @@
           "origin": "CorBo"
         },
         "Rel": {
-          "count": 1806,
+          "count": 1807,
           "description": "nominalização relativa (a confirmar)",
           "origin": "CorBo"
         },
@@ -198,7 +198,7 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 19002,
+          "count": 19007,
           "description": "plural",
           "origin": "UD"
         },
@@ -208,7 +208,7 @@
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 38044,
+          "count": 38053,
           "description": "singular",
           "origin": "UD"
         }
@@ -231,12 +231,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 11890,
+          "count": 11903,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 3351,
+          "count": 3352,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -246,7 +246,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 37363,
+          "count": 37367,
           "description": "terceira pessoa",
           "origin": "UD"
         }
