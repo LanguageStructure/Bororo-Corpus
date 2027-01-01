@@ -1,0 +1,45 @@
+id	decisao	correcao	antes	depois
+BOR-CORBO-COQ-S16-p063	FFG	atugoia	Nowu Roia Mugurewu epa akore iwaguduio okwa paradudo oiare iace eio. Oinore akore nowu ika ako tonaji. Icare akedure, dukeje icare akore iro...atu...goia...Bakororo 'O (2) Icai tudui toro ji kodi.	Nowu Roia Mugurewu epa akore iwaguduio okwa paradudo oiare iace eio. Oinore akore nowu ika ako tonaji. Icare akedure, dukeje icare akore iro...atugoia...Bakororo 'O (2) Icai tudui toro ji kodi.
+AIJF.062	FFG	atugoia	Dukeje icare ure nowu Iro paru to\nAkore Iro... atu... goia... Bakororo... ‘u ... ‘u ...	Dukeje icare ure nowu Iro paru to\nAkore Iro... atugoia... Bakororo... ‘u ... ‘u ...
+boe_ero_01_40	FFG	Ioga _ -> NOUN	17 Ioga _ _ _ _ _ _ _ _	17 Ioga oga NOUN n Number=Sing|Person=1 _ _ _ _
+boe_ero_04_09	FFG	turijodu _ -> NOUN	82 turijodu _ _ _ _ _ _ _ _	82 turijodu turijodu NOUN n _ _ _ _ _
+AdugoBiri-2.10-54	FFG	Kujagudodu _ -> VERB	3 Kujagudodu _ _ _ _ _ _ _ _	3 Kujagudodu kujagudodu VERB v _ _ _ _ _
+65-4	FFG	hm INTJ -> X	2 hm hm INTJ intj _ 1 ccomp _ _	2 hm hm X x _ 1 ccomp _ _
+104-5	FFG	hm INTJ -> X	3 hm hm INTJ intj _ 2 advmod _ _	3 hm hm X x _ 2 advmod _ _
+125-8	FFG	Hm INTJ -> X	1 Hm hm INTJ intj _ 0 root _ Auto=lemma+upos+xpos+deprel+head	1 Hm hm X x _ 0 root _ Auto=deprel+head
+141-3	FFG	Hm PROPN -> X	2 Hm hm PROPN propn _ 1 ccomp _ Auto=lemma+upos+xpos+deprel+head	2 Hm hm X x _ 1 ccomp _ Auto=deprel+head
+143-9	FFG	Hm INTJ -> X	2 Hm hm INTJ intj _ 1 ccomp _ Auto=lemma+upos+xpos+deprel+head	2 Hm hm X x _ 1 ccomp _ Auto=deprel+head
+143-10	FFG	hm INTJ -> X	1 hm hm INTJ intj _ 0 root _ Auto=lemma+upos+xpos+deprel+head	1 hm hm X x _ 0 root _ Auto=deprel+head
+143-11	FFG	hm INTJ -> X	1 hm hm INTJ intj _ 0 root _ Auto=lemma+upos+xpos+deprel+head	1 hm hm X x _ 0 root _ Auto=deprel+head
+149-13	FFG	Hm PROPN -> X	3 Hm hm PROPN propn _ 2 ccomp _ Auto=lemma+upos+xpos+deprel+head	3 Hm hm X x _ 2 ccomp _ Auto=deprel+head
+159-11	FFG	kuricigore VERB -> ADV	12 kuricigore kuricigo VERB v Mood=Ind 3 parataxis _ _	12 kuricigore kuricigo ADV adv Mood=Ind 3 parataxis _ _
+167-7	FFG	Hm PROPN -> X	3 Hm hm PROPN propn _ _ _ _ Auto=lemma+upos+xpos	3 Hm hm X x _ _ _ _ _
+196-3	FFG	Hm PROPN -> X	3 Hm hm PROPN propn _ 2 ccomp _ Auto=lemma+upos+xpos+deprel+head	3 Hm hm X x _ 2 ccomp _ Auto=deprel+head
+202-2	FFG	Hm INTJ -> X	2 Hm hm INTJ intj _ 1 ccomp _ Auto=lemma+upos+xpos+deprel+head	2 Hm hm X x _ 1 ccomp _ Auto=deprel+head
+239-4	FFG	Iroia _ -> NOUN	27 Iroia _ _ _ _ _ _ _ _	27 Iroia iroia NOUN n _ _ _ _ _
+240-1	FFG	dukeje _ -> SCONJ	23 dukeje dukeje _ _ _ _ _ _ _	23 dukeje dukeje SCONJ sconj _ _ _ _ _
+276-2	FFG	atugoia _ -> NOUN	# text = Icare akedure, dukeje icare akore Iro...atu...goia...Bakororo O Icai tudui toro ji kodi . ¶ 9 atu _ _ _ _ _ _ _ _ ¶ 11 goia _ _ _ _ _ _ _ _ ¶ 12 ... ... PUNCT punct _ _ punct _ _ ¶ 13 Bakororo Bakororo PROPN propn _ _ _ _ _ ¶ 14 O _ _ _ _ _ _ _ _ ¶ 15 Icai icai ADV adv _ _ _ _ _ ¶ 16 tudui tudui VERB vi Person=3|Reflex=Yes _ _ _ Auto=lemma+upos+xpos+feats ¶ 17 toro toro ADV adv _ _ advmod _ _ ¶ 18 ji ji ADP posp Number=Sing|Person=3 _ obl _ Morph=0-ji ¶ 19 kodi kodi _ _ _ _ _ _ _ ¶ 20 . . PUNCT punct _ _ punct _ _	# text = Icare akedure, dukeje icare akore Iro...atugoia...Bakororo O Icai tudui toro ji kodi . ¶ 9 atugoia atugoia NOUN n _ _ _ _ _ ¶ 11 Bakororo Bakororo PROPN propn _ _ _ _ _ ¶ 12 O _ _ _ _ _ _ _ _ ¶ 13 Icai icai ADV adv _ _ _ _ _ ¶ 14 tudui tudui VERB vi Person=3|Reflex=Yes _ _ _ Auto=lemma+upos+xpos+feats ¶ 15 toro toro ADV adv _ _ advmod _ _ ¶ 16 ji ji ADP posp Number=Sing|Person=3 _ obl _ Morph=0-ji ¶ 17 kodi kodi _ _ _ _ _ _ _ ¶ 18 . . PUNCT punct _ _ punct _ _
+300-2	FFG	kana _ -> PART	25 kana _ _ _ _ _ _ _ _	25 kana kana PART prcl _ _ _ _ _
+304-5	FFG	Hm INTJ -> X	2 Hm hm INTJ intj _ 1 ccomp _ Auto=lemma+upos+xpos+deprel+head	2 Hm hm X x _ 1 ccomp _ Auto=deprel+head
+308-6	FFG	iwuodo _ -> NOUN	22 iwuodo _ _ _ _ _ _ _ _	22 iwuodo iwuodo NOUN n _ _ _ _ _
+331-9#2	FFG	jorubore _ -> NOUN	7 jorubore _ _ _ _ _ _ _ _	7 jorubore jorubore NOUN n _ _ _ _ _
+337-11	FFG	kuricigore VERB -> ADV	2 kuricigore kuricigo VERB v Mood=Ind|Number=Plur 0 root _ _	2 kuricigore kuricigo ADV adv Mood=Ind 0 root _ _
+403-6	FFG	Hm INTJ -> X	1 Hm hm INTJ intj _ 0 root _ Auto=lemma+upos+xpos+deprel+head	1 Hm hm X x _ 0 root _ Auto=deprel+head
+403-10	FFG	Hm INTJ -> X	1 Hm hm INTJ intj _ 0 root _ Auto=lemma+upos+xpos+deprel+head	1 Hm hm X x _ 0 root _ Auto=deprel+head
+429-4	FFG	hmm ADV -> X	7 hmm hmm ADV adv _ 1 advmod _ Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes	7 hmm hmm X x _ 1 advmod _ Auto=deprel+head
+430-7	FFG	Hm INTJ -> X	2 Hm hm INTJ intj _ 1 ccomp _ Auto=lemma+upos+xpos+deprel+head	2 Hm hm X x _ 1 ccomp _ Auto=deprel+head
+430-19	FFG	kuricigore VERB -> ADV	6 kuricigore kuricigo VERB v Mood=Ind 1 parataxis _ _	6 kuricigore kuricigo ADV adv Mood=Ind 1 parataxis _ _
+432-13	FFG	Hm INTJ -> X	3 Hm hm INTJ intj _ 2 ccomp _ Auto=lemma+upos+xpos+deprel+head	3 Hm hm X x _ 2 ccomp _ Auto=deprel+head
+482-10	FFG	kuricigore VERB -> ADV	4 kuricigore kuricigo VERB v Mood=Ind 0 root _ _	4 kuricigore kuricigo ADV adv Mood=Ind 0 root _ _
+615-5	FFG	kuricigore VERB -> ADV	3 kuricigore kuricigo VERB v Mood=Ind 0 root _ _	3 kuricigore kuricigo ADV adv Mood=Ind 0 root _ _
+619-23	FFG	tuginoi _ -> NOUN	12 tuginoi _ _ _ _ _ _ _ _	12 tuginoi tuginoi NOUN n Reflex=Yes _ _ _ _
+746-8	FFG	kuricigore VERB -> ADV	3 kuricigore kuricigo VERB v Mood=Ind 0 root _ _	3 kuricigore kuricigo ADV adv Mood=Ind 0 root _ _
+750-11	FFG	Hm INTJ -> X	2 Hm hm INTJ intj _ 1 ccomp _ Auto=lemma+upos+xpos+deprel+head	2 Hm hm X x _ 1 ccomp _ Auto=deprel+head
+764-13	FFG	iogi _ -> ADP	9 iogi _ _ _ _ _ _ _ _	9 iogi iogi ADP posp Number=Sing|Person=1 _ _ _ _
+824-17	FFG	kuricigore VERB -> ADV	3 kuricigore kuricigo VERB v Mood=Ind 0 root _ _	3 kuricigore kuricigo ADV adv Mood=Ind 0 root _ _
+888-7	FFG	Hm PROPN -> X	3 Hm hm PROPN propn _ 2 ccomp _ Auto=lemma+upos+xpos+deprel+head	3 Hm hm X x _ 2 ccomp _ Auto=deprel+head
+888-12	FFG	Hm PROPN -> X	14 Hm hm PROPN propn _ 13 ccomp _ Auto=lemma+upos+xpos+deprel+head	14 Hm hm X x _ 13 ccomp _ Auto=deprel+head
+893-6	FFG	Hm PROPN -> X	3 Hm hm PROPN propn _ 2 ccomp _ Auto=lemma+upos+xpos+deprel+head	3 Hm hm X x _ 2 ccomp _ Auto=deprel+head
+905-3	FFG	Hm INTJ -> X	2 Hm hm INTJ intj _ 1 ccomp _ Auto=lemma+upos+xpos+deprel+head	2 Hm hm X x _ 1 ccomp _ Auto=deprel+head
+920-3	FFG	Hm INTJ -> X	1 Hm hm INTJ intj _ 3 discourse _ Auto=lemma+upos+xpos+deprel+head	1 Hm hm X x _ 3 discourse _ Auto=deprel+head
+hm-AIJF.062-2	FFG	atugoia NOUN -> NOUN	# text = Akore Iro... atu... goia... ¶ 4 atu atu NOUN n _ 6 nmod _ Auto=lemma+upos+xpos+feats+head+deprel ¶ 6 goia goia NOUN n _ 1 parataxis _ Auto=lemma+upos+xpos+feats+head+deprel ¶ 7 ... ... PUNCT punct _ 6 punct _ Auto=lemma+upos+xpos+feats+head+deprel	# text = Akore Iro... atugoia... ¶ 4 atugoia atugoia NOUN n _ 1 parataxis _ Auto=head+deprel
