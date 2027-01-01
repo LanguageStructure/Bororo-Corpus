@@ -2102,9 +2102,9 @@
 13	biri	biri	NOUN	n	_	10	obl	_	_
 14	ji	ji	ADP	posp	Number=Sing|Person=3	13	case	_	Morph=0-ji
 15	:	:	PUNCT	punct	_	10	punct	_	_
-16	no	no	ADV	adv	_	10	discourse	_	_
+16	no	no	X	x	_	10	discourse	_	_
 17	,	,	PUNCT	punct	_	16	punct	_	_
-18	no	no	ADV	adv	_	16	conj	_	_
+18	no	no	X	x	_	16	conj	_	_
 19	,	,	PUNCT	punct	_	16	punct	_	_
 20	huuu	hu	X	x	_	16	conj	_	_
 21	,	,	PUNCT	punct	_	20	punct	_	_
@@ -8365,7 +8365,7 @@
 3	aroe	aroe	NOUN	n	Number=Plur	4	nsubj	_	_
 4	eture	tu	VERB	vi	Mood=Ind|Number=Plur|Person=3	0	root	_	Morph=e=tu=re
 5	egore	ako	VERB	v	Mood=Ind|Number=Plur|Person=3	4	parataxis	_	Morph=e=ako=re
-6	m	m	PROPN	propn	_	5	ccomp	_	_
+6	m	m	X	x	_	5	ccomp	_	_
 7	...	...	PUNCT	punct	_	6	punct	_	_
 8	wa	wa	X	x	_	6	conj	_	_
 9	!	!	PUNCT	punct	_	8	punct	_	_
