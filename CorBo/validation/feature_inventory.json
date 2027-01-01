@@ -198,17 +198,17 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 18983,
+          "count": 18984,
           "description": "plural",
           "origin": "UD"
         },
         "Sgtv": {
-          "count": 598,
+          "count": 642,
           "description": "singulativo (formas em -du/-edu: baraedu, imedu, onaregedu)",
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 38008,
+          "count": 37993,
           "description": "singular",
           "origin": "UD"
         }
@@ -236,7 +236,7 @@
           "origin": "UD"
         },
         "2": {
-          "count": 3343,
+          "count": 3347,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -246,7 +246,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 37278,
+          "count": 37308,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -274,7 +274,7 @@
     "Polarity": {
       "values": {
         "Neg": {
-          "count": 1948,
+          "count": 1949,
           "description": "negativo",
           "origin": "UD"
         }
@@ -288,7 +288,7 @@
           "origin": "UD"
         },
         "Dem": {
-          "count": 182,
+          "count": 183,
           "description": "demonstrativo",
           "origin": "UD"
         },
@@ -298,7 +298,7 @@
           "origin": "UD"
         },
         "Int": {
-          "count": 284,
+          "count": 283,
           "description": "interrogativo",
           "origin": "UD"
         },
@@ -322,7 +322,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 2805,
+          "count": 2810,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }
@@ -388,7 +388,7 @@
           "origin": "CorBo"
         },
         "Pass": {
-          "count": 136,
+          "count": 137,
           "description": "passivo",
           "origin": "UD"
         }

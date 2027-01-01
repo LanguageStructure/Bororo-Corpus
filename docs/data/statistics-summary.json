@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "units": 31012,
- "tokens": 709394,
- "types": 28319,
+ "tokens": 709513,
+ "types": 28303,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   277499
+   277512
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156254
+   156329
   ],
   [
    "Coqueiro",
    872,
-   49880
+   49895
   ],
   [
    "Aroe Etawujedu",
@@ -37,7 +37,7 @@
   [
    "Enciclopédia Bororo II",
    2452,
-   23771
+   23776
   ],
   [
    "Boe Eke Roia",
@@ -92,7 +92,7 @@
   [
    "Pemo–Coqueiro",
    261,
-   3289
+   3290
   ],
   [
    "1 Samuel",
@@ -147,7 +147,7 @@
   [
    "Gêmeos Bakororodoge",
    47,
-   1196
+   1200
   ],
   [
    "Juízes",
@@ -172,7 +172,7 @@
   [
    "Nonato 2008",
    155,
-   955
+   956
   ],
   [
    "Jonas",
@@ -202,7 +202,7 @@
   [
    "Rute",
    20,
-   522
+   523
   ],
   [
    "Marigudu",
@@ -212,7 +212,7 @@
   [
    "Ester",
    13,
-   383
+   387
   ],
   [
    "Aijedoge",
@@ -254,22 +254,22 @@
   [
    "Novo Testamento",
    16155,
-   433753
+   433841
   ],
   [
    "Documentary texts",
    12846,
-   224679
+   224700
   ],
   [
    "Antigo Testamento",
    911,
-   18838
+   18843
   ],
   [
    "Archive additions",
    330,
-   12248
+   12252
   ],
   [
    "Archive parallel witnesses",
@@ -279,7 +279,7 @@
   [
    "Pemo–Coqueiro",
    261,
-   3289
+   3290
   ],
   [
    "Etnobotânica",
@@ -298,42 +298,42 @@
   ]
  ],
  "conllu": {
-  "sentences": 18724,
-  "tokens": 138829,
-  "gold_sentences": 2162,
-  "silver_sentences": 15933,
+  "sentences": 18725,
+  "tokens": 138856,
+  "gold_sentences": 2174,
+  "silver_sentences": 15922,
   "review_sentences": 629,
   "pending_tokenization": 244,
-  "pct_tokens_automatic": 81.4
+  "pct_tokens_automatic": 81.3
  },
  "upos": [
   [
    "VERB",
-   26134
+   26136
   ],
   [
    "NOUN",
-   25931
+   25956
   ],
   [
    "ADV",
-   16748
+   16747
   ],
   [
    "ADP",
-   13449
+   13451
   ],
   [
    "PRON",
-   9794
+   9795
   ],
   [
    "PROPN",
-   5986
+   5984
   ],
   [
    "DET",
-   4356
+   4355
   ],
   [
    "X",
@@ -357,7 +357,7 @@
   ],
   [
    "SCONJ",
-   268
+   269
   ],
   [
    "NUM",
