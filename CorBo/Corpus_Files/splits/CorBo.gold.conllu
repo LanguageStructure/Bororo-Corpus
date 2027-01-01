@@ -15471,14 +15471,14 @@
 # text = ie .
 # text_por = meu rosto.
 # text_eng = 
-1	ie	ie	NOUN	n	Number=Sing|Person=1	0	root	_	_
+1	ie	je	NOUN	n	Number=Sing|Person=1	0	root	_	Morph=i=je
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0414
 # text = pae .
 # text_por = nosso rosto.
 # text_eng = 
-1	pae	je	NOUN	n	Clusivity=In|Number=Plur|Person=1	0	root	_	_
+1	pae	je	NOUN	n	Clusivity=In|Number=Plur|Person=1	0	root	_	Morph=pa=je
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0417
@@ -17593,7 +17593,7 @@
 # text = ae otowubo .
 # text_por = levante o rosto.
 # text_eng = 
-1	ae	ae	ADP	posp	Number=Sing|Person=3	2	obj	_	Morph=0-ae
+1	ae	je	NOUN	n	Number=Sing|Person=2	2	obj	_	Morph=a=je
 2	otowubo	otowubo	VERB	v	Number=Sing|Person=3	0	root	_	_
 3	.	.	PUNCT	punct	_	2	punct	_	_
 
@@ -20133,7 +20133,7 @@
 # text = ae .
 # text_por = teu rosto.
 # text_eng = 
-1	ae	ae	ADP	posp	Number=Sing|Person=3	0	root	_	Morph=0-ae
+1	ae	je	NOUN	n	Number=Sing|Person=2	0	root	_	Morph=a=je
 2	.	.	PUNCT	punct	_	1	punct	_	_
 
 # sent_id = dic_0444

@@ -1012,12 +1012,29 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
 
+## *je* "rosto" e as pessoas (01/01/2027)
+
+- Paradigma (FFG): *ie* meu rosto, *ae* teu, *je* dele/a, *cee* nosso (excl.), *pae* nosso (incl.), *tae* vosso, *ee* deles/as, *tuie* dele/a(s) mesmo/a(s). NOUN, lema `je`, com a pessoa do índice e `Morph=i=je`, `a=je`, `ce=je`, `pa=je`, `ta=je`, `e=je`.
+- Não confundir com *ie* "nome dele" e *ae* ADP. Aplicado antes de *kabi* "lavar" e onde a tradução ou *codo* "pintar" mostra o sentido. *tuie* tem ainda o lema `ja` (a decidir).
+- Script `scripts/apply_je_rosto_20270101.py`, registro `CorBo/validation/je_rosto_20270101.tsv`.
+
+## *kabi* é sempre VERB (01/01/2027)
+
+- *kabi* "lavar, limpar" é VERB, lema `kabi`; não existe *kabi* ADP (decisão de FFG). Também *ekabi* (3PL), *ikabi* (1SG). Todo *kabi* tem `Morph=0-kabi`.
+- *Icare ure oto kabi*: *kabi* é a raiz, *ure* `nsubj`, *oto* `obj`. Depois de outra oração, *kabi* é `parataxis`; na fala de *ako*, `ccomp`.
+- *edo* (e-do, causativo) é `iobj:agent`: *Icare ure edo iage kabi* 'mandou-os limpar', *ure* `nsubj`, *edo* `iobj:agent`.
+- *ceru kabi* 'lamber' é um verbo só: *ceru* é o núcleo, *kabi* é `flat`. Em *ire ikeru kabi* (nonato2008 m.40), *ire* é `nsubj`, *ikeru* (`i=keru` 'minha língua', NOUN, lema `eru`) é `obj` e *kabi* é a raiz (decisões de FFG; se *ceru kabi* segue a mesma análise, a confirmar).
+- *Tae kabi* (698-17) 'lavai vossos rostos' = `ta=je 0-kabi`: *tae* é NOUN, lema `je` 'rosto', 2PL, `obj` (decisão de FFG).
+- Provisória, a confirmar: *nowu to atuie kabi* (424-6, *to* `dep`).
+- Script `scripts/apply_kabi_verbo_20270101.py`, registro `CorBo/validation/kabi_verbo_20270101.tsv`.
+
 ## Planilha "palavras que faltam" (01/01/2027)
 
 - *oino j* → *oino ji* em boe_ero_02_38, e 11 palavras com a classe dada por FFG. *tai* é ADP, lema `ai`, 2PL; *towu* é ADP, `Nomzr=Rel`.
 - *kudawuce* → *kudawu ce*: *kudawu* NOUN `obl`, *ce* ADP `case`, nos textos e nas frases (FFG).
 - O nome e *to* "em, para" escrevem-se separados: *pobo to* "na água", *jure to*, *kuruga to*, *kuruguga to*, *nowa to*, *kugaru to* (FFG): nome NOUN `obl`, *to* ADP `case`. Do mesmo modo *pobo towu*, *pobo todu*. *Roiao* é sempre NOUN. Script `scripts/apply_to_separado_20270101.py`, registro `CorBo/validation/to_separado_20270101.tsv`.
 - *manoto* → *mano to* "no caeté", *keoto* → *keo to* "no junco": NOUN `obl` + *to* ADP `case` (FFG). Nos cantos da mesma série também *jure to*, *kaia to*, *marido to*, *iwo to*, *roia to*. Também *roiaoji* → *roiao ji* "com o canto roiao", NOUN `obl` + *ji* ADP `case` (`scripts/apply_planilha3_20270101.py`, com mais 6 palavras da planilha).
+- *kaire* é *kai* + `=re`: ADP, lema `kai`, `Mood=Ind` (FFG). *ewudore* é NOUN, lema `butore`, 3PL. Script `scripts/apply_planilha4_20270101.py`, registro `CorBo/validation/planilha4_20270101.tsv`.
 - *Paje* "nossa mãe" e *Ituie* "minha irmã mais velha" são sempre NOUN (FFG). Script `scripts/apply_planilha2_20270101.py`, registro `CorBo/validation/planilha2_20270101.tsv`.
 
 ## *kuricigore* é ADV (01/01/2027)
