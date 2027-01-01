@@ -1009,3 +1009,5 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
   mesma análise em *tugera bararedo*, com a pessoa da forma em *-era*. Nas formas sem *-do*, *iera* (3ª pessoa do singular) e *ekera*
   (3ª do plural) são `nsubj`, como já era em 670-5 e Mc 6.20, e o verbo tem lema *barare* (`scripts/apply_bararedo_20270101.py`,
   registro `CorBo/validation/bararedo_20270101.tsv`).
+- em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
+  `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).

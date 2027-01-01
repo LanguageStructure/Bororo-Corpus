@@ -1,0 +1,5 @@
+id	decisao	antes	depois
+124-2	FFG	17 barare barare VERB v Number=Sing|Person=3 18 nsubj _ _	17 barare barare VERB v Number=Sing|Person=3 9 parataxis _ _
+124-2	FFG	18 kuricigore kuricigo VERB v Mood=Ind 9 parataxis _ _	18 kuricigore kuricigo ADV adv Mood=Ind 17 advmod _ _
+124-2	FFG	19 ei ji ADP posp Number=Plur|Person=3 18 obl _ Morph=e=ji|Auto=deprel+head	19 ei ji ADP posp Number=Plur|Person=3 17 obl _ Morph=e=ji|Auto=deprel+head
+124-2	FFG	20 , , PUNCT punct _ 18 punct _ Auto=head	20 , , PUNCT punct _ 17 punct _ Auto=head
