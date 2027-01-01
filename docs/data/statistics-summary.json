@@ -1,13 +1,13 @@
 {
  "generated": "2027-01-01",
  "units": 31012,
- "tokens": 709615,
- "types": 28302,
+ "tokens": 709534,
+ "types": 28301,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   277512
+   277515
   ],
   [
    "Bakaru Maiwu",
@@ -17,7 +17,7 @@
   [
    "Coqueiro",
    872,
-   49919
+   49917
   ],
   [
    "Aroe Etawujedu",
@@ -27,12 +27,12 @@
   [
    "Cantos festivos",
    911,
-   28166
+   28093
   ],
   [
    "Cantos fúnebres",
    1100,
-   27221
+   27215
   ],
   [
    "Enciclopédia Bororo II",
@@ -82,7 +82,7 @@
   [
    "História de Aije e o funeral bororo",
    77,
-   3396
+   3393
   ],
   [
    "Boe Ero",
@@ -254,12 +254,12 @@
   [
    "Novo Testamento",
    16155,
-   433842
+   433845
   ],
   [
    "Documentary texts",
    12846,
-   224773
+   224692
   ],
   [
    "Antigo Testamento",
@@ -269,7 +269,7 @@
   [
    "Archive additions",
    330,
-   12267
+   12264
   ],
   [
    "Archive parallel witnesses",
@@ -299,7 +299,7 @@
  ],
  "conllu": {
   "sentences": 18692,
-  "tokens": 138820,
+  "tokens": 138808,
   "gold_sentences": 2177,
   "silver_sentences": 15956,
   "review_sentences": 559,
@@ -309,27 +309,27 @@
  "upos": [
   [
    "VERB",
-   26126
+   26116
   ],
   [
    "NOUN",
-   26022
+   25965
   ],
   [
    "ADV",
-   16701
+   16683
   ],
   [
    "ADP",
-   13531
+   13522
   ],
   [
    "PRON",
-   9794
+   9793
   ],
   [
    "PROPN",
-   5983
+   5959
   ],
   [
    "DET",
@@ -337,7 +337,7 @@
   ],
   [
    "X",
-   2932
+   3097
   ],
   [
    "AUX",
@@ -348,12 +348,12 @@
    616
   ],
   [
-   "INTJ",
-   589
-  ],
-  [
    "CCONJ",
    585
+  ],
+  [
+   "INTJ",
+   567
   ],
   [
    "SCONJ",

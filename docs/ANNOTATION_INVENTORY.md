@@ -8,46 +8,46 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | UPOS | Descrição | Tokens |
 |---|---|---:|
-| `PUNCT` | pontuação | 30037 |
-| `VERB` | verbo | 26126 |
-| `NOUN` | substantivo | 26022 |
-| `ADV` | advérbio | 16701 |
-| `ADP` | posposição | 13531 |
-| `PRON` | pronome | 9794 |
-| `PROPN` | nome próprio | 5983 |
+| `PUNCT` | pontuação | 30030 |
+| `VERB` | verbo | 26116 |
+| `NOUN` | substantivo | 25965 |
+| `ADV` | advérbio | 16683 |
+| `ADP` | posposição | 13522 |
+| `PRON` | pronome | 9793 |
+| `PROPN` | nome próprio | 5959 |
 | `DET` | determinante/artigo/demonstrativo | 4357 |
-| `X` | outro / não classificado | 2932 |
+| `X` | outro / não classificado | 3097 |
 | `AUX` | auxiliar | 929 |
 | `PART` | partícula | 616 |
-| `INTJ` | interjeição | 589 |
 | `CCONJ` | conjunção coordenativa | 585 |
+| `INTJ` | interjeição | 567 |
 | `SCONJ` | conjunção subordinativa | 269 |
 | `NUM` | numeral | 196 |
-| `_` | **fora do UD — revisar** | 153 |
+| `_` | **fora do UD — revisar** | 124 |
 
 ## XPOS (rótulos do projeto) → UPOS
 
 | XPOS | UPOS observados |
 |---|---|
-| `punct` | `PUNCT` (30037) |
-| `n` | `NOUN` (25934), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (20238), `NOUN` (65), `ADV` (9) |
-| `adv` | `ADV` (16632), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
-| `posp` | `ADP` (13523), `ADV` (3), `NOUN` (2) |
+| `punct` | `PUNCT` (30030) |
+| `n` | `NOUN` (25877), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (20229), `NOUN` (65), `ADV` (9) |
+| `adv` | `ADV` (16614), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
+| `posp` | `ADP` (13514), `ADV` (3), `NOUN` (2) |
 | `bi` | `PRON` (8033), `PROPN` (1) |
-| `propn` | `PROPN` (5935) |
+| `propn` | `PROPN` (5911) |
 | `dem` | `DET` (3467), `PRON` (1) |
-| `vt` | `VERB` (3438) |
-| `x` | `X` (2921), `AUX` (9), `ADV` (3), `SCONJ` (3) |
+| `vt` | `VERB` (3437) |
+| `x` | `X` (3086), `AUX` (9), `ADV` (3), `SCONJ` (3) |
 | `vi` | `VERB` (2365), `X` (1) |
-| `pron` | `PRON` (1745), `PROPN` (2) |
+| `pron` | `PRON` (1744), `PROPN` (2) |
 | `aux` | `AUX` (920) |
 | `det` | `DET` (772) |
 | `prcl` | `PART` (613) |
-| `intj` | `INTJ` (589) |
 | `cconj` | `CCONJ` (583) |
+| `intj` | `INTJ` (567) |
 | `sconj` | `SCONJ` (265), `ADV` (2) |
-| `_` | `_` (153), `PROPN` (40), `VERB` (34), `NOUN` (19), `ADV` (7), `PART` (3), `PRON` (3), `X` (2), `ADP` (1) |
+| `_` | `_` (124), `PROPN` (40), `VERB` (34), `NOUN` (19), `ADV` (7), `PART` (3), `PRON` (3), `X` (2), `ADP` (1) |
 | `num` | `NUM` (195) |
 | `art` | `DET` (117) |
 | `advm` | `ADV` (29) |
@@ -69,19 +69,19 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | DEPREL | Tokens |
 |---|---:|
-| `punct` | 30004 |
+| `punct` | 29997 |
 | `root` | 18415 |
-| `nsubj` | 16392 |
-| `advmod` | 15588 |
-| `obl` | 12661 |
+| `nsubj` | 16391 |
+| `advmod` | 15587 |
+| `obl` | 12663 |
 | `nmod` | 7724 |
-| `parataxis` | 7709 |
-| `case` | 7545 |
+| `parataxis` | 7708 |
+| `case` | 7547 |
 | `ccomp` | 4255 |
 | `det` | 3835 |
 | `obj` | 3605 |
-| `_` | 3126 |
-| `dep` | 2021 |
+| `_` | 3121 |
+| `dep` | 2020 |
 | `flat` | 1989 |
 | `conj` | 1253 |
 | `aux` | 862 |
@@ -135,13 +135,13 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
 | `Number` | `Plur` | UD | plural | 18986 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 642 |
-| `Number` | `Sing` | UD | singular | 38048 |
+| `Number` | `Sing` | UD | singular | 38038 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 22 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 87 |
-| `Person` | `1` | UD | primeira pessoa | 11885 |
+| `Person` | `1` | UD | primeira pessoa | 11884 |
 | `Person` | `2` | UD | segunda pessoa | 3350 |
 | `Person` | `21` | CorBo | (sem descrição) | 11 |
-| `Person` | `3` | UD | terceira pessoa | 37369 |
+| `Person` | `3` | UD | terceira pessoa | 37351 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 90 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 52 |
@@ -153,7 +153,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `PronType` | `Prs` | UD | pessoal | 748 |
 | `PronType` | `Rcp` | UD | recíproco | 146 |
 | `PronType` | `Tot` | UD | total/coletivo | 141 |
-| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 2811 |
+| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 2807 |
 | `Speech` | `Ind` | CorBo | discurso indireto (a confirmar) | 201 |
 | `Speech` | `IndTrans` | CorBo | (a definir) | 7 |
 | `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 41 |
