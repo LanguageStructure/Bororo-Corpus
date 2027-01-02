@@ -5,7 +5,7 @@
     "Aspect": {
       "values": {
         "Inc": {
-          "count": 139,
+          "count": 142,
           "description": "incoativo",
           "origin": "CorBo"
         },
@@ -15,7 +15,7 @@
           "origin": "CorBo"
         },
         "Prog": {
-          "count": 677,
+          "count": 675,
           "description": "progressivo",
           "origin": "UD"
         }
@@ -24,7 +24,7 @@
     "Clusivity": {
       "values": {
         "Ex": {
-          "count": 3011,
+          "count": 3010,
           "description": "exclusivo",
           "origin": "UD"
         },
@@ -108,7 +108,7 @@
     "Gender": {
       "values": {
         "Fem": {
-          "count": 8,
+          "count": 9,
           "description": "feminino (empréstimos?)",
           "origin": "UD"
         },
@@ -145,7 +145,7 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 26190,
+          "count": 26193,
           "description": "indicativo",
           "origin": "UD"
         },
@@ -179,7 +179,7 @@
           "origin": "CorBo"
         },
         "Rel": {
-          "count": 1797,
+          "count": 1798,
           "description": "nominalização relativa (a confirmar)",
           "origin": "CorBo"
         },
@@ -198,17 +198,17 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 19007,
+          "count": 19008,
           "description": "plural",
           "origin": "UD"
         },
         "Sgtv": {
-          "count": 642,
+          "count": 643,
           "description": "singulativo (formas em -du/-edu: baraedu, imedu, onaregedu)",
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 38050,
+          "count": 38057,
           "description": "singular",
           "origin": "UD"
         }
@@ -231,12 +231,12 @@
     "Person": {
       "values": {
         "1": {
-          "count": 11914,
+          "count": 11915,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 3364,
+          "count": 3365,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -246,7 +246,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 37345,
+          "count": 37350,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -265,7 +265,7 @@
           "origin": "UD"
         },
         "3": {
-          "count": 52,
+          "count": 53,
           "description": "possuidor de 3ª pessoa",
           "origin": "UD"
         }
@@ -303,7 +303,7 @@
           "origin": "UD"
         },
         "Prs": {
-          "count": 748,
+          "count": 749,
           "description": "pessoal",
           "origin": "UD"
         },
@@ -322,7 +322,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 2808,
+          "count": 2810,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }
@@ -373,12 +373,12 @@
           "origin": "CorBo"
         },
         "Cau": {
-          "count": 3198,
+          "count": 3197,
           "description": "causativo",
           "origin": "UD"
         },
         "CauInc": {
-          "count": 18,
+          "count": 21,
           "description": "causativo-incoativo, sufixo -go (ex.: epemegago, itaidugo)",
           "origin": "CorBo"
         },
