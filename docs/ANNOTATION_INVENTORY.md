@@ -81,9 +81,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `det` | 3835 |
 | `obj` | 3661 |
 | `_` | 3090 |
-| `dep` | 2013 |
+| `dep` | 2011 |
 | `flat` | 1996 |
-| `conj` | 1257 |
+| `conj` | 1259 |
 | `aux` | 862 |
 | `cc` | 566 |
 | `discourse` | 526 |
@@ -104,9 +104,9 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 
 | Traço | Valor | Origem | Descrição | Tokens |
 |---|---|---|---|---:|
-| `Aspect` | `Inc` | CorBo | incoativo | 142 |
-| `Aspect` | `IncProg` | CorBo | incoativo-progressivo (-godu- + -nu-) | 8 |
-| `Aspect` | `Prog` | UD | progressivo | 675 |
+| `Aspect` | `Inc` | CorBo | incoativo | 437 |
+| `Aspect` | `IncProg` | CorBo | incoativo-progressivo (-godu- + -nu-) | 33 |
+| `Aspect` | `Prog` | UD | progressivo | 650 |
 | `Clusivity` | `Ex` | UD | exclusivo | 3010 |
 | `Clusivity` | `In` | UD | inclusivo | 1485 |
 | `Clusivity` | `Ind` | CorBo | (sem descrição) | 3 |
@@ -134,14 +134,14 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
 | `Number` | `Plur` | UD | plural | 19008 |
-| `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 643 |
-| `Number` | `Sing` | UD | singular | 38057 |
+| `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 645 |
+| `Number` | `Sing` | UD | singular | 38058 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 22 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 87 |
 | `Person` | `1` | UD | primeira pessoa | 11915 |
-| `Person` | `2` | UD | segunda pessoa | 3365 |
+| `Person` | `2` | UD | segunda pessoa | 3364 |
 | `Person` | `21` | CorBo | (sem descrição) | 11 |
-| `Person` | `3` | UD | terceira pessoa | 37350 |
+| `Person` | `3` | UD | terceira pessoa | 37887 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 90 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 53 |
@@ -153,7 +153,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `PronType` | `Prs` | UD | pessoal | 749 |
 | `PronType` | `Rcp` | UD | recíproco | 146 |
 | `PronType` | `Tot` | UD | total/coletivo | 141 |
-| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 2810 |
+| `Reflex` | `Yes` | UD | reflexivo / correferente com o sujeito (prefixo t-) (a confirmar) | 2964 |
 | `Speech` | `Ind` | CorBo | discurso indireto (a confirmar) | 201 |
 | `Speech` | `IndTrans` | CorBo | (a definir) | 7 |
 | `Speech` | `Quo` | CorBo | discurso citado (a confirmar) | 41 |

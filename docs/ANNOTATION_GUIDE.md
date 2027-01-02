@@ -1114,3 +1114,20 @@ Decisões de FFG (`scripts/fix_erros_validacao_20270101.py`, registro `CorBo/val
 - a letra perdida de *Ko□are* é *c*: *Kocare*, ADV;
 - onde havia uma raiz só com outra relação, a relação passa a `root`; três ciclos desfeitos (373-6, 710-5, 986-4); 15 palavras sem
   classe recebem a que têm sempre, ou quase sempre, no corpus.
+
+## Lemas `pega` e `bi`, *-godu* e *t(u)-* (FFG, 02/01/2027)
+
+- *tubegagodu* = *tu-* + *pega* + *-godu*: lema `pega` em todas as formas de *pegagodu*; *tuwigodu* = *tu-* + *bi* + *-godu*: lema `bi`;
+  *taguru* = *t-* + *aguru*: lema `aguru`, `Person=3|Reflex=Yes`. Depois de *ce-*, *pa-*, *ta-*, *tu-* a consoante inicial sonoriza (*k* → *g*, *p* → *b*, *t* → *d*); depois de
+  qualquer índice, *b* → *w*. Script `scripts/apply_lemas_pega_bi_20270102.py`, registro `CorBo/validation/lemas_pega_bi_20270102.tsv`.
+- *-godu* = `Aspect=Inc`; com *-nure*, `IncProg`. Não vale onde *-godu*/*-kodu* é da raiz (*aregodu*, *kodu*, *rekodu*, *rakodu*).
+  *t(u)-* = `Person=3|Reflex=Yes`. Script `scripts/apply_godu_inc_tu_reflex_20270102.py`, registro
+  `CorBo/validation/godu_inc_tu_reflex_20270102.tsv`.
+
+## Lemas da planilha de FFG (02/01/2027)
+
+550 formas tinham no lema o índice de pessoa ou o sufixo (*tuge*, *emerure*, *kiarigodu*). FFG conferiu os lemas propostos na planilha
+`CorBo/validation/planilha_lemas_20270102.tsv`: entre outros, *tuge* = `ke`, *turugadu* = `rugadu`, *amirewu* = `ami`, *ceragojedo* =
+`rakoje`, *ereadodure* = `rea`, *ogwarigodure* = `okwari`, *taeruduia* = `jorudu`. Aplicados às palavras automáticas NOUN e VERB por
+`scripts/apply_planilha_lemas_20270102.py` (registro `CorBo/validation/lemas_planilha_aplicados_20270102.tsv`), com `Inc`/`IncProg` e
+`Person=3|Reflex=Yes` pela regra acima. Em aberto: *tugu*, *eragudure*, *taodo*; *marenaruie* continua inteira.
