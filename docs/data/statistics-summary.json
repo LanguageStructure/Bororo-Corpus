@@ -1,183 +1,183 @@
 {
  "generated": "2027-01-02",
  "units": 31012,
- "tokens": 709818,
- "types": 28283,
+ "tokens": 716764,
+ "types": 27100,
  "collections": [
   [
    "Pao Kurirewu Bataru Kurirewu",
    8281,
-   277558
+   279312
   ],
   [
    "Bakaru Maiwu",
    7874,
-   156355
+   158492
   ],
   [
    "Coqueiro",
    872,
-   49982
+   50498
   ],
   [
    "Aroe Etawujedu",
    3240,
-   30723
+   31218
   ],
   [
    "Cantos festivos",
    911,
-   28121
+   28483
   ],
   [
    "Cantos fúnebres",
    1100,
-   27234
+   27317
   ],
   [
    "Enciclopédia Bororo II",
    2452,
-   23777
+   24140
   ],
   [
    "Boe Eke Roia",
    976,
-   23542
+   23602
   ],
   [
    "Oieigo",
    578,
-   12942
+   12995
   ],
   [
    "Enciclopédia Bororo III",
    1116,
-   6340
+   6428
   ],
   [
    "Noções de Catecismo",
    484,
-   5663
+   5708
   ],
   [
    "História Mítica",
    192,
-   5536
+   5615
   ],
   [
    "1 Reis",
    319,
-   4904
+   5009
   ],
   [
    "Saberes Indígenas na Escola",
    318,
-   4722
+   4808
   ],
   [
    "Primeiras Andanças",
    109,
-   4019
+   4123
   ],
   [
    "História de Aije e o funeral bororo",
    77,
-   3409
+   3467
   ],
   [
    "Boe Ero",
    276,
-   3387
+   3444
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3296
+   3344
   ],
   [
    "1 Samuel",
    153,
-   3234
+   3280
   ],
   [
    "2 Reis",
    125,
-   3040
+   3079
   ],
   [
    "2 Samuel",
    120,
-   2779
-  ],
-  [
-   "Jakomea Jiwu",
-   70,
-   2685
+   2813
   ],
   [
    "Etnobotânica",
    134,
-   2628
+   2699
+  ],
+  [
+   "Jakomea Jiwu",
+   70,
+   2696
   ],
   [
    "Bakororodoge",
    64,
-   2314
-  ],
-  [
-   "Ipare Ewororo",
-   60,
-   2277
+   2359
   ],
   [
    "Façanha Bakororogode",
    41,
-   2266
+   2290
+  ],
+  [
+   "Ipare Ewororo",
+   60,
+   2286
   ],
   [
    "Parijura mata o monstro Butoriku",
    56,
-   2172
+   2199
   ],
   [
    "Gêmeos Bakororodoge",
    47,
-   1206
+   1226
   ],
   [
    "Josué",
    53,
-   1205
+   1215
   ],
   [
    "Juízes",
    50,
-   1186
+   1203
   ],
   [
    "Barujauwo",
    33,
-   1120
+   1133
   ],
   [
    "Cirilo Discurso",
    10,
-   1113
+   1120
   ],
   [
    "Aroeceba",
    44,
-   1094
+   1114
   ],
   [
    "Nonato 2008",
    155,
-   956
+   969
   ],
   [
    "Jonas",
    32,
-   877
+   879
   ],
   [
    "Adugo Biri",
@@ -187,42 +187,42 @@
   [
    "1–2 Crônicas",
    34,
-   805
+   811
   ],
   [
    "Paje Maria Pedrosa",
    68,
-   702
+   714
   ],
   [
    "Esdras",
    20,
-   631
+   635
   ],
   [
    "Rute",
    20,
-   523
+   529
   ],
   [
    "Marigudu",
    28,
-   401
+   402
   ],
   [
    "Ester",
    13,
-   387
+   389
   ],
   [
    "Aijedoge",
    8,
-   365
+   367
   ],
   [
    "Ageu",
    5,
-   358
+   363
   ],
   [
    "Textos escritos",
@@ -230,14 +230,14 @@
    271
   ],
   [
+   "Cântico dos Cânticos",
+   11,
+   248
+  ],
+  [
    "Arua Bororo II",
    8,
    244
-  ],
-  [
-   "Cântico dos Cânticos",
-   11,
-   243
   ],
   [
    "Arua Bororo",
@@ -247,49 +247,49 @@
   [
    "Judite",
    4,
-   149
+   151
   ]
  ],
  "groups": [
   [
    "Novo Testamento",
    16155,
-   433913
+   437804
   ],
   [
    "Documentary texts",
    12846,
-   224867
+   227180
   ],
   [
    "Antigo Testamento",
    911,
-   18843
+   19114
   ],
   [
    "Archive additions",
    330,
-   12291
+   12515
   ],
   [
    "Archive parallel witnesses",
    306,
-   12179
+   12295
   ],
   [
    "Pemo–Coqueiro",
    261,
-   3296
+   3344
   ],
   [
    "Etnobotânica",
    134,
-   2628
+   2699
   ],
   [
    "Textos bíblicos",
    48,
-   1478
+   1490
   ],
   [
    "Textos escritos",
@@ -299,49 +299,49 @@
  ],
  "conllu": {
   "sentences": 18690,
-  "tokens": 138849,
-  "gold_sentences": 2202,
-  "silver_sentences": 15947,
+  "tokens": 140006,
+  "gold_sentences": 2200,
+  "silver_sentences": 15949,
   "review_sentences": 541,
   "pending_tokenization": 240,
-  "pct_tokens_automatic": 81.0
+  "pct_tokens_automatic": 79.0
  },
  "upos": [
   [
-   "VERB",
-   26202
+   "NOUN",
+   26775
   ],
   [
-   "NOUN",
-   25974
+   "VERB",
+   26221
   ],
   [
    "ADV",
-   16687
+   16698
   ],
   [
    "ADP",
-   13535
+   13800
   ],
   [
    "PRON",
-   9792
+   9814
   ],
   [
    "PROPN",
-   5951
+   5974
   ],
   [
    "DET",
-   4356
+   4367
   ],
   [
    "X",
-   3109
+   3113
   ],
   [
    "AUX",
-   929
+   930
   ],
   [
    "PART",

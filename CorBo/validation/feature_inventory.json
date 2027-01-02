@@ -24,12 +24,12 @@
     "Clusivity": {
       "values": {
         "Ex": {
-          "count": 3010,
+          "count": 2982,
           "description": "exclusivo",
           "origin": "UD"
         },
         "In": {
-          "count": 1485,
+          "count": 1483,
           "description": "inclusivo",
           "origin": "UD"
         },
@@ -43,7 +43,7 @@
     "Definite": {
       "values": {
         "Ind": {
-          "count": 892,
+          "count": 900,
           "description": "indefinido",
           "origin": "UD"
         }
@@ -66,7 +66,7 @@
     "Deixis": {
       "values": {
         "Med": {
-          "count": 2493,
+          "count": 2495,
           "description": "medial",
           "origin": "UD"
         },
@@ -76,12 +76,12 @@
           "origin": "UD"
         },
         "Prox": {
-          "count": 690,
+          "count": 693,
           "description": "proximal",
           "origin": "UD"
         },
         "Remt": {
-          "count": 288,
+          "count": 290,
           "description": "distal",
           "origin": "UD"
         }
@@ -145,12 +145,12 @@
           "origin": "UD"
         },
         "Ind": {
-          "count": 26193,
+          "count": 26204,
           "description": "indicativo",
           "origin": "UD"
         },
         "Opt": {
-          "count": 65,
+          "count": 66,
           "description": "optativo",
           "origin": "UD"
         },
@@ -165,7 +165,7 @@
           "origin": "UD"
         },
         "Sub": {
-          "count": 1346,
+          "count": 1389,
           "description": "subjuntivo/dependente (a confirmar)",
           "origin": "UD"
         }
@@ -179,7 +179,7 @@
           "origin": "CorBo"
         },
         "Rel": {
-          "count": 1798,
+          "count": 1814,
           "description": "nominalização relativa (a confirmar)",
           "origin": "CorBo"
         },
@@ -198,17 +198,17 @@
           "origin": "CorBo"
         },
         "Plur": {
-          "count": 19008,
+          "count": 18876,
           "description": "plural",
           "origin": "UD"
         },
         "Sgtv": {
-          "count": 645,
+          "count": 659,
           "description": "singulativo (formas em -du/-edu: baraedu, imedu, onaregedu)",
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 38058,
+          "count": 38877,
           "description": "singular",
           "origin": "UD"
         }
@@ -222,7 +222,7 @@
           "origin": "UD"
         },
         "Sing": {
-          "count": 87,
+          "count": 89,
           "description": "possuidor singular",
           "origin": "UD"
         }
@@ -231,22 +231,22 @@
     "Person": {
       "values": {
         "1": {
-          "count": 11915,
+          "count": 11824,
           "description": "primeira pessoa",
           "origin": "UD"
         },
         "2": {
-          "count": 3364,
+          "count": 3337,
           "description": "segunda pessoa",
           "origin": "UD"
         },
         "21": {
-          "count": 11,
+          "count": 12,
           "description": "(sem descrição)",
           "origin": "CorBo"
         },
         "3": {
-          "count": 37887,
+          "count": 38685,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -255,7 +255,7 @@
     "Person[psor]": {
       "values": {
         "1": {
-          "count": 90,
+          "count": 92,
           "description": "possuidor de 1ª pessoa",
           "origin": "UD"
         },
@@ -274,7 +274,7 @@
     "Polarity": {
       "values": {
         "Neg": {
-          "count": 1949,
+          "count": 1950,
           "description": "negativo",
           "origin": "UD"
         }
@@ -283,17 +283,17 @@
     "PronType": {
       "values": {
         "Art": {
-          "count": 890,
+          "count": 898,
           "description": "artigo",
           "origin": "UD"
         },
         "Dem": {
-          "count": 183,
+          "count": 187,
           "description": "demonstrativo",
           "origin": "UD"
         },
         "Ind": {
-          "count": 92,
+          "count": 103,
           "description": "indefinido",
           "origin": "UD"
         },
@@ -308,12 +308,12 @@
           "origin": "UD"
         },
         "Rcp": {
-          "count": 146,
+          "count": 145,
           "description": "recíproco",
           "origin": "UD"
         },
         "Tot": {
-          "count": 141,
+          "count": 146,
           "description": "total/coletivo",
           "origin": "UD"
         }
@@ -322,7 +322,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 2964,
+          "count": 3020,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }
@@ -331,7 +331,7 @@
     "Speech": {
       "values": {
         "Ind": {
-          "count": 201,
+          "count": 202,
           "description": "discurso indireto (a confirmar)",
           "origin": "CorBo"
         },
@@ -373,7 +373,7 @@
           "origin": "CorBo"
         },
         "Cau": {
-          "count": 3197,
+          "count": 3204,
           "description": "causativo",
           "origin": "UD"
         },
@@ -383,12 +383,12 @@
           "origin": "CorBo"
         },
         "CauPass": {
-          "count": 28,
+          "count": 29,
           "description": "causativo-passivo (a confirmar)",
           "origin": "CorBo"
         },
         "Pass": {
-          "count": 137,
+          "count": 139,
           "description": "passivo",
           "origin": "UD"
         }
