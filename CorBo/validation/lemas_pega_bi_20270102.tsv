@@ -1,0 +1,94 @@
+sent_id	estado	linha
+boe_ero_01_35	antes	4 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3 ¦ 0 ¦ root ¦ _ ¦ AutoLowConf=Yes
+boe_ero_01_35	antes	7 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3 ¦ 4 ¦ parataxis ¦ _ ¦ AutoLowConf=Yes
+boe_ero_01_35	depois	4 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3 ¦ 0 ¦ root ¦ _ ¦ AutoLowConf=Yes
+boe_ero_01_35	depois	7 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3 ¦ 4 ¦ parataxis ¦ _ ¦ AutoLowConf=Yes
+boe_ero_01_37	antes	9 ¦ tubegagoduredu ¦ tubegago ¦ NOUN ¦ n ¦ Number=Sgtv|Reflex=Yes ¦ 10 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+boe_ero_01_37	depois	9 ¦ tubegagoduredu ¦ pega ¦ NOUN ¦ n ¦ Number=Sgtv|Reflex=Yes ¦ 10 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+boe_ero_01_43	antes	7 ¦ pegagodunure ¦ pegagodu ¦ NOUN ¦ n ¦ Aspect=Prog|Mood=Ind ¦ 1 ¦ parataxis ¦ _ ¦ Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+boe_ero_01_43	depois	7 ¦ pegagodunure ¦ pega ¦ NOUN ¦ n ¦ Aspect=Prog|Mood=Ind ¦ 1 ¦ parataxis ¦ _ ¦ Auto=upos+xpos+deprel+head|AutoLowConf=Yes
+boe_ero_02_04-3	antes	# text_por = 
+boe_ero_02_04-3	antes	# auto_annotation = pendente de revisão manual
+boe_ero_02_04-3	antes	# auto_fields = feats,head,deprel
+boe_ero_02_04-3	antes	# auto_tokens = 2/18
+boe_ero_02_04-3	antes	2 ¦ Boe ¦ Boe ¦ PROPN ¦ propn ¦ Number=Plur ¦ 3 ¦ nsubj ¦ _ ¦ Auto=feats
+boe_ero_02_04-3	antes	3 ¦ egore ¦ ako ¦ VERB ¦ v ¦ Mood=Ind|Number=Plur|Person=3 ¦ 0 ¦ root ¦ _ ¦ Morph=e=ako=re|Auto=deprel+head
+boe_ero_02_04-3	antes	12 ¦ aredurogu ¦ aredu ¦ NOUN ¦ n ¦ Degree=Dim ¦ 13 ¦ obj ¦ _ ¦ _
+boe_ero_02_04-3	antes	16 ¦ aredurogu ¦ aredu ¦ NOUN ¦ n ¦ Degree=Dim ¦ 17 ¦ obj ¦ _ ¦ _
+boe_ero_02_04-3	depois	# text_por =
+boe_ero_02_04-3	depois	2 ¦ Boe ¦ Boe ¦ PROPN ¦ propn ¦ Number=Plur ¦ 3 ¦ nsubj ¦ _ ¦ _
+boe_ero_02_04-3	depois	3 ¦ egore ¦ ako ¦ VERB ¦ v ¦ Mood=Ind|Number=Plur|Person=3 ¦ 0 ¦ root ¦ _ ¦ Morph=e=ako=re
+boe_ero_02_04-3	depois	12 ¦ aredurogu ¦ are ¦ NOUN ¦ n ¦ Degree=Dim|Number=Sgtv ¦ 13 ¦ obj ¦ _ ¦ _
+boe_ero_02_04-3	depois	16 ¦ aredurogu ¦ are ¦ NOUN ¦ n ¦ Degree=Dim|Number=Sgtv ¦ 17 ¦ obj ¦ _ ¦ _
+boe_ero_02_05	antes	# text_por = Daí ela foi crescendo pouco por vez.
+boe_ero_02_05	antes	# auto_annotation = pendente de revisão manual
+boe_ero_02_05	antes	# auto_fields = xpos
+boe_ero_02_05	antes	# auto_tokens = 1/8
+boe_ero_02_05	antes	2 ¦ ricodugodure ¦ ricodu ¦ VERB ¦ v ¦ Aspect=Inc|Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=xpos|AutoLowConf=Yes
+boe_ero_02_05	antes	5 ¦ gu ¦ gu ¦ X ¦ x ¦ _ ¦ 3 ¦ dep ¦ _ ¦ _
+boe_ero_02_05	antes	7 ¦ gu ¦ gu ¦ X ¦ x ¦ _ ¦ 3 ¦ dep ¦ _ ¦ _
+boe_ero_02_05	depois	# text_por = Daí ela foi crescendo aos poucos.
+boe_ero_02_05	depois	2 ¦ ricodugodure ¦ ricodu ¦ VERB ¦ v ¦ Aspect=Inc|Mood=Ind|Number=Sing|Person=3 ¦ 0 ¦ root ¦ _ ¦ _
+boe_ero_02_05	depois	5 ¦ gu ¦ gu ¦ X ¦ x ¦ _ ¦ 3 ¦ conj ¦ _ ¦ _
+boe_ero_02_05	depois	7 ¦ gu ¦ gu ¦ X ¦ x ¦ _ ¦ 3 ¦ conj ¦ _ ¦ _
+boe_ero_02_37	antes	# auto_annotation = pendente de revisão manual
+boe_ero_02_37	antes	# auto_fields = lemma,upos,xpos,feats,head,deprel
+boe_ero_02_37	antes	# auto_tokens = 4/4
+boe_ero_02_37	antes	1 ¦ Icare ¦ icare ¦ ADV ¦ adv ¦ _ ¦ 3 ¦ advmod ¦ _ ¦ Auto=head
+boe_ero_02_37	antes	2 ¦ , ¦ , ¦ PUNCT ¦ punct ¦ _ ¦ 1 ¦ punct ¦ _ ¦ Auto=head
+boe_ero_02_37	antes	3 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3 ¦ 0 ¦ root ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_37	antes	4 ¦ . ¦ . ¦ PUNCT ¦ punct ¦ _ ¦ 3 ¦ punct ¦ _ ¦ Auto=head
+boe_ero_02_37	depois	1 ¦ Icare ¦ icare ¦ ADV ¦ adv ¦ _ ¦ 3 ¦ advmod ¦ _ ¦ _
+boe_ero_02_37	depois	2 ¦ , ¦ , ¦ PUNCT ¦ punct ¦ _ ¦ 1 ¦ punct ¦ _ ¦ _
+boe_ero_02_37	depois	3 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3 ¦ 0 ¦ root ¦ _ ¦ _
+boe_ero_02_37	depois	4 ¦ . ¦ . ¦ PUNCT ¦ punct ¦ _ ¦ 3 ¦ punct ¦ _ ¦ _
+boe_ero_02_40	antes	2 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind|Number=Plur|Person=3 ¦ 0 ¦ root ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_40	depois	2 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind|Number=Plur|Person=3 ¦ 0 ¦ root ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	antes	# text_por = Assim que a gente fala quando está velho, quando está velho, quando está morrendo, quando está se acabando.
+boe_ero_02_43	antes	4 ¦ tubegagodu ¦ aregodu ¦ NOUN ¦ n ¦ Reflex=Yes ¦ 3 ¦ obl ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	antes	7 ¦ tubegagodu ¦ aregodu ¦ NOUN ¦ n ¦ Reflex=Yes ¦ 3 ¦ obl ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	antes	10 ¦ tuwigodu ¦ tuwigodu ¦ NOUN ¦ n ¦ Reflex=Yes ¦ 3 ¦ obl ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	antes	13 ¦ taguru ¦ taguru ¦ NOUN ¦ n ¦ Person=2 ¦ 14 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	depois	# text_por = Assim que a gente fala quando começa a envelhecer, na velhice, quando está morrendo, quando está se acabando.
+boe_ero_02_43	depois	4 ¦ tubegagodu ¦ pega ¦ NOUN ¦ n ¦ Aspect=Inc|Reflex=Yes ¦ 3 ¦ obl ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	depois	7 ¦ tubegagodu ¦ pega ¦ NOUN ¦ n ¦ Aspect=Inc|Reflex=Yes ¦ 3 ¦ obl ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	depois	10 ¦ tuwigodu ¦ bi ¦ NOUN ¦ n ¦ Aspect=Inc|Reflex=Yes ¦ 3 ¦ obl ¦ _ ¦ AutoLowConf=Yes
+boe_ero_02_43	depois	13 ¦ taguru ¦ aguru ¦ NOUN ¦ n ¦ Person=3|Reflex=Yes ¦ 14 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+444-5	antes	1 ¦ Pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+deprel+head|AutoLowConf=Yes
+444-5	antes	4 ¦ tubegagodu ¦ aregodu ¦ VERB ¦ v ¦ Aspect=Inc|Person=3|Reflex=Yes ¦ 1 ¦ parataxis ¦ _ ¦ AutoLowConf=Yes
+444-5	depois	1 ¦ Pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=deprel+head|AutoLowConf=Yes
+444-5	depois	4 ¦ tubegagodu ¦ pega ¦ VERB ¦ v ¦ Aspect=Inc|Person=3|Reflex=Yes ¦ 1 ¦ parataxis ¦ _ ¦ AutoLowConf=Yes
+485-6	antes	3 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+deprel+head|AutoLowConf=Yes
+485-6	depois	3 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=deprel+head|AutoLowConf=Yes
+619-5	antes	3 ¦ pegagodurewu ¦ pegagodu ¦ NOUN ¦ n ¦ Mood=Ind|Nomzr=Rel ¦ 2 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+619-5	depois	3 ¦ pegagodurewu ¦ pega ¦ NOUN ¦ n ¦ Mood=Ind|Nomzr=Rel ¦ 2 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+630-1	antes	4 ¦ pegagodureIre ¦ pegagodurei ¦ NOUN ¦ n ¦ Mood=Ind ¦ 5 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+630-1	depois	4 ¦ pegagodureIre ¦ pega ¦ NOUN ¦ n ¦ Mood=Ind ¦ 5 ¦ nmod ¦ _ ¦ AutoLowConf=Yes
+639-2	antes	2 ¦ pegagodu ¦ pegagodu ¦ NOUN ¦ n ¦ _ ¦ 3 ¦ nsubj ¦ _ ¦ Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+639-2	depois	2 ¦ pegagodu ¦ pega ¦ NOUN ¦ n ¦ _ ¦ 3 ¦ nsubj ¦ _ ¦ Auto=upos+xpos+deprel+head|AutoLowConf=Yes
+639-7	antes	3 ¦ pegagodu ¦ pegagodu ¦ NOUN ¦ n ¦ _ ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+639-7	depois	3 ¦ pegagodu ¦ pega ¦ NOUN ¦ n ¦ _ ¦ 0 ¦ root ¦ _ ¦ Auto=upos+xpos+deprel+head|AutoLowConf=Yes
+782-19	antes	3 ¦ pegagodu ¦ pegagodu ¦ VERB ¦ v ¦ Person=3 ¦ 1 ¦ ccomp ¦ _ ¦ AutoLowConf=Yes
+782-19	depois	3 ¦ pegagodu ¦ pega ¦ VERB ¦ v ¦ Person=3 ¦ 1 ¦ ccomp ¦ _ ¦ AutoLowConf=Yes
+902-16	antes	3 ¦ pegagodumode ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3|Status=Irr ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+deprel+head+feats|AutoLowConf=Yes
+902-16	depois	3 ¦ pegagodumode ¦ pega ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=3|Status=Irr ¦ 0 ¦ root ¦ _ ¦ Auto=deprel+head+feats|AutoLowConf=Yes
+960-8	antes	2 ¦ pegagodu ¦ pegagodu ¦ NOUN ¦ n ¦ _ ¦ 3 ¦ nsubj ¦ _ ¦ Auto=lemma+upos+xpos+deprel+head|AutoLowConf=Yes
+960-8	depois	2 ¦ pegagodu ¦ pega ¦ NOUN ¦ n ¦ _ ¦ 3 ¦ nsubj ¦ _ ¦ Auto=upos+xpos+deprel+head|AutoLowConf=Yes
+NT-OCH-Mc-5.26	antes	22 ¦ tubegagodui ¦ begagodu ¦ VERB ¦ v ¦ Number=Plur|Person=3|VerbForm=Ger ¦ 12 ¦ parataxis ¦ _ ¦ _
+NT-OCH-Mc-5.26	depois	22 ¦ tubegagodui ¦ pega ¦ VERB ¦ v ¦ Number=Plur|Person=3|VerbForm=Ger ¦ 12 ¦ parataxis ¦ _ ¦ _
+nonato2008-a3-pesq-ZePesq.9	antes	6 ¦ ipegagodure ¦ ipega ¦ VERB ¦ v ¦ Mood=Ind ¦ 7 ¦ nsubj ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+nonato2008-a3-pesq-ZePesq.9	antes	7 ¦ iwigodure ¦ iwi ¦ VERB ¦ v ¦ Mood=Ind ¦ 5 ¦ ccomp ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+nonato2008-a3-pesq-ZePesq.9	depois	6 ¦ ipegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind ¦ 7 ¦ nsubj ¦ _ ¦ Auto=upos+xpos+feats+head+deprel|AutoLowConf=Yes
+nonato2008-a3-pesq-ZePesq.9	depois	7 ¦ iwigodure ¦ bi ¦ VERB ¦ v ¦ Mood=Ind ¦ 5 ¦ ccomp ¦ _ ¦ Auto=upos+xpos+feats+head+deprel|AutoLowConf=Yes
+nonato2008-a3-pesq-ZePesq.12	antes	2 ¦ ipegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=1 ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel|AutoLowConf=Yes
+nonato2008-a3-pesq-ZePesq.12	depois	2 ¦ ipegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind|Number=Sing|Person=1 ¦ 0 ¦ root ¦ _ ¦ Auto=upos+xpos+feats+head+deprel|AutoLowConf=Yes
+hm-AROC.006-1	antes	3 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel
+hm-AROC.006-1	depois	3 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=upos+xpos+feats+head+deprel
+hm-BAKD.001-2	antes	7 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel
+hm-BAKD.001-2	depois	7 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=upos+xpos+feats+head+deprel
+hm-BAKD.033-3	antes	4 ¦ pegagodure ¦ pegagodu ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel
+hm-BAKD.033-3	depois	4 ¦ pegagodure ¦ pega ¦ VERB ¦ v ¦ Mood=Ind ¦ 0 ¦ root ¦ _ ¦ Auto=upos+xpos+feats+head+deprel
+hm-FAC.011-12	antes	9 ¦ pegagodu ¦ pegagodu ¦ NOUN ¦ n ¦ _ ¦ 3 ¦ conj ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel
+hm-FAC.011-12	depois	9 ¦ pegagodu ¦ pega ¦ NOUN ¦ n ¦ _ ¦ 3 ¦ conj ¦ _ ¦ Auto=upos+xpos+feats+head+deprel
+hm-FAC.013-12	antes	2 ¦ pegagodu ¦ pegagodu ¦ NOUN ¦ n ¦ _ ¦ 5 ¦ nmod ¦ _ ¦ Auto=lemma+upos+xpos+feats+head+deprel
+hm-FAC.013-12	depois	2 ¦ pegagodu ¦ pega ¦ NOUN ¦ n ¦ _ ¦ 5 ¦ nmod ¦ _ ¦ Auto=upos+xpos+feats+head+deprel

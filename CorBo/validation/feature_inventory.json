@@ -5,17 +5,17 @@
     "Aspect": {
       "values": {
         "Inc": {
-          "count": 142,
+          "count": 437,
           "description": "incoativo",
           "origin": "CorBo"
         },
         "IncProg": {
-          "count": 8,
+          "count": 33,
           "description": "incoativo-progressivo (-godu- + -nu-)",
           "origin": "CorBo"
         },
         "Prog": {
-          "count": 675,
+          "count": 650,
           "description": "progressivo",
           "origin": "UD"
         }
@@ -203,12 +203,12 @@
           "origin": "UD"
         },
         "Sgtv": {
-          "count": 643,
+          "count": 645,
           "description": "singulativo (formas em -du/-edu: baraedu, imedu, onaregedu)",
           "origin": "CorBo"
         },
         "Sing": {
-          "count": 38057,
+          "count": 38058,
           "description": "singular",
           "origin": "UD"
         }
@@ -236,7 +236,7 @@
           "origin": "UD"
         },
         "2": {
-          "count": 3365,
+          "count": 3364,
           "description": "segunda pessoa",
           "origin": "UD"
         },
@@ -246,7 +246,7 @@
           "origin": "CorBo"
         },
         "3": {
-          "count": 37350,
+          "count": 37887,
           "description": "terceira pessoa",
           "origin": "UD"
         }
@@ -322,7 +322,7 @@
     "Reflex": {
       "values": {
         "Yes": {
-          "count": 2810,
+          "count": 2964,
           "description": "reflexivo / correferente com o sujeito (prefixo t-) (a confirmar)",
           "origin": "UD"
         }

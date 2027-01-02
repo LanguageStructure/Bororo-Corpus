@@ -14,11 +14,11 @@
   "sentences": 18690,
   "tokens": 138849,
   "sentences_full_syntax": 18152,
-  "gold_sentences": 2199,
-  "silver_sentences": 15950,
+  "gold_sentences": 2202,
+  "silver_sentences": 15947,
   "review_sentences": 541,
-  "gold_tokens": 12317,
-  "silver_tokens": 120293,
+  "gold_tokens": 12347,
+  "silver_tokens": 120263,
   "pct_tokens_lemma": 99.9,
   "pct_tokens_upos": 100.0,
   "pct_tokens_feats": 52.4,
@@ -54,7 +54,7 @@
    "silver_tokens": 37592,
    "pct_tokens_lemma": 100.0,
    "pct_tokens_upos": 100.0,
-   "pct_tokens_feats": 50.7,
+   "pct_tokens_feats": 50.8,
    "pct_tokens_automatic": 99.4
   },
   "nonato": {
@@ -111,15 +111,15 @@
    "sentences": 286,
    "tokens": 4582,
    "sentences_full_syntax": 271,
-   "gold_sentences": 54,
-   "silver_sentences": 215,
+   "gold_sentences": 57,
+   "silver_sentences": 212,
    "review_sentences": 17,
-   "gold_tokens": 573,
-   "silver_tokens": 3538,
+   "gold_tokens": 603,
+   "silver_tokens": 3508,
    "pct_tokens_lemma": 99.9,
    "pct_tokens_upos": 99.9,
-   "pct_tokens_feats": 50.3,
-   "pct_tokens_automatic": 67.5
+   "pct_tokens_feats": 50.4,
+   "pct_tokens_automatic": 67.4
   },
   "AdugoBiri": {
    "units": 80,
@@ -166,7 +166,7 @@
    "silver_tokens": 311,
    "pct_tokens_lemma": 100.0,
    "pct_tokens_upos": 100.0,
-   "pct_tokens_feats": 57.8,
+   "pct_tokens_feats": 58.0,
    "pct_tokens_automatic": 37.0
   },
   "FWFFG": {
