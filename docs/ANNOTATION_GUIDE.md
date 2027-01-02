@@ -1012,6 +1012,17 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
 
+## Raízes: respostas da planilha (02/01/2027)
+
+- Raiz dada por FFG em 12 frases: 590-3 *oiko*, 678-8 *ceedu*, 705-3 *tuwugeje*, 726-2 *pagare*, 735-4 *reorere*, 818-2 *nogwaredurogu*, 856-11 *tado*, 922-4 *Joku* (*Joku kurirewu* PROPN, `flat`), dic_0968 *itoki*, 486-11 *ceeruduiware* (era *ceerudiware*), 812-4 *cewaigodure*, 961-9 *etugu*.
+- Por decisão caso a caso, um pronome pode ser raiz (726-2, 856-11).
+- 888-8 *Akire are akeno to co akeroguto to*: a raiz é o primeiro *to* (VERB). 678-8 *ceedu* é VERB.
+- "Saber": lema `joruduiwa` em todas as formas (*ioruduware*, *aruduiware*, *ceeruduiware*, *eruduwado*…), em lugar de `joruduwa`, `jorudiwa`, `aruduiwa` etc. As derivadas *joruduwadowu(ge)* (lema `joruduwadowu`), *joruduwarewugere* e *joruduiwabokwa* ficam como estavam (a decidir).
+- *Joku kurirewu* é PROPN em todo lugar, *kurirewu* `flat`; também *jokukurirewu(ge)*.
+- Script `scripts/apply_respostas_20270102.py`, registro `CorBo/validation/respostas_20270102.tsv`.
+- BOE-08-003: a letra perdida é *c*, *boe co to*.
+- Script `scripts/apply_planilha5_20270102.py`, registro `CorBo/validation/planilha5_20270102.tsv`.
+
 ## *je* "rosto" e as pessoas (01/01/2027)
 
 - Paradigma (FFG): *ie* meu rosto, *ae* teu, *je* dele/a, *cee* nosso (excl.), *pae* nosso (incl.), *tae* vosso, *ee* deles/as, *tuie* dele/a(s) mesmo/a(s). NOUN, lema `je`, com a pessoa do índice e `Morph=i=je`, `a=je`, `ce=je`, `pa=je`, `ta=je`, `e=je`.
