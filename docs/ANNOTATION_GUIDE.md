@@ -1130,4 +1130,15 @@ Decisões de FFG (`scripts/fix_erros_validacao_20270101.py`, registro `CorBo/val
 `CorBo/validation/planilha_lemas_20270102.tsv`: entre outros, *tuge* = `ke`, *turugadu* = `rugadu`, *amirewu* = `ami`, *ceragojedo* =
 `rakoje`, *ereadodure* = `rea`, *ogwarigodure* = `okwari`, *taeruduia* = `jorudu`. Aplicados às palavras automáticas NOUN e VERB por
 `scripts/apply_planilha_lemas_20270102.py` (registro `CorBo/validation/lemas_planilha_aplicados_20270102.tsv`), com `Inc`/`IncProg` e
-`Person=3|Reflex=Yes` pela regra acima. Em aberto: *tugu*, *eragudure*, *taodo*; *marenaruie* continua inteira.
+`Person=3|Reflex=Yes` pela regra acima. *eragudure* = `eragu`; *marenaruie* continua uma palavra só, com lema `marenaru` em
+todo o corpus (antes `marenaruie`; `scripts/apply_respostas_lemas_20270102.py`). Em aberto: *tugu*, *taodo*.
+
+## A posposição *ji* separada (FFG, 02/01/2027)
+
+- *ji* escreve-se separada da palavra anterior: *paru ji*, *okwa ji*, *Cristo ji*, *tona ji*, *eiwo ji*, *boeto ji*, *onaregedu ji*. Também
+  *oto biji*, *okwa biji*, *bakuje biji* (*biji*: ADP, lema `piji`).
+- Terminam de fato em *-ji* e ficam inteiras: *piji* e *rekodaji*, também com índice (*epiji*, *ipiji*, *eregodaji*…), *duji* e *kodaji*.
+- Em aberto: *inoduji*, *jituji*, *jituduji*; *kejeduji* e parecidas (*kejedu ji* ou *keje duji*?); *tuji*.
+- *ji* é ADP, `case` da palavra anterior, que é `obl` (ou guarda a relação da palavra inteira) e tem análise automática.
+  Decisões em `CorBo/validation/planilha_ji_20270102.tsv`; script `scripts/apply_ji_separado_20270102.py`, registro
+  `CorBo/validation/ji_separado_20270102.tsv` (4.982 textos, 939 frases).
