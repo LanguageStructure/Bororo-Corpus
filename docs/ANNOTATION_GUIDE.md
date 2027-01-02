@@ -1012,6 +1012,14 @@ com 50 pontos ou mais) e `!!`, `! !` → `!`, nos textos documentais, nos versos
 - em 124-2, *iera barare kuricigore ei*: *kuricigore* é ADV, lema *kuricigo*, com `Mood=Ind`, `advmod` de *barare*; *barare* fica sem
   `Mood` (`scripts/fix_kuricigore_124_2_20270101.py`).
 
+## Revisão manual de FFG (02/01/2027)
+
+- 40 frases revistas em arquivo (boe_ero_02_42, 08_02, 08_03; 111-9; 397-1 a 397-8; 698-17; 710-5; 925 a 931; hm-HM001-u099-7; hm-PAND.018-10) e 6 apagadas (925-23, 925-24, 929-20, 929-21, sem texto; 927-1, 930-5).
+- *Joruduwarewudo* "a que sabe": VERB, lema `joruduiwa`, `Gender=Fem|Nomzr=Rel`. *tonaregedu ji*, *tore ji*: NOUN `obl` + ADP `case`.
+- *iwigodunure*, *iwogagodunure*, *iwoganure*: lema `bi`. *boeco to* → *boe co to* em boe_ero_08_03 (*boe* `nmod` de *co*). `Voice=ICau` unificado em `CauInc` (*ekudugo*).
+- *arodu* (hm-HM001-u099-7) tem o lema `rodu`, 2SG; *kaire* é `obl` dele.
+- Script `scripts/apply_revisao_ffg_20270102.py`, frases em `CorBo/validation/revisao_ffg_20270102.conllu`, registro `CorBo/validation/revisao_ffg_20270102.tsv`.
+
 ## Raízes: respostas da planilha (02/01/2027)
 
 - Raiz dada por FFG em 12 frases: 590-3 *oiko*, 678-8 *ceedu*, 705-3 *tuwugeje*, 726-2 *pagare*, 735-4 *reorere*, 818-2 *nogwaredurogu*, 856-11 *tado*, 922-4 *Joku* (*Joku kurirewu* PROPN, `flat`), dic_0968 *itoki*, 486-11 *ceeruduiware* (era *ceerudiware*), 812-4 *cewaigodure*, 961-9 *etugu*.
