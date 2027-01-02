@@ -9,12 +9,12 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | UPOS | Descrição | Tokens |
 |---|---|---:|
 | `PUNCT` | pontuação | 30028 |
-| `VERB` | verbo | 26198 |
-| `NOUN` | substantivo | 25989 |
-| `ADV` | advérbio | 16687 |
-| `ADP` | posposição | 13536 |
-| `PRON` | pronome | 9790 |
-| `PROPN` | nome próprio | 5935 |
+| `VERB` | verbo | 26202 |
+| `NOUN` | substantivo | 25971 |
+| `ADV` | advérbio | 16686 |
+| `ADP` | posposição | 13534 |
+| `PRON` | pronome | 9791 |
+| `PROPN` | nome próprio | 5951 |
 | `DET` | determinante/artigo/demonstrativo | 4358 |
 | `X` | outro / não classificado | 3109 |
 | `AUX` | auxiliar | 929 |
@@ -30,14 +30,14 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | XPOS | UPOS observados |
 |---|---|
 | `punct` | `PUNCT` (30028) |
-| `n` | `NOUN` (25901), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
-| `v` | `VERB` (20311), `NOUN` (65), `ADV` (9) |
-| `adv` | `ADV` (16618), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
-| `posp` | `ADP` (13528), `ADV` (3), `NOUN` (2) |
-| `bi` | `PRON` (8032), `PROPN` (1) |
-| `propn` | `PROPN` (5887) |
+| `n` | `NOUN` (25883), `VERB` (30), `ADV` (14), `PROPN` (5), `PRON` (3), `X` (2), `ADP` (2), `NUM` (1) |
+| `v` | `VERB` (20314), `NOUN` (65), `ADV` (9) |
+| `adv` | `ADV` (16617), `NOUN` (1), `VERB` (1), `PRON` (1), `SCONJ` (1) |
+| `posp` | `ADP` (13526), `ADV` (3), `NOUN` (2) |
+| `bi` | `PRON` (8033), `PROPN` (1) |
+| `propn` | `PROPN` (5903) |
 | `dem` | `DET` (3468), `PRON` (1) |
-| `vt` | `VERB` (3437) |
+| `vt` | `VERB` (3438) |
 | `x` | `X` (3098), `AUX` (9), `ADV` (3), `SCONJ` (3) |
 | `vi` | `VERB` (2365), `X` (1) |
 | `pron` | `PRON` (1742), `PROPN` (2) |
@@ -70,19 +70,19 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | DEPREL | Tokens |
 |---|---:|
 | `punct` | 29992 |
-| `root` | 18354 |
-| `nsubj` | 16381 |
+| `root` | 18367 |
+| `nsubj` | 16378 |
 | `advmod` | 15582 |
 | `obl` | 12650 |
 | `parataxis` | 7799 |
-| `nmod` | 7703 |
-| `case` | 7568 |
+| `nmod` | 7692 |
+| `case` | 7567 |
 | `ccomp` | 4263 |
-| `det` | 3834 |
-| `obj` | 3657 |
-| `_` | 3114 |
+| `det` | 3835 |
+| `obj` | 3661 |
+| `_` | 3102 |
 | `dep` | 2013 |
-| `flat` | 1987 |
+| `flat` | 1995 |
 | `conj` | 1253 |
 | `aux` | 862 |
 | `cc` | 566 |
@@ -91,7 +91,7 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `mark` | 143 |
 | `appos` | 112 |
 | `advcl` | 72 |
-| `iobj:agent` | 69 |
+| `iobj:agent` | 70 |
 | `vocative` | 44 |
 | `obl:agent` | 32 |
 | `dislocated` | 30 |
@@ -124,24 +124,24 @@ Descrições marcadas *(a confirmar)* são rascunhos que dependem de revisão li
 | `Int` | `Yes` | CorBo | interrogativo (a confirmar; considerar PronType=Int ou Mood=Int) | 39 |
 | `Intens` | `Yes` | CorBo | partícula radu entre o pronome (bi) e o indicativo: u-radu-re | 4 |
 | `Mood` | `Imp` | UD | imperativo | 375 |
-| `Mood` | `Ind` | UD | indicativo | 26201 |
+| `Mood` | `Ind` | UD | indicativo | 26190 |
 | `Mood` | `Opt` | UD | optativo | 65 |
 | `Mood` | `Qop` | CorBo | (sem descrição) | 3 |
 | `Mood` | `Quot` | UD | quotativo (a confirmar) | 129 |
 | `Mood` | `Sub` | UD | subjuntivo/dependente (a confirmar) | 1346 |
 | `Nomzr` | `Loc` | CorBo | nominalização locativa (a confirmar) | 15 |
-| `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1807 |
+| `Nomzr` | `Rel` | CorBo | nominalização relativa (a confirmar) | 1797 |
 | `Nomzr` | `Sing` | CorBo | (sem descrição) | 4 |
 | `Number` | `Col` | CorBo | coletivo (a confirmar; o UD usa `Coll`) | 3 |
 | `Number` | `Plur` | UD | plural | 19007 |
 | `Number` | `Sgtv` | CorBo | singulativo (formas em -du/-edu: baraedu, imedu, onaregedu) | 642 |
-| `Number` | `Sing` | UD | singular | 38053 |
+| `Number` | `Sing` | UD | singular | 38050 |
 | `Number[psor]` | `Plur` | UD | possuidor plural | 22 |
 | `Number[psor]` | `Sing` | UD | possuidor singular | 87 |
-| `Person` | `1` | UD | primeira pessoa | 11913 |
+| `Person` | `1` | UD | primeira pessoa | 11914 |
 | `Person` | `2` | UD | segunda pessoa | 3364 |
 | `Person` | `21` | CorBo | (sem descrição) | 11 |
-| `Person` | `3` | UD | terceira pessoa | 37347 |
+| `Person` | `3` | UD | terceira pessoa | 37345 |
 | `Person[psor]` | `1` | UD | possuidor de 1ª pessoa | 90 |
 | `Person[psor]` | `2` | UD | possuidor de 2ª pessoa | 1 |
 | `Person[psor]` | `3` | UD | possuidor de 3ª pessoa | 52 |

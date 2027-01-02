@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "units": 31012,
- "tokens": 709817,
+ "tokens": 709818,
  "types": 28283,
  "collections": [
   [
@@ -87,7 +87,7 @@
   [
    "Boe Ero",
    276,
-   3386
+   3387
   ],
   [
    "Pemo–Coqueiro",
@@ -259,7 +259,7 @@
   [
    "Documentary texts",
    12846,
-   224866
+   224867
   ],
   [
    "Antigo Testamento",
@@ -301,35 +301,35 @@
   "sentences": 18692,
   "tokens": 138854,
   "gold_sentences": 2177,
-  "silver_sentences": 15959,
-  "review_sentences": 556,
+  "silver_sentences": 15972,
+  "review_sentences": 543,
   "pending_tokenization": 244,
   "pct_tokens_automatic": 81.1
  },
  "upos": [
   [
    "VERB",
-   26198
+   26202
   ],
   [
    "NOUN",
-   25989
+   25971
   ],
   [
    "ADV",
-   16687
+   16686
   ],
   [
    "ADP",
-   13536
+   13534
   ],
   [
    "PRON",
-   9790
+   9791
   ],
   [
    "PROPN",
-   5935
+   5951
   ],
   [
    "DET",
